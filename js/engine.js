@@ -12,8 +12,8 @@ const hash = s => { let h = 5381; for (const c of s) h = (h * 33 ^ c.codePointAt
 export const TOPICS = [], QUESTIONS = [], FACTS = [];
 for (const s of SUBJECTS) for (const [id, name, qs, fs] of s.topics) {
   TOPICS.push({ id, name, subject: s.id });
-  for (const [level, text, options, why, src, usa] of qs)
-    QUESTIONS.push({ kind: 'q', id: id + ':' + hash(text), topic: id, subject: s.id, level, text, options, why, src, usa });
+  for (const [level, text, options, why, src, usa, pic] of qs)
+    QUESTIONS.push({ kind: 'q', id: id + ':' + hash(text), topic: id, subject: s.id, level, text, options, why, src, usa, pic });
   for (const [title, body, src, usa] of fs)
     FACTS.push({ kind: 'f', id: 'f:' + hash(title), topic: id, subject: s.id, title, body, src, usa });
 }

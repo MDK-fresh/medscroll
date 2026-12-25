@@ -1,5 +1,6 @@
 import { SOURCES } from './sources.js';
 import * as E from './engine.js';
+import { el, picture, visual } from './schaubild.js';
 
 const KEY = 'medscroll', $ = id => document.getElementById(id), feed = $('feed'), sheet = $('sheet');
 const read = () => { try { return localStorage.getItem(KEY); } catch { return null; } };
@@ -8,10 +9,8 @@ const save = () => { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch
 const calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
 const pick = a => a[Math.random() * a.length | 0];
 
-function el(tag, cls, ...kids) {
-  const e = document.createElement(tag); if (cls) e.className = cls;
-  e.append(...kids.filter(k => k != null)); return e;
-}
+// Trennstellen für Wörter, die nicht in eine Zeile passen
+const silben = t => t.replace('geschwindigkeitsbestimmend', 'geschwindigkeits\u00ADbestimmend').replace('Medikamentenübergebrauch', 'Medikamenten\u00ADübergebrauch').replace('Ketoglutaratdehydrogenase', 'Ketoglutarat\u00ADdehydrogenase');
 const TOPIC = new Map(E.TOPICS.map(t => [t.id, t.name]));
 const GOOD = ['Sauber.', 'Sitzt.', 'Genau.', 'Stark.', 'Läuft bei dir.', 'Visite bestanden.', 'Oberarzt nickt.', 'Lehrbuchreif.'];
 const BAD = ['Knapp daneben.', 'Passiert.', 'Jetzt merkst du es dir.', 'Fast.', 'Kein Drama.'];
@@ -54,6 +53,9 @@ const meta = (c, right, tag) => el('div', 'meta', el('span', 't', TOPIC.get(c.to
 export function questionCard(c) {
   const card = el('section', 'card q'), opts = el('div', 'opts'), hint = el('p', 'hint', 'Doppeltippen zum Antworten');
   card.dataset.s = c.subject;
+  const ask = c.pic && picture(c.pic, true), show = visual(c); // vorab gebaut, damit das Bild beim Antworten schon geladen ist
+  if (show) card.classList.add('mitbild');
+  if (ask && c.options.length === 4) card.classList.add('zwei');
   const order = c.options.map((text, i) => ({ text, ok: !i }));
   for (let i = order.length - 1; i > 0; i--) { const j = Math.random() * (i + 1) | 0; [order[i], order[j]] = [order[j], order[i]]; }
   let armed = null, done = false;
@@ -80,16 +82,17 @@ export function questionCard(c) {
     else if (b.ok && COMBO[S.combo]) toast(COMBO[S.combo]);
     else if (S.day.count % 25 === 0) toast(`${S.day.count} Fragen heute`);
     const lead = b.ok ? el('b', 'ok', `${pick(GOOD)} +${r.xp} XP `) : el('b', 'no', pick(BAD) + ' ');
-    const why = el('div', 'why', el('p', '', lead, c.why), usa(c), sources(c)); why.setAttribute('aria-live', 'polite');
+    const why = el('div', 'why', el('p', '', lead, c.why), usa(c), sources(c)); if (show) { ask?.remove(); hint.before(show); } why.setAttribute('aria-live', 'polite');
     hint.replaceWith(why);
+    if (show?.matches('.dia') && card.lastChild.getBoundingClientRect().bottom > card.getBoundingClientRect().bottom - 12) show.remove(); // sehr kleine Displays: Text geht vor
   }
   opts.append(...buttons);
-  card.append(meta(c, E.LEVELS[c.level], TAG[c.why2]), el('h2', '', c.text), opts, hint);
+  card.append(meta(c, E.LEVELS[c.level], TAG[c.why2]), el('h2', '', silben(c.text)), ...[ask].filter(Boolean), opts, hint);
   return card;
 }
 export function factCard(c) {
   const card = el('section', 'card fact'); card.dataset.s = c.subject;
-  card.append(meta(c, 'Fakt'), el('h2', '', c.title), el('p', 'body', c.body), ...[usa(c), sources(c)].filter(Boolean));
+  card.append(meta(c, 'Fakt'), el('h2', '', c.title), el('p', 'body', c.body), ...[visual(c), usa(c), sources(c)].filter(Boolean));
   return card;
 }
 function introCard() {
@@ -147,11 +150,21 @@ function openSheet() {
   box.append(el('h3', '', 'Info'), el('p', 'small', `${E.QUESTIONS.length} Fragen, ${E.FACTS.length} Fakten. Die deutsche Leitlinie bestimmt die richtige Antwort, die blaue Zeile zeigt die USA. Nur zum Lernen, nicht für Behandlungsentscheidungen.`), reset);
   sheet.replaceChildren(box); box.querySelector('.x').onclick = () => sheet.close(); sheet.showModal(); sheet.scrollTop = 0;
 }
-let dirty = false;
+let dirty = false, check = () => {};
 sheet.addEventListener('close', () => { if (dirty) { dirty = false; const at = Math.round(feed.scrollTop / feed.clientHeight); while (feed.children.length > at + 1) feed.lastChild.remove(); fill(); } });
 $('me').onclick = openSheet;
 
 stats(); if (!S.answered) feed.append(introCard()); fill();
-document.addEventListener('visibilitychange', () => { if (!document.hidden) stats(); });
+document.addEventListener('visibilitychange', () => { if (!document.hidden) { stats(); check(); } });
 navigator.storage?.persist?.().catch(() => {});
-if ('serviceWorker' in navigator && !/[?&]nosw/.test(location.search)) navigator.serviceWorker.register('sw.js').catch(() => {});
+
+// Neue Version: noch nichts gemacht = sofort laden, sonst antippen
+const start = S.answered;
+function neu() {
+  if (S.answered === start && feed.scrollTop < 5 && !document.querySelector('dialog[open]')) return location.reload();
+  const b = $('neu'); b.hidden = false; b.onclick = () => location.reload();
+}
+if ('serviceWorker' in navigator && !/[?&]nosw/.test(location.search)) {
+  if (navigator.serviceWorker.controller) navigator.serviceWorker.addEventListener('controllerchange', neu, { once: true });
+  navigator.serviceWorker.register('sw.js', { updateViaCache: 'none' }).then(r => { check = () => r.update().catch(() => {}); check(); }).catch(() => {});
+}

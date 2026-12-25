@@ -82,6 +82,7 @@ export const ANATOMIE = [
  [3, 'Beim Faustschluss beugen nur Ring- und Kleinfinger. Welche Läsion?', ['N. medianus, proximal', 'N. ulnaris, distal', 'N. radialis, distal'], 'Das ist die Schwurhand nach Schädigung am Ellenbogen.', 'tmMed'],
  [4, 'Welche Segmente bilden den N. ulnaris?', ['C8–Th1', 'C5–C6', 'C3–C5'], 'Er ist die Fortsetzung des Fasciculus medialis.', 'tmUln'],
  [5, 'Sensibilität über dem lateralen Handrücken fehlt. Welcher Nerv?', ['N. radialis', 'N. ulnaris', 'N. medianus'], 'Er versorgt dort die Haut und die dorsale Seite der radialen dreieinhalb Finger.', 'tmRad'],
+ [2, 'Diese Person soll das Handgelenk strecken. Welcher Nerv ist ausgefallen?', ['N. radialis', 'N. ulnaris', 'N. medianus', 'N. axillaris'], 'Er versorgt die Strecker von Handgelenk und Fingern.', 'tmRad', , 'fallhand'],
 ], [
  ['Merke dir die Hand', 'Thenar und die zwei lateralen Mm. lumbricales: Medianus. Fast alle übrigen kleinen Handmuskeln: Ulnaris.', 'tmUln'],
 ]],
@@ -93,6 +94,10 @@ export const ANATOMIE = [
  [3, 'Welches Gefäß versorgt die vorderen zwei Drittel des Septums?', ['RIVA (LAD)', 'Ramus circumflexus', 'Rechte Koronararterie'], 'Der RIVA läuft in der vorderen Interventrikularfurche zur Spitze.', 'tmCor'],
  [4, 'Verschluss der rechten Koronararterie. Welche Struktur ist typischerweise mitbetroffen?', ['AV-Knoten', 'Vorderes Septum', 'Linkes Herzohr'], 'Sinus- und AV-Knoten gehören zum Versorgungsgebiet der rechten Koronararterie.', 'tmCor'],
  [5, 'Aus welchem Gefäß kommt der Ramus interventricularis posterior bei etwa 80 %?', ['Rechte Koronararterie', 'Ramus circumflexus', 'RIVA (LAD)'], 'Bei etwa 80–85 % gibt die rechte Koronararterie diesen Ast ab.', 'tmCor'],
+ [1, 'Welche Klappe zeigt der Pfeil?', ['Mitralklappe', 'Trikuspidalklappe', 'Aortenklappe', 'Pulmonalklappe'], 'Sie ist die einzige der vier Klappen mit nur zwei Segeln.', 'osAp', , 'frage-klappe'],
+ [2, 'Diese Klappe liegt mitten zwischen den anderen. Welche ist es?', ['Aortenklappe', 'Pulmonalklappe', 'Trikuspidalklappe', 'Mitralklappe'], 'Sie trennt die linke Kammer von der Aorta.', 'osAp', , 'frage-klappe2'],
+ [3, 'Welches Gefäß ist hier markiert?', ['RIVA (LAD)', 'R. circumflexus', 'Rechte Koronararterie', 'R. interventricularis posterior'], 'Der RIVA läuft in der vorderen Interventrikularfurche zur Spitze.', 'tmCor', , 'frage-riva'],
+ [2, 'Welche Struktur ist hier markiert?', ['AV-Knoten', 'Sinusknoten', 'His-Bündel'], 'Der AV-Knoten sitzt unten im rechten Vorhof und leitet die Erregung zu den Kammern weiter.', 'osAp', , 'frage-avknoten'],
 ], [
  ['Drei rechts', 'Der rechte Ventrikel hat drei Papillarmuskeln: anterior, posterior und septal. Passend zu den drei Segeln der Trikuspidalklappe.', 'osAp'],
 ]],
@@ -105,6 +110,8 @@ export const ANATOMIE = [
  [3, 'Welche Nerven ziehen durch das Foramen jugulare?', ['IX, X, XI', 'VII, VIII', 'III, IV, VI'], 'Glossopharyngeus, Vagus und Accessorius.', 'tmFor'],
  [4, 'Zentrale Fazialisparese. Was ist gelähmt?', ['Untere Gesichtshälfte, Gegenseite', 'Ganze Gesichtshälfte, gleiche Seite', 'Nur die Stirn'], 'Die zentralen Fasern für die untere Gesichtshälfte kommen von der Gegenseite.', 'tmPyr'],
  [5, 'Doppelbilder beim Treppabgehen und Lesen. Welcher Nerv?', ['N. trochlearis', 'N. abducens', 'N. opticus'], 'Typisch sind vertikale Doppelbilder beim Blick nach unten innen.', 'tmTro'],
+ [2, 'Welcher Hirnnerv ist hier markiert?', ['N. trigeminus (V)', 'N. facialis (VII)', 'N. oculomotorius (III)', 'N. vagus (X)'], 'Der dicke Stamm des Trigeminus sitzt seitlich an der Brücke.', 'osAp', , 'frage-hirnnerv'],
+ [2, 'Welcher Nerv versorgt den markierten Muskel?', ['N. abducens (VI)', 'N. trochlearis (IV)', 'N. oculomotorius (III)'], 'Das ist der M. rectus lateralis am rechten Auge.', 'osAp', , 'frage-auge'],
 ], [
  ['Der Außenseiter', 'Der N. trochlearis ist der einzige Hirnnerv, der hinten aus dem Mittelhirn austritt.', 'tmTro'],
  ['Blinzelreflex', 'Beim Kornealreflex meldet V1 die Berührung, und der N. facialis schließt das Auge.', 'tmTri'],
@@ -116,6 +123,7 @@ export const ANATOMIE = [
  [3, 'Zu enger Unterschenkelgips, jetzt Fallfuß. Welcher Nerv?', ['N. fibularis communis', 'N. tibialis', 'N. femoralis'], 'Fibulafraktur und enger Gips sind die häufigsten Ursachen.', 'tmFib'],
  [4, 'Taubheit nur zwischen erster und zweiter Zehe. Welcher Nerv?', ['N. fibularis profundus', 'N. fibularis superficialis', 'N. suralis'], 'Sein sensibles Gebiet ist der erste Zwischenzehenraum.', 'tmDf'],
  [5, 'Trendelenburg-Gang nach einer Hüft-OP. Welcher Nerv?', ['N. gluteus superior', 'N. gluteus inferior', 'N. obturatorius'], 'Er versorgt M. gluteus medius und minimus sowie den M. tensor fasciae latae.', 'sgn'],
+ [4, 'Welcher Nerv tritt hier oberhalb des M. piriformis (blau) aus?', ['N. gluteus superior', 'N. gluteus inferior', 'N. ischiadicus'], 'Die beiden anderen verlassen das Becken unterhalb.', 'sgn', , 'frage-gluteus'],
 ], [
  ['Oben raus', 'Der N. gluteus superior verlässt das Becken oberhalb des M. piriformis.', 'sgn'],
 ]],
@@ -136,6 +144,8 @@ export const ANATOMIE = [
  [3, 'Welche zwei Venen bilden die Pfortader?', ['V. mesenterica superior und V. splenica', 'V. renalis und V. splenica', 'V. cava inferior und V. hepatica'], 'Sie vereinigen sich hinter dem Pankreashals.', 'tmVen'],
  [4, 'Portale Hypertension: Wo entstehen gefährliche Umgehungskreisläufe?', ['Ösophagus', 'Harnblase', 'Schilddrüse'], 'Weitere Stellen sind rektal, paraumbilikal und retroperitoneal.', 'tmVen'],
  [5, 'Linke Varikozele: In welche Vene mündet die linke V. testicularis?', ['V. renalis sinistra', 'V. cava inferior', 'V. splenica'], 'Die linke mündet in die Nierenvene.', 'tmVen'],
+ [2, 'Welche Vene ist hier markiert?', ['Pfortader', 'V. cava inferior', 'V. splenica', 'V. mesenterica inferior'], 'Sie zieht mit dem Blut aus Darm und Milz zur Leber.', 'osAp', , 'frage-pfortader'],
+ [4, 'Wohin fließt das Blut aus der markierten linken Hodenvene?', ['V. renalis sinistra', 'V. cava inferior', 'V. iliaca communis'], 'Rechts mündet sie dagegen direkt in die V. cava inferior.', 'tmVen', , 'frage-testicularis'],
 ], [
  ['Mehr Sauerstoff als gedacht', 'Die Pfortader führt teils sauerstoffarmes Blut und liefert der Leber trotzdem mehr Sauerstoff als die Leberarterie.', 'osAp'],
 ]],
@@ -169,6 +179,7 @@ export const BIOCHEMIE = [
  [3, 'Welches Gift hemmt ebenfalls Komplex IV?', ['Kohlenmonoxid', 'Rotenon', 'Oligomycin'], 'CO bindet an Komplex IV, genau wie Cyanid.', 'ltEtc'],
  [4, 'Dinitrophenol macht Hitze statt ATP. Wie heißt das Prinzip?', ['Entkopplung', 'Kompetitive Hemmung', 'Gärung'], 'Der Protonengradient geht verloren, und die Energie wird als Wärme frei.', 'ltEtc'],
  [5, 'Was hemmt Oligomycin?', ['ATP-Synthase', 'Komplex I', 'Komplex III'], 'Rotenon hemmt Komplex I, Antimycin Komplex III.', 'ltEtc'],
+ [4, 'Welcher Stoff blockiert den markierten Komplex?', ['Cyanid', 'Rotenon', 'Antimycin', 'Oligomycin'], 'Komplex IV ist die Cytochrom-c-Oxidase.', 'ltEtc', , 'frage-komplex'],
 ], [
  ['Eingebaute Heizung', 'Braunes Fett nutzt Entkopplungsproteine, um ohne Zittern Wärme zu machen.', 'ltEtc'],
 ]],
@@ -199,6 +210,7 @@ export const BIOCHEMIE = [
  [3, 'Welches Apolipoprotein aktiviert die Lipoproteinlipase?', ['ApoC-II', 'ApoE', 'ApoB-48'], 'So werden Triglyzeride im Kapillarbett gespalten.', 'vtL'],
  [4, 'Wie senken Statine das LDL im Blut zusätzlich?', ['Mehr LDL-Rezeptoren', 'Weniger HDL', 'Hemmung der Lipase'], 'Die Leber bildet mehr Rezeptoren und holt LDL aus dem Blut.', 'fh'],
  [5, 'Familiäre Hypercholesterinämie: Welches Gen ist meist mutiert?', ['LDL-Rezeptor', 'HMG-CoA-Reduktase', 'ApoC-II'], 'Über 80 % der monogenen Fälle, Vererbung meist autosomal-dominant.', 'fh'],
+ [3, 'Was siehst du an diesen Achillessehnen?', ['Sehnenxanthome', 'Gichttophi', 'Rheumaknoten'], 'Darin steckt Fett. Sie sind auch ein Hinweis auf eine familiäre Hypercholesterinämie.', 'fh', , 'achillessehne'],
 ], [
  ['Mal tasten', 'Sehnenxanthome übersieht man leicht. Bei Verdacht auf familiäre Hypercholesterinämie die Achillessehne abtasten.', 'fh'],
 ]],
@@ -209,6 +221,7 @@ export const BIOCHEMIE = [
  [3, 'Verwirrtheit, Ataxie, Nystagmus bei Alkoholabhängigkeit. Welcher Mangel?', ['Thiamin (B1)', 'Vitamin B12', 'Vitamin C'], 'Das sind typische Zeichen des Wernicke-Korsakow-Syndroms.', 'ltVit'],
  [4, 'Methylmalonsäure erhöht. Welches Vitamin fehlt?', ['Vitamin B12', 'Folsäure', 'Vitamin B6'], 'Homocystein steigt bei beiden, Methylmalonsäure nur bei B12-Mangel.', 'ltVit'],
  [5, 'Welcher Cofaktor steckt in der Pyruvatcarboxylase?', ['Biotin', 'Thiamin', 'Niacin'], 'Biotin ist der Cofaktor der Carboxylierungen.', 'ltVit'],
+ [4, 'Dunkler Kragen rund um den Hals. Welches Vitamin fehlt?', ['Niacin', 'Vitamin C', 'Biotin', 'Vitamin B12'], 'Das ist der Casal-Kragen bei Pellagra.', 'bPell', , 'pellagra'],
 ], [
  ['Huckepack', 'Vitamin B12 braucht den Intrinsic Factor aus den Belegzellen des Magens, um im Darm aufgenommen zu werden.', 'ltVit'],
 ]],

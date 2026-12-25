@@ -15,3 +15,9 @@ node tools/build-sw.mjs              # neue Offline-Version, sonst kommt das Upd
 ```
 
 Nur zum Lernen, nicht für Behandlungsentscheidungen.
+
+## Bilder
+
+`js/bilder.js` ordnet jeder Karte ein Bild aus `img/` oder ein kleines Schaubild zu und nennt Urheber und Lizenz. Die Zeichnungen stammen aus OpenStax (CC BY-NC-SA 4.0, bearbeitete Fassungen stehen unter derselben Lizenz), die Fotos, EKG und Röntgenbilder aus frei lizenzierten Fachartikeln (CC BY). Alle Bilder sind zugeschnitten, viele sind deutsch beschriftet. Der Nachweis steht unter jedem Bild.
+
+Für eine Bildfrage steht der Bildname als siebtes Feld der Frage in `js/data1.js` oder `js/data2.js`.

@@ -46,6 +46,7 @@ export const INNERE = [
  [4, 'Leichte Pneumonie und Penicillinallergie: Welche Alternative nennt die Leitlinie?', ['Doxycyclin', 'Ampicillin', 'Nitrofurantoin'], 'Alternativen sind Doxycyclin oder ein Makrolid.', 'capth', ['Makrolide werden als Monotherapie nicht mehr routinemäßig empfohlen.', 'uCap']],
  [4, 'Wie lange wird eine leichte bis mittelschwere Pneumonie meist behandelt?', ['5 Tage', '10 Tage', '14 Tage'], 'Die Leitlinie hat die Therapie bei leichten bis mittelschweren Verläufen auf 5 Tage verkürzt.', 'cap', ['Seit 2025 können 3–5 Tage reichen, sobald der Zustand stabil ist.', 'uAts']],
  [5, 'Wie sensitiv ist der Legionellen-Urin-Antigentest etwa?', ['75 %', '50 %', '99 %'], 'Er erfasst nur Legionella pneumophila der Serogruppe 1.', 'cap'],
+ [2, 'Was siehst du auf diesem Röntgenbild?', ['Pneumonie rechts', 'Pneumonie links', 'Pneumothorax rechts'], 'Rechts unten und in der Mitte ist die Lunge dicht. Rechts ist im Bild links.', 'bLobar', , 'lobaer'],
 ], [
  ['Vier Fragen, kein Labor', 'Der CRB-65 braucht nur Bewusstsein, Atemfrequenz, Blutdruck und Alter. In der CAPNETZ-Kohorte stieg die Letalität bei 1–2 Punkten auf 6 %.', 'cap', ['Statt CURB-65 wird der Pneumonia Severity Index bevorzugt.', 'uCap']],
 ]],
@@ -57,6 +58,7 @@ export const INNERE = [
  [3, 'Womit wird eine Venenthrombose meist bevorzugt behandelt?', ['DOAK', 'Vitamin-K-Antagonist', 'ASS'], 'DOAK sollten gegenüber Vitamin-K-Antagonisten bevorzugt werden, wenn nichts dagegen spricht.', 'vtek'],
  [4, 'Verdacht auf Lungenembolie und kreislaufinstabil. Welche Untersuchung sofort?', ['Echokardiografie', 'D-Dimer', 'Röntgen-Thorax', 'Beinvenen-MRT'], 'Bei instabilen, nicht transportablen Patienten steht das Echo an erster Stelle.', 'vtekey'],
  [5, 'Antiphospholipid-Syndrom, triple-positiv, Venenthrombose. Womit antikoagulieren?', ['Vitamin-K-Antagonist', 'Rivaroxaban', 'Apixaban', 'ASS'], 'DOAK sind hier nicht empfohlen, VKA sind das Mittel der Wahl.', 'vtek', ['=', 'uVte']],
+ [3, 'Worauf zeigt der Pfeil in dieser CT-Angiografie?', ['Reitender Embolus', 'Aortendissektion', 'Bronchialkarzinom'], 'Er liegt über der Teilung der Pulmonalarterie.', 'bSaddle', , 'reitender-embolus'],
 ], [
  ['Mindestens drei Monate', 'Nach einer akuten Lungenembolie sollen alle Betroffenen mindestens 3 Monate antikoaguliert werden. Danach wird neu entschieden.', 'ledgk'],
 ]],
@@ -81,6 +83,7 @@ export const NEURO = [
  [3, 'Sättigung 97 % beim akuten Schlaganfall. Sauerstoff geben?', ['Nein', 'Ja, immer', 'Ja, 2 l/min'], 'Sauerstoff sollte erst unter 95 % gegeben werden, nicht routinemäßig.', 'insult'],
  [4, 'Wake-up-Stroke mit DWI/FLAIR-Mismatch im MRT. Was folgt?', ['Alteplase i.v.', 'Nur ASS', 'Keine Akuttherapie'], 'Bei diesem Mismatch soll laut Leitlinie mit Alteplase lysiert werden.', 'insult'],
  [5, 'Großer Mediainfarkt, 52 Jahre. Bis wann soll hemikraniektomiert werden?', ['Innerhalb von 48 Stunden', 'Innerhalb von 7 Tagen', 'Gar nicht'], 'Bis 60 Jahre ist es eine Soll-Empfehlung, darüber eine Kann-Empfehlung.', 'insult'],
+ [3, 'In welchem Stromgebiet liegt dieser Infarkt?', ['A. cerebri media links', 'A. cerebri media rechts', 'A. cerebri posterior links'], 'Das Infarktgebiet ist dunkler. Links ist im CT rechts.', 'bHemi', , 'mediainfarkt'],
 ], [
  ['Zeitfenster bis 24 Stunden', 'Die Thrombektomie ist bei passender Bildgebung bis 24 Stunden nach Symptombeginn möglich.', 'insult', ['Auch bei Basilarisverschluss bis 24 h stark empfohlen (NIHSS ≥ 10).', 'uIns']],
  ['Erst schlucken testen', 'Alle Menschen mit Schlaganfall sollten so früh wie möglich ein Dysphagie-Screening bekommen.', 'insult'],

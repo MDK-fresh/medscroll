@@ -71,6 +71,11 @@ export const SOURCES = {
   opMet: { k: 'Mayo Clin Proc 2009', t: 'Smith: Opioid Metabolism', u: PMC + 'PMC2704133/' },
   opCkd: { k: 'Review Opioide bei CKD 2020', t: 'Coluzzi: Safe Use of Opioids in Chronic Kidney Disease', u: PMC + 'PMC7490082' },
   bup: { k: 'J Pain Res 2019', t: 'Safety and Efficacy of Buprenorphine for Chronic Pain', u: PMC + 'PMC6917545/' },
+  // Fallberichte zu Bildfragen
+  bPell: { k: 'Fallbericht Pellagra 2025', t: 'Ravikumar et al., Cureus 2025', u: 'https://doi.org/10.7759/cureus.82088' },
+  bLobar: { k: 'Fallbericht Pneumonie 2026', t: 'Peneva et al., Frontiers in Medicine 2026', u: 'https://doi.org/10.3389/fmed.2026.1864223' },
+  bSaddle: { k: 'Fallbericht Lungenembolie 2026', t: 'Ho et al., Cureus 2026', u: 'https://doi.org/10.7759/cureus.119016' },
+  bHemi: { k: 'Fallbericht Mediainfarkt 2026', t: 'Hatakenaka et al., Cureus 2026', u: 'https://doi.org/10.7759/cureus.106001' },
   // USA
   uBp: { k: 'AHA/ACC 2025', t: '2025 AHA/ACC High Blood Pressure Guideline', u: 'https://newsroom.heart.org/news/new-high-blood-pressure-guideline-emphasizes-prevention-early-treatment-to-reduce-cvd-risk' },
   uHf: { k: 'AHA/ACC/HFSA 2022', t: '2022 AHA/ACC/HFSA Heart Failure Guideline', u: 'https://professional.heart.org/en/science-news/2022-guideline-for-the-management-of-heart-failure/top-things-to-know' },
