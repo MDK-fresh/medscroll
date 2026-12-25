@@ -42,8 +42,8 @@ export const PHARMA = [
  [2, 'Welches Antidot gibt man bei Opioidvergiftung?', ['Naloxon', 'Flumazenil', 'Physostigmin'], 'Naloxon ist ein Opioidantagonist.', 'stOp'],
  [2, 'An welche Nebenwirkung gewöhnt sich der Körper NICHT?', ['Obstipation', 'Übelkeit', 'Müdigkeit'], 'Gegen die Opioid-Obstipation entsteht keine Toleranz.', 'opCkd'],
  [3, 'Nach Naloxon wieder wach. Warum trotzdem überwachen?', ['Das Opioid kann länger wirken', 'Naloxon macht süchtig', 'Naloxon wirkt tagelang'], 'Wirkt das Opioid länger als Naloxon, kann die Vergiftung zurückkommen.', 'stOp'],
- [3, 'Warum ist Morphin bei Niereninsuffizienz riskant?', ['Aktive Metabolite häufen sich an', 'Es wird nicht resorbiert', 'Es zerstört Glomeruli'], 'M6G und M3G werden renal ausgeschieden und kumulieren.', 'opMet'],
- [4, 'Welches Enzym macht aus Codein Morphin?', ['CYP2D6', 'CYP3A4', 'MAO-B'], 'Ultraschnelle Metabolisierer können schon bei Normaldosis verstärkte Effekte haben.', 'opMet'],
+ [3, 'Warum ist Morphin bei Niereninsuffizienz riskant?', ['Aktive Metabolite häufen sich an', 'Es wird nicht resorbiert', 'Es zerstört Glomeruli'], 'Die Metabolite M6G und M3G werden dann viel schlechter ausgeschieden.', 'opMet'],
+ [4, 'Welches Enzym macht aus Codein Morphin?', ['CYP2D6', 'CYP3A4', 'MAO-B'], 'Wer besonders schnell verstoffwechselt, kann schon bei Normaldosis stärkere Opioidwirkungen spüren.', 'opMet'],
  [5, 'Was ist Buprenorphin am µ-Rezeptor?', ['Partialagonist', 'Vollagonist', 'Reiner Antagonist'], 'Für die Atemdepression ist ein Ceiling-Effekt beschrieben.', 'bup'],
 ], [
  ['Tramadol kann mehr', 'Tramadol hemmt zusätzlich die Wiederaufnahme von Serotonin und Noradrenalin.', 'opMet'],
@@ -76,7 +76,7 @@ export const ANATOMIE = [
 ['hand', 'Nerven der Hand', [
  [1, 'Fallhand! Welcher Nerv ist ausgefallen?', ['N. radialis', 'N. medianus', 'N. ulnaris'], 'Handgelenk und Finger lassen sich nicht mehr strecken.', 'tmRad'],
  [1, 'Welcher Nerv läuft durch den Karpaltunnel?', ['N. medianus', 'N. ulnaris', 'N. radialis'], 'Seine Kompression ist das Karpaltunnelsyndrom.', 'tmMed'],
- [2, 'Woher kommt der „Musikantenknochen“-Schmerz? Welcher Nerv liegt am Epicondylus medialis?', ['N. ulnaris', 'N. radialis', 'N. axillaris'], 'Er läuft zwischen Epicondylus medialis und Olecranon.', 'tmUln'],
+ [2, 'Welcher Nerv liegt direkt am Epicondylus medialis?', ['N. ulnaris', 'N. radialis', 'N. axillaris'], 'Er läuft zwischen Epicondylus medialis und Olecranon.', 'tmUln'],
  [2, 'Humerusschaftfraktur. Welcher Nerv ist gefährdet?', ['N. radialis', 'N. medianus', 'N. musculocutaneus'], 'Er liegt eng im Sulcus nervi radialis.', 'tmRad'],
  [3, 'Froment-Zeichen positiv. Welcher Muskel ist schwach?', ['M. adductor pollicis', 'M. opponens pollicis', 'M. extensor pollicis longus'], 'Der Daumen wird stattdessen gebeugt, typisch für eine Ulnarisläsion.', 'tmUln'],
  [3, 'Beim Faustschluss beugen nur Ring- und Kleinfinger. Welche Läsion?', ['N. medianus, proximal', 'N. ulnaris, distal', 'N. radialis, distal'], 'Das ist die Schwurhand nach Schädigung am Ellenbogen.', 'tmMed'],
@@ -91,7 +91,7 @@ export const ANATOMIE = [
  [2, 'Wann fließt am meisten Blut durch die Koronarien?', ['In der Diastole', 'In der Systole', 'Immer gleich viel'], 'In der Diastole ist das Myokard entspannt.', 'tmCor'],
  [2, 'Wohin mündet der Sinus coronarius?', ['Rechter Vorhof', 'Linker Vorhof', 'Vena cava superior'], 'Er sammelt das venöse Blut des Herzmuskels.', 'tmCor'],
  [3, 'Welches Gefäß versorgt die vorderen zwei Drittel des Septums?', ['RIVA (LAD)', 'Ramus circumflexus', 'Rechte Koronararterie'], 'Der RIVA läuft in der vorderen Interventrikularfurche zur Spitze.', 'tmCor'],
- [4, 'Verschluss der rechten Koronararterie. Welche Struktur ist typischerweise mitbetroffen?', ['AV-Knoten', 'Vorderes Septum', 'Linkes Herzohr'], 'Sinus- und AV-Knoten werden meist aus der RCA versorgt.', 'tmCor'],
+ [4, 'Verschluss der rechten Koronararterie. Welche Struktur ist typischerweise mitbetroffen?', ['AV-Knoten', 'Vorderes Septum', 'Linkes Herzohr'], 'Sinus- und AV-Knoten gehören zum Versorgungsgebiet der rechten Koronararterie.', 'tmCor'],
  [5, 'Aus welchem Gefäß kommt der Ramus interventricularis posterior bei etwa 80 %?', ['Rechte Koronararterie', 'Ramus circumflexus', 'RIVA (LAD)'], 'Bei etwa 80–85 % gibt die rechte Koronararterie diesen Ast ab.', 'tmCor'],
 ], [
  ['Drei rechts', 'Der rechte Ventrikel hat drei Papillarmuskeln: anterior, posterior und septal. Passend zu den drei Segeln der Trikuspidalklappe.', 'osAp'],
@@ -103,15 +103,15 @@ export const ANATOMIE = [
  [2, 'Welcher Trigeminusast hat motorische Fasern?', ['V3', 'V1', 'V2'], 'Er versorgt die Kaumuskulatur.', 'tmTri'],
  [3, 'Zunge weicht beim Herausstrecken nach rechts ab. Periphere Läsion wo?', ['N. hypoglossus rechts', 'N. hypoglossus links', 'N. vagus rechts'], 'Die Zunge weicht zur kranken Seite ab.', 'stCn'],
  [3, 'Welche Nerven ziehen durch das Foramen jugulare?', ['IX, X, XI', 'VII, VIII', 'III, IV, VI'], 'Glossopharyngeus, Vagus und Accessorius.', 'tmFor'],
- [4, 'Zentrale Fazialisparese. Was ist gelähmt?', ['Untere Gesichtshälfte, Gegenseite', 'Ganze Gesichtshälfte, gleiche Seite', 'Nur die Stirn'], 'Zentrale Fasern steuern nur einseitig die untere Gesichtshälfte.', 'tmPyr'],
+ [4, 'Zentrale Fazialisparese. Was ist gelähmt?', ['Untere Gesichtshälfte, Gegenseite', 'Ganze Gesichtshälfte, gleiche Seite', 'Nur die Stirn'], 'Die zentralen Fasern für die untere Gesichtshälfte kommen von der Gegenseite.', 'tmPyr'],
  [5, 'Doppelbilder beim Treppabgehen und Lesen. Welcher Nerv?', ['N. trochlearis', 'N. abducens', 'N. opticus'], 'Typisch sind vertikale Doppelbilder beim Blick nach unten innen.', 'tmTro'],
 ], [
- ['Der Außenseiter', 'Der N. trochlearis ist der einzige Hirnnerv, der hinten aus dem Hirnstamm austritt.', 'tmTro'],
+ ['Der Außenseiter', 'Der N. trochlearis ist der einzige Hirnnerv, der hinten aus dem Mittelhirn austritt.', 'tmTro'],
  ['Blinzelreflex', 'Beim Kornealreflex meldet V1 die Berührung, und der N. facialis schließt das Auge.', 'tmTri'],
 ]],
 ['bein', 'Bein und Hüfte', [
  [1, 'Welche Muskelgruppe streckt das Knie?', ['Quadrizeps', 'Ischiokrurale Muskeln', 'Adduktoren'], 'Der M. quadriceps femoris hat vier Köpfe.', 'osAp'],
- [2, 'Um welchen Knochen schlingt sich der N. fibularis communis?', ['Fibulahals', 'Tibiaplateau', 'Trochanter major'], 'Dort liegt er oberflächlich und ist leicht verletzbar.', 'tmFib'],
+ [2, 'Um welchen Knochen schlingt sich der N. fibularis communis?', ['Fibulahals', 'Tibiaplateau', 'Trochanter major'], 'Fibulafrakturen gehören zu den häufigsten Ursachen einer Schädigung.', 'tmFib'],
  [2, 'Der N. ischiadicus besteht aus welchen zwei Nerven?', ['N. tibialis und N. fibularis', 'N. femoralis und N. obturatorius', 'N. pudendus und N. tibialis'], 'Er stammt aus dem Plexus sacralis.', 'osAp'],
  [3, 'Zu enger Unterschenkelgips, jetzt Fallfuß. Welcher Nerv?', ['N. fibularis communis', 'N. tibialis', 'N. femoralis'], 'Fibulafraktur und enger Gips sind die häufigsten Ursachen.', 'tmFib'],
  [4, 'Taubheit nur zwischen erster und zweiter Zehe. Welcher Nerv?', ['N. fibularis profundus', 'N. fibularis superficialis', 'N. suralis'], 'Sein sensibles Gebiet ist der erste Zwischenzehenraum.', 'tmDf'],
@@ -132,7 +132,7 @@ export const ANATOMIE = [
 ['bauchgefaesse', 'Bauchgefäße', [
  [1, 'Welches Gefäß bringt das nährstoffreiche Blut vom Darm zur Leber?', ['Pfortader', 'A. hepatica', 'V. cava inferior'], 'Die Pfortader liefert etwa 75 % der Leberdurchblutung.', 'stPv'],
  [2, 'Welche drei Äste hat der Truncus coeliacus?', ['A. gastrica sinistra, A. splenica, A. hepatica communis', 'A. renalis, A. splenica, A. hepatica communis', 'A. mesenterica superior, A. gastrica sinistra, A. splenica'], 'Er versorgt den Vorderdarm.', 'stCel'],
- [2, 'Auf welcher Höhe entspringt der Truncus coeliacus?', ['Th12', 'L3', 'Th8'], 'Die A. mesenterica superior folgt kurz darunter.', 'stCel'],
+ [2, 'Auf welcher Höhe entspringt der Truncus coeliacus?', ['Th12', 'L3', 'Th8'], 'Die A. mesenterica superior entspringt darunter.', 'stCel'],
  [3, 'Welche zwei Venen bilden die Pfortader?', ['V. mesenterica superior und V. splenica', 'V. renalis und V. splenica', 'V. cava inferior und V. hepatica'], 'Sie vereinigen sich hinter dem Pankreashals.', 'tmVen'],
  [4, 'Portale Hypertension: Wo entstehen gefährliche Umgehungskreisläufe?', ['Ösophagus', 'Harnblase', 'Schilddrüse'], 'Weitere Stellen sind rektal, paraumbilikal und retroperitoneal.', 'tmVen'],
  [5, 'Linke Varikozele: In welche Vene mündet die linke V. testicularis?', ['V. renalis sinistra', 'V. cava inferior', 'V. splenica'], 'Die linke mündet in die Nierenvene.', 'tmVen'],
@@ -166,8 +166,8 @@ export const BIOCHEMIE = [
  [1, 'Wer nimmt am Ende der Atmungskette die Elektronen auf?', ['Sauerstoff', 'CO₂', 'NAD⁺', 'Wasser'], 'Dabei entsteht Wasser.', 'ltEtc'],
  [2, 'Was treibt die ATP-Synthase an?', ['Protonengradient', 'Natriumgradient', 'Licht'], 'Protonen fließen durch das Enzym zurück in die Matrix.', 'osCac'],
  [3, 'Cyanidvergiftung: Welcher Komplex ist blockiert?', ['Komplex IV', 'Komplex I', 'Komplex II', 'ATP-Synthase'], 'Cyanid hemmt die Cytochrom-c-Oxidase.', 'ltEtc'],
- [3, 'Welches Gift hemmt ebenfalls Komplex IV?', ['Kohlenmonoxid', 'Rotenon', 'Oligomycin'], 'CO bindet außerdem an Komplex IV, nicht nur an Hämoglobin.', 'ltEtc'],
- [4, 'Dinitrophenol macht Hitze statt ATP. Wie heißt das Prinzip?', ['Entkopplung', 'Kompetitive Hemmung', 'Gärung'], 'Protonen strömen an der ATP-Synthase vorbei, Energie wird Wärme.', 'ltEtc'],
+ [3, 'Welches Gift hemmt ebenfalls Komplex IV?', ['Kohlenmonoxid', 'Rotenon', 'Oligomycin'], 'CO bindet an Komplex IV, genau wie Cyanid.', 'ltEtc'],
+ [4, 'Dinitrophenol macht Hitze statt ATP. Wie heißt das Prinzip?', ['Entkopplung', 'Kompetitive Hemmung', 'Gärung'], 'Der Protonengradient geht verloren, und die Energie wird als Wärme frei.', 'ltEtc'],
  [5, 'Was hemmt Oligomycin?', ['ATP-Synthase', 'Komplex I', 'Komplex III'], 'Rotenon hemmt Komplex I, Antimycin Komplex III.', 'ltEtc'],
 ], [
  ['Eingebaute Heizung', 'Braunes Fett nutzt Entkopplungsproteine, um ohne Zittern Wärme zu machen.', 'ltEtc'],

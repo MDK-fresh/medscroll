@@ -76,6 +76,7 @@ export const SOURCES = {
   uHf: { k: 'AHA/ACC/HFSA 2022', t: '2022 AHA/ACC/HFSA Heart Failure Guideline', u: 'https://professional.heart.org/en/science-news/2022-guideline-for-the-management-of-heart-failure/top-things-to-know' },
   uDm: { k: 'ADA 2026', t: 'ADA Standards of Care in Diabetes 2026, Kap. 2', u: PMC + 'PMC12690183' },
   uCap: { k: 'ATS/IDSA 2019', t: 'ATS/IDSA Community-Acquired Pneumonia Guideline (Zusammenfassung AAFP)', u: 'https://www.aafp.org/pubs/afp/issues/2020/0715/p121.html' },
+  uAts: { k: 'ATS 2025', t: '2025 ATS Community-Acquired Pneumonia Guideline (Zusammenfassung Contagion Live)', u: 'https://www.contagionlive.com/view/2025-american-thoracic-society-clinical-practice-guideline-updates-for-the-diagnosis-and-management-of-community-acquired-pneumonia' },
   uVte: { k: 'CHEST 2021', t: 'CHEST: Antithrombotic Therapy for VTE Disease, 2nd Update', u: 'https://www.eurekalert.org/news-releases/924372' },
   uAst: { k: 'NAEPP 2020', t: 'NAEPP Asthma Focused Updates 2020 (Zusammenfassung AAFP)', u: 'https://www.aafp.org/pubs/afp/issues/2021/1100/p446.html' },
   uIns: { k: 'AHA/ASA 2026', t: '2026 AHA/ASA Guideline Acute Ischemic Stroke', u: 'https://professional.heart.org/en/science-news/2026-guideline-for-the-early-management-of-patients-with-acute-ischemic-stroke/top-things-to-know' },

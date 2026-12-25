@@ -19,6 +19,7 @@ for (const s of SUBJECTS) for (const [id, name, qs, fs] of s.topics) {
 }
 // Umformulierte Fragen: [Thema, alter Text, neuer Text]. So bleibt der Lernstand auf dem Handy erhalten.
 export const RENAMED = [
+  ['hand', 'Woher kommt der „Musikantenknochen“-Schmerz? Welcher Nerv liegt am Epicondylus medialis?', 'Welcher Nerv liegt direkt am Epicondylus medialis?'],
   ['antikoagulanzien', 'Welches Vitamin blockieren Phenprocoumon und Warfarin?', 'Gegen welches Vitamin wirkt Warfarin?'],
   ['glykolyse', 'Welches Molekül aktiviert die Phosphofruktokinase-1 stark?', 'Welches Molekül aktiviert die Phosphofruktokinase-1?'],
 ];
