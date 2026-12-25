@@ -35,3 +35,10 @@ test('60 Tage Simulation: nie leer, gesperrte Fragen nie gezeigt, alle Stufen er
 });
 test('Fach abgewählt', () => { const s = E.newState(); s.off = ['innere', 'neuro', 'pharma', 'anatomie']; for (let i = 0; i < 80; i++) { const c = E.nextCard(s, 1); assert.equal(c.subject, 'biochemie'); if (c.kind === 'q') E.answer(s, c, i % 3 > 0, 1); } });
 test('eindeutige IDs, robustes Laden', () => { assert.equal(E.QBYID.size, E.QUESTIONS.length); assert.equal(new Set(E.FACTS.map(f => f.id)).size, E.FACTS.length); assert.equal(E.load('kaputt').v, 1); assert.equal(E.load(null).v, 1); });
+test('umformulierte Fragen behalten ihren Lernstand, Unbekanntes blockiert nichts', () => {
+  const hash = s => { let h = 5381; for (const c of s) h = (h * 33 ^ c.codePointAt(0)) >>> 0; return h.toString(36); };
+  for (const [t, a, b] of E.RENAMED) {
+    const alt = t + ':' + hash(a), neu = t + ':' + hash(b); assert.ok(E.QBYID.has(neu), b); assert.ok(!E.QBYID.has(alt));
+    const s = E.load(JSON.stringify({ ...E.newState(), xp: 70, q: { [alt]: { box: 2, due: 9 } }, missed: { [alt]: { day: 3, need: [alt, 'weg:1'] }, 'weg:1': { day: 1, need: [] } }, saved: [alt], recent: [alt] }));
+    assert.deepEqual([s.q[neu], s.missed, s.saved, s.recent, s.xp], [{ box: 2, due: 9 }, { [neu]: { day: 3, need: [neu] } }, [neu], [neu], 70]); }
+});

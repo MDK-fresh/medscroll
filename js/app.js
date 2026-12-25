@@ -34,7 +34,7 @@ function burst(x, y, color) {
 }
 
 function link(key, cls) {
-  const s = SOURCES[key], a = el('a', cls, s.k);
+  const s = SOURCES[key], a = el('a', cls, s.k, s.x && el('b', 'old', s.x));
   a.href = s.u; a.target = '_blank'; a.rel = 'noopener'; a.title = s.t; return a;
 }
 const same = c => c.usa?.[0] === '=';

@@ -17,6 +17,12 @@ for (const s of SUBJECTS) for (const [id, name, qs, fs] of s.topics) {
   for (const [title, body, src, usa] of fs)
     FACTS.push({ kind: 'f', id: 'f:' + hash(title), topic: id, subject: s.id, title, body, src, usa });
 }
+// Umformulierte Fragen: [Thema, alter Text, neuer Text]. So bleibt der Lernstand auf dem Handy erhalten.
+export const RENAMED = [
+  ['antikoagulanzien', 'Welches Vitamin blockieren Phenprocoumon und Warfarin?', 'Gegen welches Vitamin wirkt Warfarin?'],
+  ['glykolyse', 'Welches Molekül aktiviert die Phosphofruktokinase-1 stark?', 'Welches Molekül aktiviert die Phosphofruktokinase-1?'],
+];
+const MOVED = new Map(RENAMED.map(([t, a, b]) => [t + ':' + hash(a), t + ':' + hash(b)]));
 export const QBYID = new Map(QUESTIONS.map(q => [q.id, q]));
 const BYTOPIC = new Map(TOPICS.map(t => [t.id, QUESTIONS.filter(q => q.topic === t.id)]));
 
@@ -114,6 +120,9 @@ export function load(raw) {
   let s; try { s = JSON.parse(raw); } catch { s = null; }
   if (!s || s.v !== 1) return newState();
   s = { ...newState(), ...s };
+  const to = id => MOVED.get(id) ?? id, keys = o => Object.fromEntries(Object.entries(o).map(([k, v]) => [to(k), v]));
+  s.q = keys(s.q); s.missed = keys(s.missed); s.recent = s.recent.map(to); s.saved = s.saved.map(to);
+  for (const m of Object.values(s.missed)) m.need = m.need.map(to);
   for (const id of Object.keys(s.missed)) {
     if (!QBYID.has(id)) delete s.missed[id];
     else s.missed[id].need = s.missed[id].need.filter(x => QBYID.has(x));

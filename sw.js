@@ -1,5 +1,5 @@
 // Erzeugt von tools/build-sw.mjs
-const CACHE = 'medscroll-8975823d2b47';
+const CACHE = 'medscroll-53401775c05b';
 const FILES = ["./","index.html","style.css","manifest.webmanifest","js/app.js","js/engine.js","js/data1.js","js/data2.js","js/sources.js","icons/180.png","icons/192.png","icons/512.png"];
 self.addEventListener('install', e => e.waitUntil(caches.open(CACHE).then(c => c.addAll(FILES.map(f => new Request(f, { cache: 'reload' })))).then(() => self.skipWaiting())));
 self.addEventListener('activate', e => e.waitUntil(caches.keys().then(k => Promise.all(k.filter(x => x.startsWith('medscroll-') && x !== CACHE).map(x => caches.delete(x)))).then(() => self.clients.claim())));
