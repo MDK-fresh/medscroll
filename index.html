@@ -18,12 +18,16 @@
 <body>
 <header>
   <span class="logo">medscroll</span>
-  <button id="me" aria-label="Fortschritt öffnen"></button>
+  <nav>
+    <button id="me" aria-label="Fortschritt öffnen"></button>
+    <button id="merk" aria-label="Bibliothek öffnen"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 3h11v15l-5.500-4L8 18z M5 7v14l5-3.600" stroke-linejoin="round" stroke-linecap="round"/></svg></button>
+  </nav>
 </header>
 <main id="feed" tabindex="-1" aria-label="Feed"></main>
 <button id="neu" hidden>Neue Version da. Antippen zum Laden.</button>
 <div id="toast" role="status"></div>
 <dialog id="sheet" aria-label="Fortschritt"></dialog>
+<dialog id="lib" aria-label="Bibliothek"></dialog>
 <noscript>medscroll braucht JavaScript.</noscript>
 <script type="module" src="js/app.js"></script>
 </body>

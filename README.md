@@ -4,6 +4,7 @@ Kurze Medizinfragen zum Durchscrollen. Deutsch, offline, für den iPhone-Home-Bi
 
 - `js/data1.js`, `js/data2.js`: Fragen und Fakten, jede mit Quelle aus `js/sources.js`
 - `js/engine.js`: Lernlogik (Stufen pro Thema, Rückkehr verpasster Fragen)
+- `js/mehr.js`: ausführliche Erklärung zu jeder Karte für die Bibliothek (Lesezeichen), mit zusätzlichen Quellen
 - `js/app.js`, `style.css`: Oberfläche
 
 Nach jeder Änderung:

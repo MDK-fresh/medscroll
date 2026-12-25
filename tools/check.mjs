@@ -12,5 +12,9 @@ for (const [t, start, spec] of P.ZU) { const m = cards.filter(c => c.topic === t
 for (const n of gebraucht) if (!P.BILD[n] || !P.CREDIT[P.BILD[n][1]] || !existsSync(new URL(`../img/${n}.webp`, import.meta.url))) bad.push('Bild fehlt ' + n);
 for (const n of Object.keys(P.BILD)) if (!gebraucht.has(n)) bad.push('Bild unbenutzt ' + n);
 for (const f of readdirSync(new URL('../img', import.meta.url))) if (!gebraucht.has(f.replace('.webp', ''))) bad.push('Datei unbenutzt ' + f);
+// Ausführliche Erklärungen: jeder Eintrag trifft genau eine Karte
+const M = await import('../js/mehr.js'), lang = new Set, worte = [];
+for (const [t, L] of Object.entries(M.MEHR)) for (const [start, text, src = []] of L) { const m = cards.filter(c => c.topic === t && (c.text || c.title).startsWith(start)); if (m.length !== 1 || lang.has(m[0]?.id)) bad.push(`Mehr ${t}: ${start} (${m.length})`); else lang.add(m[0].id); for (const k of src) { if (!S[k]) bad.push('Mehr Quelle ' + k); used.add(k); } worte.push(text.split(/\s+/).length); if (/[—–] /.test(text)) bad.push('Strich ' + start); }
+console.log({ lang: lang.size, langOhne: cards.length - lang.size, worteMin: Math.min(...worte), worteMax: Math.max(...worte), themenOffen: E.TOPICS.filter(t => cards.some(c => c.topic === t.id && !lang.has(c.id))).map(t => t.id).join(' ') });
 console.log({ mitBild: P.ZU.filter(x => typeof x[2] === 'string').length, schaubild: P.ZU.filter(x => typeof x[2] !== 'string').length, bildfragen: E.QUESTIONS.filter(x => x.pic).length, ohne: cards.filter(c => !seen.has(c.id)).map(c => c.text || c.title) });
 console.log({q,f,us,topics:ids.size,bad,unused:Object.keys(S).filter(k=>!used.has(k)),correctMuchLonger:lt});

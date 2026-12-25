@@ -1,8 +1,9 @@
 import { SOURCES } from './sources.js';
 import * as E from './engine.js';
 import { el, picture, visual } from './schaubild.js';
+import { mehr } from './mehr.js';
 
-const KEY = 'medscroll', $ = id => document.getElementById(id), feed = $('feed'), sheet = $('sheet');
+const KEY = 'medscroll', $ = id => document.getElementById(id), feed = $('feed'), sheet = $('sheet'), lib = $('lib');
 const read = () => { try { return localStorage.getItem(KEY); } catch { return null; } };
 let S = E.load(read());
 const save = () => { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch {} };
@@ -44,7 +45,7 @@ function saveBtn(c) {
   const b = el('button', 'save'); b.setAttribute('aria-label', 'Karte merken');
   b.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h12v18l-6-5-6 5z" stroke-linejoin="round"/></svg>';
   const sync = () => b.setAttribute('aria-pressed', S.saved.includes(c.id)); sync();
-  b.onclick = () => { S.saved = S.saved.includes(c.id) ? S.saved.filter(x => x !== c.id) : [c.id, ...S.saved]; save(); sync(); toast(S.saved.includes(c.id) ? 'Gemerkt' : 'Entfernt'); };
+  b.sync = sync; b.onclick = () => { S.saved = S.saved.includes(c.id) ? S.saved.filter(x => x !== c.id) : [c.id, ...S.saved]; save(); sync(); toast(S.saved.includes(c.id) ? 'In deiner Bibliothek' : 'Entfernt'); };
   return b;
 }
 const TAG = { rematch: 'Rematch', review: 'Wiederholung', extra: 'Extra-Runde' };
@@ -142,14 +143,43 @@ function openSheet() {
     }
     box.append(g);
   }
-  const kept = S.saved.map(id => E.QBYID.get(id) || E.FACTS.find(f => f.id === id)).filter(Boolean);
-  box.append(el('h3', '', 'Gemerkt'), kept.length ? '' : el('p', 'small', 'Tippe auf das Lesezeichen einer Karte, um sie hier zu sammeln.'),
-    ...kept.map(c => el('div', 'keep', el('b', '', c.text || c.title), el('p', '', c.kind === 'q' ? `${c.options[0]}. ${c.why}` : c.body), usa(c) || '', sources(c))));
   const reset = el('button', 'danger', 'Fortschritt löschen'); let sure = false;
   reset.onclick = () => { if (!sure) { sure = true; reset.textContent = 'Wirklich alles löschen? Noch mal tippen'; return; } S = E.newState(); save(); location.reload(); };
   box.append(el('h3', '', 'Info'), el('p', 'small', `${E.QUESTIONS.length} Fragen, ${E.FACTS.length} Fakten. Die deutsche Leitlinie bestimmt die richtige Antwort, die blaue Zeile zeigt die USA. Nur zum Lernen, nicht für Behandlungsentscheidungen.`), reset);
   sheet.replaceChildren(box); box.querySelector('.x').onclick = () => sheet.close(); sheet.showModal(); sheet.scrollTop = 0;
 }
+// Bibliothek: alle gemerkten Karten, beim Antippen die ausführliche Erklärung
+const CARD = new Map([...E.QUESTIONS, ...E.FACTS].map(c => [c.id, c]));
+let fach = '';
+function openLib() { libList(); lib.showModal(); lib.scrollTop = 0; }
+function libBar(left, right) { const b = el('div', 'bar', left, el('button', '', right)); b.lastChild.onclick = () => lib.close(); return b; }
+function libList() {
+  const all = S.saved.map(id => CARD.get(id)).filter(Boolean), da = E.SUBJECTS.filter(s => all.some(c => c.subject === s.id));
+  if (!da.some(s => s.id === fach)) fach = '';
+  const box = el('div', '', libBar(el('span', 'logo', 'Bibliothek'), 'Fertig'));
+  if (!all.length) box.append(el('p', 'leer', 'Noch leer. Tippe im Feed auf das Lesezeichen einer Karte. Hier findest du sie wieder, mit ausführlicher Erklärung.'));
+  if (da.length > 1) {
+    const chip = (id, name) => { const b = el('button', 'chip', name); if (id) b.dataset.s = id; b.setAttribute('aria-pressed', fach === id); b.onclick = () => { fach = id; libList(); }; return b; };
+    box.append(el('div', 'chips', chip('', `Alle ${all.length}`), ...da.map(s => chip(s.id, s.name))));
+  }
+  for (const c of all.filter(c => !fach || c.subject === fach)) {
+    const b = el('button', 'eintrag', el('span', 't', TOPIC.get(c.topic)), el('b', '', c.text || c.title), c.kind === 'q' ? el('span', 'a', c.options[0]) : '');
+    b.dataset.s = c.subject; b.onclick = () => { const y = lib.scrollTop; libCard(c, y); }; box.append(b);
+  }
+  lib.replaceChildren(box);
+}
+function libCard(c, y) {
+  const back = el('button', 'zur', '‹ Bibliothek'), m = mehr(c), box = el('article', 'lang'); box.dataset.s = c.subject;
+  back.onclick = () => { libList(); lib.scrollTop = y; };
+  box.append(libBar(back, 'Fertig'), meta(c, c.kind === 'q' ? E.LEVELS[c.level] : 'Fakt'), el('h2', '', silben(c.text || c.title)));
+  if (c.kind === 'q') box.append(el('p', 'antwort', c.options[0]));
+  const show = visual(c) || (c.pic && picture(c.pic));
+  box.append(el('p', 'kurz', c.kind === 'q' ? c.why : c.body), ...[show].filter(Boolean), ...(m?.text || []).map(t => el('p', '', t)), ...[usa(c), sources(c)].filter(Boolean));
+  if (m?.src.length) box.querySelector('.src').append(...m.src.map(k => link(k)));
+  lib.replaceChildren(box); lib.scrollTop = 0;
+}
+$('merk').onclick = openLib;
+lib.addEventListener('close', () => { for (const b of feed.querySelectorAll('.save')) b.sync(); });
 let dirty = false, check = () => {};
 sheet.addEventListener('close', () => { if (dirty) { dirty = false; const at = Math.round(feed.scrollTop / feed.clientHeight); while (feed.children.length > at + 1) feed.lastChild.remove(); fill(); } });
 $('me').onclick = openSheet;
