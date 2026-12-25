@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>medscroll</title>
+<meta name="description" content="Kurze Medizinfragen zum Durchscrollen, nach deutschen Leitlinien.">
+<meta name="theme-color" content="#0b0c0f">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="medscroll">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icons/180.png">
+<link rel="icon" href="icons/192.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <span class="logo">medscroll</span>
+  <button id="me" aria-label="Fortschritt öffnen"></button>
+</header>
+<main id="feed" tabindex="-1" aria-label="Feed"></main>
+<div id="toast" role="status"></div>
+<dialog id="sheet" aria-label="Fortschritt"></dialog>
+<noscript>medscroll braucht JavaScript.</noscript>
+<script type="module" src="js/app.js"></script>
+</body>
+</html>

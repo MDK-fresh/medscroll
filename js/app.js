@@ -1,0 +1,157 @@
+import { SOURCES } from './sources.js';
+import * as E from './engine.js';
+
+const KEY = 'medscroll', $ = id => document.getElementById(id), feed = $('feed'), sheet = $('sheet');
+const read = () => { try { return localStorage.getItem(KEY); } catch { return null; } };
+let S = E.load(read());
+const save = () => { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch {} };
+const calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
+const pick = a => a[Math.random() * a.length | 0];
+
+function el(tag, cls, ...kids) {
+  const e = document.createElement(tag); if (cls) e.className = cls;
+  e.append(...kids.filter(k => k != null)); return e;
+}
+const TOPIC = new Map(E.TOPICS.map(t => [t.id, t.name]));
+const GOOD = ['Sauber.', 'Sitzt.', 'Genau.', 'Stark.', 'Läuft bei dir.', 'Visite bestanden.', 'Oberarzt nickt.', 'Lehrbuchreif.'];
+const BAD = ['Knapp daneben.', 'Passiert.', 'Jetzt merkst du es dir.', 'Fast.', 'Kein Drama.'];
+const COMBO = { 3: '3 in Folge', 5: '5 in Folge. Heiß gelaufen!', 10: '10 in Folge. Chefarztniveau!', 20: '20 in Folge. Unheimlich.', 50: '50 in Folge. Geh mal raus.' };
+
+let toastT;
+function toast(text) { const t = $('toast'); t.textContent = text; t.classList.add('on'); clearTimeout(toastT); toastT = setTimeout(() => t.classList.remove('on'), 2300); }
+function stats() {
+  const d = E.today(), alive = S.day.last >= d - 1 ? S.day.streak : 0;
+  $('me').replaceChildren(el('span', '', el('b', '', String(alive)), alive === 1 ? ' Tag' : ' Tage'), el('span', '', el('b', '', String(S.xp)), ' XP'));
+}
+function burst(x, y, color) {
+  if (calm) return;
+  for (let i = 0; i < 16; i++) {
+    const p = el('i', 'spark'), a = Math.random() * 6.28, r = 50 + Math.random() * 90;
+    p.style.cssText = `left:${x - 4}px;top:${y - 4}px;background:${i % 3 ? color : '#fff'}`;
+    document.body.append(p);
+    p.animate([{ transform: 'none', opacity: 1 }, { transform: `translate(${Math.cos(a) * r}px,${Math.sin(a) * r}px) scale(.2)`, opacity: 0 }], { duration: 600 + Math.random() * 250, easing: 'cubic-bezier(.1,.8,.3,1)' }).onfinish = () => p.remove();
+  }
+}
+
+function link(key, cls) {
+  const s = SOURCES[key], a = el('a', cls, s.k);
+  a.href = s.u; a.target = '_blank'; a.rel = 'noopener'; a.title = s.t; return a;
+}
+const same = c => c.usa?.[0] === '=';
+const usa = c => c.usa && el('p', 'usa', el('b', '', 'USA'), same(c) ? 'gleich' : c.usa[0]);
+const sources = c => el('p', 'src', link(c.src), c.usa && link(c.usa[1], 'us'));
+
+function saveBtn(c) {
+  const b = el('button', 'save'); b.setAttribute('aria-label', 'Karte merken');
+  b.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h12v18l-6-5-6 5z" stroke-linejoin="round"/></svg>';
+  const sync = () => b.setAttribute('aria-pressed', S.saved.includes(c.id)); sync();
+  b.onclick = () => { S.saved = S.saved.includes(c.id) ? S.saved.filter(x => x !== c.id) : [c.id, ...S.saved]; save(); sync(); toast(S.saved.includes(c.id) ? 'Gemerkt' : 'Entfernt'); };
+  return b;
+}
+const TAG = { rematch: 'Rematch', review: 'Wiederholung', extra: 'Extra-Runde' };
+const meta = (c, right, tag) => el('div', 'meta', el('span', 't', TOPIC.get(c.topic)), el('span', '', right), tag && el('span', 're', tag), saveBtn(c));
+
+export function questionCard(c) {
+  const card = el('section', 'card q'), opts = el('div', 'opts'), hint = el('p', 'hint', 'Doppeltippen zum Antworten');
+  card.dataset.s = c.subject;
+  const order = c.options.map((text, i) => ({ text, ok: !i }));
+  for (let i = order.length - 1; i > 0; i--) { const j = Math.random() * (i + 1) | 0; [order[i], order[j]] = [order[j], order[i]]; }
+  let armed = null, done = false;
+  const buttons = order.map(o => {
+    const b = el('button', 'opt', o.text); b.ok = o.ok;
+    b.onclick = ev => {
+      if (done) return;
+      if (ev.detail === 0 || armed === b) return solve(b, ev);
+      armed?.classList.remove('armed'); armed = b; b.classList.add('armed'); hint.textContent = 'Noch mal tippen';
+    };
+    return b;
+  });
+  function solve(b, ev) {
+    done = true; armed?.classList.remove('armed'); card.classList.add('done');
+    for (const x of buttons) { if (x.ok) x.classList.add('ok'); x.setAttribute('aria-disabled', 'true'); }
+    if (!b.ok) b.classList.add('no');
+    const r = E.answer(S, c, b.ok, E.today()); save(); stats();
+    if (b.ok) {
+      const box = b.getBoundingClientRect();
+      burst(ev.clientX || box.x + box.width / 2, ev.clientY || box.y + box.height / 2, getComputedStyle(card).getPropertyValue('--c'));
+    }
+    if (r.levelUp) toast(`${TOPIC.get(c.topic)}: jetzt ${E.LEVELS[r.levelUp]}`);
+    else if (r.rematch) toast('Rematch gewonnen');
+    else if (b.ok && COMBO[S.combo]) toast(COMBO[S.combo]);
+    else if (S.day.count % 25 === 0) toast(`${S.day.count} Fragen heute`);
+    const lead = b.ok ? el('b', 'ok', `${pick(GOOD)} +${r.xp} XP `) : el('b', 'no', pick(BAD) + ' ');
+    const why = el('div', 'why', el('p', '', lead, c.why), usa(c), sources(c)); why.setAttribute('aria-live', 'polite');
+    hint.replaceWith(why);
+  }
+  opts.append(...buttons);
+  card.append(meta(c, E.LEVELS[c.level], TAG[c.why2]), el('h2', '', c.text), opts, hint);
+  return card;
+}
+export function factCard(c) {
+  const card = el('section', 'card fact'); card.dataset.s = c.subject;
+  card.append(meta(c, 'Fakt'), el('h2', '', c.title), el('p', 'body', c.body), ...[usa(c), sources(c)].filter(Boolean));
+  return card;
+}
+function introCard() {
+  const card = el('section', 'card'), standalone = navigator.standalone || matchMedia('(display-mode: standalone)').matches;
+  const li = (a, b) => el('li', '', el('b', '', a), ' ' + b);
+  const list = standalone || !/iPhone|iPad/.test(navigator.userAgent)
+    ? [li('Wischen:', 'nächste Karte.'), li('Doppeltippen:', 'antworten.'), li('Falsch?', 'Dann wird das Thema leichter. Die Frage kommt zurück, wenn die Grundlagen sitzen.')]
+    : [li('1.', 'Unten auf Teilen tippen.'), li('2.', '„Zum Home-Bildschirm“ wählen.'), li('3.', 'medscroll einmal mit Internet vom Home-Bildschirm öffnen. Danach geht es offline.')];
+  const install = list.length && list[0].textContent.startsWith('1.');
+  card.append(el('h2', '', install ? 'Hol dir medscroll auf den Home-Bildschirm.' : 'Scrollen, aber mit Lerneffekt.'), el('ul', 'steps', ...list),
+    el('p', 'hint', install ? 'Oder einfach hier hochwischen' : 'Hochwischen zum Start'));
+  return card;
+}
+
+function add() { const c = E.nextCard(S, E.today()); if (c) feed.append(c.kind === 'q' ? questionCard(c) : factCard(c)); save(); }
+function fill() {
+  const h = feed.clientHeight || 1, at = Math.round(feed.scrollTop / h);
+  while (feed.children.length < at + 3) { const n = feed.children.length; add(); if (feed.children.length === n) break; }
+}
+let idle;
+feed.addEventListener('scroll', () => {
+  fill(); clearTimeout(idle);
+  idle = setTimeout(() => { // alte Karten entfernen, damit der Feed schnell bleibt
+    const h = feed.clientHeight, at = Math.round(feed.scrollTop / h);
+    if (at > 40 && Math.abs(feed.scrollTop - at * h) < 2) { for (let i = 0; i < at - 15; i++) feed.firstChild.remove(); feed.scrollTo({ top: 15 * h, behavior: 'instant' }); }
+  }, 400);
+}, { passive: true });
+
+function openSheet() {
+  const box = el('div', '', el('div', 'bar', el('span', 'logo', 'Dein Stand'), el('button', 'x', 'Fertig')));
+  const num = (n, t) => el('div', '', el('b', '', String(n)), el('span', '', t));
+  box.append(el('div', 'nums', num(S.answered, 'Fragen'), num((S.answered ? Math.round(100 * S.right / S.answered) : 0) + ' %', 'richtig'), num(S.best, 'beste Serie')));
+  for (const s of E.SUBJECTS) {
+    const g = el('div', S.off.includes(s.id) ? 'off' : ''); g.dataset.s = s.id;
+    const b = el('button', 'sub', s.name, el('span', 'sw')); b.setAttribute('role', 'switch');
+    const sync = () => { const off = S.off.includes(s.id); g.className = off ? 'off' : ''; b.setAttribute('aria-checked', !off); }; sync();
+    b.onclick = () => {
+      if (S.off.includes(s.id)) S.off = S.off.filter(x => x !== s.id);
+      else if (S.off.length < E.SUBJECTS.length - 1) S.off.push(s.id); else return toast('Ein Fach muss an bleiben');
+      save(); sync(); dirty = true;
+    };
+    g.append(b);
+    for (const t of E.TOPICS.filter(t => t.subject === s.id)) {
+      const seen = E.QUESTIONS.some(q => q.topic === t.id && S.q[q.id]), l = E.topicState(S, t.id).level, p = el('span', 'pips');
+      for (let i = 1; i <= 5; i++) p.append(el('i', seen && i <= l ? 'on' : ''));
+      g.append(el('div', 'row', el('span', '', t.name), el('span', '', p, seen ? E.LEVELS[l] : 'neu')));
+    }
+    box.append(g);
+  }
+  const kept = S.saved.map(id => E.QBYID.get(id) || E.FACTS.find(f => f.id === id)).filter(Boolean);
+  box.append(el('h3', '', 'Gemerkt'), kept.length ? '' : el('p', 'small', 'Tippe auf das Lesezeichen einer Karte, um sie hier zu sammeln.'),
+    ...kept.map(c => el('div', 'keep', el('b', '', c.text || c.title), el('p', '', c.kind === 'q' ? `${c.options[0]}. ${c.why}` : c.body), usa(c) || '', sources(c))));
+  const reset = el('button', 'danger', 'Fortschritt löschen'); let sure = false;
+  reset.onclick = () => { if (!sure) { sure = true; reset.textContent = 'Wirklich alles löschen? Noch mal tippen'; return; } S = E.newState(); save(); location.reload(); };
+  box.append(el('h3', '', 'Info'), el('p', 'small', `${E.QUESTIONS.length} Fragen, ${E.FACTS.length} Fakten. Die deutsche Leitlinie bestimmt die richtige Antwort, die blaue Zeile zeigt die USA. Nur zum Lernen, nicht für Behandlungsentscheidungen.`), reset);
+  sheet.replaceChildren(box); box.querySelector('.x').onclick = () => sheet.close(); sheet.showModal(); sheet.scrollTop = 0;
+}
+let dirty = false;
+sheet.addEventListener('close', () => { if (dirty) { dirty = false; const at = Math.round(feed.scrollTop / feed.clientHeight); while (feed.children.length > at + 1) feed.lastChild.remove(); fill(); } });
+$('me').onclick = openSheet;
+
+stats(); if (!S.answered) feed.append(introCard()); fill();
+document.addEventListener('visibilitychange', () => { if (!document.hidden) stats(); });
+navigator.storage?.persist?.().catch(() => {});
+if ('serviceWorker' in navigator && !/[?&]nosw/.test(location.search)) navigator.serviceWorker.register('sw.js').catch(() => {});
