@@ -1,0 +1,567 @@
+@ anatomie
+## schulter | Schulter & Arm
+? 1 | Wie viele Muskeln bilden die Rotatorenmanschette? | Vier | Zwei | Neun
+w Sie drücken den Oberarmkopf in die Pfanne.
+t Supraspinatus, Infraspinatus, Teres minor und Subscapularis. Ohne sie würde der große Kopf aus der kleinen Pfanne rutschen.¶Schmerzt es beim Heben zur Seite, ist oft eine ihrer Sehnen gereizt oder gerissen.
+d { p: ['Supraspinatus', 'Infraspinatus', 'Teres minor', 'Subscapularis'], h: 0 }
+s 536933 547664
+! 536933 supraspinatus&infraspinatus ;; 536933 teres minor ;; 547664 painful arc
+? 1 | In welche Richtung springt die Schulter meist heraus? | Nach vorn | Nach hinten | Nach oben
+w Über 90 von 100 Ausrenkungen gehen nach vorn.
+t Typisch ist ein Sturz auf den abgespreizten, nach außen gedrehten Arm.¶Man prüft vorher und nachher das Gefühl außen an der Schulter. Dort versorgt der Nervus axillaris die Haut.
+d { b: [['nach vorn', 95, 'fast alle']] }
+s 459125
+! 459125 anterior&(9\d%|97|95|most) ;; 459125 axillary ;; 459125 (abduct|external)
+? 2 | Schulter war ausgekugelt, nun taub außen. Welcher Nerv? | Axillaris | Medianus | Ulnaris
+w Er läuft eng um den Oberarmhals.
+t Er versorgt den Deltamuskel und den Teres minor. Der Arm lässt sich dann nur schwach zur Seite heben.¶Auch ein Bruch am Oberarmhals kann ihn verletzen.
+d { s: ['Ausrenkung', 'Axillaris gezerrt', 'Deltamuskel schwach'], h: 1 }
+s 493212 459125
+! 493212 deltoid ;; 493212 teres minor ;; 493212 surgical neck ;; 493212 dislocat
+? 2 | Welcher Muskel startet das seitliche Heben des Arms? | Supraspinatus | Bizeps | Trizeps
+w Danach übernimmt vor allem der Deltamuskel.
+t Der Supraspinatus zieht unter dem Schulterdach hindurch. Dort ist es eng, darum reibt sich seine Sehne leicht auf.¶Nerv ist der Nervus suprascapularis.
+d { l: [['erste Grad', 'Supraspinatus', 1], ['danach', 'Deltamuskel']] }
+s 536933 547664
+! 536933 (first 15|initiat|0 to 15|15 degrees) ;; 536933 suprascapular nerve
+? 2 | Wo bricht das Schlüsselbein am häufigsten? | In der Mitte | Am Brustbein | Außen an der Schulter
+w Dort ist es am dünnsten.
+t Meist fällt man auf die Schulter. Der innere Teil wird vom Halsmuskel nach oben gezogen, der Arm zieht den äußeren nach unten.¶Darunter liegen große Gefäße und Nerven. Darum prüft man Puls und Gefühl im Arm.
+d { b: [['Mitte', 80, 'die meisten'], ['außen', 15, 'seltener'], ['innen', 3, 'selten']] }
+s 507892 525990
+! 507892 (middle third|midshaft) ;; 507892 (thinnest|weakest) ;; 507892 sternocleidomastoid ;; 507892 (neurovascular|subclavian)
+? 3 | Arm nach vorn drücken, das Schulterblatt steht ab. Welcher Nerv? | Thoracicus longus | Axillaris | Radialis
+w Das heißt Scapula alata.
+t Er versorgt den Serratus anterior. Dieser Muskel hält das Schulterblatt am Brustkorb.¶Er selbst kommt aus den Wurzeln C5, C6 und C7.
+d { s: ['Thoracicus longus', 'Serratus anterior', 'Schulterblatt steht ab'], h: 0 }
+s 500016
+! 500016 Winged scapula
+? 3 | Druckschmerz in der Tabatière nach Sturz auf die Hand. Was ist es? | Kahnbeinbruch | Sehnenriss am Daumen | Speichenbruch
+w Im ersten Röntgen sieht man ihn oft nicht.
+t Das Kahnbein bekommt sein Blut von hinten nach vorn. Bricht es in der Mitte, kann der hintere Teil absterben.¶Bei Verdacht stellt man die Hand ruhig und röntgt später noch einmal oder macht ein MRT.
+d { s: ['Sturz', 'Tabatière tut weh', 'ruhigstellen'], h: 1 }
+s 536907
+! 536907 snuffbox ;; 536907 (retrograde|avascular) ;; 536907 (initial|repeat)&radiograph ;; 536907 MRI
+? 4 | Sturz auf die Hand, das Handgelenk sieht aus wie eine Gabel. Name? | Colles-Fraktur | Kahnbeinbruch | Boxerfraktur
+w Die Speiche bricht und kippt nach hinten.
+t Es ist die häufigste Form des Speichenbruchs, oft bei Älteren mit brüchigen Knochen.¶Kippt das Stück nach vorn, heißt es Smith-Fraktur.
+d { z: [['Colles', 'nach hinten', 1], ['Smith', 'nach vorn']] }
+s 536916
+! 536916 Colles ;; 536916 Smith ;; 536916 (osteoporo) ;; 536916 dorsal ;; 536916 most common
+? 5 | Welche Wurzeln bilden den Plexus brachialis? | C5 bis Th1 | C1 bis C4 | Th2 bis Th6
+w Er zieht zwischen zwei Halsmuskeln hindurch.
+t Aus den Wurzeln werden Stämme, dann Stränge und am Ende fünf große Nerven.¶Die Lücke zwischen vorderem und mittlerem Skalenusmuskel nutzt man für die Betäubung des Arms.
+d { s: ['Wurzeln', 'Stämme', 'Stränge', 'Nerven'], h: 0 }
+s 500016
+! 500016 T1 ;; 519491 scalene ;; 500016 trunks&cords ;; 519491 (block|anesth)
+F Golfball auf dem Tee | Der Oberarmkopf ist viel größer als seine Pfanne. Darum ist die Schulter so beweglich und so wacklig.
+t Ein Ring aus Faserknorpel, das Labrum, macht die Pfanne etwas tiefer.¶Den Rest der Stabilität liefern Muskeln und Bänder.
+s 537018
+! 537018 labrum ;; 537018 (golf|larger|shallow|mismatch) ;; 537018 (most mobile|mobil)
+## knie | Knie
+? 1 | Welches Band hält den Unterschenkel davon ab, nach vorn zu rutschen? | Vorderes Kreuzband | Hinteres Kreuzband | Kniescheibenband
+w Das hintere bremst die Gegenrichtung.
+t Beide Kreuzbänder liegen mitten im Gelenk und kreuzen sich. Das vordere bremst auch die Drehung.¶Es reißt oft ohne Gegner: Man landet oder dreht sich auf dem festen Fuß.
+d { z: [['vorderes', 'nicht nach vorn', 1], ['hinteres', 'nicht nach hinten']] }
+s 559233 499848
+! 559233 anterior&(translation|displacement) ;; 559233 rotat ;; 499848 (noncontact|non-contact)
+? 1 | Was macht der Meniskus im Knie? | Er verteilt den Druck | Er streckt das Bein | Er bildet Blutzellen
+w Er liegt als Polster zwischen den Knochen.
+t Es gibt einen inneren und einen äußeren. Sie bestehen aus Faserknorpel, dämpfen Stöße und halten das Knie stabil.¶Nur der Rand ist gut durchblutet, darum heilen Risse innen schlecht.
+d { p: ['Stoßdämpfer', 'Stabilität', 'weniger Reibung'], h: 0 }
+s 500017
+! 500017 shock absorbers ;; 431067 well-vascularized
+? 2 | Beim Verdrehen knallt es, das Knie schwillt in Stunden an. Was riss? | Vorderes Kreuzband | Kniescheibensehne | Wadenmuskel
+w Das Gelenk läuft voll Blut.
+t Danach fühlt sich das Knie wacklig an. Der Lachman-Test ist die beste Untersuchung mit der Hand.¶Ein MRT zeigt auch, ob Meniskus oder Seitenbänder mitgerissen sind.
+d { s: ['Drehung', 'Knall', 'Bluterguss im Gelenk'], h: 1 }
+s 499848
+! 499848 sudden "pop" ;; 499848 haemarthrosis ;; 499848 Lachman ;; 499848 MRI
+? 2 | Welcher Muskel streckt das Knie? | Quadrizeps | Bizeps femoris | Wadenmuskel
+w Sein Nerv ist der Nervus femoralis.
+t Er zieht über die Kniescheibe zum Schienbein. Die Kniescheibe wirkt wie eine Umlenkrolle und macht ihn stärker.¶Die Beuger liegen hinten am Oberschenkel.
+d { s: ['Quadrizeps', 'Kniescheibe', 'Schienbein'], h: 0 }
+s 500017
+! 500017 quadriceps ;; 500017 (hamstring) ;; 500017 patella ;; 500017 femoral nerve
+? 3 | Der Unterschenkel lässt sich weit nach vorn ziehen. Welcher Test? | Lachman-Test | Lasègue-Test | Trendelenburg-Test
+w Dabei ist das Knie nur leicht gebeugt.
+t Er prüft das vordere Kreuzband und schlägt am zuverlässigsten an.¶Man vergleicht immer mit dem gesunden Knie.
+d { p: ['Lachman', 'Schublade', 'Pivot-Shift'], h: 0, t: 'Tests fürs vordere Kreuzband' }
+s 499848
+! 499848 Lachman&sensitive ;; 554415 (20|30) ;; 554415 (contralateral|uninjured|other knee)
+? 3 | Kreuzband gerissen: Wer profitiert am ehesten von einer OP? | Sportler mit wackligem Knie | Jeder sofort am selben Tag | Nur Menschen über 80
+w Ohne Instabilität reicht oft Training.
+t Man ersetzt das Band durch eine eigene Sehne. Vorher soll das Knie wieder beweglich und abgeschwollen sein.¶Arthrose kann auch nach einer Operation entstehen.
+d { p: ['aktiv', 'wacklig', 'Meniskus verletzt'], h: 1 }
+s 499848
+! 499848 (nonoperative|non-operative|conservative) ;; 499848 autograft ;; 499848 (range of motion|swelling)&(surg|prior|before) ;; 499848 osteoarthritis
+? 4 | Meniskusriss: Welcher Teil kann von allein heilen? | Der äußere Rand | Der innere Teil | Kein Teil, niemals
+w Nur dort kommt Blut hin.
+t Das äußere Drittel heißt rote Zone. Die inneren zwei Drittel heißen weiße Zone, sie leben nur von der Gelenkflüssigkeit.¶Risse in der roten Zone lassen sich darum auch gut nähen.
+d { z: [['rote Zone', 'Rand, durchblutet', 1], ['weiße Zone', 'innen, ohne Blut']] }
+s 431067
+! 431067 red zone ;; 431067 synovial fluid ;; 431067 Tears located within the red zone
+? 5 | Welche Arterie versorgt das vordere Kreuzband? | Mittlere Kniearterie | Vordere Schienbeinarterie | Tiefe Oberschenkelarterie
+w Sie kommt aus der Kniekehle.
+t Die Arteria media genus geht von der Arteria poplitea ab. Das Band ist trotzdem schlecht durchblutet und heilt allein kaum.¶Es enthält auch Fühler für die Stellung des Knies.
+d { s: ['Arteria poplitea', 'mittlere Kniearterie', 'Kreuzbänder'], h: 1 }
+s 559233 499848
+! 499848 middle geniculate ;; 559233 (mechanorecept|propriocep) ;; 559233 (poor|limited)&(heal|blood|vascul)
+F Das größte Gelenk | Das Knie ist das größte Gelenk deines Körpers. Es kann beugen, strecken und sich gebeugt sogar etwas drehen.
+t Am Ende der Streckung dreht es sich leicht ein und rastet ein. So kannst du lange stehen, ohne müde zu werden.¶Zum Loslassen gibt es einen eigenen kleinen Muskel, den Popliteus.
+s 500017
+! 500017 largest ;; 500017 (screw|unlock|popliteus) ;; 500017 rotat
+## huefte | Hüfte & Fuß
+? 1 | Oma stürzt, das Bein ist kurz und nach außen gedreht. Was ist es? | Schenkelhalsbruch | Kreuzbandriss | Muskelkater
+w Sie braucht meist rasch eine Operation.
+t Brüchige Knochen und ein kleiner Sturz reichen aus. Wer liegen bleibt, bekommt leicht Thrombosen und Druckstellen.¶Darum operiert man früh und lässt schnell wieder aufstehen.
+d { p: ['Bein kürzer', 'nach außen gedreht', 'Leistenschmerz'], h: 1 }
+s 537347
+! 537347 shorten ;; 557514 osteoporosis ;; 557514 within 48 ;; 557514 thrombosis ;; 557514 pressure
+? 1 | Umgeknickt: Welche Bänder reißen meist? | Die äußeren | Die inneren | Die unter der Fußsohle
+w Der Fuß kippt dabei nach innen.
+t Zuerst reißt das vordere Außenband, die Verbindung von Wadenbein und Sprungbein.¶Das Innenband ist viel stärker.
+d { s: ['Fuß kippt nach innen', 'Außenband reißt'], h: 1 }
+s 459212
+! 459212 anterior talofibular ;; 459212 inversion ;; 459212 deltoid complex is very strong
+? 2 | Warum kann der Hüftkopf nach einem Schenkelhalsbruch absterben? | Seine Arterien reißen mit | Er bekommt keine Nerven | Der Muskel erdrückt ihn
+w Das Blut kommt vor allem am Hals entlang.
+t Der wichtigste Zufluss ist die mediale Zirkumflexarterie. Ihre Äste laufen am Schenkelhals nach oben.¶Darum gibt es im Alter oft gleich ein künstliches Gelenk.
+d { s: ['Bruch', 'Arterie reißt', 'Kopf stirbt ab'], h: 1 }
+s 537347 470555
+! 537347 medial (femoral )?circumflex ;; 537347 (avascular|osteonecrosis) ;; 537347 (arthroplasty)
+? 2 | Beim Gehen sinkt das Becken zur Gegenseite. Welcher Muskel ist schwach? | Kleine Gesäßmuskeln | Quadrizeps | Bauchmuskeln
+w Sie halten das Becken waagerecht.
+t Gluteus medius und minimus arbeiten auf der Seite des Standbeins. Ihr Nerv ist der Gluteus superior.¶Das Absinken heißt Trendelenburg-Zeichen.
+d { s: ['Standbein', 'Gluteus medius schwach', 'Becken sinkt'], h: 1 }
+s 470555
+! 555987 Gluteus medius and minimus ;; 555987 superior gluteal ;; 555987 pelvis drops on
+? 3 | Umgeknickt: Wann röntgt man nach den Ottawa-Regeln? | Kann keine 4 Schritte gehen | Jeder blaue Fleck | Immer bei Schmerz
+w Oder der Knochen am Knöchel tut auf Druck weh.
+t Gedrückt wird die Hinterkante beider Knöchel. Ist alles gut, ist ein Bruch sehr unwahrscheinlich.¶Das spart viele unnötige Bilder.
+d { p: ['4 Schritte?', 'Außenknöchel', 'Innenknöchel'], h: 0 }
+s 459212
+! 459212 Ottawa ;; 459212 (4 steps|four steps) ;; 459212 (posterior edge|malleol)
+? 3 | Bänderriss am Knöchel: Was hilft am besten? | Schiene und früh bewegen | Sechs Wochen Liegegips | Immer sofort operieren
+w Zu langes Ruhigstellen macht steif.
+t Am Anfang helfen Kühlen, Druckverband und Hochlagern. Danach übt man Kraft und Gleichgewicht.¶Das Üben senkt das Risiko, wieder umzuknicken.
+d { l: [['erste Tage', 'schonen, kühlen'], ['danach', 'Schiene und Üben', 1]] }
+s 459212
+! 459212 (functional) ;; 459212 (brace|orthosis) ;; 459212 (propriocept|balance) ;; 459212 (immobiliz)
+? 4 | Was hält die Hüfte vorn am stärksten? | Ligamentum iliofemorale | Ligamentum teres | Meniskus
+w Es ist das stärkste Band des Körpers.
+t Es hat die Form eines umgedrehten Y und verhindert, dass das Bein zu weit nach hinten geht.¶So kannst du fast ohne Muskelkraft stehen.
+d { p: ['iliofemorale', 'pubofemorale', 'ischiofemorale'], h: 0 }
+s 470555
+! 470555 iliofemoral ;; 470555 strongest ;; 470555 (hyperexten|extension)
+? 5 | Wo tastest du den Puls der Arteria femoralis? | Mitte unter dem Leistenband | In der Kniekehle | Hinter dem Innenknöchel
+w Innen daneben liegt die Vene.
+t Von außen nach innen: Nerv, Arterie, Vene. Das hilft beim Blutabnehmen und beim Herzkatheter.¶Oberhalb des Bandes heißt die Arterie noch Iliaca externa.
+d { p: ['Nerv', 'Arterie', 'Vene'], h: 1, t: 'außen nach innen' }
+s 538262
+! 538262 inguinal ligament ;; 538262 external iliac ;; 538262 (lateral to medial|medial) ;; 538262 (vein)&(nerve|medial)
+F Tiefe Pfanne | Die Hüfte ist wie die Schulter ein Kugelgelenk, nur sitzt der Kopf viel tiefer in der Pfanne. Darum springt sie selten heraus.
+t Dafür braucht es viel Kraft, meist einen Autounfall.¶Der Kopf springt dann meist nach hinten.
+s 470555
+! 470555 ball-and-socket|ball and socket ;; 470555 (posterior)&(dislocat) ;; 459319 (dashboard|vehicle)
+## brustkorb | Lunge & Brustkorb
+? 1 | Wie viele Lappen hat die rechte Lunge? | Drei | Zwei | Fünf
+w Links sind es zwei, dort braucht das Herz Platz.
+t Rechts liegen Ober-, Mittel- und Unterlappen. Links gibt es statt des Mittellappens nur ein kleines Zipfelchen, die Lingula.¶Jeder Lappen teilt sich weiter in Segmente.
+d { z: [['rechts', '3 Lappen', 1], ['links', '2 Lappen']] }
+s 470197
+! 470197 three lobes|3 lobes|middle ;; 470197 lingula ;; 470197 segments
+? 1 | Welcher Muskel ist der wichtigste zum Einatmen? | Zwerchfell | Bauchmuskel | Brustmuskel
+w Er zieht sich zusammen und senkt sich.
+t Der Brustraum wird größer, der Druck fällt und Luft strömt ein. Ausatmen geht in Ruhe von allein.¶Sein Nerv ist der Phrenicus.
+d { s: ['Zwerchfell zieht', 'Brustraum größer', 'Luft strömt ein'], h: 0 }
+s 519558 513325
+! 519558 (primary|main|major)&(respirat|inspirat) ;; 519558 phrenic ;; 519558 (contract)
+? 2 | Welche Wurzeln versorgen das Zwerchfell? | C3, C4, C5 | Th10 bis Th12 | L1 bis L3
+w Der Nerv kommt weit oben aus dem Hals.
+t Darum können viele nach einer Verletzung am Rückenmark noch selbst atmen, obwohl sie gelähmt sind.¶Reizt etwas das Zwerchfell, spürt man den Schmerz manchmal in der Schulter.
+d { s: ['C3 bis C5', 'Phrenicus', 'Zwerchfell'], h: 0 }
+s 513325
+! 513325 C3 ;; 513325 shoulder ;; 513325 despite being paralyzed
+? 2 | Verschlucktes landet eher rechts. Warum? | Rechter Bronchus ist steiler | Rechte Lunge saugt stärker | Links sitzt ein Ventil
+w Er ist auch kürzer und weiter.
+t Deshalb findet man dort öfter Erdnüsse, Spielzeug und auch einen zu tief geschobenen Beatmungsschlauch.¶Links muss der Bronchus um das Herz herum.
+d { z: [['rechts', 'weit, kurz, steil', 1], ['links', 'schmal, lang, flach']] }
+s 537353
+! 537353 (wider|shorter|vertical) ;; 537353 (aspirat|foreign)
+? 3 | Pneu mit Atemnot, Blutdruck fällt, Luftröhre verschoben. Was sofort? | Mit Nadel entlasten | Röntgen abwarten | Antibiotikum geben
+w Das ist ein Spannungspneumothorax.
+t Luft kommt hinein, aber nicht heraus. Der Druck schiebt Herz und Gefäße zur Seite, und das Blut staut sich vor dem Herzen.¶Danach legt man einen Schlauch, die Thoraxdrainage.
+d { s: ['Luft gefangen', 'Druck steigt', 'Nadel'], h: 2 }
+s 559090
+! 559090 needle ;; 559090 (tracheal|trachea) ;; 559090 (venous return) ;; 559090 (tube|thoracostomy)
+? 3 | An welchem Rand der Rippe sticht man bei der Pleurapunktion ein? | Am oberen Rand | Am unteren Rand | Egal, Hauptsache Mitte
+w Unten an der Rippe laufen Gefäße und Nerv.
+t Sie liegen in einer Rinne unter der Rippe. Man tastet sich mit der Nadel über die Oberkante vor.¶Mit Ultraschall findet man die Flüssigkeit sicherer.
+d { s: ['Rippe tasten', 'Oberkante', 'Pleuraraum'], h: 1 }
+s 441866 535414
+! 441866 above the rib ;; 441866 ultrasound ;; 535414 in the costal groove
+? 4 | Was tritt auf Höhe von Th10 durch das Zwerchfell? | Speiseröhre | Untere Hohlvene | Aorta
+w Hohlvene bei Th8, Aorta bei Th12.
+t Mit der Aorta läuft der große Lymphgang.¶Rutscht der Magen durch die Lücke, heißt es Hiatushernie.
+d { l: [['Th8', 'Hohlvene'], ['Th10', 'Speiseröhre', 1], ['Th12', 'Aorta']] }
+s 519558
+! 519558 T8 ;; 519558 T10 ;; 519558 T12 ;; 519558 thoracic duct ;; 562200 esophageal hiatus
+? 5 | Neugeborenes atmet schwer, Darm liegt links im Brustkorb. Name? | Bochdalek-Hernie | Morgagni-Hernie | Hiatushernie
+w Das Zwerchfell hat hinten links ein Loch.
+t Der Darm drückt auf die Lunge, sie wächst zu wenig. Man sieht es oft schon im Ultraschall vor der Geburt.¶Nach der Geburt stabilisiert man zuerst die Atmung, dann wird operiert.
+d { s: ['Loch links', 'Darm im Brustkorb', 'Lunge zu klein'], h: 0 }
+s 556076 536952
+! 556076 Bochdalek ;; 536952 hypoplas ;; 536952 (prenatal|ultraso) ;; 536952 stabil
+F Fluss ohne Pumpe | Der größte Lymphgang deines Körpers mündet meist links ins Blut. Klappen verhindern, dass Lymphe zurückfließt.
+t Er heißt Ductus thoracicus und steigt durch den Brustkorb nach oben. Bei wenigen Menschen mündet er rechts.¶Wird er verletzt, läuft sie in den Brustraum. Das heißt Chylothorax.
+s 513227
+! 513227 terminates on the left ;; 513227 chylothorax ;; 513227 valve ;; 513227 empties on the right
+## hals | Hals & Kehlkopf
+? 1 | Wo sitzt die Schilddrüse? | Vorn am Hals unter dem Kehlkopf | Hinter der Speiseröhre | Unter der Zunge
+w Zwei Lappen, in der Mitte verbunden.
+t Die Brücke heißt Isthmus und liegt vor der Luftröhre. Vier flache Halsmuskeln liegen darüber.¶Direkt daneben liegen die Nebenschilddrüsen und der Stimmbandnerv.
+d { p: ['rechter Lappen', 'Isthmus', 'linker Lappen'], h: 1 }
+s 470452
+! 470452 isthmus ;; 470452 trachea ;; 470452 strap muscles ;; 470452 lying adjacent to the parathyroid
+? 1 | Was verschließt den Kehlkopf beim Schlucken? | Kehldeckel | Zäpfchen | Zungenspitze
+w So kommt Essen nicht in die Luftröhre.
+t Der Kehldeckel, die Epiglottis, klappt über den Eingang. Gleichzeitig hebt sich der Kehlkopf.¶Klappt das nicht, verschluckt man sich.
+d { s: ['schlucken', 'Kehlkopf hebt sich', 'Deckel zu'], h: 2 }
+s 538202
+! 538202 epiglottis ;; 538202 (swallow|deglut) ;; 538202 (elevat|aspirat)
+? 2 | Nach der Schilddrüsen-OP heiser. Welcher Nerv? | Recurrens | Phrenicus | Accessorius
+w Er läuft direkt hinter der Schilddrüse.
+t Er steuert fast alle Muskeln der Stimmbänder. Sind beide Seiten gelähmt, bekommt man kaum Luft.¶Bei der Operation wird er gesucht und oft mit Strom überwacht.
+d { s: ['Vagus', 'Recurrens', 'Stimmband'], h: 1 }
+s 470179
+! 519060 Hoarseness is ;; 560852 (stridor|dyspnea) ;; 470179 intrinsic&(recurrent|RLN) ;; 470179 (monitor)
+? 2 | Um welches Gefäß läuft der linke Recurrens? | Um die Aorta | Um die Lungenvene | Um die Halsvene
+w Rechts biegt er um die Schlüsselbeinarterie.
+t Darum läuft der linke Nerv bis in den Brustkorb. Heiserkeit kann auch von einem Tumor in der Brust kommen.¶Bleibt sie über Wochen, schaut man in den Kehlkopf.
+d { z: [['links', 'Aortenbogen', 1], ['rechts', 'Arteria subclavia']] }
+s 470179
+! 470179 inferior to the aortic arch ;; 470179 right subclavian ;; 519060 (lung|mediastin|thoracic)
+? 3 | Luftweg zu, Intubation klappt nicht. Wo schneidet man? | Zwischen Schild- und Ringknorpel | Über dem Zungenbein | Direkt über dem Brustbein
+w Das heißt Koniotomie.
+t Dort liegt nur eine dünne Haut unter der Oberfläche. Man tastet den Adamsapfel und gleitet nach unten in die Kuhle.¶Es ist der letzte Ausweg, wenn Beatmen und Intubieren scheitern.
+d { l: [['oben', 'Schildknorpel'], ['Mitte', 'hier', 1], ['unten', 'Ringknorpel']] }
+s 537350
+! 537350 cricothyroid membrane ;; 537350 (thyroid cartilage) ;; 537350 final step ;; 537350 (cannot|can't)
+? 3 | Schilddrüse entfernt, am nächsten Tag kribbeln die Lippen. Was fehlt? | Kalzium | Jod | Natrium
+w Die Nebenschilddrüsen wurden mitverletzt.
+t Meist sind es vier. Ihr Hormon hält das Kalzium oben. Fehlt es, kribbeln Lippen und Finger, und Muskeln krampfen.¶Man gibt Kalzium und aktives Vitamin D.
+d { s: ['Nebenschilddrüse weg', 'Parathormon fehlt', 'Kalzium sinkt'], h: 2 }
+s 441899 537203
+! 537203 four ;; 441899 surg ;; 441899 (perioral|tingl|paresthes) ;; 441899 calcitriol
+? 4 | Nur die hohen Töne fehlen nach der OP. Welcher Nerv? | Laryngeus superior | Recurrens | Hypoglossus
+w Er spannt über einen Muskel die Stimmbänder.
+t Sein äußerer Ast versorgt den Cricothyroideus. Alle anderen Kehlkopfmuskeln gehören dem Recurrens.¶Die Stimme klingt dann schwächer und wird schnell müde.
+d { z: [['superior', 'spannt: hohe Töne', 1], ['Recurrens', 'alle anderen Muskeln']] }
+s 563279 535342
+! 538202 cricothyroid ;; 538202 superior laryngeal ;; 535342 Higher pitched ;; 563279 voice fatigue
+? 5 | Welcher Muskel öffnet als einziger die Stimmritze? | Cricoarytenoideus posterior | Cricothyroideus | Vocalis
+w Fällt er beidseits aus, droht Atemnot.
+t Alle anderen Muskeln schließen oder spannen. Sein Nerv ist der Recurrens.¶Kurz heißt er Posticus.
+d { s: ['Recurrens', 'Posticus', 'Stimmritze offen'], h: 1 }
+s 535342
+! 535342 sole abductor
+F Gabel am Hals | Am Hals teilt sich die Halsschlagader in zwei Äste: einen fürs Gehirn, einen fürs Gesicht.
+t Genau an der Gabel misst der Körper ständig den Blutdruck. Druck auf diese Stelle kann den Puls verlangsamen.¶Hier setzt sich auch gern Kalk ab.
+s 545238
+! 554378 (bradycard|slow) ;; 545238 (carotid sinus|barorecept) ;; 545238 (atheroscl|plaque)
+## sinne | Auge, Ohr, Zunge
+? 1 | Welche Zellen im Auge sehen Farben? | Zapfen | Stäbchen | Ganglienzellen
+w Stäbchen sehen im Dunkeln, aber nur grau.
+t Du hast etwa 6 Millionen Zapfen und über 100 Millionen Stäbchen pro Auge.¶Die Zapfen stehen am dichtesten in der Mitte der Netzhaut, der Fovea. Dort siehst du am schärfsten.
+d { z: [['Zapfen', 'Farbe, scharf', 1], ['Stäbchen', 'Dämmerung']] }
+s 482428
+! 482428 Cones produce ;; 482428 6 million ;; 482428 fovea
+? 1 | Wie heißt der kleinste Knochen im Körper? | Steigbügel | Kleinzehe | Hammer
+w Er sitzt im Mittelohr.
+t Hammer, Amboss und Steigbügel geben den Schall vom Trommelfell ans Innenohr weiter.¶Wird der Steigbügel steif, hört man schlecht. Das heißt Otosklerose.
+d { s: ['Trommelfell', 'Hammer', 'Amboss', 'Steigbügel'], h: 3 }
+s 570549
+! 570549 smallest ;; 570549 incus ;; 570549 otosclerosis ;; 570549 tympanic membrane
+? 2 | Zunge herausgestreckt, sie weicht nach rechts ab. Was ist krank? | Rechter Hypoglossus | Linker Hypoglossus | Rechter Vagus
+w Die Zunge zeigt zur kranken Seite.
+t Der gesunde Muskel schiebt, der kranke hält nicht dagegen. Der Muskel heißt Genioglossus.¶Der Hypoglossus ist der zwölfte Hirnnerv.
+d { s: ['Nerv rechts krank', 'links schiebt', 'Zunge nach rechts'], h: 2 }
+s 532869 507782
+! 532869 deviat ;; 507782 genioglossus muscle protrudes ;; 507782 hypoglossal
+? 2 | Kleinkind mit Ohrenschmerzen und Fieber, Trommelfell rot. Was ist es? | Mittelohrentzündung | Gehörgangspilz | Hörsturz
+w Oft kommt sie nach einem Schnupfen.
+t Die Ohrtrompete verbindet Mittelohr und Rachen. Schwillt sie zu, staut sich Flüssigkeit und Keime wachsen.¶Am häufigsten trifft es Kinder zwischen 6 und 24 Monaten.
+d { s: ['Schnupfen', 'Ohrtrompete zu', 'Eiter im Mittelohr'], h: 1 }
+s 470332
+! 470332 6 to 24 months ;; 470332 Eustachian tube ;; 470332 (upper respiratory|viral) ;; 470332 (bulging|erythem)
+? 2 | Nasenbluten: Was hilft zuerst? | Nasenflügel zudrücken | Kopf in den Nacken | Nase ausspülen
+w Den Kopf beugt man dabei nach vorn.
+t Meist blutet es vorn an der Scheidewand. Dort liegt ein dichtes Geflecht kleiner Gefäße, der Kiesselbach-Plexus.¶Hört es nicht auf, legt man eine Tamponade ein.
+d { p: ['Kopf nach vorn', 'zudrücken', 'abwarten'], h: 1 }
+s 538304 544232
+! 538304 (direct pressure|compress|pinch) ;; 538304 (lean|forward) ;; 538304 Kiesselbach ;; 538304 (90%|most|majority)&anterior
+? 3 | Pickel im Gesicht, Fieber, das Auge steht vor. Was befürchtest du? | Gerinnsel im Sinus cavernosus | Grauer Star mit Entzündung | Gerstenkorn am Lid
+w Venen im Gesicht führen direkt ins Gehirn.
+t Sie haben keine Klappen, darum können Keime nach hinten wandern. Am häufigsten fällt der Abduzens aus, und man sieht doppelt.¶Man gibt schnell Antibiotika und oft auch Blutverdünner.
+d { s: ['Keime im Gesicht', 'Venen ohne Klappen', 'Sinus cavernosus'], h: 1 }
+s 448177
+! 448177 valveless ;; 448177 sixth cranial neuropathy ;; 448177 (proptosis) ;; 448177 empiric antimicrobial
+? 3 | Welcher Nerv bringt den Geschmack von der Zungenspitze? | Facialis | Hypoglossus | Trigeminus
+w Genauer sein Ast, die Chorda tympani.
+t Das hintere Drittel der Zunge schmeckt über den Glossopharyngeus. Das Fühlen vorn übernimmt der Trigeminus.¶Darum kann bei einer Gesichtslähmung auch der Geschmack fehlen.
+d { z: [['vordere 2/3', 'Facialis', 1], ['hinteres 1/3', 'Glossopharyngeus']] }
+s 507782
+! 507782 chorda tympani ;; 507782 glossopharyngeal ;; 507782 lingual nerve
+? 4 | Wo ist das häufigste Aneurysma am Circulus Willisii? | Ramus communicans anterior | Arteria basilaris | Arteria ophthalmica
+w Er verbindet die beiden vorderen Hirnarterien.
+t Der Gefäßring am Hirnboden verbindet links und rechts, vorn und hinten. Bei vielen Menschen ist er nicht vollständig.¶Drückt ein Aneurysma auf den dritten Hirnnerv, wird die Pupille weit.
+d { p: ['vorn: Verbindungsast', 'hinten: Verbindungsast', 'Basilaris'], h: 0 }
+s 534861
+! 534861 most common&aneurysm ;; 534861 third nerve palsy ;; 534861 (incomplete|variation|hypoplas) ;; 534861 anterior communicating
+? 5 | Welcher Nerv läuft mitten durch den Sinus cavernosus? | Abducens | Opticus | Facialis
+w Die anderen liegen geschützt in der Wand.
+t In der Wand liegen Oculomotorius, Trochlearis und zwei Äste des Trigeminus. Mitten durch läuft auch die innere Halsschlagader.¶Darum fällt der Abduzens dort am häufigsten aus.
+d { z: [['mitten drin', 'VI, Halsschlagader', 1], ['in der Wand', 'III, IV, V1, V2']] }
+s 448177
+! 448177 VI \(abducens\) medially ;; 448177 (lateral wall) ;; 448177 most common neuropathy
+F Blau ohne Blau | Wie viel Farbstoff in deiner Iris steckt, entscheidet deine Augenfarbe. Der Farbstoff ist Melanin, wie in der Haut.
+t Die Iris ist ein Ring aus Muskeln. Sie macht die Pupille weit oder eng.¶Dahinter liegt die Linse, davor die klare Hornhaut.
+s 482428
+! 482428 melanin in the iris ;; 482428 pupil ;; 482428 cornea is transparent
+## bauchorgane | Bauchorgane
+? 1 | Wie lang ist der Dünndarm etwa? | Etwa 6 Meter | Etwa 1 Meter | Etwa 30 Meter
+w Das längste Stück ist das Ileum mit etwa 3 Metern.
+t Er hat drei Teile: Duodenum, Jejunum und Ileum. Seine Zellen tragen Zotten und feine Härchen, die Nährstoffe aufnehmen.¶Eisen kommt vor allem ganz oben ins Blut, im Duodenum und oberen Jejunum.
+d { s: ['Duodenum', 'Jejunum', 'Ileum'], h: 2 }
+s 459366
+! 459366 2.5 meters ;; 459366 3 meters ;; 459366 iron absorption ;; 459366 specialized for absorbing
+? 1 | Wo liegt die Milz? | Links unter den Rippen | Rechts unter den Rippen | Hinter dem Nabel
+w Sie baut alte rote Blutkörperchen ab.
+t Sie filtert das Blut und hilft gegen bestimmte Bakterien.¶Brechen links Rippen, kann sie reißen und stark bluten. Ohne Milz braucht man Impfungen.
+d { p: ['Blut filtern', 'Abwehr', 'alte Zellen abbauen'], h: 0 }
+s 482235
+! 482235 left hypochondriac ;; 482235 left rib fractures ;; 482235 Vaccination ;; 482235 (red blood cells|erythrocytes)
+? 2 | Wo tut der Blinddarm bei Entzündung typisch weh? | Rechts unten im Bauch | Links unten im Bauch | Rechts unter den Rippen
+w Der Punkt heißt McBurney.
+t Er liegt auf der Linie vom Nabel zum Beckenknochen, im äußeren Drittel. Drückt man dort, schmerzt es am meisten.¶Der Wurmfortsatz liegt meist hinter dem Blinddarm versteckt.
+d { s: ['Nabel', 'zwei Drittel des Wegs', 'Beckenknochen rechts'], h: 1 }
+s 459205
+! 459205 McBurney ;; 459205 (one-third|two-thirds|umbilicus) ;; 459205 retrocecal
+? 2 | Welcher Teil des Zwölffingerdarms nimmt Galle auf? | Der zweite | Der erste | Der vierte
+w Dort liegt die Papille.
+t Gallengang und Pankreasgang münden meist gemeinsam. Die Stelle heißt Ampulla Vateri.¶Außer dem ersten Teil liegt der Zwölffingerdarm hinter dem Bauchfell.
+d { l: [['1. Teil', 'nach dem Magen'], ['2. Teil', 'Papille', 1], ['danach', '3. und 4. Teil']] }
+s 482390 532912
+! 482390 2nd portion of the duodenum ;; 482390 Except for the 1st ;; 532912 ampulla of Vater
+? 2 | Woher bekommt die Leber das meiste Blut? | Aus der Pfortader | Aus der Leberarterie | Aus der Hohlvene
+w Sie bringt Nährstoffe direkt vom Darm.
+t Die Pfortader entsteht hinter dem Pankreashals aus Milzvene und oberer Darmvene.¶Die Leberarterie liefert nur 20 bis 25 %.
+d { b: [['Pfortader', 75, 'etwa 3/4'], ['Leberarterie', 25, 'etwa 1/4']] }
+s 500014
+! 500014 (75|80|70)% ;; 500014 posterior to the neck of the pancreas
+? 3 | Beide Nieren sind unten miteinander verwachsen. Wie heißt das? | Hufeisenniere | Beckenniere | Zystenniere
+w Sie bleibt an einer Darmarterie hängen.
+t Beim Aufsteigen stoppt sie die untere Mesenterialarterie. Viele merken nie etwas davon.¶Nierensteine kommen dabei öfter vor.
+d { s: ['Nieren verwachsen', 'steigen auf', 'Arterie stoppt'], h: 2 }
+s 431105
+! 431105 inferior mesenteric artery ;; 431105 (asymptomatic) ;; 431105 (stones|calculi|nephrolith)
+? 3 | Geschwür an der Hinterwand des Zwölffingerdarms. Was kann bluten? | Arteria gastroduodenalis | Arteria mesenterica inferior | Arteria renalis
+w Sie versorgt dort den Darm.
+t Ein Geschwür kann sich bis in die Arterie fressen. Das ist lebensgefährlich.¶Oft steckt das Bakterium Helicobacter pylori hinter dem Geschwür.
+d { s: ['Geschwür', 'Hinterwand', 'Arterie blutet'], h: 1 }
+s 482390
+! 482390 Ulceration of the posterior ;; 482390 Helicobacter
+? 4 | Kind mit schmerzlosem Blut im Stuhl. Welcher Rest im Darm steckt dahinter? | Meckel-Divertikel | Wurmfortsatz | Gallengang
+w Darin sitzt oft Magenschleimhaut.
+t Die Säure macht im Darm daneben ein Geschwür. Es ist ein Rest des Dottergangs und liegt im Ileum.¶Etwa 2 von 100 Menschen haben es.
+d { b: [['Menschen damit', 2, 'etwa 2 %']] }
+s 499960
+! 499960 2% ;; 499960 (gastric mucosa|heterotopic|ectopic) ;; 499960 (painless) ;; 499960 (vitelline|omphalomesenteric)
+? 5 | Baby erbricht, Pankreas liegt wie ein Ring um den Darm. Was lief schief? | Drehung der ventralen Anlage | Lebervene fehlt | Zu viele Inselzellen
+w Das heißt Pankreas anulare.
+t Das Pankreas entsteht aus zwei Knospen. Die vordere wandert normal nach hinten und verschmilzt.¶Klappt das nicht, legt sie sich um den zweiten Teil des Duodenums.
+d { s: ['ventrale Knospe', 'dreht falsch', 'Ring ums Duodenum'], h: 1 }
+s 559236
+! 559236 ventral ;; 559236 rotat ;; 559236 (second|descending|2nd) ;; 559236 vomit
+F Ersatzteil im Bauch | Etwa 10 bis 30 von 100 Menschen haben eine kleine Nebenmilz.
+t Meist sitzt sie am Milzhilus, dort wo die Gefäße hineingehen.¶Etwa jede fünfte liegt am Schwanz des Pankreas.
+s 519040
+! 519040 10% to 30% ;; 519040 splenic hilum ;; 519040 tail of the pancreas
+## becken | Niere & Becken
+? 1 | Welche Niere liegt etwas tiefer? | Die rechte | Die linke | Beide gleich
+w Die Leber nimmt oben Platz weg.
+t Die Nieren liegen hinter dem Bauchfell, etwa zwischen dem zwölften Brust- und dritten Lendenwirbel.¶Die linke ist meist etwas größer und schwerer.
+d { z: [['rechts', 'tiefer, unter der Leber', 1], ['links', 'höher, etwas größer']] }
+s 482385
+! 482385 T12 and L3 ;; 482385 (right kidney)&(lower|inferior|liver) ;; 482385 retroperiton
+? 1 | Wo wird die Eizelle meist befruchtet? | Im Eileiter | In der Gebärmutter | Im Eierstock
+w Genauer in seinem weiten Teil, der Ampulle.
+t Danach wandert der Keim in etwa einer Woche in die Gebärmutter und nistet sich ein.¶Bleibt er im Eileiter, entsteht eine gefährliche Schwangerschaft am falschen Ort.
+d { s: ['Eierstock', 'Eileiter', 'Gebärmutter'], h: 1 }
+s 547660 554562
+! 547660 ampulla&(fertil) ;; 547660 ectopic ;; 554562 implant
+? 2 | Wo bleibt ein Harnleiterstein oft stecken? | Am Eintritt in die Blase | Mitten in der Blase | Am oberen Nierenpol
+w Dort ist der Harnleiter eng.
+t Eng ist es auch am Abgang vom Nierenbecken. Steine dort stauen den Urin bis in die Niere.¶In einer Studie steckten etwa 6 von 10 Steinen am Eintritt in die Blase.
+d { l: [['oben', 'Nierenbecken'], ['unten', 'Blase', 1]] }
+s 532980
+! 532980 narrow at 2 points ;; 532980 60.6%
+? 2 | Unter welchem Gefäß läuft der Harnleiter bei der Frau hindurch? | Unter der Arteria uterina | Unter der Aorta | Unter der Pfortader
+w Merkhilfe: Wasser unter der Brücke.
+t Das ist wichtig bei einer Gebärmutter-Operation, denn hier kann man ihn leicht verletzen.¶Beim Mann läuft er hinter dem Samenleiter vorbei.
+d { s: ['Arteria uterina', 'darunter: Harnleiter'], h: 1 }
+s 532980
+! 532980 posterior to the uterine artery ;; 532980 (hysterectomy) ;; 532980 (vas deferens|ductus deferens)
+? 2 | Junge, plötzlich Hodenschmerz, Hoden steht hoch. Wie viel Zeit bleibt? | Etwa 6 Stunden | Etwa 3 Tage | Etwa 2 Wochen
+w Der Hoden hat sich um seinen Stiel gedreht.
+t Es kommt kein Blut mehr an. Man wartet nicht auf Bilder, wenn der Verdacht klar ist, sondern operiert sofort.¶Die andere Seite näht man gleich mit fest.
+d { b: [['bis 6 Std.', 97, 'fast alle gerettet'], ['nach 12 bis 24 Std.', 45, 'unter 50 %']] }
+s 448199
+! 448199 (6 hours|six hours) ;; 448199 salvage rate is nearly ;; 448199 (contralateral|both|bilateral)&(pexy|fix) ;; 448199 high position
+? 3 | Krampfadern am Hoden, meist links. Warum dort? | Linke Vene mündet in Nierenvene | Links ist mehr Muskel | Links fehlen Lymphknoten
+w Sie mündet im rechten Winkel, das Blut staut.
+t Rechts mündet die Hodenvene direkt in die untere Hohlvene. Es fühlt sich an wie ein Sack voller Würmer.¶Ist es nur rechts, kann ein Nierentumor die Vene verschließen.
+d { z: [['links', 'in die Nierenvene', 1], ['rechts', 'in die Hohlvene']] }
+s 448113
+! 448113 left renal vein ;; 448113 bag of worms ;; 448113 right-sided renal vein tumor ;; 448113 inferior vena cava
+? 3 | Wo entsteht Prostatakrebs meist? | In der äußeren Zone | In der Übergangszone | In der Harnröhre
+w Dort entstehen etwa 75 von 100 Fällen.
+t Die gutartige Vergrößerung wächst dagegen innen um die Harnröhre. Darum drückt sie die Harnröhre zu.¶Die Beschwerden können sich bei beiden ähneln.
+d { z: [['außen', 'Krebs', 1], ['innen', 'gutartig vergrößert']] }
+s 540987
+! 540987 peripheral zone ;; 540987 transition ;; 540987 (hyperplasia)
+? 4 | Dammschnitt geplant: Welchen Nerv kann man betäuben? | Pudendus | Obturatorius | Femoralis
+w Man tastet dafür die Spina ischiadica.
+t Er kommt aus S2 bis S4 und versorgt Damm und äußere Schließmuskeln.¶Auch langes Radfahren kann ihn drücken.
+d { s: ['S2 bis S4', 'Pudendus', 'Damm'], h: 1 }
+s 554736
+! 554736 S2 ;; 554736 ischial spine ;; 554736 (cycl|bicycl) ;; 554736 perineum
+? 5 | In welche Lymphknoten streut Hodenkrebs zuerst? | An der Bauchaorta | In der Leiste | In der Achsel
+w Der Hoden ist aus dem Bauch herabgewandert.
+t Er hat Gefäße und Lymphbahnen mitgenommen. Auf dem Weg nach unten zog er durch den Leistenkanal.¶Krebszellen reisen denselben Weg zurück nach oben.
+d { s: ['Hoden', 'entlang der Hodenarterie', 'Lymphknoten an der Aorta'], h: 2 }
+s 470201
+! 470201 (para-aortic|paraaortic|lumbar|retroperitoneal|aortic)&(lymph|node) ;; 470201 inguinal
+F Der Aufzug im Hodensack | Wie tief der Hoden hängt, wechselt jeden Tag. Vor allem die Temperatur bestimmt das.
+t Um den Hoden liegt eine Hülle mit einem eigenen Muskel, dem Cremaster.¶Das Blut fließt über ein Geflecht aus Venen ab, den Plexus pampiniformis.
+s 470201
+! 470201 primarily according to temperature ;; 470201 (pampiniform) ;; 470201 cremaster
+## embryo | Embryologie
+? 1 | Was wird aus dem Ektoderm? | Haut und Nervensystem | Herz und Muskeln | Darm und Leber
+w Außen bleibt außen, dazu das Gehirn.
+t Der Keim hat drei Blätter. Aus dem mittleren, dem Mesoderm, werden Muskeln, Knochen und Herz.¶Aus dem inneren, dem Entoderm, werden Darm und Lunge.
+d { z: [['Ektoderm', 'Haut, Nerven', 1], ['Entoderm', 'Darm, Lunge']] }
+s 554394
+! 554394 ectoderm&(skin|epiderm|nerv|neural) ;; 554394 mesoderm&(muscle|bone|skelet) ;; 554394 endoderm&(gut|digest|gastro|respir)
+? 1 | Welches Vitamin schützt vor offenem Rücken? | Folsäure | Vitamin C | Vitamin K
+w Man nimmt es schon vor der Schwangerschaft.
+t Das Neuralrohr schließt sich in der vierten Woche. Viele wissen da noch gar nicht, dass sie schwanger sind.¶Bleibt es unten offen, heißt es Spina bifida.
+d { l: [['vorher', 'Folsäure', 1], ['Woche 4', 'Rohr schließt']] }
+s 559265 542285
+! 559265 folic acid ;; 542285 (28|fourth week|day 2|week 4) ;; 559265 (before|prior to|preconc)
+? 2 | Über welches Loch umgeht das Blut beim Fetus die Lunge? | Foramen ovale | Foramen magnum | Mitralklappe
+w Es führt vom rechten in den linken Vorhof.
+t Dazu gibt es den Ductus arteriosus zwischen Lungenarterie und Aorta. Die Plazenta liefert den Sauerstoff.¶Mit dem ersten Atemzug steigt links der Druck, und die Klappe schließt.
+d { s: ['rechter Vorhof', 'Foramen ovale', 'linker Vorhof'], h: 1 }
+s 539710
+! 539710 foramen ovale ;; 539710 ductus arteriosus ;; 539710 (left atri)&(pressure)
+? 2 | Baby mit dauerndem Maschinengeräusch am Herzen. Was blieb offen? | Ductus arteriosus | Foramen ovale | Nabelvene
+w Blut fließt von der Aorta in die Lunge.
+t Vor allem Frühgeborene sind betroffen. Prostaglandin hält den Gang offen.¶Will man ihn schließen, hemmt man es mit Indometacin oder Ibuprofen.
+d { s: ['Aorta', 'offener Gang', 'Lungenarterie'], h: 1 }
+s 430758
+! 430758 (machin) ;; 430758 indomethacin ;; 430758 prostaglandin ;; 430758 (premature|preterm)
+? 2 | Was ist der häufigste angeborene Herzfehler? | Loch in der Kammerwand | Fehlende Aorta | Zwei linke Kammern
+w Das heißt Ventrikelseptumdefekt.
+t Blut fließt von links nach rechts und belastet die Lunge. Kleine Löcher schließen sich oft von allein.¶Man hört ein Geräusch links am Brustbein, die ganze Systole lang.
+d { s: ['linke Kammer', 'Loch', 'rechte Kammer'], h: 1 }
+s 470330
+! 470330 most common ;; 470330 (spontaneous)&(clos) ;; 470330 pansystolic
+? 3 | Baby wird anfallsweise blau und unruhig, vier Herzfehler. Name? | Fallot-Tetralogie | Offener Ductus | Aortenklappenfehler
+w Zu wenig Blut kommt in die Lunge.
+t Vier Dinge: enge Lungenbahn, Loch in der Kammerwand, Aorta darüber und dicke rechte Kammer.¶Man operiert meist in den ersten Lebensmonaten.
+d { p: ['enge Lungenbahn', 'Loch', 'Aorta reitet', 'dicke Kammer rechts'], h: 0 }
+s 513288
+! 513288 Tet spells ;; 513288 overriding ;; 513288 Right ventricular hypertrophy is ;; 513288 first few months of life
+? 3 | Neugeborenes hat zwei Tage keinen Stuhlgang. Welche Zellen fehlen? | Nervenzellen im Enddarm | Zotten im Dünndarm | Drüsen im Magen
+w Das heißt Morbus Hirschsprung.
+t Neuralleistenzellen wandern normal bis zum After. Kommen sie nicht an, bleibt das Darmstück eng, davor staut es sich.¶Die Diagnose macht eine Gewebeprobe, dann entfernt man das enge Stück.
+d { s: ['Zellen kommen nicht an', 'Darm eng', 'Stau davor'], h: 1 }
+s 562142
+! 562142 neural crest ;; 562142 48 hours ;; 562142 biopsy ;; 562142 (dilat)
+? 4 | Baby: Krämpfe, kein Thymus, Herzfehler. Welche Schlundtaschen? | Dritte und vierte | Erste und zweite | Nur die fünfte
+w Das heißt DiGeorge-Syndrom.
+t Ein Stück auf Chromosom 22 fehlt. Ohne Nebenschilddrüsen sinkt das Kalzium, ohne Thymus fehlen T‑Zellen.¶Darum krampfen die Babys und haben viele Infekte.
+d { p: ['22q11', 'Thymus fehlt', 'Kalzium niedrig'], h: 0 }
+s 549798
+! 549798 22q11 ;; 549798 (third|3rd)&(pouch|arch) ;; 549798 hypocalcemia ;; 549798 T-cell|T cell
+? 5 | An welchem Tag nistet sich der Keim etwa ein? | Etwa Tag 6 | Etwa Tag 1 | Etwa Tag 28
+w Er heißt dann Blastozyste.
+t Vorher teilt er sich im Eileiter, bis eine Kugel entsteht, die Morula. Außen entsteht der Trophoblast, aus ihm wird die Plazenta.¶Innen liegt der Embryoblast, daraus wird das Kind.
+d { l: [['Tag 0', 'Befruchtung'], ['Tag 4', 'Hohlraum entsteht'], ['Tag 6', 'Einnistung', 1]] }
+s 551634 554562
+! 554562 morula ;; 554562 blastocyst ;; 551634 approximately six days ;; 542186 Day 4 ;; 554562 trophoblast
+F Erst Schlauch, dann Herz | Dein Herz begann als gerader Schlauch. Etwa ab Tag 22 bog er sich zur Schleife, nach fünf Tagen war sie fertig.
+t Den Takt gab der hintere Teil des Schlauchs an.¶Später wurde er ein Teil des rechten Vorhofs, dort sitzt heute der Sinusknoten.
+s 537313
+! 537313 (tube) ;; 537313 (loop) ;; 537313 (fourth week|4th week|day 2|week 4|22) ;; 537313 sinoatrial node ;; 537313 caudal portion
+## histo | Gewebe & Zellen
+? 1 | Womit ist die Luftröhre innen ausgekleidet? | Flimmerepithel | Plattenepithel | Fettzellen
+w Sie schieben Schleim Richtung Rachen.
+t Dazwischen sitzen Becherzellen, die den Schleim machen. Zusammen fangen sie Staub und Keime.¶Weiter unten in den kleinsten Ästen gibt es keine Becherzellen mehr.
+d { s: ['Becherzelle: Schleim', 'Flimmern', 'Rachen'], h: 1 }
+s 537353 553208
+! 537353 pseudostratified ciliated ;; 537353 no goblet cells ;; 553208 mucus
+? 1 | Welche Zellen bauen Knochen ab? | Osteoklasten | Osteoblasten | Osteozyten
+w Osteoblasten bauen auf.
+t Osteoklasten sind Riesenzellen mit vielen Kernen und stammen von Blutzellen ab. Sie lösen den Knochen mit Säure auf.¶Medikamente wie Bisphosphonate bremsen sie bei Osteoporose.
+d { z: [['Osteoklast', 'baut ab', 1], ['Osteoblast', 'baut auf']] }
+s 554489
+! 554489 multinucleated ;; 554489 (acid|H\+|hydrogen) ;; 470248 osteoclast apoptosis ;; 554489 (monocyte|hematopoietic)
+? 2 | Welche Zellen in der Lunge machen Surfactant? | Typ-2-Pneumozyten | Typ-1-Pneumozyten | Makrophagen
+w Er hält die Lungenbläschen offen.
+t Typ 1 ist hauchdünn und bedeckt fast die ganze Fläche für den Gasaustausch. Typ 2 sitzt dazwischen und speichert das Surfactant in Körnchen.¶Frühgeborenen fehlt oft Surfactant.
+d { z: [['Typ 1', 'dünn, Gasaustausch'], ['Typ 2', 'Surfactant', 1]] }
+s 557542
+! 557542 surfactant ;; 557542 (95%|gas exchange) ;; 557542 Granules containing surfactant ;; 557542 (premature|preterm|neonat)
+? 2 | Wie lange lebt ein rotes Blutkörperchen? | Etwa 120 Tage | Etwa 7 Tage | Etwa 2 Jahre
+w Es hat keinen Zellkern.
+t Darum kann es sich nicht reparieren. Seine flache Scheibenform lässt es durch engste Gefäße schlüpfen.¶Alte Zellen räumt vor allem die Milz weg.
+d { p: ['kein Zellkern', 'flache Scheibe', '120 Tage'], h: 2 }
+s 539702
+! 539702 120 days ;; 539702 (nucleus|anucle) ;; 539702 biconcave ;; 482235 senescent
+? 2 | Welche Schicht der Haut teilt sich ständig? | Stratum basale | Stratum corneum | Das Fettgewebe
+w Sie liegt ganz unten, Zellen wandern nach oben.
+t Oben sind sie tot und voller Keratin und schilfern ab. In der untersten Schicht liegen auch die Melanozyten für die Farbe.¶Darunter kommt die Lederhaut mit Gefäßen und Haarwurzeln.
+d { l: [['unten', 'teilt sich', 1], ['Mitte', 'verhornt'], ['oben', 'fällt ab']] }
+s 470464 537325
+! 470464 Cell division occurs in ;; 470464 desquam ;; 537325 melanocyte ;; 537325 corneum ;; 537325 dermis
+? 3 | Welche Zellen im Magen machen Säure? | Belegzellen | Hauptzellen | Nebenzellen
+w Sie machen auch den Intrinsic Factor.
+t Ohne diesen Faktor kommt kein Vitamin B12 ins Blut. Hauptzellen machen dagegen Pepsinogen.¶Nebenzellen schützen den Magen mit Schleim.
+d { z: [['Belegzelle', 'Säure, Intrinsic Factor', 1], ['Hauptzelle', 'Pepsinogen']] }
+s 482334
+! 482334 parietal cells ;; 482334 intrinsic factor ;; 482334 (chief cells|pepsinogen)
+? 3 | Welche Zellen umfassen im Nierenkörperchen die Kapillaren? | Podozyten | Mesangiumzellen | Becherzellen
+w Ihre Füßchen bilden den feinsten Filter.
+t Der Filter hat drei Lagen: Gefäßwand mit Fenstern, Basalmembran und Füßchen. Eiweiß bleibt im Blut.¶Gehen die Füßchen kaputt, verliert man Eiweiß im Urin.
+d { s: ['Gefäßwand', 'Basalmembran', 'Füßchen'], h: 2 }
+s 554544
+! 554544 podocyte ;; 554544 fenestrat ;; 554544 basement membrane ;; 554544 (proteinuria)
+? 4 | Zellen am distalen Tubulus messen das Salz. Wie heißen sie? | Macula densa | Podozyten | Sammelrohrzellen
+w Kommt wenig Salz an, steigt Renin.
+t Sie liegen direkt am eigenen Nierenkörperchen. Renin kommt aus Zellen in der Wand der zuführenden Arteriole.¶Zusammen heißt das juxtaglomerulärer Apparat.
+d { s: ['wenig Salz', 'Macula densa', 'Renin steigt'], h: 1 }
+s 554544
+! 554544 macula densa ;; 554544 renin ;; 554544 juxtaglomerular ;; 554544 afferent
+? 5 | Womit hält sich der Osteoklast beim Knochenabbau am Knochen fest? | Mit einem Ring aus Aktin | Mit Tight Junctions | Mit Flimmerhärchen
+w Darunter entsteht eine saure Grube.
+t In der Mitte liegt der gefaltete Saum. Dort treten Säure und Enzyme wie Cathepsin K aus.¶Die Grube heißt Howship-Lakune.
+d { s: ['festhalten', 'Säure ausschütten', 'Lakune'], h: 0 }
+s 554489
+! 554489 (sealing|clear zone) ;; 554489 ruffled ;; 554489 cathepsin ;; 554489 Howship
+F Dein größtes Organ | Es ist die Haut. Ihre äußerste Schicht besteht aus Zellen ohne Kern, die ständig abfallen.
+t Neue Zellen entstehen ganz unten und werden nach oben geschoben.¶An Handflächen und Fußsohlen ist sie besonders dick und hat eine Schicht mehr.
+s 537325
+! 537325 largest ;; 537325 anucleate ;; 537325 palms
