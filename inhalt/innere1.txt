@@ -1,367 +1,367 @@
 @ innere
 ## herzinfarkt | Herzinfarkt
 ? 1 | Welcher Bluttest zeigt einen Herzinfarkt am besten? | Troponin | Kreatinin | Bilirubin
-w Es tritt aus, wenn Herzmuskelzellen sterben.
-t Troponin steckt im Kraftapparat der Herzmuskelzelle. Stirbt sie, gelangt es ins Blut.¶Ein einzelner Wert reicht oft nicht. Man misst nach kurzer Zeit noch einmal und schaut, ob er steigt oder fällt. Auch andere Krankheiten können Troponin erhöhen, zum Beispiel eine Lungenembolie.
+w Es tritt ins Blut aus, wenn Herzmuskelzellen sterben.
+t Woher:: Troponin steckt im Kraftapparat der Herzmuskelzelle. Stirbt sie, gelangt es ins Blut.¶Messen:: Ein einzelner Wert reicht oft nicht. Man misst nach kurzer Zeit noch einmal und schaut, ob er steigt oder fällt. Auch andere Krankheiten können Troponin erhöhen, zum Beispiel eine Lungenembolie.¶Merke zur Kurve:: Steigt oder fällt der Wert, ist es akut. Bleibt er gleichmäßig erhöht, steckt oft eine chronische Krankheit dahinter, zum Beispiel an Herz oder Niere.¶Grenze:: Krankhaft ist ein Wert über dem 99. Perzentil gesunder Menschen.¶Einteilung:: Troponin hoch, ST gehoben: STEMI. Troponin hoch, ST nicht gehoben: NSTEMI. Troponin normal: instabile Angina möglich.
 d { s: ['Zelle stirbt', 'Troponin im Blut', 'Verlauf messen'], h: 1 }
 s 459157 459269
 ! 459157 troponin ;; 459269 troponin ;; 560551 troponin
 ? 1 | Brustschmerz: Welche Untersuchung kommt in den ersten Minuten? | EKG | Röntgen | Belastungstest
-w Es zeigt, ob ein Gefäß ganz verschlossen ist.
-t Man schreibt das EKG innerhalb von zehn Minuten. Sind die ST-Strecken gehoben, ist meist ein Herzkranzgefäß komplett zu. Dann zählt jede Minute.¶Ist das EKG unauffällig, ist ein Infarkt noch nicht ausgeschlossen. Dann hilft Troponin weiter.
+w Es zeigt sofort, ob ein Herzkranzgefäß ganz verschlossen ist.
+t Warum so schnell:: Man schreibt das EKG innerhalb von zehn Minuten. Sind die ST-Strecken gehoben, ist meist ein Herzkranzgefäß komplett zu. Dann zählt jede Minute.¶Falle:: Ist das EKG unauffällig, ist ein Infarkt noch nicht ausgeschlossen. Dann hilft Troponin weiter.¶Was zählt:: ST-Hebung in mindestens zwei benachbarten Ableitungen.¶Dann:: Herzkatheter innerhalb von 120 Minuten. Geht das nicht, Lyse innerhalb von zehn Minuten.¶Wiederholen:: Halten die Beschwerden an, schreibt man bald ein zweites EKG.¶Merke:: Zehn Minuten bis zum EKG.
 d { l: [['0 min', 'Ankunft'], ['bis 10 min', 'EKG', 1], ['dann', 'Troponin']] }
 s 459157 459269
 ! 459157 10 minutes ;; 459269 electrocardiogram|ECG ;; 459157 ST.(segment )?elevation
 ? 2 | Was verstopft beim Herzinfarkt meist das Gefäß? | Ein Gerinnsel auf einer Plaque | Eine Luftblase aus der Lunge | Ein gelöster Kalkstein
-w Die Plaque reißt auf, und Blutplättchen verkleben.
-t In der Wand der Herzkranzgefäße sammeln sich über Jahre Fett und Entzündungszellen. Das ist eine Plaque. Reißt ihre Kappe, hält der Körper das für eine Wunde.¶Thrombozyten und Fibrin bilden ein Gerinnsel. Dahinter bekommt der Muskel kein Blut mehr.
+w Die Plaque reißt auf, und Blutplättchen verkleben zu einem Gerinnsel.
+t Plaque:: In der Wand der Herzkranzgefäße sammeln sich über Jahre Fett und Entzündungszellen. Das ist eine Plaque. Reißt ihre Kappe, hält der Körper das für eine Wunde.¶Gerinnsel:: Thrombozyten und Fibrin bilden ein Gerinnsel. Dahinter bekommt der Muskel kein Blut mehr.¶Risiko:: Rauchen, Bluthochdruck, Diabetes, hohes LDL, Alter und Fälle in der Familie.¶Seltene Ursachen:: Gefäßkrampf, Kokain, Riss der Gefäßwand oder ein eingeschwemmtes Gerinnsel, zusammen nur wenige Prozent.¶Darum die Therapie:: ASS und ein zweiter Plättchenhemmer, Heparin und danach ein Statin.
 d { s: ['Plaque reißt', 'Gerinnsel', 'kein Blut'], h: 1 }
 s 459269 507799
 ! 459269 plaques classically rupture ;; 507799 thromb ;; 507799 fibrous cap|lipid
 ? 2 | ST-Hebung in II, III und aVF. Welche Wand ist betroffen? | Unterwand | Vorderwand | Seitenwand
-w Dort ist meist die rechte Koronararterie zu.
-t II, III und aVF schauen von unten auf das Herz. Die Unterwand wird meist von der rechten Koronararterie versorgt.¶V3 und V4 zeigen dagegen die Vorderwand. Sie hängt am vorderen Ast der linken Koronararterie, dem RIVA.
+w Die Unterwand hängt meist an der rechten Koronararterie.
+t Zuordnung:: II, III und aVF schauen von unten auf das Herz. Die Unterwand wird meist von der rechten Koronararterie versorgt.¶Zum Vergleich:: V3 und V4 zeigen dagegen die Vorderwand. Sie hängt am vorderen Ast der linken Koronararterie, dem RIVA.¶Seitenwand:: I, aVL, V5 und V6. Sie gehört meist zum Ramus circumflexus.¶Spiegelbild:: Gegenüber der Hebung sieht man oft eine Senkung.¶Typische Folgen:: Langsamer Puls und AV-Block, denn auch der AV-Knoten hängt oft an diesem Gefäß.¶An rechts denken:: Bei niedrigem Blutdruck V3R und V4R schreiben.
 d { z: [['II, III, aVF', 'Unterwand', 1], ['V3, V4', 'Vorderwand']] }
-s 459269 534790
+s 459269 534790 431048 470572
 ! 459269 inferior: leads II, III, aVF ;; 459269 anterior: V3, V4 ;; 534790 right coronary artery|RCA ;; 534790 inferior infarction
 ? 3 | STEMI: Was öffnet das Gefäß am besten? | Herzkatheter mit Stent | Aspirin als Kautablette | Ein starker Betablocker
-w Je früher, desto mehr Muskel überlebt.
-t STEMI heißt Infarkt mit ST-Hebung. Man schiebt einen Katheter bis zum Verschluss, weitet ihn mit einem Ballon und setzt meist einen Stent.¶Ist kein Katheterlabor schnell genug erreichbar, löst man das Gerinnsel mit einer Lyse auf.
+w Je früher das Gefäß offen ist, desto mehr Muskel überlebt.
+t Vorgehen:: STEMI heißt Infarkt mit ST-Hebung. Man schiebt einen Katheter bis zum Verschluss, weitet ihn mit einem Ballon und setzt meist einen Stent.¶Wenn es dauert:: Ist kein Katheterlabor schnell genug erreichbar, löst man das Gerinnsel mit einer Lyse auf.¶Zeitgrenze:: Katheter innerhalb von 120 Minuten nach dem EKG, sonst Lyse.¶Dazu gehört:: ASS, ein zweiter Plättchenhemmer und Heparin.¶Danach:: Statin hoch dosiert, Betablocker und ACE-Hemmer je nach Pumpkraft, Reha, Rauchstopp.¶Merke:: Zeit ist Muskel.
 d { s: ['Verschluss', 'Ballon', 'Stent'], h: 2 }
 s 459157 459269
 ! 459157 percutaneous coronary ;; 459269 fibrinoly|thromboly ;; 459157 fibrinoly ;; 459269 stent|balloon
 ? 3 | Troponin hoch, aber keine ST-Hebung. Wie heißt das? | NSTEMI | STEMI | Stabile Angina
-w Bei instabiler Angina bleibt Troponin normal.
-t Das akute Koronarsyndrom hat drei Gesichter. STEMI: ST-Hebung. NSTEMI: keine ST-Hebung, aber Troponin steigt. Instabile Angina: Beschwerden in Ruhe, Troponin normal.¶Beim NSTEMI ist das Gefäß oft nur teilweise zu. Der Katheter folgt, aber meist nicht in der ersten Minute.
+w NSTEMI heißt Infarkt ohne ST-Hebung. Bei Angina bleibt Troponin normal.
+t Drei Formen:: Das akute Koronarsyndrom hat drei Gesichter. STEMI: ST-Hebung. NSTEMI: keine ST-Hebung, aber Troponin steigt. Instabile Angina: Beschwerden in Ruhe, Troponin normal.¶Was folgt:: Beim NSTEMI ist das Gefäß oft nur teilweise zu. Der Katheter folgt, aber meist nicht in der ersten Minute.¶Im EKG:: ST-Senkung, umgekehrte T-Welle oder gar nichts.¶Sofort in den Katheter:: Bei anhaltendem Schmerz, Schock oder gefährlichen Rhythmusstörungen.¶Ohne Eile:: Sonst plant man den Katheter nach Risiko, bei hohem Risiko innerhalb von 24 Stunden.
 d { p: ['STEMI', 'NSTEMI', 'instabile Angina'], h: 1, t: 'akutes Koronarsyndrom' }
 s 459157
 ! 459157 NSTEMI ;; 459157 unstable angina ;; 459157 partial|subendocard|incomplete
 ? 3 | Diabetes, 70 Jahre, nur Übelkeit und Luftnot. Woran denken? | Herzinfarkt | Reizdarm | Heuschnupfen
-w Nicht jeder Infarkt macht Brustschmerz.
-t Ältere Menschen, Frauen und Menschen mit Diabetes haben öfter untypische Beschwerden: Übelkeit, Luftnot, Schwäche oder Schmerzen im Oberbauch.¶Darum schreibt man im Zweifel lieber ein EKG zu viel.
+w Nicht jeder Infarkt macht Brustschmerz, vor allem nicht bei Diabetes.
+t Wer:: Ältere Menschen, Frauen und Menschen mit Diabetes haben öfter untypische Beschwerden: Übelkeit, Luftnot, Schwäche oder Schmerzen im Oberbauch.¶Handeln:: Darum schreibt man im Zweifel lieber ein EKG zu viel.¶Statt Schmerz:: Übelkeit, kalter Schweiß, Schwäche oder nur Luftnot.¶Wichtigstes Ersatzzeichen:: Neue Luftnot bei Belastung.¶Eher kein Infarkt:: Stiche beim Atmen, Schmerz auf Druck oder nur für Sekunden. Ganz ausschließen kann man ihn damit nicht.¶Merke:: Alt, Diabetes, Luftnot: EKG.
 d { p: ['Übelkeit', 'Luftnot', 'Schwäche'], h: 0, t: 'untypische Zeichen' }
 s 459157
 ! 459157 atypical ;; 459157 diabet ;; 459157 women|older
 ? 4 | Unterwandinfarkt und niedriger Blutdruck: Was meidest du? | Nitrospray | Aspirin | Infusionen
-w Die rechte Kammer braucht jetzt viel Füllung.
-t Bei einem Unterwandinfarkt kann die rechte Herzkammer mit betroffen sein. Sie pumpt nur noch, wenn genug Blut zurückkommt.¶Nitrate weiten die Venen. Weniger Blut kommt an, und der Blutdruck kann abstürzen. Stattdessen gibt man Flüssigkeit.
+w Die rechte Kammer braucht jetzt viel Füllung, Nitro nimmt sie weg.
+t Mechanismus:: Bei einem Unterwandinfarkt kann die rechte Herzkammer mit betroffen sein. Sie pumpt nur noch, wenn genug Blut zurückkommt.¶Gefahr:: Nitrate weiten die Venen. Weniger Blut kommt an, und der Blutdruck kann abstürzen. Stattdessen gibt man Flüssigkeit.¶Erkennen:: Gestaute Halsvenen, niedriger Blutdruck, freie Lunge. Im EKG Hebung in V4R.¶Auch meiden:: Entwässernde Mittel, denn auch sie nehmen Füllung weg.¶Zahlen:: 30 bis 50 % der Unterwandinfarkte betreffen auch die rechte Kammer.¶Merke:: Rechte Kammer: Volumen geben, nicht wegnehmen.
 d { s: ['rechte Kammer schwach', 'Nitro', 'Blutdruck stürzt'], h: 1 }
-s 459269 459157
+s 459269 459157 431048
 ! 459157 right ventric&nitr ;; 459157 volume expansion
 ? 4 | Tage nach Infarkt: neues lautes Systolikum, Schock. Ursache? | Papillarmuskelriss | Neue Pneumonie | Panikattacke
-w Dann schließt die Mitralklappe nicht mehr.
-t Stirbt ein Papillarmuskel ab, kann er reißen. Das Segel der Mitralklappe schlägt durch, und Blut schießt in den Vorhof zurück. Die Lunge läuft voll.¶Auch ein Loch in der Kammerscheidewand macht ein neues Geräusch. Beides zeigt der Herzultraschall, und beides muss meist operiert werden.
+w Ist der Papillarmuskel gerissen, schließt die Mitralklappe nicht mehr.
+t Mechanismus:: Stirbt ein Papillarmuskel ab, kann er reißen. Das Segel der Mitralklappe schlägt durch, und Blut schießt in den Vorhof zurück. Die Lunge läuft voll.¶Auch möglich:: Auch ein Loch in der Kammerscheidewand macht ein neues Geräusch. Beides zeigt der Herzultraschall, und beides muss meist operiert werden.¶Warum der hintere:: Er hängt meist an nur einer Arterie, der rechten.¶Dritte Form:: Reißt die freie Wand, läuft Blut in den Herzbeutel. Dann droht der Kreislaufstillstand.¶Später:: Aussackung der Wand, Gerinnsel in der Kammer, Herzbeutelentzündung.¶Merke:: Neues Geräusch nach Infarkt: sofort Ultraschall.
 d { s: ['Papillarmuskel reißt', 'Klappe undicht', 'Lungenödem'], h: 0 }
-s 459269 553135
+s 459269 553135 557802
 ! 459269 papillary ;; 553135 papillary muscle rupture ;; 459269 septal
 ? 5 | ST-Senkung in V1 bis V3, hohes R. Welcher Infarkt versteckt sich? | Hinterwandinfarkt | Vorderwandinfarkt | Keiner
-w Man sieht ihn spiegelverkehrt.
-t Keine Standardableitung schaut direkt auf die Hinterwand. Die Hebung erscheint vorn als Senkung.¶Klebt man V7 bis V9 auf den Rücken, sieht man die Hebung direkt. Der Infarkt wird wie ein STEMI behandelt.
+w Die Hinterwand sieht man vorn spiegelverkehrt als Senkung.
+t Mechanismus:: Keine Standardableitung schaut direkt auf die Hinterwand. Die Hebung erscheint vorn als Senkung.¶Nachweis:: Klebt man V7 bis V9 auf den Rücken, sieht man die Hebung direkt. Der Infarkt wird wie ein STEMI behandelt.¶Welches Gefäß:: Meist der Ramus circumflexus oder die rechte Koronararterie.¶Oft kombiniert:: Häufig ist auch die Unterwand oder Seitenwand betroffen.¶Im EKG:: Aus der Q-Zacke wird vorn ein hohes R.¶Merke:: Senkung in V1 bis V3: Rücken kleben.
 d { s: ['V1–V3: Senkung', 'V7–V9 kleben', 'Hebung sichtbar'], h: 1 }
 s 553168
 ! 553168 V7 ;; 553168 depression ;; 553168 R wave
 F Männer, Frauen, Kiefer | Ein Herzinfarkt kann in Kiefer, Hals, Rücken oder Arm ausstrahlen. Manche spüren gar keinen Brustschmerz.
-t Besonders ältere Menschen, Frauen und Menschen mit Diabetes haben oft untypische Zeichen.¶Neue Schmerzen dieser Art mit Schweiß, Luftnot oder Übelkeit sind ein Fall für die 112.
-s 459157
+t Wer:: Besonders ältere Menschen, Frauen und Menschen mit Diabetes haben oft untypische Zeichen.¶Handeln:: Neue Schmerzen dieser Art mit Schweiß, Luftnot oder Übelkeit sind ein Fall für die 112.¶Typisch:: Druck oder Enge, länger als zehn Minuten, oft hinter dem Brustbein.¶Bis Hilfe kommt:: Hinsetzen, nicht selbst fahren, nicht allein bleiben.¶Nicht verwechseln:: Riss der Aorta: schlagartig, reißend, bis in den Rücken.
+s 459157 441963
 ! 459157 jaw ;; 459157 diaphoresis
 ## herzklappen | Herzklappen
 ? 1 | Welche Klappe verkalkt im Alter am häufigsten? | Aortenklappe | Pulmonalklappe | Trikuspidalklappe
-w Das heißt Aortenstenose.
-t Die Aortenklappe ist das Tor von der linken Kammer zur Hauptschlagader. Über Jahrzehnte lagert sich Kalk ein, und sie öffnet nicht mehr richtig.¶Die Kammer muss gegen den Widerstand drücken und wird dicker.
+w Bei dieser Aortenstenose engt Kalk das Tor zur Hauptschlagader ein.
+t Mechanismus:: Die Aortenklappe ist das Tor von der linken Kammer zur Hauptschlagader. Über Jahrzehnte lagert sich Kalk ein, und sie öffnet nicht mehr richtig.¶Folge:: Die Kammer muss gegen den Widerstand drücken und wird dicker.¶Zahlen:: Etwa ein Viertel der Menschen über 65 hat eine verdickte Klappe. Über 75 haben etwa 3 % eine schwere Stenose.¶Schwer heißt:: Öffnung höchstens 1 cm², mittlerer Druckunterschied mindestens 40 mmHg.¶Früher dran:: Menschen mit nur zwei Taschen an der Klappe.¶Merke:: Lange still, dann gefährlich.
 d { s: ['Kalk', 'enge Klappe', 'dicke Kammer'], h: 1 }
 s 557628
 ! 557628 calcif ;; 557628 hypertrophy
 ? 1 | Mit welcher Untersuchung schaut man Herzklappen an? | Ultraschall | Röntgen | Blutabnahme
-w Man sieht, wie sie sich öffnen und schließen.
-t Der Herzultraschall heißt Echokardiografie. Er zeigt, ob eine Klappe zu eng oder undicht ist, und wie schnell das Blut hindurchfließt.¶Er kommt ohne Strahlen aus.
+w Man sieht, wie sie sich öffnen, schließen und ob sie undicht sind.
+t Echokardiografie:: Der Herzultraschall heißt Echokardiografie. Er zeigt, ob eine Klappe zu eng oder undicht ist, und wie schnell das Blut hindurchfließt.¶Vorteil:: Er kommt ohne Strahlen aus.¶Zwei Wege:: Von außen durch den Brustkorb oder von innen mit einer geschluckten Sonde. Von innen ist das Bild schärfer.¶Was man noch sieht:: Pumpkraft, Wanddicke, Größe der Vorhöfe, Flüssigkeit im Herzbeutel.¶Doppler:: Er misst das Tempo des Blutes. Je enger, desto schneller.
 d { p: ['Bewegung', 'Fluss', 'Pumpkraft'], h: 0 }
 s 558940 557628
 ! 558940 valv ;; 558940 radiation ;; 557628 echocardiography
 ? 2 | Aortenstenose: Welches Trio ist typisch? | Angina, Ohnmacht, Luftnot | Husten, Fieber, Blut | Durst, Müdigkeit, Juckreiz
-w Es zeigt sich vor allem bei Belastung.
-t Das enge Tor lässt zu wenig Blut durch. Der dicke Muskel hungert, das macht Enge in der Brust. Das Gehirn bekommt zu wenig, das macht Ohnmacht. Das Blut staut sich in die Lunge, das macht Luftnot.¶Sobald Beschwerden da sind, wird es ohne neue Klappe gefährlich.
+w Die enge Klappe lässt unter Belastung zu wenig Blut durch.
+t Mechanismus:: Das enge Tor lässt zu wenig Blut durch. Der dicke Muskel hungert, das macht Enge in der Brust. Das Gehirn bekommt zu wenig, das macht Ohnmacht. Das Blut staut sich in die Lunge, das macht Luftnot.¶Gefahr:: Sobald Beschwerden da sind, wird es ohne neue Klappe gefährlich.¶Zahlen:: Ohne neue Klappe überlebt man im Mittel fünf Jahre nach Beginn der Angina, drei nach Ohnmacht und zwei nach Herzschwäche.¶Untersuchen:: Raues Geräusch in der Systole, langsam ansteigender Puls.¶Therapie:: Klappe ersetzen. Medikamente bremsen die Enge nicht.
 d { p: ['Angina', 'Ohnmacht', 'Luftnot'], h: 1 }
 s 557628
 ! 557628 syncope&angina ;; 557628 symptom&(mortality|surviv|prognos)
 ? 2 | Undichte Mitralklappe: Wohin fließt das Blut zurück? | In den linken Vorhof | In die rechte Kammer | In die Aorta
-w Das heißt Mitralinsuffizienz.
-t In der Systole soll das Blut nur in die Aorta. Ist die Mitralklappe undicht, geht ein Teil zurück in den linken Vorhof. Er weitet sich, und Vorhofflimmern wird wahrscheinlicher.¶Staut sich das Blut weiter in die Lunge, entsteht Luftnot.
+w Bei Mitralinsuffizienz pendelt Blut zurück in den linken Vorhof.
+t Mechanismus:: In der Systole soll das Blut nur in die Aorta. Ist die Mitralklappe undicht, geht ein Teil zurück in den linken Vorhof. Er weitet sich, und Vorhofflimmern wird wahrscheinlicher.¶Folge:: Staut sich das Blut weiter in die Lunge, entsteht Luftnot.¶Zwei Arten:: Primär ist die Klappe selbst krank, zum Beispiel durch gerissene Sehnenfäden. Sekundär ist die Kammer zu weit, und die Segel erreichen sich nicht.¶Hören:: Geräusch über die ganze Systole an der Herzspitze, zieht in die Achsel.¶Therapie:: Reparieren vor Ersetzen. Bei hohem OP-Risiko ein Clip über den Katheter.
 d { s: ['linke Kammer', 'undichte Klappe', 'linker Vorhof'], h: 1 }
 s 553135
 ! 553135 left atri ;; 553135 atrial fibrillation ;; 553135 dyspnea
 ? 3 | Fieber und ein neues Herzgeräusch. Woran musst du denken? | Endokarditis | Grippe | Angina
-w Bakterien sitzen dann auf der Herzklappe.
-t Bei der infektiösen Endokarditis bilden Bakterien, Fibrin und Plättchen Wucherungen auf der Klappe. Teile davon können abreißen und in Hirn, Niere oder Milz landen.¶Häufige Erreger sind Staphylokokken und Streptokokken.
+w Bei Endokarditis sitzen Bakterien auf der Herzklappe.
+t Mechanismus:: Bei der infektiösen Endokarditis bilden Bakterien, Fibrin und Plättchen Wucherungen auf der Klappe. Teile davon können abreißen und in Hirn, Niere oder Milz landen.¶Erreger:: Häufige Erreger sind Staphylokokken und Streptokokken.¶Risiko:: Künstliche Klappe, frühere Endokarditis, Drogen in die Vene, Katheter.¶Kleine Zeichen:: Punktförmige Blutungen, Streifen unter den Nägeln, schmerzhafte Knötchen an den Fingern.¶Zahlen:: Ein neues Geräusch hat weniger als die Hälfte.¶Therapie:: Antibiotika über Wochen in die Vene, manchmal eine Operation.
 d { s: ['Bakterien im Blut', 'Klappe befallen', 'Embolien'], h: 1 }
 s 557641
 ! 557641 murmur ;; 557641 vegetation ;; 557641 emboli ;; 557641 staphylo
 ? 3 | Verdacht auf Endokarditis: Was nimmt man vor dem Antibiotikum ab? | Mehrere Blutkulturen | Nur ein Blutbild | Eine Urinprobe
-w Sonst findet man den Erreger vielleicht nie.
-t Man braucht mehrere getrennte Blutkulturen. Wächst mehrmals derselbe Keim, ist das ein starkes Zeichen.¶Dazu kommt der Ultraschall. Schluckt man die Sonde, findet man Wucherungen auf den Klappen noch zuverlässiger.
+w Nach dem Antibiotikum wächst der Erreger oft nicht mehr.
+t Blutkultur:: Man braucht mehrere getrennte Blutkulturen. Wächst mehrmals derselbe Keim, ist das ein starkes Zeichen.¶Ultraschall:: Dazu kommt der Ultraschall. Schluckt man die Sonde, findet man Wucherungen auf den Klappen noch zuverlässiger.¶Duke-Kriterien:: Zwei große sind Keim im Blut und Befund an der Klappe. Kleine sind Fieber, Risiko, Gefäßzeichen und Immunzeichen.¶Wie abnehmen:: Aus verschiedenen Venen, zu verschiedenen Zeiten.¶Bleibt alles steril:: Dann war oft schon ein Antibiotikum im Spiel, oder der Keim wächst schlecht.
 d { s: ['Blutkulturen', 'Echo', 'Antibiotikum'], h: 0 }
 s 557641
 ! 557641 separate blood cultures ;; 557641 transesophageal
 ? 3 | Aortenstenose: Wohin strahlt das Geräusch aus? | In die Halsschlagadern | In die linke Achsel | In den Oberbauch
-w Die Mitralinsuffizienz strahlt in die Achsel aus.
-t Bei der Aortenstenose hört man ein raues Geräusch in der Systole, am lautesten rechts oben neben dem Brustbein. Es folgt dem Blutstrom in den Hals.¶Der Puls kommt bei schwerer Enge langsam und schwach an.
+w Das Geräusch folgt dem Blutstrom in den Hals.
+t Hören:: Bei der Aortenstenose hört man ein raues Geräusch in der Systole, am lautesten rechts oben neben dem Brustbein. Es folgt dem Blutstrom in den Hals.¶Puls:: Der Puls kommt bei schwerer Enge langsam und schwach an.¶Je später der Gipfel:: Desto enger die Klappe.¶Aortenklappe undicht:: Leises Geräusch in der Diastole, großer Unterschied zwischen oberem und unterem Blutdruck.¶Merke:: Stenose der Aorta in den Hals, Insuffizienz der Mitralis in die Achsel.
 d { z: [['Aortenklappe', 'Hals', 1], ['Mitralklappe', 'Achsel']] }
 s 542205 553135
 ! 542205 carotid ;; 553135 axilla ;; 542205 second intercostal
 ? 4 | Schwere Aortenstenose mit Beschwerden, 82 Jahre. Was hilft? | Neue Klappe per Katheter | Nitrospray täglich | Bettruhe
-w Tabletten öffnen die Klappe nicht.
-t Bei der TAVI schiebt man eine gefaltete Klappe über die Leiste bis ins Herz und klappt sie dort auf. Den Brustkorb muss man nicht öffnen.¶Bei jüngeren Menschen mit niedrigem Risiko kommt eher die Operation infrage. Das entscheidet ein Herzteam.
+w Nur eine neue Klappe hilft, Tabletten öffnen die alte nicht.
+t TAVI:: Bei der TAVI schiebt man eine gefaltete Klappe über die Leiste bis ins Herz und klappt sie dort auf. Den Brustkorb muss man nicht öffnen.¶Alternative:: Bei jüngeren Menschen mit niedrigem Risiko kommt eher die Operation infrage. Das entscheidet ein Herzteam.¶Entscheidend sind:: Alter, Lebenserwartung, Zugang über die Leiste und die Form der Klappe.¶Welche Klappe:: Biologische halten begrenzt, mechanische brauchen lebenslang Blutverdünner.
 d { s: ['Leiste', 'Katheter', 'Klappe klappt auf'], h: 2 }
 s 557628
 ! 557628 transcatheter ;; 557628 femoral|heart team|multidisciplin ;; 557628 medical therapy
 ? 5 | Streptococcus gallolyticus auf der Klappe. Welche Untersuchung folgt? | Darmspiegelung | Lungenfunktion | Hörtest
-w Der Keim hängt oft mit Darmkrebs zusammen.
-t Früher hieß er Streptococcus bovis. Findet man ihn im Blut oder auf einer Klappe, steckt auffällig oft ein Tumor im Dickdarm dahinter.¶Darum sucht man nach der Endokarditis auch im Darm.
+w Dieser Keim hängt auffällig oft mit Darmkrebs zusammen.
+t Zusammenhang:: Früher hieß er Streptococcus bovis. Findet man ihn im Blut oder auf einer Klappe, steckt auffällig oft ein Tumor im Dickdarm dahinter.¶Folge:: Darum sucht man nach der Endokarditis auch im Darm.¶Andere Keime, andere Quelle:: Viridans-Streptokokken kommen aus dem Mund, Enterokokken aus Darm und Harnwegen, Staphylokokken von der Haut.¶Therapie der Klappe:: Antibiotika in die Vene, oft sechs Wochen lang.¶Merke:: Gallolyticus heißt Koloskopie.
 d { s: ['Darmtumor', 'Keim im Blut', 'Herzklappe'], h: 0 }
-s 557641
+s 557641 482221
 ! 557641 gallolyticus|bovis ;; 557641 colon|colorectal
 F Zwei statt drei | Manche Menschen haben von Geburt an eine Aortenklappe mit nur zwei Taschen. Sie verkalkt oft Jahrzehnte früher.
-t Das heißt bikuspide Aortenklappe und ist einer der häufigsten angeborenen Herzfehler.¶Betroffene haben oft auch eine weitere Aorta. Deshalb schaut man sie regelmäßig mit an.
+t Name:: Das heißt bikuspide Aortenklappe und ist einer der häufigsten angeborenen Herzfehler.¶Kontrolle:: Betroffene haben oft auch eine weitere Aorta. Deshalb schaut man sie regelmäßig mit an.¶Zahlen:: Wer damit eine neue Klappe braucht, ist meist zwischen 50 und 70, etwa zwei Jahrzehnte jünger als andere.¶Auch möglich:: Die Klappe kann undicht werden statt eng.¶Familie:: Sie kommt gehäuft in Familien vor. Darum untersucht man oft auch Eltern und Geschwister.
 s 557628
 ! 557628 bicuspid ;; 557628 bicuspid&(earlier|younger|decade|common)
 ## copd | COPD
 ? 1 | Was ist die häufigste Ursache von COPD? | Rauchen | Pollen | Kalte Luft
-w Der Rauch entzündet Bronchien und Lungenbläschen.
-t COPD ist eine dauerhafte Verengung der Atemwege. Die Schleimhaut ist entzündet, und die Lungenbläschen gehen kaputt. Das heißt Emphysem.¶Weitere Ursachen sind Feinstaub, Rauch vom Heizen mit Holz und manchmal ein Gendefekt.
+w Rauch entzündet die Bronchien und zerstört Lungenbläschen.
+t Was passiert:: COPD ist eine dauerhafte Verengung der Atemwege. Die Schleimhaut ist entzündet, und die Lungenbläschen gehen kaputt. Das heißt Emphysem.¶Weitere Ursachen:: Weitere Ursachen sind Feinstaub, Rauch vom Heizen mit Holz und manchmal ein Gendefekt.¶Klinik:: Luftnot bei Belastung, Husten, Auswurf, über Jahre schlimmer.¶Zahlen:: 25 bis 45 % der Betroffenen haben nie geraucht.¶Diagnose:: Spirometrie nach einem Spray, FEV1/FVC unter 0,7.¶Gendefekt:: Bei Alpha-1-Antitrypsin-Mangel fehlt der Schutz vor Enzymen.
 d { p: ['Rauchen', 'Holzrauch', 'Staub', 'Gene'], h: 0 }
 s 559281
 ! 559281 smok ;; 559281 emphysema ;; 559281 biomass
 ? 1 | COPD: Was bringt am meisten für die Zukunft der Lunge? | Mit dem Rauchen aufhören | Mehr schlafen | Vitamin C nehmen
-w Die Lunge verliert dann langsamer an Kraft.
-t Zerstörte Lungenbläschen wachsen nicht nach. Aber wer aufhört, bremst den Verlust deutlich.¶Dazu helfen Impfungen, Bewegung und Atemtraining. Sprays lindern vor allem Beschwerden und verhindern Schübe.
+w Nur der Rauchstopp bremst den Verlust der Lungenkraft sicher.
+t Prognose:: Zerstörte Lungenbläschen wachsen nicht nach. Aber wer aufhört, bremst den Verlust deutlich.¶Außerdem:: Dazu helfen Impfungen, Bewegung und Atemtraining. Sprays lindern vor allem Beschwerden und verhindern Schübe.¶Was beim Aufhören hilft:: Beratung plus Nikotinersatz oder Medikamente. Zusammen wirkt es besser als allein.¶Impfungen:: Grippe, Pneumokokken, RSV, Keuchhusten und Covid.¶Sprays:: Lang wirksame Betamimetika und Anticholinergika bilden die Basis. Kortison kommt bei häufigen Schüben und vielen Eosinophilen dazu.
 d { z: [['raucht weiter', 'schneller Verlust'], ['hört auf', 'langsamer', 1]] }
 s 559281
 ! 559281 smoking cessation ;; 559281 vaccin ;; 559281 pulmonary rehab
 ? 2 | Womit sichert man die Diagnose COPD? | Mit einer Spirometrie | Mit einem EKG | Mit einem Allergietest
-w Der Quotient FEV1/FVC bleibt unter 0,7.
-t Man atmet kräftig aus. Bei COPD kommt in der ersten Sekunde zu wenig Luft heraus. Auch nach einem Spray bleibt der Wert niedrig.¶Beim Asthma bessert sich die Enge dagegen oft deutlich.
+w Beim Ausatmen kommt in der ersten Sekunde zu wenig Luft heraus.
+t Test:: Man atmet kräftig aus. Bei COPD kommt in der ersten Sekunde zu wenig Luft heraus. Auch nach einem Spray bleibt der Wert niedrig.¶Asthma:: Beim Asthma bessert sich die Enge dagegen oft deutlich.¶Zwei Werte:: FEV1 ist die Luft in der ersten Sekunde. FVC ist die ganze Luft.¶Schweregrad:: GOLD 1 ab 80 % des Sollwerts, 2 ab 50 %, 3 ab 30 %, 4 darunter.¶Nur Verdacht reicht nicht:: Ohne Spirometrie liegt man oft falsch, in beide Richtungen.¶Merke:: Unter 0,7 nach Spray: COPD.
 d { s: ['Spray', 'FEV1/FVC < 0,7', 'COPD'], h: 1 }
 s 559281
 ! 559281 0\.7 ;; 559281 post-?bronchodilator ;; 559281 asthma
 ? 2 | Emphysem: Was geht in der Lunge verloren? | Wände der Lungenbläschen | Das Rippenfell außen | Die Knorpel der Luftröhre
-w So bleibt weniger Fläche für Sauerstoff.
-t Enzyme aus Abwehrzellen zerlegen das elastische Gewebe. Viele kleine Bläschen verschmelzen zu wenigen großen.¶Ohne Spannung fallen kleine Bronchien beim Ausatmen zusammen. Luft bleibt gefangen, der Brustkorb wird fassförmig.
+w So bleibt weniger Fläche, um Sauerstoff aufzunehmen.
+t Mechanismus:: Enzyme aus Abwehrzellen zerlegen das elastische Gewebe. Viele kleine Bläschen verschmelzen zu wenigen großen.¶Folge:: Ohne Spannung fallen kleine Bronchien beim Ausatmen zusammen. Luft bleibt gefangen, der Brustkorb wird fassförmig.¶Zwei Muster:: Beim Rauchen eher die oberen Lappen, bei Alpha-1-Antitrypsin-Mangel eher die unteren.¶Zwerchfell:: Es steht tief und flach und arbeitet schlecht. Darum helfen Hals- und Schultermuskeln mit.¶Untersuchen:: Leises Atemgeräusch, hohler Klopfschall.¶Merke:: Kaputte Bläschen wachsen nicht nach.
 d { s: ['Rauch', 'Enzyme', 'Bläschen platzen'], h: 2 }
 s 559281
 ! 559281 alveol ;; 559281 elast|protease ;; 559281 barrel|air trapping|hyperinflation
 ? 3 | COPD, jetzt mehr Luftnot und gelber Auswurf. Wie heißt das? | Exazerbation | Remission | Pneumothorax
-w Auslöser ist oft ein Infekt.
-t Eine Exazerbation ist eine akute Verschlechterung. Viren und Bakterien sind die häufigsten Auslöser.¶Man gibt schnell wirksame Sprays und für wenige Tage Kortison. Ein Antibiotikum hilft vor allem, wenn der Auswurf eitrig ist.
+w Ein akuter Schub, ausgelöst meist durch einen Infekt.
+t Auslöser:: Eine Exazerbation ist eine akute Verschlechterung. Viren und Bakterien sind die häufigsten Auslöser.¶Therapie:: Man gibt schnell wirksame Sprays und für wenige Tage Kortison. Ein Antibiotikum hilft vor allem, wenn der Auswurf eitrig ist.¶Zahlen:: Infekte mit Viren und Bakterien machen 70 bis 80 % der Schübe aus.¶Kortison:: Fünf Tage reichen, 14 bringen nicht mehr.¶Nicht verwechseln:: Lungenentzündung, Herzschwäche und Lungenembolie machen auch plötzliche Luftnot.¶Danach:: Inhalation prüfen und Vorbeugung anpassen.
 d { p: ['mehr Luftnot', 'mehr Auswurf', 'eitrig'], h: 2 }
-s 559281
+s 559281 482117
 ! 559281 exacerbation&(infect|viral|bacter) ;; 559281 purulen ;; 559281 systemic (cortico|gluco|steroid)
 ? 3 | COPD-Schub: Wie viel Sauerstoffsättigung strebt man an? | 88 bis 92 % | 98 bis 100 % | 70 bis 80 %
-w Zu viel Sauerstoff kann Kohlendioxid stauen.
-t Bei schwerer COPD führt sehr viel Sauerstoff dazu, dass Kohlendioxid im Blut steigt. Man wird schläfrig, und das Blut wird sauer.¶Deshalb gibt man Sauerstoff kontrolliert und prüft die Blutgase.
+w Zu viel Sauerstoff kann Kohlendioxid im Blut anstauen.
+t Mechanismus:: Bei schwerer COPD führt sehr viel Sauerstoff dazu, dass Kohlendioxid im Blut steigt. Man wird schläfrig, und das Blut wird sauer.¶Vorgehen:: Deshalb gibt man Sauerstoff kontrolliert und prüft die Blutgase.¶Zeichen von zu viel Kohlendioxid:: Kopfschmerz, gerötete Haut, Übelkeit, später Schläfrigkeit.¶Kontrolle:: Blutgase zeigen Kohlendioxid und pH, das Fingergerät nur den Sauerstoff.¶Merke:: Zu wenig ist gefährlich, zu viel auch. Ziel ist die Mitte.
 d { b: [['Ziel', 92, '88–92 %']] }
-s 559281
+s 559281 559154 482430
 ! 559281 88% ;; 559281 hypercapni
 ? 3 | COPD-Schub, Blut sauer, Kohlendioxid hoch. Was hilft zuerst? | Beatmung über Maske | Sofort intubieren | Nur Hustensaft
-w So vermeidet man oft den Schlauch.
-t Die Maske liegt dicht auf dem Gesicht und drückt Luft in die Lunge. Das entlastet die erschöpften Atemmuskeln. Das heißt nichtinvasive Beatmung.¶Wer bewusstlos ist oder nicht mehr selbst atmet, braucht einen Schlauch in der Luftröhre.
+w Die Maske entlastet die Atemmuskeln und erspart oft den Schlauch.
+t Prinzip:: Die Maske liegt dicht auf dem Gesicht und drückt Luft in die Lunge. Das entlastet die erschöpften Atemmuskeln. Das heißt nichtinvasive Beatmung.¶Grenze:: Wer bewusstlos ist oder nicht mehr selbst atmet, braucht einen Schlauch in der Luftröhre.¶Wann:: pH unter 7,35 und Kohlendioxid über 45 mmHg.¶Kontrolle:: Nach kurzer Zeit wieder Blutgase. Wird es nicht besser, intubiert man ohne lange zu warten.¶Wirkung:: Weniger Intubationen und weniger Todesfälle.¶Merke:: Sauer plus CO₂ hoch heißt Maske.
 d { s: ['CO₂ hoch', 'Maske', 'CO₂ sinkt'], h: 1 }
 s 559281
 ! 559281 noninvasive ;; 559281 intubat
 ? 4 | COPD mit 38, kaum geraucht. Welcher Mangel steckt dahinter? | Alpha-1-Antitrypsin | Vitamin B12 | Intrinsischer Faktor
-w Dann fehlt der Schutz vor einem Enzym.
-t Alpha-1-Antitrypsin bremst die Elastase aus Abwehrzellen. Fehlt es, zerlegt sie das Lungengewebe. Das Emphysem sitzt eher unten.¶Das falsch gefaltete Eiweiß staut sich in der Leber und kann sie vernarben. Man testet es mit einer Blutprobe.
+w Fehlt es, zerlegt ein Enzym aus Abwehrzellen das Lungengewebe.
+t Mechanismus:: Alpha-1-Antitrypsin bremst die Elastase aus Abwehrzellen. Fehlt es, zerlegt sie das Lungengewebe. Das Emphysem sitzt eher unten.¶Leber:: Das falsch gefaltete Eiweiß staut sich in der Leber und kann sie vernarben. Man testet es mit einer Blutprobe.¶Genetik:: Der schwere Typ heißt PiZZ, das Gen SERPINA1.¶Wen testen:: Alle mit COPD einmal, vor allem Junge, Nichtraucher und Menschen mit unklarer Leberkrankheit.¶Therapie:: Nicht rauchen, normale COPD-Behandlung, bei schwerem Mangel das Eiweiß als Infusion.¶Merke:: Junge Lunge, kranke Leber: AAT.
 d { s: ['Antitrypsin fehlt', 'Elastase frei', 'Emphysem'], h: 0 }
 s 442030 559281
 ! 442030 elastase ;; 559281 basilar ;; 442030 liver
 ? 4 | Langzeit-Sauerstoff bei COPD: Wann verlängert er das Leben? | Bei sehr wenig Sauerstoff in Ruhe | Bei jedem Husten | Nur nachts beim Schnarchen
-w Man trägt ihn mindestens 15 Stunden am Tag.
-t Gemeint ist ein Sauerstoffdruck im Blut von höchstens 55 mmHg oder eine Sättigung von höchstens 88 % in Ruhe.¶Bei besseren Werten bringt er für das Überleben nichts. Dann hilft eher Bewegungstraining gegen die Luftnot.
+w Man trägt ihn dann mindestens 15 Stunden am Tag.
+t Grenze:: Gemeint ist ein Sauerstoffdruck im Blut von höchstens 55 mmHg oder eine Sättigung von höchstens 88 % in Ruhe.¶Darüber:: Bei besseren Werten bringt er für das Überleben nichts. Dann hilft eher Bewegungstraining gegen die Luftnot.¶Zwischenbereich:: Bei 56 bis 59 mmHg nur, wenn das rechte Herz überlastet ist oder zu viele rote Blutzellen da sind.¶Warum es hilft:: Die Lungengefäße entspannen sich, und das rechte Herz pumpt leichter.¶Sicherheit:: Niemals rauchen mit Sauerstoff, denn er brennt rasant.
 d { b: [['PaO₂', 55, '≤ 55 mmHg'], ['Tag', 63, '≥ 15 h']] }
-s 559281
+s 559281 532994
 ! 559281 55 mm ;; 559281 15 or more hours ;; 559281 long-term oxygen
 ? 5 | COPD und dicke Beine, gestaute Halsvenen. Was ist überlastet? | Die rechte Herzhälfte | Die linke Niere | Die Milz
-w Das heißt Cor pulmonale.
-t Wenig Sauerstoff lässt die Lungengefäße enger werden. Der Druck steigt, und die rechte Kammer muss dagegen anpumpen. Sie wird dick und irgendwann schwach.¶Dann staut sich das Blut zurück in den Körper.
+w Beim Cor pulmonale pumpt die rechte Kammer gegen hohen Druck.
+t Mechanismus:: Wenig Sauerstoff lässt die Lungengefäße enger werden. Der Druck steigt, und die rechte Kammer muss dagegen anpumpen. Sie wird dick und irgendwann schwach.¶Folge:: Dann staut sich das Blut zurück in den Körper.¶Klinik:: Wasser in Beinen und Bauch, große Leber, gestaute Halsvenen.¶Untersuchen:: Herzultraschall und BNP.¶Therapie:: Grundkrankheit behandeln, Sauerstoff bei schwerem Mangel, Entwässern bei Ödemen.¶Merke:: Lunge krank, rechtes Herz schwach.
 d { s: ['wenig O₂', 'Lungendruck hoch', 'rechtes Herz schwach'], h: 2 }
 s 559281 459381
 ! 559281 cor pulmonale ;; 559281 pulmonary hypertension ;; 459381 hypoxi&(vasoconstr|pulmonary)
 F Lippenbremse | Wer bei Luftnot durch fast geschlossene Lippen ausatmet, hält die kleinen Bronchien offen.
-t Der leichte Gegendruck verhindert, dass die weichen Atemwege beim Ausatmen zusammenfallen. So kommt mehr alte Luft hinaus.¶Viele Menschen mit COPD machen das ganz von selbst.
-s 559281
+t Mechanismus:: Der leichte Gegendruck verhindert, dass die weichen Atemwege beim Ausatmen zusammenfallen. So kommt mehr alte Luft hinaus.¶Beobachten:: Viele Menschen mit COPD machen das ganz von selbst.¶So geht es:: Durch die Nase ein, langsam durch gespitzte Lippen aus. Das Ausatmen dauert länger als das Einatmen.¶Haltung:: Bei schwerer Luftnot stützen sich viele vorgebeugt auf ihre Arme.¶Warnzeichen:: Wer schon in Ruhe so atmet, braucht Hilfe.
+s 559281 430901
 ! 559281 pursed ;; 559281 collapse
 ## niere | Kranke Niere
 ? 1 | Welcher Blutwert zeigt, wie gut die Niere arbeitet? | Kreatinin | Hämoglobin | Bilirubin
 w Steigt es, filtert die Niere schlechter.
-t Kreatinin kommt aus den Muskeln und verlässt den Körper über die Niere. Aus Kreatinin, Alter und Geschlecht berechnet man die eGFR. Sie schätzt, wie viel Blut die Niere pro Minute reinigt.¶Unter 60 über mehr als drei Monate spricht man von chronischer Nierenkrankheit.
+t Rechnung:: Kreatinin kommt aus den Muskeln und verlässt den Körper über die Niere. Aus Kreatinin, Alter und Geschlecht berechnet man die eGFR. Sie schätzt, wie viel Blut die Niere pro Minute reinigt.¶Grenze:: Unter 60 über mehr als drei Monate spricht man von chronischer Nierenkrankheit.¶Falle Muskeln:: Wer wenig Muskeln hat, hat wenig Kreatinin. Dann sieht eine kranke Niere gesund aus.¶Zweiter Wert:: Albumin im Urin zeigt, ob der Filter undicht ist.¶Stadien:: G1 über 90, G2 60 bis 89, G3 30 bis 59, G4 15 bis 29, G5 unter 15.¶Merke:: Immer beides: eGFR und Urin.
 d { s: ['Muskel', 'Kreatinin', 'Niere scheidet aus'], h: 1 }
 s 535404
 ! 535404 creatinine ;; 535404 3 months ;; 535404 60 mL
 ? 1 | Was schädigt auf Dauer die meisten Nieren? | Diabetes und Bluthochdruck | Zu viel Wasser trinken | Kalte Füße im Winter
-w Beides macht die feinen Filter kaputt.
-t In jeder Niere filtern kleine Gefäßknäuel das Blut. Hoher Druck und hoher Zucker lassen sie vernarben. Das tut nicht weh und fällt lange nicht auf.¶Darum misst man bei diesen Krankheiten regelmäßig Kreatinin und Eiweiß im Urin.
+w Hoher Druck und hoher Zucker vernarben die feinen Filter.
+t Mechanismus:: In jeder Niere filtern kleine Gefäßknäuel das Blut. Hoher Druck und hoher Zucker lassen sie vernarben. Das tut nicht weh und fällt lange nicht auf.¶Vorsorge:: Darum misst man bei diesen Krankheiten regelmäßig Kreatinin und Eiweiß im Urin.¶Was schützt:: Blutdruck und Zucker senken, ACE-Hemmer oder Sartan bei Eiweiß im Urin, dazu SGLT2-Hemmer.¶Was schadet:: Schmerzmittel wie Ibuprofen, Rauchen, Austrocknung.¶Weitere Ursachen:: Glomerulonephritis, Zystennieren, gestauter Urin.
 d { p: ['Diabetes', 'Bluthochdruck'], h: 0, t: 'häufigste Ursachen' }
 s 535404
 ! 535404 diabetes&hypertension ;; 535404 albumin|proteinuria ;; 535404 asymptomatic
 ? 2 | Warum macht eine schwache Niere blutarm? | Ihr fehlt Erythropoetin | Sie verliert Milch | Sie baut Eisen ab
-w EPO treibt sonst das Knochenmark an.
-t Die Niere misst den Sauerstoff und schickt EPO ins Knochenmark. Ist sie vernarbt, kommt weniger EPO an, und es entstehen weniger rote Blutzellen.¶Man prüft zuerst das Eisen und kann EPO spritzen.
+w Ohne das Hormon EPO bildet das Knochenmark zu wenig Blut.
+t Mechanismus:: Die Niere misst den Sauerstoff und schickt EPO ins Knochenmark. Ist sie vernarbt, kommt weniger EPO an, und es entstehen weniger rote Blutzellen.¶Therapie:: Man prüft zuerst das Eisen und kann EPO spritzen.¶Typ:: Die roten Zellen sind normal groß und normal gefärbt (normozytär).¶Ziel:: Man hebt das Hämoglobin nicht bis zum Normalwert. Zu viel erhöht das Risiko für Schlaganfall und Thrombose.¶Warum zuerst Eisen:: Ohne Eisen wirkt EPO nicht.
 d { s: ['Niere schwach', 'wenig EPO', 'Blutarmut'], h: 1 }
 s 535404 536997
 ! 535404 erythropoietin ;; 536997 iron status
 ? 2 | Kaum getrunken, viel erbrochen, Kreatinin steigt. Wo liegt das Problem? | Vor der Niere | In der Blase | Hinter der Niere
-w Es kommt zu wenig Blut an. Das heißt prärenal.
-t Beim akuten Nierenversagen fragt man: davor, darin oder dahinter? Davor heißt zu wenig Durchblutung. Darin heißt kranke Niere. Dahinter heißt verstopfter Abfluss.¶Bekommt man rechtzeitig Flüssigkeit, erholt sich die Niere oft schnell.
+w Prärenal heißt: Es kommt zu wenig Blut in der Niere an.
+t Drei Orte:: Beim akuten Nierenversagen fragt man: davor, darin oder dahinter? Davor heißt zu wenig Durchblutung. Darin heißt kranke Niere. Dahinter heißt verstopfter Abfluss.¶Prognose:: Bekommt man rechtzeitig Flüssigkeit, erholt sich die Niere oft schnell.¶Weitere Auslöser:: Blutverlust, Herzschwäche, Sepsis, ACE-Hemmer plus Ibuprofen.¶Im Labor:: Konzentrierter Urin mit wenig Natrium, der Harnstoff steigt stärker als das Kreatinin.¶Wird es zu spät behandelt:: Dann sterben Kanälchen ab, und aus prärenal wird intrarenal.
 d { p: ['davor', 'darin', 'dahinter'], h: 0 }
-s 441896
+s 441896 538145
 ! 441896 prerenal ;; 441896 postrenal ;; 441896 volume
 ? 3 | Akutes Nierenversagen: Was schließt der Ultraschall schnell aus? | Einen Harnstau | Einen Infekt | Zu viel Kalium
-w Ein Stau lässt sich meist sofort beheben.
-t Drückt eine große Prostata oder ein Stein den Abfluss zu, staut sich der Urin bis in die Niere. Im Ultraschall sieht man das erweiterte Nierenbecken.¶Ein Blasenkatheter oder eine Schiene schafft Platz.
+w Einen Harnstau sieht man sofort und kann ihn oft gleich beheben.
+t Mechanismus:: Drückt eine große Prostata oder ein Stein den Abfluss zu, staut sich der Urin bis in die Niere. Im Ultraschall sieht man das erweiterte Nierenbecken.¶Therapie:: Ein Blasenkatheter oder eine Schiene schafft Platz.¶Häufige Ursachen:: Ältere Männer: Prostata. Ältere Frauen: Tumor im Becken. Jüngere: Stein.¶Nach dem Öffnen:: Es kann viel Urin auf einmal kommen. Dann kontrolliert man Wasser und Salze.¶Merke:: Jedes akute Nierenversagen bekommt einen Ultraschall.
 d { s: ['Abfluss zu', 'Nierenbecken weit', 'Katheter'], h: 1 }
 s 441896
 ! 441896 ultraso ;; 441896 obstruct ;; 441896 prostat ;; 441896 catheter
 ? 3 | Kranke Niere und ein Kontrastmittel-CT. Was pausiert man oft? | Metformin | Paracetamol | L‑Thyroxin
-w Staut es sich, droht eine Laktatazidose.
-t Jodhaltiges Kontrastmittel kann eine schwache Niere weiter bremsen. Metformin verlässt den Körper nur über die Niere.¶Man prüft das Kreatinin danach und beginnt erst wieder, wenn die Niere stabil ist.
+w Staut sich Metformin, droht eine Übersäuerung mit Laktat.
+t Mechanismus:: Jodhaltiges Kontrastmittel kann eine schwache Niere weiter bremsen. Metformin verlässt den Körper nur über die Niere.¶Danach:: Man prüft das Kreatinin danach und beginnt erst wieder, wenn die Niere stabil ist.¶Zeichen der Azidose:: Übelkeit, tiefe Atmung, Schwäche, niedriger Blutdruck.¶Weitere Vorsicht:: Ibuprofen und Diuretika belasten die Niere zusätzlich.¶Vorbeugen:: Genug Flüssigkeit und so wenig Kontrastmittel wie möglich.
 d { s: ['Niere bremst', 'Metformin staut sich', 'Laktat steigt'], h: 1 }
 s 518983 441896
 ! 518983 contrast ;; 518983 lactic acidosis ;; 441896 contrast
 ? 3 | Muddy-brown-Zylinder im Urin. Was ist kaputt? | Die Nierenkanälchen | Die Harnblase | Die Harnröhre
-w Das heißt akute Tubulusnekrose.
-t Die Zellen der Kanälchen brauchen viel Sauerstoff. Bei langem Schock oder durch Gifte sterben sie ab, lösen sich und bilden braune Klümpchen in Zylinderform.¶Meist wachsen sie über Wochen nach.
+w Bei akuter Tubulusnekrose sterben die Nierenkanälchen ab.
+t Mechanismus:: Die Zellen der Kanälchen brauchen viel Sauerstoff. Bei langem Schock oder durch Gifte sterben sie ab, lösen sich und bilden braune Klümpchen in Zylinderform.¶Heilung:: Meist wachsen sie über Wochen nach.¶Gifte:: Aminoglykoside, Kontrastmittel, Cisplatin, Myoglobin aus kaputten Muskeln.¶Andere Zylinder:: Rote Blutzellen: Glomerulonephritis. Weiße: Entzündung zwischen den Kanälchen. Fett: nephrotisch.¶Verlauf:: Erst wenig Urin, dann sehr viel, dann Erholung.
 d { s: ['Schock oder Gift', 'Zellen sterben', 'braune Zylinder'], h: 2 }
 s 441896
 ! 441896 muddy ;; 441896 tubular necrosis ;; 441896 ischemi
 ? 4 | Wann muss man bei Nierenversagen sofort dialysieren? | Kalium gefährlich hoch | Durst | Leichtes Fieber
-w Und nur, wenn Medikamente nicht reichen.
-t Notfallgründe sind ein hohes Kalium mit EKG-Zeichen, stark saures Blut, Wasser in der Lunge, bestimmte Gifte und Zeichen einer Harnvergiftung wie Verwirrtheit.¶Das Kreatinin allein ist kein Notfallgrund.
+w Hohes Kalium kann das Herz stillstehen lassen.
+t Gründe:: Notfallgründe sind ein hohes Kalium mit EKG-Zeichen, stark saures Blut, Wasser in der Lunge, bestimmte Gifte und Zeichen einer Harnvergiftung wie Verwirrtheit.¶Falle:: Das Kreatinin allein ist kein Notfallgrund.¶Eselsbrücke AEIOU:: Azidose, Elektrolyte (Kalium), Intoxikation, Overload (Wasser), Urämie.¶Urämie heißt:: Verwirrtheit, Herzbeutelentzündung, Blutungen.¶Im EKG:: Spitze T-Wellen, dann breite Kammerkomplexe.¶Sofort bei hohem Kalium:: Kalzium schützt das Herz, Insulin mit Zucker schiebt Kalium in die Zellen.
 d { p: ['Kalium', 'Säure', 'Wasser', 'Gifte', 'Urämie'], h: 0 }
-s 441896
+s 441896 470284
 ! 441896 dialysis&(hyperkal|refractory) ;; 441896 acidosis ;; 441896 uremi
 ? 4 | Kranke Niere, Kalzium niedrig, Phosphat hoch. Welches Hormon steigt? | Parathormon | Insulin | Testosteron
-w Es holt Kalzium aus den Knochen.
-t Die kranke Niere scheidet Phosphat schlecht aus und aktiviert zu wenig Vitamin D. Kalzium fällt. Die Nebenschilddrüsen schütten dagegen mehr Parathormon aus.¶Auf Dauer werden die Knochen brüchig. Das heißt sekundärer Hyperparathyreoidismus.
+w Es holt Kalzium aus den Knochen, um den Mangel auszugleichen.
+t Mechanismus:: Die kranke Niere scheidet Phosphat schlecht aus und aktiviert zu wenig Vitamin D. Kalzium fällt. Die Nebenschilddrüsen schütten dagegen mehr Parathormon aus.¶Folge:: Auf Dauer werden die Knochen brüchig. Das heißt sekundärer Hyperparathyreoidismus.¶Therapie:: Weniger Phosphat essen, Phosphatbinder, Vitamin D.¶Tertiär:: Nach Jahren arbeiten die Drüsen von allein. Dann ist auch das Kalzium hoch.¶Gefäße:: Kalzium und Phosphat lagern sich in Arterien ab.¶Merke:: Primär: Drüse krank, Kalzium hoch. Sekundär: Niere krank, Kalzium niedrig.
 d { s: ['Phosphat hoch', 'Kalzium tief', 'Parathormon hoch'], h: 2 }
-s 535404 441895
+s 535404 441895 557822
 ! 535404 parathyroid ;; 535404 phosph ;; 535404 vitamin D
 ? 5 | Akutes Nierenversagen, FENa unter 1 %. Was heißt das? | Eher prärenal | Eher Tubulusschaden | Harnstau
-w Gesunde Kanälchen halten Natrium fest.
-t FENa ist der Anteil des gefilterten Natriums, der im Urin landet.¶Fehlt Blut, spart die Niere Salz und Wasser. Im Urin ist dann kaum Natrium. Sind die Kanälchen kaputt, geht Natrium verloren, und der Wert liegt über 2 %.¶Unter Diuretika täuscht der Wert. Dann nimmt man die Harnstoffausscheidung.
+w Gesunde Kanälchen halten Natrium fest, wenn Blut fehlt.
+t Was es ist:: FENa ist der Anteil des gefilterten Natriums, der im Urin landet.¶Deutung:: Fehlt Blut, spart die Niere Salz und Wasser. Im Urin ist dann kaum Natrium. Sind die Kanälchen kaputt, geht Natrium verloren, und der Wert liegt über 2 %.¶Ausnahme:: Unter Diuretika täuscht der Wert. Dann nimmt man die Harnstoffausscheidung.¶Rechnung:: Natrium im Urin mal Kreatinin im Blut, geteilt durch Natrium im Blut mal Kreatinin im Urin.¶Harnstoff statt Natrium:: Unter 35 % spricht für prärenal.¶Merke:: Unter 1 % spart, über 2 % verliert.
 d { z: [['unter 1 %', 'prärenal', 1], ['über 2 %', 'Tubulus']] }
 s 519012 441896
 ! 519012 FeNa less than 1 ;; 519012 FEurea
 F Erst spät spürbar | Chronische Nierenschwäche macht meist erst in den letzten Stadien Beschwerden.
-t Die übrigen Filter arbeiten einfach mehr. Das geht lange gut, schadet ihnen aber mit der Zeit.¶Ein Blut- und ein Urintest finden die Krankheit früh.
+t Mechanismus:: Die übrigen Filter arbeiten einfach mehr. Das geht lange gut, schadet ihnen aber mit der Zeit.¶Früh finden:: Ein Blut- und ein Urintest finden die Krankheit früh.¶Späte Zeichen:: Müdigkeit, Juckreiz, Übelkeit, geschwollene Beine, Blutarmut.¶Wen man testet:: Menschen mit Diabetes, Bluthochdruck, Herzkrankheiten oder Nierenkranken in der Familie.¶Merke:: Die Niere leidet still.
 s 535404 519012
 ! 519012 hyperfiltration ;; 535404 asymptomatic|symptom
 ## glomeruli | Nierenfilter
 ? 1 | Schaumiger Urin: Was ist zu viel darin? | Eiweiß | Zucker | Kalzium
-w Der Nierenfilter ist dann undicht.
-t Gesunde Nierenfilter halten Eiweiß im Blut. Werden sie undicht, landet es im Urin, und der schäumt wie Seife.¶Ein Teststreifen zeigt es schnell.
+w Der Nierenfilter ist undicht und lässt Eiweiß durch.
+t Mechanismus:: Gesunde Nierenfilter halten Eiweiß im Blut. Werden sie undicht, landet es im Urin, und der schäumt wie Seife.¶Test:: Ein Teststreifen zeigt es schnell.¶Zahlen:: Drei Pluszeichen auf dem Streifen entsprechen grob drei Gramm am Tag.¶Genauer:: Albumin im Verhältnis zu Kreatinin im Morgenurin.¶Harmlos möglich:: Bei Fieber oder starkem Sport kurz etwas Eiweiß.¶Bleibt es:: Dann sucht man nach Diabetes, Bluthochdruck und Glomerulonephritis.
 d { s: ['Filter undicht', 'Eiweiß im Urin', 'Schaum'], h: 1 }
-s 470444
+s 470444 564390
 ! 470444 foamy|frothy ;; 470444 dipstick|urinalysis
 ? 2 | Nephrotisches Syndrom: Warum schwellen Beine und Lider? | Albumin fehlt im Blut | Zu viel Kalium | Die Lymphe gerinnt
-w Albumin hält sonst Wasser in den Gefäßen.
-t Verliert man mehr als 3,5 Gramm Eiweiß am Tag, sinkt das Albumin. Wasser tritt ins Gewebe. Zusätzlich hält die Niere Salz zurück.¶Die Leber bildet mehr Fette, darum steigt das Cholesterin.
+w Albumin hält sonst das Wasser in den Gefäßen.
+t Mechanismus:: Verliert man mehr als 3,5 Gramm Eiweiß am Tag, sinkt das Albumin. Wasser tritt ins Gewebe. Zusätzlich hält die Niere Salz zurück.¶Fette:: Die Leber bildet mehr Fette, darum steigt das Cholesterin.¶Vier Zeichen:: Viel Eiweiß im Urin, wenig Albumin im Blut, Ödeme, hohe Blutfette.¶Häufige Ursachen:: Kinder: Minimal Change. Erwachsene: membranöse Nephropathie, FSGS, Diabetes.¶Therapie:: Wenig Salz, Diuretika, ACE-Hemmer und die Ursache behandeln.
 d { s: ['Eiweißverlust', 'Albumin tief', 'Ödeme'], h: 1 }
 s 470444
 ! 470444 proteinuria ;; 470444 edema ;; 470444 hyperlipid|cholesterol ;; 470444 oncotic|sodium
 ? 2 | Kind mit nephrotischem Syndrom: Was hilft meistens? | Kortison | Antibiotika | Eisentabletten
-w Dahinter steckt oft die Minimal-Change-Krankheit.
-t Unter dem normalen Mikroskop sieht die Niere gesund aus. Erst das Elektronenmikroskop zeigt, dass die Füßchen der Filterzellen verschmolzen sind.¶Die meisten Kinder sprechen gut auf Kortison an, viele haben aber Rückfälle.
+w Dahinter steckt meist die Minimal-Change-Krankheit.
+t Name:: Unter dem normalen Mikroskop sieht die Niere gesund aus. Erst das Elektronenmikroskop zeigt, dass die Füßchen der Filterzellen verschmolzen sind.¶Verlauf:: Die meisten Kinder sprechen gut auf Kortison an, viele haben aber Rückfälle.¶Klinik:: Geschwollene Lider am Morgen, dicker Bauch, schaumiger Urin.¶Zahlen:: 77 bis 85 % der Kinder mit nephrotischem Syndrom haben diese Form. 85 bis 90 % sprechen auf Kortison an.¶Aufpassen:: Infekte und Thrombosen sind häufiger.
 d { p: ['Kortison', 'Rückfälle möglich'], h: 0 }
 s 560639 470444
 ! 470444 minimal change ;; 560639 steroids ;; 470444 foot process ;; 560639 relapse is high
 ? 3 | Colafarbener Urin und hoher Blutdruck: Welches Syndrom? | Nephritisch | Nephrotisch | Restless Legs
-w Die Filter sind entzündet, Blut tritt durch.
-t Beim nephritischen Syndrom sieht man rote Blutzellen und oft Zylinder daraus im Urin. Der Blutdruck steigt, und es kommt weniger Urin.¶Beim nephrotischen Syndrom steht dagegen der Eiweißverlust im Vordergrund.
+w Die Nierenfilter sind entzündet, Blut tritt in den Urin.
+t Nephritisch:: Beim nephritischen Syndrom sieht man rote Blutzellen und oft Zylinder daraus im Urin. Der Blutdruck steigt, und es kommt weniger Urin.¶Nephrotisch:: Beim nephrotischen Syndrom steht dagegen der Eiweißverlust im Vordergrund.¶Ursachen:: IgA-Nephropathie, Entzündung nach Streptokokken, Lupus, Vaskulitis.¶Woran man es erkennt:: Zylinder aus roten Blutzellen stammen aus der Niere, nicht aus der Blase.¶Gefahr:: Steigt das Kreatinin in Tagen, ist es ein Notfall. Dann folgt rasch eine Biopsie.
 d { z: [['nephritisch', 'Blut, Druck', 1], ['nephrotisch', 'Eiweiß, Ödeme']] }
-s 538214 470444
+s 538214 470444 562240
 ! 538214 cola|hematuria ;; 538214 hypertension ;; 538214 casts|nephritic
 ? 3 | Erkältung und gleichzeitig blutiger Urin. Was steckt oft dahinter? | IgA-Nephropathie | Blasenstein | Nierenkrebs
-w Antikörper lagern sich im Nierenfilter ab.
-t IgA schützt sonst die Schleimhäute. Bei dieser Krankheit bleiben Komplexe daraus in den Nierenfiltern hängen und entzünden sie. Bei einem Infekt der Atemwege kommt es oft zu sichtbarem Blut im Urin.¶Bleibt viel Eiweiß im Urin, kann die Niere über Jahre schwächer werden.
+w Bei IgA-Nephropathie lagern sich Antikörper im Nierenfilter ab.
+t Mechanismus:: IgA schützt sonst die Schleimhäute. Bei dieser Krankheit bleiben Komplexe daraus in den Nierenfiltern hängen und entzünden sie. Bei einem Infekt der Atemwege kommt es oft zu sichtbarem Blut im Urin.¶Prognose:: Bleibt viel Eiweiß im Urin, kann die Niere über Jahre schwächer werden.¶Zeitlicher Abstand:: Bei IgA kommt das Blut gleichzeitig mit dem Infekt. Nach Streptokokken kommt es erst zwei bis drei Wochen später.¶Zahlen:: Sie ist weltweit die häufigste Glomerulonephritis.¶Therapie:: Blutdruck senken, ACE-Hemmer oder Sartan, bei hohem Risiko mehr.
 d { s: ['Infekt', 'IgA im Filter', 'Blut im Urin'], h: 1 }
 s 538214
 ! 538214 upper respiratory ;; 538214 proteinuria ;; 538214 mesangi
 ? 3 | Nephrotisches Syndrom: Warum droht eine Thrombose? | Antithrombin geht verloren | Blutplättchen fehlen | Eisen wird knapp
-w Dem Blut fehlt dann seine Bremse.
-t Mit dem Eiweiß verliert man auch Antithrombin. Das Blut gerinnt leichter, zum Beispiel in der Nierenvene oder in den Beinen.¶Auch Antikörper gehen verloren. Darum sind Infekte häufiger.
+w Mit dem Eiweiß geht auch ein natürlicher Gerinnungshemmer verloren.
+t Mechanismus:: Mit dem Eiweiß verliert man auch Antithrombin. Das Blut gerinnt leichter, zum Beispiel in der Nierenvene oder in den Beinen.¶Infekte:: Auch Antikörper gehen verloren. Darum sind Infekte häufiger.¶Besonders oft:: Bei membranöser Nephropathie und sehr niedrigem Albumin.¶Zeichen:: Flankenschmerz und Blut im Urin (Nierenvene), dickes Bein, plötzliche Luftnot.¶Behandeln:: Mit Gerinnungshemmern, meist so lange, wie das Eiweiß verloren geht.
 d { s: ['Filter undicht', 'Antithrombin weg', 'Thrombose'], h: 1 }
-s 559169 470444
+s 559169 470444 536971
 ! 559169 antithrombin ;; 559169 renal vein ;; 470444 thrombo ;; 470444 infection
 ? 4 | Wie sichert man, welche Filterkrankheit es ist? | Mit einer Nierenbiopsie | Mit einem Röntgenbild | Mit dem Blutdruck
-w Man entnimmt eine winzige Probe mit der Nadel.
-t Unter dem Mikroskop sieht man, welche Zellen betroffen sind und welche Antikörper abgelagert wurden. Davon hängt die Behandlung ab.¶Bei Kindern mit typischem nephrotischem Syndrom versucht man oft erst Kortison.
+w Eine winzige Probe zeigt unter dem Mikroskop die Krankheit.
+t Nutzen:: Unter dem Mikroskop sieht man, welche Zellen betroffen sind und welche Antikörper abgelagert wurden. Davon hängt die Behandlung ab.¶Kinder:: Bei Kindern mit typischem nephrotischem Syndrom versucht man oft erst Kortison.¶Drei Blicke:: Lichtmikroskop, leuchtende Antikörper, Elektronenmikroskop.¶Risiko:: Blutung. Darum vorher Gerinnung und Blutdruck prüfen.¶Vielleicht unnötig:: Bei typischem Diabetes mit langsamem Verlauf oder passendem Antikörper gegen PLA2R.
 d { s: ['Nadel', 'Mikroskop', 'Diagnose'], h: 1 }
 s 470444 538214
 ! 538214 biopsy ;; 470444 biopsy
 ? 5 | Membranöse Nephropathie: Welcher Antikörper passt? | Gegen PLA2R | Gegen Insulin | Gegen Gliadin
-w PLA2R sitzt auf den Filterzellen.
-t Die Antikörper greifen die Füßchenzellen an, und Eiweiß geht verloren. Bei Erwachsenen ist das eine häufige Ursache des nephrotischen Syndroms.¶Findet man keinen Antikörper, sucht man nach Auslösern wie Tumoren, Hepatitis B oder Medikamenten.
+w Er trifft PLA2R auf den Podozyten, den Zellen des Filters.
+t Mechanismus:: Die Antikörper greifen die Füßchenzellen an, und Eiweiß geht verloren. Bei Erwachsenen ist das eine häufige Ursache des nephrotischen Syndroms.¶Sekundär:: Findet man keinen Antikörper, sucht man nach Auslösern wie Tumoren, Hepatitis B oder Medikamenten.¶Nutzen:: Der Antikörper kann eine Biopsie ersparen und zeigt, ob die Therapie wirkt.¶Verlauf:: Etwa ein Drittel heilt von selbst, ein Drittel bleibt stabil, ein Drittel wird schlechter.¶Therapie:: Erst ACE-Hemmer und Abwarten, bei hohem Risiko Rituximab.
 d { s: ['Anti-PLA2R', 'Filterzelle', 'Eiweißverlust'], h: 0 }
 s 559169 470444
 ! 559169 PLA2R ;; 559169 primary nephrotic syndrome ;; 559169 hepatitis B|malignan
 F 180 Liter am Tag | So viel Flüssigkeit filtern die Nieren täglich. Fast alles holen die Kanälchen wieder zurück.
-t Übrig bleiben etwa ein bis zwei Liter Urin.¶Schon ein kleiner Schaden an Filter oder Kanälchen kann deshalb viel verändern.
-s 500032 538339
+t Bilanz:: Übrig bleiben etwa ein bis zwei Liter Urin.¶Klinik:: Schon ein kleiner Schaden an Filter oder Kanälchen kann deshalb viel verändern.¶Wer holt was:: Der erste Abschnitt etwa zwei Drittel von Salz und Wasser. Die Schleife baut das Salzgefälle auf. Am Ende stellen Aldosteron und ADH fein ein.¶Zahlen:: Das ganze Blutplasma wird so viele Male am Tag gefiltert.¶Fehlt ADH:: Dann kommen viele Liter dünner Urin. Das heißt Diabetes insipidus.
+s 500032 538339 470458
 ! 500032 180 ;; 538339 reabsor
 ## anaemie | Blutarmut
 ? 1 | Was ist weltweit die häufigste Ursache für Blutarmut? | Eisenmangel | Vitamin-C-Mangel | Zu wenig Schlaf
-w Ohne Eisen gibt es kein Hämoglobin.
-t Eisen sitzt in der Mitte des Hämoglobins und hält den Sauerstoff. Fehlt es, werden die roten Blutzellen klein und blass.¶Typisch sind Müdigkeit, Blässe und Luftnot beim Treppensteigen.
+w Ohne Eisen kann der Körper kein Hämoglobin bauen.
+t Mechanismus:: Eisen sitzt in der Mitte des Hämoglobins und hält den Sauerstoff. Fehlt es, werden die roten Blutzellen klein und blass.¶Klinik:: Typisch sind Müdigkeit, Blässe und Luftnot beim Treppensteigen.¶Besondere Zeichen:: Haarausfall, brennende glatte Zunge, Lust auf Eis oder Erde (Pica).¶Ursachen:: Starke Regelblutung, Schwangerschaft, Blutung im Darm, Zöliakie, zu wenig Eisen im Essen.¶Therapie:: Eisen als Tablette, am besten nüchtern. Danach die Ursache suchen.
 d { s: ['kein Eisen', 'wenig Hämoglobin', 'müde und blass'], h: 0 }
 s 448065 499994
 ! 448065 most common cause of anemia worldwide ;; 448065 fatigue ;; 499994 iron
 ? 1 | Welcher Laborwert zeigt, ob die Eisenspeicher leer sind? | Ferritin | Kreatinin | Troponin
-w Niedriges Ferritin beweist den Eisenmangel.
-t Ferritin ist das Speichereiweiß für Eisen. Ist es niedrig, sind die Speicher leer.¶Bei einer Entzündung steigt Ferritin. Dann kann es normal aussehen, obwohl Eisen fehlt.
+w Ist es niedrig, sind die Speicher sicher leer.
+t Speicher:: Ferritin ist das Speichereiweiß für Eisen. Ist es niedrig, sind die Speicher leer.¶Falle:: Bei einer Entzündung steigt Ferritin. Dann kann es normal aussehen, obwohl Eisen fehlt.¶Bei Entzündung hilft:: Die Transferrinsättigung. Unter 20 % spricht sie für Eisenmangel.¶Weitere Werte:: Transferrin ist hoch, weil der Körper nach Eisen sucht. Das Hämoglobin fällt erst später.¶Sehr hoch:: Eisenüberladung, schwere Entzündung oder Leberschaden.
 d { z: [['Ferritin tief', 'Eisen fehlt', 1], ['Ferritin normal', 'Entzündung?']] }
-s 448065
+s 448065 499994
 ! 448065 ferritin ;; 448065 inflamm|acute phase
 ? 2 | Rote Blutzellen sind klein. Welche Blutarmut passt? | Eisenmangel | B12-Mangel | Folsäuremangel
-w Klein heißt mikrozytär.
-t Man sortiert nach dem MCV, dem Volumen der roten Blutzellen. Klein: Eisenmangel oder Thalassämie. Normal: frische Blutung, kranke Niere. Groß: Vitamin B12 oder Folsäure fehlen.¶So kommt man mit einem Wert schon weit.
+w Klein heißt mikrozytär, und meistens fehlt dann Eisen.
+t MCV:: Man sortiert nach dem MCV, dem Volumen der roten Blutzellen. Klein: Eisenmangel oder Thalassämie. Normal: frische Blutung, kranke Niere. Groß: Vitamin B12 oder Folsäure fehlen.¶Tipp:: So kommt man mit einem Wert schon weit.¶Grenzen:: Unter 80 fl klein, 80 bis 100 normal, über 100 groß.¶Eisenmangel oder Thalassämie:: Bei Thalassämie ist Ferritin normal, und es gibt viele kleine Zellen.¶Falle:: Fehlen Eisen und B12 zugleich, kann das MCV normal aussehen.
 d { p: ['klein: Eisen', 'normal: Blutung', 'groß: B12'], h: 0 }
 s 499994
 ! 499994 microcytic ;; 499994 macrocytic ;; 499994 normocytic
 ? 3 | Mann, 68 Jahre, Eisenmangel. Was musst du suchen? | Eine Blutung im Darm | Eine Allergie | Eine Zahnlücke
-w Dahinter kann Darmkrebs stecken.
-t Männer und Frauen nach den Wechseljahren verlieren normalerweise kaum Eisen. Fehlt es trotzdem, blutet es oft unbemerkt in Magen oder Darm.¶Darum folgen eine Magen- und eine Darmspiegelung. Eisentabletten allein reichen nicht.
+w Eine unbemerkte Blutung im Darm kann von Krebs kommen.
+t Warum:: Männer und Frauen nach den Wechseljahren verlieren normalerweise kaum Eisen. Fehlt es trotzdem, blutet es oft unbemerkt in Magen oder Darm.¶Was folgt:: Darum folgen eine Magen- und eine Darmspiegelung. Eisentabletten allein reichen nicht.¶Auch prüfen:: Zöliakie und Helicobacter, denn beide stören die Aufnahme.¶Weitere Quellen:: Geschwür im Magen, Schmerzmittel, kleine Gefäßfehlbildungen, Hämorrhoiden.¶Merke:: Eisenmangel ist keine Diagnose, sondern ein Hinweis.
 d { s: ['Eisenmangel', 'Blutung suchen', 'Spiegelung'], h: 1 }
 s 448065
 ! 448065 colon|gastrointestinal ;; 448065 endoscop|colonoscop ;; 448065 postmenopaus|men
 ? 3 | Sehr kleine Blutzellen, aber normales Ferritin seit Kindheit. Was ist es? | Thalassämie | Eisenmangel | Leukämie
-w Es fehlt ein Teil des Globins.
-t Hämoglobin besteht aus zwei Alpha- und zwei Betaketten. Bei der Thalassämie bildet der Körper von einer Sorte zu wenig. Sie wird vererbt und ist rund ums Mittelmeer häufiger.¶Leichte Formen merkt man kaum. Eisen hilft hier nicht.
+w Ein Teil des Globins wird vererbt zu wenig gebildet.
+t Mechanismus:: Hämoglobin besteht aus zwei Alpha- und zwei Betaketten. Bei der Thalassämie bildet der Körper von einer Sorte zu wenig. Sie wird vererbt und ist rund ums Mittelmeer häufiger.¶Leichte Form:: Leichte Formen merkt man kaum. Eisen hilft hier nicht.¶Nachweis:: Hämoglobin-Elektrophorese. Bei leichter Beta-Form ist HbA2 erhöht.¶Schwere Form:: Schon Babys brauchen regelmäßig Blut. Das bringt zu viel Eisen in Herz, Leber und Drüsen, darum bindet man es mit Medikamenten.¶Familie:: Bei zwei Trägern bekommt jedes Kind mit 25 % die schwere Form.
 d { s: ['Gen verändert', 'Globin fehlt', 'kleine Zellen'], h: 1 }
 s 545151
 ! 545151 alpha&beta ;; 545151 mediterranean ;; 545151 microcyt ;; 545151 iron
 ? 3 | Haptoglobin tief, LDH und Bilirubin hoch. Was passiert gerade? | Rote Blutzellen zerfallen | Eisen wird gespeichert | Die Niere heilt
-w Das heißt Hämolyse.
-t Beim Zerfall wird Hämoglobin frei. Haptoglobin fängt es ab und wird dabei verbraucht. LDH stammt aus den Zellen, Bilirubin ist das Abbauprodukt.¶Das Knochenmark macht Nachschub: Die jungen Zellen, die Retikulozyten, steigen.
+w Bei dieser Hämolyse gehen rote Zellen zu früh kaputt.
+t Mechanismus:: Beim Zerfall wird Hämoglobin frei. Haptoglobin fängt es ab und wird dabei verbraucht. LDH stammt aus den Zellen, Bilirubin ist das Abbauprodukt.¶Antwort:: Das Knochenmark macht Nachschub: Die jungen Zellen, die Retikulozyten, steigen.¶Klinik:: Blässe, gelbe Haut, dunkler Urin, manchmal große Milz.¶Ursachen in der Zelle:: Sichelzellen, Kugelzellen, G6PD-Mangel.¶Ursachen von außen:: Antikörper, künstliche Klappen, Malaria.¶Nächster Test:: Coombs-Test und ein Blick auf den Blutausstrich.
 d { p: ['LDH ↑', 'Bilirubin ↑', 'Haptoglobin ↓', 'Retikulozyten ↑'], h: 2 }
 s 558904
 ! 558904 haptoglobin ;; 558904 LDH|lactate dehydrogenase ;; 558904 reticulocyt ;; 558904 bilirubin
 ? 4 | Coombs-Test positiv. Was sitzt auf den roten Blutzellen? | Antikörper | Bakterien | Fett
-w Das Immunsystem greift die eigenen Zellen an.
-t Der direkte Coombs-Test sucht Antikörper oder Komplement auf den roten Blutzellen. Ist er positiv, spricht das für eine autoimmune Hämolyse.¶Bei Wärmeantikörpern hilft meist Kortison.
+w Das Immunsystem greift die eigenen roten Blutzellen an.
+t Test:: Der direkte Coombs-Test sucht Antikörper oder Komplement auf den roten Blutzellen. Ist er positiv, spricht das für eine autoimmune Hämolyse.¶Therapie:: Bei Wärmeantikörpern hilft meist Kortison.¶Warm oder kalt:: Wärmeantikörper sind meist IgG, der Abbau passiert in der Milz. Kälteantikörper sind meist IgM und aktivieren Komplement.¶Auslöser:: Lupus, Lymphome, Medikamente, Infekte.¶Indirekter Test:: Er sucht freie Antikörper im Blut, zum Beispiel vor Transfusionen.
 d { s: ['Antikörper', 'Milz frisst Zelle', 'Blutarmut'], h: 0 }
-s 558904
+s 558904 499994 547707
 ! 558904 coombs|direct antiglobulin ;; 558904 warm ;; 558904 steroid
 ? 4 | Sichelzellkrankheit: Was löst eine Schmerzkrise aus? | Kälte und Flüssigkeitsmangel | Viel Schlaf und Ruhe | Obst mit Vitamin C
-w Die Zellen werden krumm und verstopfen Gefäße.
-t Bei wenig Sauerstoff lagert sich das veränderte Hämoglobin S zu Stäben zusammen. Die Zelle wird steif wie eine Sichel und bleibt in kleinen Gefäßen stecken.¶Das tut stark weh und schädigt Organe. Hydroxyurea hebt das fetale Hämoglobin und senkt die Zahl der Krisen.
+w Die Zellen werden steif, krumm und verstopfen kleine Gefäße.
+t Mechanismus:: Bei wenig Sauerstoff lagert sich das veränderte Hämoglobin S zu Stäben zusammen. Die Zelle wird steif wie eine Sichel und bleibt in kleinen Gefäßen stecken.¶Therapie:: Das tut stark weh und schädigt Organe. Hydroxyurea hebt das fetale Hämoglobin und senkt die Zahl der Krisen.¶Genetik:: In der Betakette ist Glutamat gegen Valin getauscht, vererbt rezessiv.¶Weitere Folgen:: Schlaganfall, akutes Thoraxsyndrom, Infekte durch eine kaputte Milz.¶In der Krise:: Starke Schmerzmittel, Flüssigkeit, Wärme, Sauerstoff bei Mangel.¶Vorbeugen:: Impfen, viel trinken, Kälte meiden.
 d { s: ['wenig O₂', 'Sichelform', 'Gefäß zu'], h: 1 }
 s 482164
 ! 482164 dehydration ;; 482164 cold ;; 482164 hydroxyurea ;; 482164 polymeri
 ? 5 | Sichelzellkrankheit, Fieber. Vor welchem Keim ist die Angst groß? | Pneumokokken | Hefepilze | Darmwürmer
-w Die Milz ist oft schon früh zerstört.
-t Die Milz filtert Bakterien mit Kapsel aus dem Blut. Verstopfen Sichelzellen ihre Gefäße, stirbt sie nach und nach ab.¶Fieber ist deshalb ein Notfall. Impfungen und Penicillin in der Kindheit schützen.
+w Die Milz ist früh zerstört und fehlt als Filter für Bakterien.
+t Mechanismus:: Die Milz filtert Bakterien mit Kapsel aus dem Blut. Verstopfen Sichelzellen ihre Gefäße, stirbt sie nach und nach ab.¶Schutz:: Fieber ist deshalb ein Notfall. Impfungen und Penicillin in der Kindheit schützen.¶Weitere Kapselkeime:: Haemophilus influenzae und Meningokokken.¶Im Ausstrich:: Howell-Jolly-Körperchen zeigen, dass die Milz nicht mehr arbeitet.¶Zahlen:: Am gefährlichsten ist es im Alter von einem bis drei Jahren.¶Bei Fieber:: Sofort in die Klinik, Blutkultur und Antibiotikum ohne zu warten.
 d { s: ['Milz weg', 'Kapselkeime', 'Sepsis'], h: 0 }
 s 482164 538171
 ! 482164 pneumo ;; 482164 asplenia ;; 538171 penicillin ;; 482164 vaccin
 F Appetit auf Eis | Manche Menschen mit Eisenmangel kauen ständig Eiswürfel. Das heißt Pagophagie.
-t Das Verlangen nach Dingen ohne Nährwert heißt Pica. Manche essen sogar Erde oder rohe Stärke.¶Bei solchen Gelüsten lohnt sich ein Blick auf den Eisenwert.
-s 532242
+t Pica:: Das Verlangen nach Dingen ohne Nährwert heißt Pica. Manche essen sogar Erde oder rohe Stärke.¶Tipp:: Bei solchen Gelüsten lohnt sich ein Blick auf den Eisenwert.¶Wer betroffen ist:: Oft Kinder und Schwangere.¶Warum Eis:: Genau weiß man es nicht.¶Risiken:: Kaputte Zähne, Vergiftung mit Blei, verstopfter Darm, je nachdem, was man isst.¶Therapie:: Eisen auffüllen. Danach verschwindet das Verlangen oft.
+s 532242 499994
 ! 532242 ice ;; 532242 starch|earth|soil ;; 532242 deficiency

@@ -472,3 +472,135 @@ s 557853
 + ms | Nicht jede Optikusneuritis
 t Was für NMOSD spricht:: Beide Augen, starker Sehverlust, Entzündung im Rückenmark, unstillbarer Schluckauf oder Erbrechen.¶Falle:: Manche MS-Mittel verschlechtern eine NMOSD. Darum testet man vorher die Antikörper.¶Merke:: Aquaporin-4 und MOG im Blut bestimmen.
 s 557853 572108
++ hypertonie | Ab welchem Praxisblutdruck
+t Warum es zählt:: Hoher Druck schadet still Gefäßen, Herz, Gehirn, Nieren und Augen. Die meisten merken nichts.¶Zwei Arten:: Meist findet man keine einzelne Ursache (primär). Selten steckt etwas dahinter, zum Beispiel die Niere oder Aldosteron (sekundär).¶Ohne Tabletten:: Weniger Salz, abnehmen, bewegen, weniger Alkohol.
+s 539859 544305
++ hypertonie | Welcher Grenzwert gilt bei der Blutdruckmessung zu Hause
+t Typische Messfehler:: Falsche Manschettengröße, Arm nicht auf Herzhöhe, vorher Kaffee, Rauchen oder Sport, Reden während der Messung.¶Merke:: Zu Hause ist man entspannter, darum ist die Grenze niedriger.
+s 482189
++ hypertonie | 165/95 mmHg in der Praxis
+t Notfall erkennen:: Sehr hohe Werte ab etwa 180/120 plus frischer Schaden an einem Organ, zum Beispiel Brustschmerz, Luftnot, Verwirrtheit oder Sehstörung.¶Ohne Organschaden:: Dann senkt man langsam mit Tabletten, nicht schlagartig.
+s 568676
++ hypertonie | Welche Wirkstoffklasse ist ohne Herzerkrankung
+t Was Betablocker tun:: Sie bremsen Puls und Pumpkraft und senken die Ausschüttung von Renin in der Niere.¶Nebenwirkungen:: Langsamer Puls, Müdigkeit, kalte Hände. Sie können Zeichen einer Unterzuckerung verdecken.¶Wichtig:: Nicht plötzlich absetzen, sonst schießen Puls und Blutdruck hoch.
+s 532906
++ hypertonie | Hoher Praxiswert, Verdacht bleibt
+t Nach der Diagnose sucht man Folgen:: Urin auf Eiweiß, Kreatinin, Kalium, Blutzucker, Blutfette, EKG.¶An eine Ursache denken bei:: Beginn in jungen Jahren, plötzlicher Verschlechterung, niedrigem Kalium oder Hochdruck trotz drei Mitteln.
+s 539859 544305
++ hypertonie | Welchen idealen Blutdruckzielwert
+t Was es bringt:: Ein niedrigerer Druck senkt das Risiko für Schlaganfall, Herzinfarkt und Herzschwäche.¶Vorsicht bei Älteren:: Zu tief macht Schwindel und Stürze. Darum auch im Stehen messen.
+s 539859
++ hypertonie | Welche Diuretika bevorzugt die NVL
+t Wo sie wirken:: Am distalen Tubulus. Sie blockieren dort den Transporter für Natrium und Chlorid.¶Kalzium:: Es bleibt eher im Körper. Das hilft bei Nierensteinen aus Kalzium.¶Vorsicht:: Harnsäure steigt, das kann Gicht auslösen.
+s 532918
++ herzinsuffizienz | Welche Abkürzung steht für Herzinsuffizienz mit reduzierter
+t Links oder rechts:: Links staut sich das Blut in die Lunge: Luftnot, vor allem im Liegen. Rechts staut es sich in den Körper: dicke Beine, volle Halsvenen, große Leber.¶Häufige Ursachen:: Koronare Herzkrankheit, Bluthochdruck, kranke Klappen.¶Schweregrad:: NYHA I ohne Beschwerden bis IV mit Beschwerden in Ruhe.
+s 430873 459381
++ herzinsuffizienz | Ab welcher LVEF
+t Was bei HFpEF schiefgeht:: Die Kammer ist steif und füllt sich schlecht. Der Druck staut sich zurück in die Lunge.¶Wen es trifft:: Ältere Menschen, oft Frauen, mit Bluthochdruck, Übergewicht, Diabetes oder Vorhofflimmern.
+s 599960
++ herzinsuffizienz | Welcher Laborwert gehört
+t Woher BNP kommt:: Gedehnte Herzkammern schütten es aus. Es lässt die Niere Salz und Wasser loswerden.¶Falsch hoch:: Bei Nierenschwäche, Vorhofflimmern und im Alter.¶Falsch niedrig:: Bei starkem Übergewicht.
+s 430873 556136
++ herzinsuffizienz | Welche Klasse gehört NICHT zur Basistherapie
+t Warum bremsen hilft:: Das schwache Herz aktiviert Sympathikus und RAAS. Kurz hilft das, auf Dauer baut es das Herz um und schadet.¶Diuretika:: Sie nehmen Luftnot und Ödeme, verlängern aber das Leben nicht sicher.¶Kontrolle:: Kalium, Kreatinin und Blutdruck.
+s 430873
++ herzinsuffizienz | Welches Schmerzmittel ist bei Herzinsuffizienz
+t Entgleisung erkennen:: Schnelle Gewichtszunahme, mehr Luftnot, dicke Beine, Husten in der Nacht.¶Andere Auslöser:: Infekt, Vorhofflimmern, Herzinfarkt, vergessene Tabletten, zu viel Salz.
+s 430873
++ herzinsuffizienz | HFpEF: Welche Substanz
+t Wie sie wirken:: Sie blockieren in der Niere die Rückaufnahme von Zucker und Natrium. Beides geht mit Wasser in den Urin.¶Nebenbei behandeln:: Blutdruck, Übergewicht, Vorhofflimmern, Schlafapnoe.
+s 576405 599960
++ diabetes | Welcher HbA1c-Wert spricht
+t Was er zeigt:: Den Durchschnitt der letzten zwei bis drei Monate, denn so lange lebt ein rotes Blutkörperchen ungefähr.¶Klassische Zeichen:: Durst, viel Urin, Gewichtsverlust, Müdigkeit, verschwommenes Sehen. Bei Typ 2 fehlen sie oft.¶Folgen an kleinen Gefäßen:: Augen, Nieren, Nerven. An großen: Herz, Gehirn, Beine.
+s 549816 513253
++ diabetes | Welche Nüchternglukose
+t Typ 1 und Typ 2:: Typ 1: Die Betazellen sind zerstört, Insulin fehlt. Typ 2: Der Körper reagiert schlecht auf Insulin, und die Betazellen ermüden.¶Merke:: 126 nüchtern, 200 nach dem Test, 6,5 % beim HbA1c.
+s 513253 507713
++ diabetes | Wie viel Glukose trinkt man
+t Was der Test prüft:: Wie schnell Insulin den Zucker aus dem Blut in Muskel und Fett bringt.¶Auch in der Schwangerschaft:: Man sucht damit nach Schwangerschaftsdiabetes.
+s 532915
++ diabetes | Ab welcher eGFR ist Metformin
+t Wie es wirkt:: Die Leber macht weniger neuen Zucker, und Muskeln reagieren besser auf Insulin.¶Vorteile:: Kaum Unterzuckerung und keine Gewichtszunahme.¶Auf Dauer:: Vitamin B12 kann sinken. Bei Blutarmut oder Kribbeln prüfen.
+s 518983
++ diabetes | Typ-2-Diabetes plus kardiovaskuläre
+t Wie GLP-1-Mittel wirken:: Sie fördern Insulin nur bei hohem Zucker, bremsen Glukagon und den Magen und machen satt.¶Basis bleibt:: Bewegung, Gewicht, Blutdruck, Blutfette und nicht rauchen.
+s 513253
++ diabetes | Welches Antidiabetikum kann schwere
+t Mechanismus:: Sie schließen Kaliumkanäle der Betazelle. Dann kommt Insulin heraus, auch wenn der Zucker schon niedrig ist.¶Unterzucker erkennen:: Zittern, Schwitzen, Hunger, Verwirrtheit, Krampfanfall.¶Sofort:: Schneller Zucker zum Trinken. Bei Bewusstlosen Glukose in die Vene oder Glukagon.
+s 513225 534841
++ diabetes | Bei wem taugt der HbA1c NICHT
+t Faustregel:: Leben die roten Zellen kürzer, ist der Wert zu niedrig. Leben sie länger, ist er zu hoch.¶Auch störend:: Veränderte Hämoglobine wie bei der Sichelzellkrankheit.
+s 549816
++ diabetes | SGLT2-Hemmer und akuter Infekt
+t Ketoazidose erkennen:: Übelkeit, Bauchschmerz, tiefe schnelle Atmung, Geruch nach Aceton, Verwirrtheit.¶Test:: Ketonkörper im Blut und eine Blutgasanalyse.¶Behandlung:: Flüssigkeit, Insulin, Kalium im Blick behalten.
+s 560723 576405
++ diabetes | Zielkorridor statt Zielwert
+t Was man noch kontrolliert:: Jedes Jahr Augenhintergrund, Eiweiß im Urin mit eGFR und die Füße.¶Merke:: Jung und gesund: strenger. Alt und krank: lockerer.
+s 513253
++ diabetes | Kleinkind-Marker
+t So fällt Typ 1 auf:: Durst, viel Urin, Gewichtsverlust in Wochen. Bei manchen ist die Ketoazidose das erste Zeichen.¶Therapie:: Insulin ein Leben lang, langsames für den Tag und schnelles zum Essen, oder eine Pumpe.
+s 507713
++ pneumonie | Häufigster Erreger der leichten
+t Klinik:: Husten, Fieber, Auswurf, Luftnot, Schmerz beim Atmen. Ältere sind oft nur verwirrt.¶Beweis:: Neues Infiltrat im Röntgenbild plus passende Zeichen.¶Vorbeugen:: Impfen gegen Pneumokokken und Grippe, nicht rauchen.
+s 430749 534295
++ pneumonie | Wofür steht das „C“
+t Mit Labor heißt er CURB-65:: Das U steht für Harnstoff (Urea).¶Weitere Warnzeichen:: Sauerstoff niedrig, mehrere Lappen betroffen, Erguss.¶Merke:: Verwirrt, schnell atmend, niedriger Druck, über 65.
+s 430749
++ pneumonie | Leichte Pneumonie ohne Begleiterkrankung
+t Mit Begleiterkrankung:: Man nimmt ein breiteres Mittel, zum Beispiel ein Aminopenicillin plus Betalaktamase-Hemmer.¶Wirkt es nicht:: Falscher Keim, Resistenz, Erguss, Abszess oder gar keine Pneumonie.
+s 430749
++ pneumonie | Wie lange wird eine leichte bis mittelschwere
+t Komplikationen:: Pleuraerguss, Empyem, Abszess, Sepsis.
+s 430749 534295
++ pneumonie | Wie sensitiv ist der Legionellen
+t Woher:: Aus Wassertröpfchen, zum Beispiel aus Duschen, Klimaanlagen, Whirlpools. Von Mensch zu Mensch nur sehr selten.¶Typisch:: Hohes Fieber, Durchfall, Verwirrtheit, niedriges Natrium.¶Therapie:: Levofloxacin oder Azithromycin. Der Keim lebt in Zellen, darum braucht man Mittel, die dort hineinkommen.
+s 430807
++ pneumonie | Was siehst du auf diesem Röntgenbild
+t Typisches und atypisches Bild:: Pneumokokken: ein Lappen, plötzlich krank. Mykoplasmen und Viren: eher fleckig auf beiden Seiten, langsamer Beginn.¶Falle:: Auch Blut, Wasser oder ein Tumor können so weiß aussehen.
+s 534295 430749 536927 532239
++ vte | Welche Bildgebung kommt
+t Klinik:: Ein Bein schwillt, schmerzt, wird warm und rot. Es kann aber auch fast nichts zu sehen sein.¶Virchow-Trias:: Langsamer Blutfluss, verletzte Gefäßwand, zu starke Gerinnung.¶Gefahr:: Ein Stück löst sich und verstopft die Lunge.
+s 539697 560551
++ vte | Niedrige klinische Wahrscheinlichkeit
+t Woher der Name:: Zwei D-Teile des Fibrins hängen noch zusammen, wenn Plasmin es zerschneidet.¶Merke:: D-Dimer schließt aus, er beweist nicht.
+s 431064
++ vte | Wells-Score bei Verdacht
+t Risikofaktoren:: Operation, Bettruhe, Krebs, Schwangerschaft, Östrogene, frühere Thrombose, Übergewicht, vererbte Thromboseneigung wie Faktor-V-Leiden.
+s 539697 560551
++ vte | D-Dimer bei einer 70-jährigen
+t Rechnung:: Ab 50 gilt Alter mal 10. Mit 70 sind das 700 µg/l.¶Nur sinnvoll, wenn:: Die Wahrscheinlichkeit vorher nicht hoch ist.
+s 431064
++ vte | Womit wird eine Venenthrombose meist
+t Was die Therapie tut:: Sie verhindert, dass das Gerinnsel wächst und neue entstehen. Auflösen muss es der Körper selbst.¶Mögliche Spätfolge:: Postthrombotisches Syndrom mit schwerem, geschwollenem Bein.¶Vor dem Start:: Niere, Blutbild und andere Medikamente prüfen.
+s 507910 557502 604213
++ vte | Verdacht auf Lungenembolie und kreislaufinstabil
+t Klinik der Lungenembolie:: Plötzliche Luftnot, Schmerz beim Atmen, schneller Puls, manchmal Bluthusten oder Ohnmacht.¶Warum das Herz versagt:: Die rechte Kammer schafft den plötzlichen Druck nicht und dehnt sich.¶Bei stabilem Kreislauf:: Wells-Score, D-Dimer oder gleich CT.
+s 560551
++ vte | Antiphospholipid-Syndrom, triple-positiv
+t Was dahintersteckt:: Antikörper gegen Eiweiße an Phospholipiden machen das Blut gerinnungsfreudig, in Venen und Arterien.¶Weiteres Zeichen:: Wiederholte Fehlgeburten.¶Beweis:: Zweimal positiv im Abstand von mindestens zwölf Wochen.¶Oft dabei:: Lupus.
+s 430980
++ vte | Worauf zeigt der Pfeil in dieser CT
+t EKG:: Am häufigsten ist nur der Puls schnell. S1Q3T3 ist bekannt, aber selten.¶Quelle:: Meist kommt das Gerinnsel aus den tiefen Beinvenen.
+s 560551
++ asthma | Welche Untersuchung ist die Basis
+t Klinik:: Pfeifen, Luftnot, Husten und Enge in der Brust, die kommen und gehen, oft nachts oder am frühen Morgen.¶Unterschied zur COPD:: Asthma beginnt oft früh und bildet sich zurück. COPD kommt später und bleibt.
+s 430901
++ asthma | Welche Medikamentengruppe kann Asthma
+t Asthma durch ASS:: Bei manchen lösen ASS und NSAR einen Anfall aus. Oft haben sie auch Nasenpolypen.¶Warum:: Die Mittel hemmen COX. Dann entstehen mehr Leukotriene, und die verengen die Bronchien.
+s 430901
++ asthma | Was ist die Basis der Dauertherapie
+t Nebenwirkung ICS:: Pilz im Mund und Heiserkeit. Darum danach den Mund ausspülen.¶Nie allein:: Ein LABA ohne ICS ist bei Asthma gefährlich.¶Bevor man steigert:: Technik prüfen, Einnahme prüfen, Auslöser meiden.
+s 430901 519028 470556
++ asthma | Welcher FEV1-Anstieg
+t Was in den Bronchien passiert:: Muskeln ziehen sich zusammen, die Schleimhaut schwillt, Schleim verstopft.¶Merke:: Das Spray löst nur den Muskel. Gegen Schwellung hilft Kortison.
+s 430901 519028
++ asthma | Welcher FeNO-Wert
+t Typ-2-Entzündung:: Dazu gehören Eosinophile, IgE und die Botenstoffe IL-4, IL-5 und IL-13.¶Bei schwerem Asthma:: Antikörper greifen genau dort an, zum Beispiel Omalizumab gegen IgE oder Mepolizumab gegen IL-5.
+s 430901
++ asthma | Asthmaanfall: Welcher Befund
+t Risiko für schwere Anfälle:: Schon einmal beatmet, viele Notfallsprays, kein Kortison.
+s 526070 430901
++ asthma | Schwerer Asthmaanfall, pCO₂
+t Danach:: Mehrere Tage Kortison als Tablette, Dauertherapie anpassen, Nachkontrolle.¶Merke:: Müde und pCO₂ steigt: Intensivstation.
+s 526070 430901
