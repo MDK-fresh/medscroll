@@ -273,3 +273,79 @@ Diabetes mellitus|Typ-2-Diabetes | Typ-2-Diabetes | Der Körper spricht schlecht
 Typ-1-Diabetes | Typ-1-Diabetes | Das Immunsystem zerstört die Betazellen. Insulin fehlt. | 507713
 Heterozygot|eine Genkopie|Genkopie | Heterozygot | Nur eine der beiden Genkopien ist verändert. | 556009
 Dialyse | Dialyse | Eine Maschine reinigt das Blut, wenn die Niere das nicht schafft oder Gift raus muss. | 482121
+# Neurologie, Anatomie, Biochemie
+Amyloid | Amyloid | Eiweißstücke, die verklumpen. Bei Alzheimer liegen sie als Plaques zwischen Nervenzellen. | 499922
+Motoneuron | Motoneuron | Nervenzelle für Bewegung. Das erste führt vom Gehirn ins Rückenmark, das zweite zum Muskel. | 537305
+Ataxie | Ataxie | Bewegungen passen nicht zusammen: Der Gang schwankt, die Hand greift daneben. | 562317
+Aphasie | Aphasie | Sprachstörung durch einen Schaden im Gehirn. Sprechen, Verstehen oder beides ist gestört. | 559315
+Neglect | Neglect | Das Gehirn beachtet eine Seite nicht, obwohl die Sinne funktionieren. | 562184
+Babinski | Babinski-Zeichen | Beim Streichen über die Fußsohle geht die Großzehe nach oben. Zeichen für das erste Motoneuron. | 537305
+Horner-Syndrom | Horner-Syndrom | Enge Pupille, hängendes Lid und fehlendes Schwitzen auf einer Gesichtsseite. | 500000
+Hemianopsie | Hemianopsie | Ausfall einer Hälfte des Gesichtsfelds. | 558929
+Plexus(?! brach) | Plexus | Geflecht aus Nerven oder Gefäßen, aus dem einzelne Äste hervorgehen. | 500016
+Hinterstr[aä]n | Hinterstränge | Bahnen hinten im Rückenmark. Sie melden Berührung, Vibration und Lage der Gelenke. | 559316
+Cauda equina | Cauda equina | Bündel von Nervenwurzeln unterhalb des Rückenmarks. | 537200
+Kataplexie | Kataplexie | Muskeln erschlaffen kurz bei starken Gefühlen, man bleibt dabei wach. | 459236
+Rotatorenmanschette | Rotatorenmanschette | Vier Muskeln, die den Oberarmkopf in der Pfanne halten. | 547664
+[Mm]enisk | Meniskus | Halbmond aus Faserknorpel im Knie. Er dämpft Stöße und gibt Halt. | 500017
+Labrum | Labrum | Ring aus Faserknorpel, der eine Gelenkpfanne tiefer macht. | 537018
+Autograft|eigene Sehne | Autograft | Gewebe, das beim selben Menschen entnommen und woanders eingesetzt wird. | 499848
+Faserknorpel | Faserknorpel | Zäher Knorpel mit viel Kollagen, zum Beispiel im Meniskus. | 500017
+Phrenicus | Nervus phrenicus | Nerv aus C3 bis C5. Er steuert das Zwerchfell. | 513325
+Bronchus | Bronchus | Großer Ast der Luftröhre. Er führt in eine Lunge oder einen Lappen. | 537353
+Pleura | Pleura | Zwei dünne Häute um die Lunge. Dazwischen liegt ein schmaler Spalt mit etwas Flüssigkeit. | 519048
+[Tt]horaxdrainage | Thoraxdrainage | Schlauch zwischen den Rippen. Er leitet Luft oder Flüssigkeit aus dem Brustraum ab. | 559090
+Hiatus | Hiatushernie | Ein Teil des Magens rutscht durch die Lücke im Zwerchfell nach oben. | 562200
+Epiglottis|Kehldeckel | Epiglottis | Der Kehldeckel. Er schützt beim Schlucken den Eingang zur Luftröhre. | 538202
+Recurrens | Nervus laryngeus recurrens | Ast des Vagus. Er steuert fast alle Muskeln der Stimmbänder. | 470179
+Nebenschilddrüse | Nebenschilddrüsen | Meist vier kleine Drüsen an der Schilddrüse. Ihr Parathormon hebt das Kalzium im Blut. | 537203
+Fovea | Fovea | Punkt des schärfsten Sehens in der Mitte der Netzhaut. Dort gibt es nur Zapfen. | 482301
+Sinus cavernosus | Sinus cavernosus | Venenraum neben der Hypophyse. Durch ihn ziehen die Halsschlagader und mehrere Hirnnerven. | 448177
+Aneurysma | Aneurysma | Aussackung einer Arterie. Sie kann platzen. | 534861
+retroperiton|hinter dem Bauchfell | Retroperitoneal | Hinter dem Bauchfell gelegen, wie Nieren und der größte Teil des Duodenums. | 482385
+Harnleiter | Harnleiter | Muskelschlauch, der Urin von der Niere zur Blase bringt. | 532980
+Spina bifida | Spina bifida | Das Neuralrohr schließt sich am unteren Rücken nicht ganz, die Wirbelsäule bleibt offen. | 559265
+Neuralrohr | Neuralrohr | Schlauch im frühen Embryo. Aus ihm werden Gehirn und Rückenmark. | 542285
+Neuralleiste | Neuralleistenzellen | Zellen, die im Embryo wandern. Aus ihnen werden auch die Nervenzellen im Darm. | 562142
+Mesoderm | Mesoderm | Mittleres Keimblatt. Daraus werden Muskeln, Knochen, Gefäße und Nieren. | 554394
+Entoderm | Entoderm | Inneres Keimblatt. Daraus werden Darmschleimhaut, Leber und Pankreas. | 554394
+Trophoblast | Trophoblast | Äußere Zellen des frühen Keims. Sie wachsen in die Gebärmutter ein. | 554562
+Ductus arteriosus | Ductus arteriosus | Kurzschluss zwischen Lungenarterie und Aorta beim Ungeborenen. | 430758
+Foramen ovale | Foramen ovale | Öffnung zwischen den Vorhöfen beim Ungeborenen. Nach der Geburt schließt sie sich. | 539710
+Becherzelle | Becherzellen | Zellen, die Schleim bilden, zum Beispiel in Atemwegen und Darm. | 553208
+Surfactant | Surfactant | Stoff, der die Lungenbläschen offen hält. Er senkt die Oberflächenspannung. | 557542
+Podozyt | Podozyten | Zellen mit Füßchen um die Kapillaren der Niere. Sie halten Eiweiß im Blut. | 554544
+Melanozyt|Melanin | Melanin | Dunkler Farbstoff in Haut, Haaren und Iris. Melanozyten stellen ihn her. | 537325
+Keratin | Keratin | Festes Eiweiß in der Hornschicht der Haut. | 537325
+Glykogen(?!phos) | Glykogen | Speicherzucker in Leber und Muskeln, eine verzweigte Kette aus Glukose. | 539802
+Glukoneogenese | Glukoneogenese | Neubau von Zucker aus Laktat, Glycerin und Aminosäuren, vor allem in der Leber. | 544346
+Phosphorylase | Phosphorylase | Enzym, das Glukose vom Glykogen abspaltet. | 549820
+NADPH | NADPH | Trägt Elektronen. Die Zelle braucht es zum Aufbau von Stoffen und gegen Oxidation. | 551687
+NAD⁺ | NAD⁺ | Nimmt beim Zuckerabbau Elektronen auf und wird zu NADH. | 557536
+Glutathion | Glutathion | Fängt aggressive Sauerstoffverbindungen in der Zelle ab. | 551687
+Acetyl‑CoA | Acetyl‑CoA | Kleines Bruchstück aus dem Abbau von Fett und Zucker. Es geht in den Citratzyklus oder wird zu Ketonen. | 556002
+Homogentis | Homogentisinsäure | Zwischenstoff beim Abbau von Tyrosin. Bei Alkaptonurie staut er sich. | 560571
+Transaminase | Transaminasen | Enzyme, die eine Aminogruppe von einem Stoff auf einen anderen übertragen. | 557436
+Codon | Codon | Drei Basen der mRNA. Sie stehen für eine Aminosäure oder für Stopp. | 545161
+Primer | Primer | Kurzes Startstück, an dem die DNA-Polymerase beginnt. | 482125
+Polymerase | DNA-Polymerase | Enzym, das einen neuen DNA-Strang baut. | 482125
+Histon | Histone | Eiweiße, um die sich die DNA wickelt. | 538241
+Introns | Introns | Stücke der frühen RNA, die herausgeschnitten werden. | 540152
+Exons | Exons | Stücke der RNA, die in der fertigen mRNA bleiben. | 540152
+Spleißen | Spleißen | Die Zelle schneidet Introns aus der RNA und verbindet die Exons. | 540152
+Ribosom | Ribosom | Maschine in der Zelle, die nach dem Bauplan der mRNA Eiweiß baut. | 545161
+cAMP | cAMP | Botenstoff in der Zelle. Er entsteht aus ATP und schaltet die Proteinkinase A an. | 535431
+G‑Protein | G‑Protein | Schalter an der Innenseite der Zellhaut. Er gibt das Signal eines Rezeptors weiter. | 518966
+Tyrosinkinase | Tyrosinkinase | Enzym, das Phosphat an die Aminosäure Tyrosin hängt. So startet es ein Signal. | 525983
+GLUT4 | GLUT4 | Zuckertür in Muskel, Herz und Fett. Insulin holt sie an die Oberfläche. | 525983
+Lysosom | Lysosom | Bläschen in der Zelle mit Enzymen, die Stoffe abbauen. | 563270
+Dystrophin | Dystrophin | Eiweiß im Muskel. Fehlt es, geht der Muskel nach und nach zugrunde. | 482346
+Ketonkörper|Ketone[^n]|Ketonen | Ketonkörper | Brennstoff, den die Leber aus Fett macht. Gehirn, Herz und Muskeln können ihn nutzen. | 493179
+Carnitin | Carnitin | Träger, der lange Fettsäuren in die Mitochondrien bringt. | 556002
+Alkalose | Alkalose | Zu wenig Säure im Körper. Im Blut steigt der pH-Wert über 7,45. | 507807
+Anionenlücke | Anionenlücke | Natrium minus Chlorid und Bikarbonat. Groß heißt: Eine zusätzliche Säure ist im Blut. | 507807
+Hepcidin | Hepcidin | Hormon der Leber. Es bremst, wie viel Eisen ins Blut kommt. | 448204
+Ferroportin | Ferroportin | Tür, durch die Eisen aus Darmzellen und Fresszellen ins Blut gelangt. | 448204
+Mannose-6-Phosphat | Mannose-6-Phosphat | Markierung, die Enzyme zum Lysosom schickt. | 563270
+Purin | Purine | Bausteine von DNA und RNA, zum Beispiel Adenin und Guanin. Beim Abbau entsteht Harnsäure. | 556079
+autosomal rezessiv|rezessiv | Autosomal rezessiv | Krank wird nur, wer das veränderte Gen von beiden Eltern bekommt. | 546620
