@@ -604,3 +604,111 @@ s 526070 430901
 + asthma | Schwerer Asthmaanfall, pCO₂
 t Danach:: Mehrere Tage Kortison als Tablette, Dauertherapie anpassen, Nachkontrolle.¶Merke:: Müde und pCO₂ steigt: Intensivstation.
 s 526070 430901
++ antipsychotika | An welchem Rezeptor
+t Wofür:: Schizophrenie, akute Manie und schwere Unruhe. Die zweite Generation hilft auch gegen Rückzug und Antriebslosigkeit, die Negativsymptome.¶Merke:: Weniger Dopamin dämpft Stimmen und Wahn, kostet aber oft Beweglichkeit.
+s 519503
++ antipsychotika | Welche Gruppe macht häufiger
+t Wer gefährdet ist:: Menschen, die so etwas schon einmal hatten, und alle mit hoher Dosis.¶Auch ohne Psychose:: Metoclopramid gegen Übelkeit kann dieselben Bewegungsstörungen machen.¶Merke:: Dystonie kommt zuerst, Spätdyskinesie zuletzt.
+s 534115 448207
++ antipsychotika | Warum steigt unter Haloperidol
+t Warum genau:: Dopamin ist die Bremse für Prolaktin. Fällt die Bremse weg, schüttet die Hirnanhangsdrüse mehr davon aus.¶Praxis:: Nach Regel, Milchfluss und Sexualität fragen, viele erzählen es nicht von selbst.
+s 519503
++ antipsychotika | Welches Antipsychotikum ist am ehesten
+t Vergleich:: Aripiprazol macht eher unruhig, Quetiapin müde, Ziprasidon fast kein Gewicht.¶Merke:: Olanzapin heißt Appetit, Gewicht und Müdigkeit.
+s 519503
++ antipsychotika | Welche gefährliche Blutbildveränderung
+t Weitere Gefahren:: Eine Entzündung des Herzmuskels in den ersten vier Wochen, Krampfanfälle und schwere Verstopfung bis zum Darmverschluss.¶Praxis:: Fieber oder Brustschmerz am Anfang nie abtun, Herz und Blutbild prüfen.
+s 535399
++ antipsychotika | Blickkrampf wenige Stunden
+t Zahlen:: Die Hälfte der Dystonien kommt in den ersten 48 Stunden, 90 % in den ersten 5 Tagen.¶Merke:: Dystonie nach neuem Antipsychotikum oder Metoclopramid heißt Anticholinergikum.
+s 534115
++ antipsychotika | Fieber, Rigor, Verwirrtheit
+t Labor:: Die Kreatinkinase (CK) steigt, weil Muskelzellen leiden.¶Neustart:: Frühestens zwei Wochen nach der Erholung, mit einem schwächeren Mittel, kleiner Dosis und ohne Lithium.
+s 482282
++ antipsychotika | Gesicherte Behandlungsresistenz
+t Der Preis:: Blutbildkontrollen, viel Speichel, Verstopfung und Gewichtszunahme.¶Tempo:: Man steigert langsam. Zu schnelles Steigern macht eher Krampfanfälle.
+s 535399
++ antipsychotika | Wie oft kontrolliert man
+t Warum so eng am Anfang:: In den ersten 18 Wochen ist das Risiko am höchsten.¶Was noch dazugehört:: In den ersten vier Wochen an die Herzmuskelentzündung denken. Sie kann wie eine Grippe aussehen.
+s 535399
++ antipsychotika | Innere Unruhe
+t Zeichen:: Ein Gefühl von Unruhe, meist in den Beinen. Man kann nicht stillsitzen.¶Falle:: Es sieht aus wie eine schlimmere Psychose. Erhöht man dann die Dosis, wird die Unruhe stärker.
+s 519543
++ antidepressiva | Was hemmen SSRI
+t Häufige Nebenwirkungen:: Übelkeit, schlechter Schlaf, Kopfschmerz und Störungen der Sexualität.¶Junge Menschen:: Bis 25 Jahre fragt man am Anfang gezielt nach Suizidgedanken.¶Geduld:: Bis zur vollen Wirkung vergehen bis zu 6 Wochen.
+s 554406
++ antidepressiva | Wie lange müssen Symptome
+t Häufigkeit:: In einem Jahr trifft es etwa 7 von 100 Menschen, junge Erwachsene öfter als Ältere.¶Hilfe:: Fast 60 % suchen keine Hilfe, oft aus Scham oder wegen falscher Vorstellungen.
+s 430847
++ antidepressiva | Unruhe, Schwitzen, Klonus
+t Die Dreiergruppe:: Verändertes Bewusstsein, überaktive Muskeln und ein entgleistes vegetatives Nervensystem.¶Zeitpunkt:: Meist 6 bis 24 Stunden nach einem neuen Mittel, einer höheren Dosis oder einer Überdosis.
+s 482377
++ antidepressiva | Trizyklika-Vergiftung
+t Weitere Zeichen:: Schneller Puls, weite Pupillen, trockene Haut, Harnverhalt, Verwirrtheit und niedriger Blutdruck.¶Mechanismus der Krämpfe:: Trizyklika blockieren auch GABA-A-Rezeptoren, die Bremse im Gehirn.
+s 430931
++ antidepressiva | Serotoninsyndrom oder malignes
+t Labor beim NMS:: Hohe Kreatinkinase und viele weiße Blutzellen.¶Merke:: Klonus und Durchfall sprechen für Serotonin, steife Muskeln für das Antipsychotikum.
+s 482377 482282
++ antidepressiva | Besonders riskant
+t Merke:: Zwei Mittel mit Serotonin sind eines zu viel. Auch eine höhere Dosis oder ein Mittel, das den Abbau bremst, kann es auslösen.
+s 482377
++ antikoagulanzien | Gegen welches Vitamin
+t Tempo:: Der INR steigt schon nach 36 bis 72 Stunden, der volle Schutz kommt aber erst nach 5 bis 7 Tagen. Bis dahin gibt man bei einer frischen Thrombose Heparin dazu.¶Mechanische Klappe:: In Mitralposition liegt das Ziel höher, bei einem INR von 3.
+s 470313 538247
++ antikoagulanzien | Was hemmt Dabigatran
+t Ausscheidung:: Dabigatran verlässt den Körper vor allem über die Niere, Apixaban nur zu etwa 27 %.¶Einnahme:: Apixaban zweimal am Tag. Rivaroxaban in der Behandlungsdosis mit dem Essen.
+s 507910 557502
++ antikoagulanzien | Womit antagonisiert man
+t Vorsicht mit Protamin:: Blutdruck und Puls können fallen, Allergien kommen vor. Gefährdet sind Menschen mit Fischallergie und wer schon einmal Protamin bekam.¶Niedermolekulares Heparin:: Hier hebt Protamin die Wirkung nur teilweise auf.
+s 547753
++ antikoagulanzien | Thrombozytenabfall ab etwa Tag 5
+t Weitere Nebenwirkungen von Heparin:: Blutung, hohes Kalium, Haarausfall und bei langer Gabe Knochenschwund.
+s 538247
++ opioide | Welcher Rezeptor vermittelt
+t Was in der Zelle passiert:: Kaliumkanäle öffnen sich, die Nervenzelle beruhigt sich und meldet weniger Schmerz.¶Weitere Nebenwirkungen:: Übelkeit, Juckreiz und bei langer Einnahme Gewöhnung.¶Paradox:: Selten macht ein Opioid auf Dauer schmerzempfindlicher.
+s 459161 470415
++ opioide | Welches Antidot gibt man
+t Tempo:: In die Vene gegeben wirkt es oft schon nach einer Minute.¶Andere Wege:: Auch in den Muskel, unter die Haut, in den Knochen oder in die Nase.
+s 441910
++ opioide | An welche Nebenwirkung
+t Merke:: Opioid verschreiben heißt Abführmittel gleich mitdenken.
+s 459161
++ opioide | Nach Naloxon wieder wach
+t Halbwertszeit:: Als Nasenspray etwa zwei Stunden, gespritzt noch kürzer.¶Merke:: Wach nach Naloxon heißt noch nicht über den Berg.
+s 441910
++ opioide | Warum ist Morphin bei Niereninsuffizienz
+t Auch meiden:: Bei Gallenkolik, denn Morphin kann den Gallengang verkrampfen.¶Kreislauf:: Es setzt Histamin frei, der Blutdruck kann fallen.
+s 526115
++ opioide | Welches Enzym macht aus Codein
+t Gefahr für Kinder:: Kinder mit ultraschnellem Abbau sind nach Codein gestorben. Auch über die Muttermilch gab es Todesfälle.
+s 526029
++ opioide | Was ist Buprenorphin
+t Anwendung:: Unter die Zunge, weil Darm und Leber es sonst stark abbauen.¶Weiterer Einsatz:: Behandlung der Opioidabhängigkeit.
+s 459126
++ anaphylaxie | Wichtigstes Medikament bei
+t Woran man sie erkennt:: Rasch Quaddeln oder Schwellung, dazu Luftnot, Blutdruckabfall oder heftige Beschwerden im Bauch.¶Was gefährlich ist:: Die erste Stunde. In ihr passieren die meisten Todesfälle.
+s 482124
++ anaphylaxie | Welche Rezeptoren aktiviert
+t Dosis entscheidet:: Kleine Mengen reizen vor allem β-Rezeptoren, größere auch α-Rezeptoren an den Gefäßen.¶Nebenwirkungen:: Herzrasen, Zittern, Angst, Kopfschmerz, hoher Blutdruck.
+s 482160
++ anaphylaxie | Wann misst man Serum-Tryptase
+t Mechanismus der Anaphylaxie:: Das Allergen verbindet IgE auf den Mastzellen. Sie schütten Histamin, Tryptase und andere Stoffe aus.
+s 482124
++ anaphylaxie | Zweite Welle
+t Zahlen:: Laut StatPearls in bis zu 20 % der Fälle, am häufigsten 8 bis 11 Stunden später.¶Merke:: Nach einer Anaphylaxie gibt es einen Autoinjektor mit und eine Übung, wie man ihn benutzt.
+s 482124
++ antibiotika | Häufigster Erreger von Harnwegs
+t Weg der Keime:: Sie wandern vom Darm über die Harnröhre in die Blase. Weil sie bei Frauen kurz ist, trifft es sie öfter.¶Risiken:: Sex, neue Partner, Spermizide, Wechseljahre und Diabetes.
+s 470195
++ antibiotika | Welches Antibiotikum wird bei Zystitis nur
+t Nitrofurantoin:: Es sammelt sich in der Blase und schont die Darmflora. Mit dem Essen kommt 40 % mehr im Urin an. Bei schwacher Niere ist es verboten.¶Selten:: Nitrofurantoin kann die Lunge schädigen.
+s 470526
++ antibiotika | Welche Gruppe ist bei unkomplizierter
+t Nebenwirkungen der Fluorchinolone:: Sehnenriss, Nervenschäden, Störungen der Psyche. Eine Myasthenia gravis kann schlechter werden.
+s 535454
++ antibiotika | Bakterien im Urin, aber keine
+t Wo es häufig ist:: Bei Älteren und bei Menschen mit Blasenkatheter. Oft leert sich die Blase nicht ganz.¶Merke:: Man behandelt Menschen, nicht den Urinbefund.
+s 441848
++ antibiotika | Leichte bis mittelschwere Pyelonephritis
+t Zeichen:: Fieber, Flankenschmerz und Übelkeit, dazu oft Brennen beim Wasserlassen.¶Gefahr:: Abszesse und Narben in der Niere, wenn man zu spät behandelt.
+s 519537
