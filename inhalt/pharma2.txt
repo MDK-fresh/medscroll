@@ -2,455 +2,455 @@
 ## betalaktame | Penicilline und Cephalosporine
 ? 1 | Penicillin: Was baut das Bakterium nicht mehr fertig? | Die Zellwand | Die DNA | Die Geißel
 w Penicillin verhindert, dass sich die Bausteine der Wand vernetzen.
-t Die Zellwand vieler Bakterien besteht aus Peptidoglykan, einem Netz aus Zuckerketten und kurzen Eiweißbrücken. Es hält das Bakterium stabil.¶Penicilline setzen sich auf die Enzyme, die diese Brücken knüpfen. Diese Enzyme heißen Penicillin-bindende Proteine. Ohne Vernetzung stirbt das Bakterium. So etwas nennt man bakterizid.
+t Zellwand:: Die Zellwand vieler Bakterien besteht aus Peptidoglykan, einem Netz aus Zuckerketten und kurzen Eiweißbrücken. Es hält das Bakterium stabil.¶Mechanismus:: Penicilline setzen sich auf die Enzyme, die diese Brücken knüpfen. Diese Enzyme heißen Penicillin-bindende Proteine. Ohne Vernetzung stirbt das Bakterium. So etwas nennt man bakterizid.¶Wogegen:: Streptokokken, Syphilis und viele Keime im Mund. Gegen die meisten Staphylokokken hilft einfaches Penicillin nicht mehr.¶Nebenwirkungen:: Durchfall, Ausschlag, selten eine schwere Allergie.¶Merke:: β-Laktame treffen die Wand. Menschen haben keine, darum sind sie gut verträglich.
 d { s: ['Penicillin', 'Vernetzung blockiert', 'Bakterium stirbt'], h: 1 }
 s 554560 482250 545311
 ! 554560 cross-link ;; 482250 bactericidal ;; 545311 mechanical stab
 ? 1 | Womit machen sich viele Bakterien gegen Penicillin unempfindlich? | β-Laktamase | Katalase | Urease
 w Das Enzym spaltet den β-Laktam-Ring.
-t Der β-Laktam-Ring ist der wirksame Kern von Penicillinen, Cephalosporinen und Carbapenemen. Ist er zerstört, wirkt das Mittel nicht mehr.¶Andere Wege zur Resistenz sind Pumpen, die das Antibiotikum hinauswerfen, und eine dichtere Außenhülle, die es gar nicht erst hineinlässt.
+t Mechanismus:: Der β-Laktam-Ring ist der wirksame Kern von Penicillinen, Cephalosporinen und Carbapenemen. Ist er zerstört, wirkt das Mittel nicht mehr.¶Andere Wege:: Andere Wege zur Resistenz sind Pumpen, die das Antibiotikum hinauswerfen, und eine dichtere Außenhülle, die es gar nicht erst hineinlässt.¶Beispiele:: Staphylokokken, E. coli und Klebsiellen.¶Stärkere Varianten:: ESBL spalten auch viele Cephalosporine. Dann nimmt man oft ein Carbapenem.¶MRSA ist anders:: Dort ist das Zielenzym verändert, nicht das Antibiotikum zerstört.
 d { s: ['β-Laktamase', 'Ring gespalten', 'keine Wirkung'], h: 0 }
-s 513277 545311
+s 513277 545311 557592
 ! 513277 lactamases&ring ;; 513277 efflux
 ? 2 | Wozu gibt man Clavulansäure zu Amoxicillin? | Hemmt die β-Laktamase | Schützt den Magen | Wirkt länger
 w Allein tötet sie keine Bakterien.
-t Clavulansäure bindet sich fest an das Enzym β-Laktamase und legt es lahm. So bleibt der β-Laktam-Ring von Amoxicillin heil.¶Damit wirkt die Kombination auch gegen viele Bakterien, die dieses Enzym bilden. Weitere Hemmstoffe dieser Art sind Sulbactam, Tazobactam und Avibactam.
+t Mechanismus:: Clavulansäure bindet sich fest an das Enzym β-Laktamase und legt es lahm. So bleibt der β-Laktam-Ring von Amoxicillin heil.¶Partner:: Damit wirkt die Kombination auch gegen viele Bakterien, die dieses Enzym bilden. Weitere Hemmstoffe dieser Art sind Sulbactam, Tazobactam und Avibactam.¶Einsatz:: Tierbisse, Nebenhöhlen, Ohren, Lunge und Haut.¶Nebenwirkungen:: Häufiger Durchfall als mit Amoxicillin allein. Selten staut sich die Galle, und die Haut wird gelb.
 d { z: [['Amoxicillin', 'tötet'], ['Clavulansäure', 'schützt', 1]] }
 s 482250 545311
 ! 482250 irreversibly ;; 482250 lack inherent ;; 545311 clavulanic&avibactam
 ? 2 | Mandeln dick, nach Amoxicillin überall Ausschlag. Was steckt oft dahinter? | Pfeiffersches Drüsenfieber | Schwere Penicillinallergie | Masern trotz Impfung
 w Der Ausschlag ist meist keine echte Penicillinallergie.
-t Beim Pfeifferschen Drüsenfieber, der infektiösen Mononukleose, bekommen fast alle unter Amoxicillin einen fleckigen Ausschlag.¶Das ist eine verzögerte Reaktion über T-Zellen, der Typ IV. Eine gefährliche Sofortallergie vom Typ I ist es nicht. Deshalb lohnt es sich, eine „Penicillinallergie“ aus der Kindheit später zu überprüfen.
+t Krankheit:: Beim Pfeifferschen Drüsenfieber, der infektiösen Mononukleose, bekommen fast alle unter Amoxicillin einen fleckigen Ausschlag.¶Einordnung:: Das ist eine verzögerte Reaktion über T-Zellen, der Typ IV. Eine gefährliche Sofortallergie vom Typ I ist es nicht. Deshalb lohnt es sich, eine „Penicillinallergie“ aus der Kindheit später zu überprüfen.¶Woran man die Mononukleose erkennt:: Fieber, dicke Mandeln, geschwollene Lymphknoten, große Müdigkeit, oft eine große Milz.¶Antibiotikum hilft nicht:: Der Auslöser ist das Epstein-Barr-Virus.¶Echte Sofortallergie:: Quaddeln, Luftnot und Blutdruckabfall kurz nach der Einnahme.
 d { s: ['Drüsenfieber', 'Amoxicillin', 'fleckiger Ausschlag'], h: 2 }
-s 482250 459320
+s 482250 459320 470387
 ! 482250 mononucleosis ;; 482250 childhood
 ? 3 | „Penicillinallergie“: Wie viele vertragen es trotzdem? | Über 90 % | Etwa 30 % | Unter 5 %
 w Die meisten Einträge halten einer Prüfung nicht stand.
-t Rund 10 % der Befragten berichten von einer Penicillinallergie. In Untersuchungen vertragen mehr als 90 % von ihnen das Mittel.¶Wichtig sind vier Fragen: Wie lange ist es her? War es eine Anaphylaxie oder ein Angioödem? Eine schwere Hautreaktion? Musste behandelt werden? Daraus entsteht der PEN-FAST-Wert, mit dem man das Risiko abschätzt.
+t Zahlen:: Rund 10 % der Befragten berichten von einer Penicillinallergie. In Untersuchungen vertragen mehr als 90 % von ihnen das Mittel.¶Vier Fragen:: Wichtig sind vier Fragen: Wie lange ist es her? War es eine Anaphylaxie oder ein Angioödem? Eine schwere Hautreaktion? Musste behandelt werden? Daraus entsteht der PEN-FAST-Wert, mit dem man das Risiko abschätzt.¶Warum prüfen:: Wer den Eintrag behält, bekommt oft breitere Mittel. Das fördert Resistenzen und C. difficile.¶Wie prüfen:: Bei niedrigem Risiko mit einer Testdosis Amoxicillin unter Aufsicht, sonst zuerst Hauttest.
 d { b: [['vertragen es', 90, '> 90 %'], ['echte Allergie', 10, '< 10 %']], h: 0 }
 s 459320
 ! 459320 more than 90% ;; 459320 PEN-FAST
 ? 3 | Welches Cephalosporin kommt gut ins Gehirnwasser? | Ceftriaxon | Cefazolin | Cefalexin
 w Deshalb nutzt man es bei bakterieller Meningitis.
-t Cephalosporine teilt man in Generationen ein. Die dritte Generation, zu der Ceftriaxon und Cefotaxim gehören, überwindet als Infusion die Blut-Hirn-Schranke.¶Ceftriaxon wird auch bei Gonorrhö und schwerer Borreliose eingesetzt. Es verlässt den Körper zum Teil über die Galle und kann dort Schlamm bilden, der wie eine Gallenkolik wirkt.
+t Generationen:: Cephalosporine teilt man in Generationen ein. Die dritte Generation, zu der Ceftriaxon und Cefotaxim gehören, überwindet als Infusion die Blut-Hirn-Schranke.¶Ceftriaxon:: Ceftriaxon wird auch bei Gonorrhö und schwerer Borreliose eingesetzt. Es verlässt den Körper zum Teil über die Galle und kann dort Schlamm bilden, der wie eine Gallenkolik wirkt.¶Überblick:: 1. Generation Haut und Staphylokokken, 3. Generation mehr gramnegative Keime, 4. Generation auch Pseudomonas, 5. Generation auch MRSA.¶Vorsicht bei Neugeborenen:: Ceftriaxon verdrängt Bilirubin vom Albumin, und mit Kalzium bildet es Kristalle.
 d { p: ['Meningitis', 'Gonorrhö', 'Borreliose'], h: 0, t: 'Ceftriaxon hilft bei' }
 s 551517
 ! 551517 blood-brain ;; 551517 gonorrhea ;; 551517 sludge
 ? 3 | Meningitis: Wogegen braucht man Ampicillin? | Listerien | Pneumokokken | Meningokokken
 w Listerien sind gegen alle klassischen Cephalosporine resistent.
-t Listeria monocytogenes ist ein Bakterium aus Lebensmitteln. Es trifft vor allem Ältere, Schwangere, Neugeborene und Menschen mit schwacher Abwehr.¶Man behandelt mit Ampicillin oder Amoxicillin in die Vene. Bei Penicillinallergie ist Cotrimoxazol die Alternative.
+t Erreger:: Listeria monocytogenes ist ein Bakterium aus Lebensmitteln. Es trifft vor allem Ältere, Schwangere, Neugeborene und Menschen mit schwacher Abwehr.¶Therapie:: Man behandelt mit Ampicillin oder Amoxicillin in die Vene. Bei Penicillinallergie ist Cotrimoxazol die Alternative.¶Merke die Lücken der Cephalosporine:: Listerien und Enterokokken, meist auch MRSA.¶Quelle:: Zum Beispiel Weichkäse aus Rohmilch.¶In der Schwangerschaft:: Besonders gefährlich für das ungeborene Kind.
 d { z: [['Ceftriaxon', 'wirkt nicht'], ['Ampicillin', 'wirkt', 1]], t: 'gegen Listerien' }
 s 534838
 ! 534838 uniformly ;; 534838 penicillin allergy ;; 534838 pregnan&older|neonat
 ? 4 | Welches Cephalosporin wirkt auch gegen MRSA? | Ceftarolin | Ceftriaxon | Cefuroxim
 w Ceftarolin gehört zur fünften Generation.
-t MRSA ist ein Staphylococcus aureus, der gegen fast alle β-Laktame resistent ist. Er trägt das Gen mecA auf einem beweglichen Stück DNA.¶Zur fünften Generation gehören Ceftarolin und Ceftobiprol. Ältere Cephalosporine wirken gegen MRSA nicht.
+t MRSA:: MRSA ist ein Staphylococcus aureus, der gegen fast alle β-Laktame resistent ist. Er trägt das Gen mecA auf einem beweglichen Stück DNA.¶Wirkung:: Zur fünften Generation gehören Ceftarolin und Ceftobiprol. Ältere Cephalosporine wirken gegen MRSA nicht.¶Warum andere versagen:: mecA baut ein verändertes Bindeprotein (PBP2a). β-Laktame passen nicht mehr. Ceftarolin schon.¶Andere Mittel gegen MRSA:: Vancomycin, Linezolid, Daptomycin.
 d { p: ['1.', '2.', '3.', '4.', '5. Generation'], h: 4, t: 'Wirkung gegen MRSA' }
 s 551517 482221
 ! 551517 unique&MRSA|unique ;; 551517 ceftobiprole ;; 482221 mecA&mobile
 ? 4 | Alter Mensch mit Nierenschwäche wird unter Cefepim verwirrt. Ursache? | Cefepim reichert sich an | Zu wenig Cefepim | Eine Penicillinallergie
 w Zu viel Cefepim schadet dem Gehirn.
-t Cefepim ist ein Cephalosporin der vierten Generation. Es wird über die Niere ausgeschieden. Arbeitet sie schlecht, steigt der Spiegel und das Mittel wird neurotoxisch, also giftig für Nervenzellen.¶Deshalb passt man die Dosis an die Nierenfunktion an. Auch Imipenem kann in hoher Dosis bei Nierenschwäche Krampfanfälle auslösen.
+t Mechanismus:: Cefepim ist ein Cephalosporin der vierten Generation. Es wird über die Niere ausgeschieden. Arbeitet sie schlecht, steigt der Spiegel und das Mittel wird neurotoxisch, also giftig für Nervenzellen.¶Vorbeugen:: Deshalb passt man die Dosis an die Nierenfunktion an. Auch Imipenem kann in hoher Dosis bei Nierenschwäche Krampfanfälle auslösen.¶Zeichen:: Verwirrtheit, Muskelzucken, Schläfrigkeit, Krampfanfälle.¶Was tun:: Absetzen oder die Dosis an die Niere anpassen. Dialyse entfernt das Mittel zum Teil.¶Stärke von Cefepim:: Es wirkt auch gegen Pseudomonas.
 d { s: ['Niere schwach', 'Cefepim steigt', 'Verwirrtheit'], h: 1 }
-s 551517 545311
+s 551517 545311 542232
 ! 551517 cefepime&neurotox ;; 545311 imipenem&seizure
 ? 5 | Syphilis: Fieber wenige Stunden nach Penicillin. Was ist das? | Jarisch-Herxheimer-Reaktion | Penicillinallergie | Therapieversagen
 w Sie klingt meist nach 12 bis 24 Stunden von selbst ab.
-t Die Reaktion ist eine akute Entzündung in den ersten 24 Stunden nach Beginn eines Antibiotikums. Sie kommt bei Infektionen mit Spirochäten vor. Das sind schraubenförmige Bakterien wie die Erreger von Syphilis, Borreliose und Leptospirose.¶Meist reicht es, zu beobachten und die Beschwerden zu lindern.
+t Mechanismus:: Die Reaktion ist eine akute Entzündung in den ersten 24 Stunden nach Beginn eines Antibiotikums. Sie kommt bei Infektionen mit Spirochäten vor. Das sind schraubenförmige Bakterien wie die Erreger von Syphilis, Borreliose und Leptospirose.¶Therapie:: Meist reicht es, zu beobachten und die Beschwerden zu lindern.¶Zeichen:: Fieber, Schüttelfrost, Kopf- und Muskelschmerz, der Ausschlag wird kurz stärker.¶Wichtig:: Es ist keine Allergie gegen Penicillin.¶Schwangere:: Bis zu 40 % bekommen die Reaktion, wenn man Syphilis behandelt.
 d { l: [['Penicillin', 'Start'], ['< 24 h', 'Fieber', 1], ['+ 12–24 h', 'vorbei']] }
 s 557820
 ! 557820 within 24 hours ;; 557820 12 to 24 ;; 557820 discontinu|continue
 F Kreuzallergie | Aztreonam und Penicillin: Eine bedeutsame Kreuzallergie ist nicht bekannt.
-t Eine Kreuzallergie heißt: Wer auf ein Mittel allergisch ist, reagiert auch auf ein ähnliches. Zwischen Penicillin und Cephalosporinen schätzte man das Risiko früher auf 8 %.¶Heute weiß man: Es kommt vor allem auf die Seitenketten an, nicht auf den gemeinsamen β-Laktam-Ring. Auch zu Carbapenemen ist das Risiko gering.
+t Begriff:: Eine Kreuzallergie heißt: Wer auf ein Mittel allergisch ist, reagiert auch auf ein ähnliches. Zwischen Penicillin und Cephalosporinen schätzte man das Risiko früher auf 8 %.¶Heute:: Heute weiß man: Es kommt vor allem auf die Seitenketten an, nicht auf den gemeinsamen β-Laktam-Ring. Auch zu Carbapenemen ist das Risiko gering.¶Praxis:: Bei schwerer Penicillinallergie wählt man ein Cephalosporin mit anderer Seitenkette.¶Ausnahme bei Aztreonam:: Ceftazidim hat dieselbe Seitenkette. Wer darauf allergisch ist, soll Aztreonam meiden.
 d { z: [['Ring', 'gemeinsam'], ['Seitenkette', 'entscheidet', 1]] }
 s 459320
 ! 459320 aztreonam&cross ;; 459320 8% ;; 459320 side chains ;; 459320 carbapenems&low
 ## proteinsynthese | Makrolide, Tetrazykline und Co.
 ? 1 | Doxycyclin, Azithromycin, Gentamicin: Wo greifen alle drei an? | Am Ribosom | An der Zellwand | An der DNA
 w Dort baut das Bakterium seine Proteine.
-t Ribosomen übersetzen Boten-RNA in Proteine. Bakterien haben andere Ribosomen als Menschen, mit einer 30S- und einer 50S-Untereinheit.¶An 30S binden Tetrazykline wie Doxycyclin und Aminoglykoside wie Gentamicin. An 50S binden Makrolide wie Azithromycin, dazu Clindamycin und Linezolid.
+t Ribosom:: Ribosomen übersetzen Boten-RNA in Proteine. Bakterien haben andere Ribosomen als Menschen, mit einer 30S- und einer 50S-Untereinheit.¶Zuordnung:: An 30S binden Tetrazykline wie Doxycyclin und Aminoglykoside wie Gentamicin. An 50S binden Makrolide wie Azithromycin, dazu Clindamycin und Linezolid.¶Merkspruch:: Buy AT 30, CELL at 50: Aminoglykoside und Tetrazykline an 30S, Chloramphenicol, Erythromycin, Linezolid und Clindamycin an 50S.¶Hemmen oder töten:: Die meisten bremsen nur das Wachstum. Aminoglykoside töten.
 d { z: [['30S', 'Doxycyclin, Gentamicin'], ['50S', 'Azithromycin, Clindamycin']] }
 s 551495 555888 541105 519574
 ! 551495 50S ;; 555888 30S ;; 541105 30S ;; 519574 50S
 ? 1 | Doxycyclin im Sommer: Worauf achten? | Sonnenschutz | Weniger trinken | Kein Obst
 w Doxycyclin macht die Haut lichtempfindlich.
-t Schon wenig Sonne kann unter Doxycyclin einen starken Sonnenbrand auslösen. Das nennt man phototoxische Reaktion.¶Die Tablette nimmt man mit viel Wasser. Bleibt sie in der Speiseröhre hängen, kann sie dort Entzündungen und Geschwüre machen.
+t Haut:: Schon wenig Sonne kann unter Doxycyclin einen starken Sonnenbrand auslösen. Das nennt man phototoxische Reaktion.¶Speiseröhre:: Die Tablette nimmt man mit viel Wasser. Bleibt sie in der Speiseröhre hängen, kann sie dort Entzündungen und Geschwüre machen.¶Einsatz:: Borreliose, Chlamydien, Akne, Malaria-Vorbeugung, atypische Pneumonie.¶Praxis:: Aufrecht bleiben nach dem Schlucken, Sonnenschutz, nicht mit Milch.¶Nebenwirkung:: Übelkeit. Essen dazu hilft.
 d { p: ['Sonne meiden', 'viel Wasser', 'nicht mit Kalzium'], h: 0 }
 s 555888
 ! 555888 phototoxic ;; 555888 without water
 ? 2 | Warum bekommen kleine Kinder kaum Tetrazykline? | Zähne verfärben sich | Haare fallen aus | Milz schwillt an
 w Tetrazykline lagern sich in wachsende Zähne ein.
-t Die Zähne werden dauerhaft gelb oder braun, außerdem kann das Knochenwachstum gebremst werden. Das gilt vor allem für Kinder unter 8 Jahren und für das Ungeborene.¶Deshalb gibt man Tetrazykline auch in der Schwangerschaft nicht. Ausnahmen gibt es bei lebensbedrohlichen Infektionen ohne andere Möglichkeit.
+t Schaden:: Die Zähne werden dauerhaft gelb oder braun, außerdem kann das Knochenwachstum gebremst werden. Das gilt vor allem für Kinder unter 8 Jahren und für das Ungeborene.¶Schwangerschaft:: Deshalb gibt man Tetrazykline auch in der Schwangerschaft nicht. Ausnahmen gibt es bei lebensbedrohlichen Infektionen ohne andere Möglichkeit.¶Mechanismus:: Tetrazykline binden Kalzium und werden mit ihm in Zahn und Knochen eingebaut.
 d { s: ['Tetrazyklin', 'Zahn wächst', 'gelb-braun'], h: 2 }
 s 549905 555888
 ! 549905 yellow ;; 549905 under the age of eight ;; 555888 life-threatening
 ? 2 | Azithromycin: Was kann sich im EKG verlängern? | QT-Zeit | PQ-Zeit | P-Welle
 w Bei schon verlängerter QT-Zeit meidet man Makrolide.
-t Die QT-Zeit ist die Zeit, in der sich die Herzkammern erregen und wieder erholen. Wird sie zu lang, droht eine gefährliche Rhythmusstörung.¶Häufiger sind Übelkeit und Durchfall. Makrolide reizen nämlich die Rezeptoren für Motilin, ein Hormon, das den Darm in Bewegung bringt.
+t QT-Zeit:: Die QT-Zeit ist die Zeit, in der sich die Herzkammern erregen und wieder erholen. Wird sie zu lang, droht eine gefährliche Rhythmusstörung.¶Häufiger:: Häufiger sind Übelkeit und Durchfall. Makrolide reizen nämlich die Rezeptoren für Motilin, ein Hormon, das den Darm in Bewegung bringt.¶CYP3A4:: Erythromycin hemmt es, Azithromycin kaum.¶Einsatz:: Atypische Pneumonie, Chlamydien, Keuchhusten, Ersatz bei Penicillinallergie.¶Vorher fragen:: Herzkrankheit, andere QT-Mittel, niedriges Kalium.
 d { p: ['QT länger', 'Übelkeit', 'Durchfall'], h: 0 }
 s 551495
 ! 551495 QT&prolong ;; 551495 motilin
 ? 2 | Gentamicin: Welche zwei Organe leiden am ehesten? | Ohr und Niere | Leber und Milz | Herz und Lunge
 w Man sagt: ototoxisch und nephrotoxisch.
-t Im Innenohr gehen Sinneszellen zugrunde. Ein hoher Pfeifton kann das erste Zeichen sein, dazu Schwindel. Der Hörverlust bleibt oft für immer.¶In der Niere sammelt sich das Mittel in den Zellen des proximalen Tubulus. Dieser Schaden bildet sich meist zurück.
+t Ohr:: Im Innenohr gehen Sinneszellen zugrunde. Ein hoher Pfeifton kann das erste Zeichen sein, dazu Schwindel. Der Hörverlust bleibt oft für immer.¶Niere:: In der Niere sammelt sich das Mittel in den Zellen des proximalen Tubulus. Dieser Schaden bildet sich meist zurück.¶Schutz:: Spiegel und Nierenwerte messen und so kurz wie möglich geben.¶Risiko steigt mit:: Alter, Nierenschwäche, Vancomycin, Schleifendiuretika.
 d { z: [['Ohr', 'oft bleibend', 1], ['Niere', 'meist umkehrbar']] }
 s 541105 557550
 ! 541105 irreversible ;; 541105 reversible ;; 557550 tinnitus ;; 557550 proximal
 ? 3 | Myasthenia gravis: Welche Antibiotika meidet man? | Aminoglykoside | Penicilline | Cephalosporine
 w Sie bremsen die Übertragung vom Nerv auf den Muskel.
-t Bei Myasthenia gravis greifen Antikörper die Verbindung zwischen Nerv und Muskel an. Die Muskeln ermüden schnell.¶Aminoglykoside können diese Übertragung zusätzlich blockieren, und die Schwäche nimmt zu. Auch Fluorchinolone können eine Myasthenie verschlechtern.
+t Krankheit:: Bei Myasthenia gravis greifen Antikörper die Verbindung zwischen Nerv und Muskel an. Die Muskeln ermüden schnell.¶Wirkung:: Aminoglykoside können diese Übertragung zusätzlich blockieren, und die Schwäche nimmt zu. Auch Fluorchinolone können eine Myasthenie verschlechtern.¶Warnzeichen:: Luftnot, Schluckstörung, Doppelbilder, hängende Lider.¶Merke:: Myasthenie: vor jedem neuen Mittel nachsehen.
 d { s: ['Nerv', 'Übertragung blockiert', 'Muskel schwach'], h: 1 }
 s 541105 535454
 ! 541105 myasthenia ;; 535454 myasthenia
 ? 3 | Durchfall mit Bauchkrämpfen nach Clindamycin. Woran denkst du? | Clostridioides difficile | Neu aufgetretene Zöliakie | Reizdarmsyndrom
 w Das Antibiotikum stört die Darmflora, der Keim breitet sich aus.
-t Clostridioides difficile bildet Giftstoffe, die Toxine A und B. Sie schädigen die Darmschleimhaut. Der Verlauf reicht von leichtem Durchfall bis zur lebensbedrohlichen Kolitis.¶Clindamycin setzt man bei Verdacht möglichst ab. Auch viele andere Antibiotika können das auslösen.
+t Mechanismus:: Clostridioides difficile bildet Giftstoffe, die Toxine A und B. Sie schädigen die Darmschleimhaut. Der Verlauf reicht von leichtem Durchfall bis zur lebensbedrohlichen Kolitis.¶Vorgehen:: Clindamycin setzt man bei Verdacht möglichst ab. Auch viele andere Antibiotika können das auslösen.¶Risiko:: Alter, Krankenhaus, Säureblocker, viele Antibiotika.¶Test:: Toxin im Stuhl, aber nur bei Durchfall.¶Therapie:: Fidaxomicin oder Vancomycin zum Schlucken.¶Einsatz von Clindamycin:: Haut, Knochen, Zähne und Anaerobier.
 d { s: ['Darmflora gestört', 'C. difficile wächst', 'Toxine A und B'], h: 1 }
-s 519574 431054
+s 519574 431054 470319
 ! 519574 toxins ;; 519574 overgrows ;; 519574 discontinuation
 ? 4 | Baby bekam Erythromycin, jetzt Erbrechen im Schwall. Verdacht? | Pylorusstenose | Zwölffingerdarmgeschwür | Kuhmilchallergie
 w Makrolide erhöhen bei Neugeborenen dieses Risiko.
-t Bei der Pylorusstenose verdickt sich der Muskel am Magenausgang. Die Milch kommt nicht weiter und wird im Schwall erbrochen.¶Makrolide wirken auf Motilinrezeptoren und regen so die Bewegungen von Magen und Darm an. Bei Neugeborenen wägt man sie deshalb besonders sorgfältig ab.
+t Krankheit:: Bei der Pylorusstenose verdickt sich der Muskel am Magenausgang. Die Milch kommt nicht weiter und wird im Schwall erbrochen.¶Mechanismus:: Makrolide wirken auf Motilinrezeptoren und regen so die Bewegungen von Magen und Darm an. Bei Neugeborenen wägt man sie deshalb besonders sorgfältig ab.¶Typisch:: Alter von etwa drei bis sechs Wochen, Hunger direkt nach dem Erbrechen, tastbare Olive am Oberbauch.¶Labor:: Chlorid und Kalium niedrig, Blut basisch.¶Therapie:: Erst Salze ausgleichen, dann den Muskel spalten.
 d { s: ['Magen', 'Pylorus eng', 'Darm'], h: 1 }
-s 551495
+s 551495 555931
 ! 551495 pyloric
 ? 4 | Welcher Test deckt versteckte Clindamycin-Resistenz auf? | D-Test | Elek-Test | Tine-Test
 w Wichtig bei Staphylokokken, die gegen Erythromycin resistent sind.
-t Makrolide und Clindamycin binden an derselben Stelle des Ribosoms. Manche Bakterien, die gegen Makrolide resistent sind, sind es dadurch auch gegen Clindamycin. Das nennt man Kreuzresistenz.¶Der D-Test wird bei Staphylokokken und β-hämolysierenden Streptokokken empfohlen.
+t Kreuzresistenz:: Makrolide und Clindamycin binden an derselben Stelle des Ribosoms. Manche Bakterien, die gegen Makrolide resistent sind, sind es dadurch auch gegen Clindamycin. Das nennt man Kreuzresistenz.¶Empfehlung:: Der D-Test wird bei Staphylokokken und β-hämolysierenden Streptokokken empfohlen.¶So geht er:: Man legt Erythromycin und Clindamycin nebeneinander auf die Platte. Wird der Hof um Clindamycin zum D, ist der Keim versteckt resistent.¶Folge:: Clindamycin nicht nehmen, auch wenn es im Test wirksam aussieht.
 d { z: [['Makrolid', 'resistent'], ['Clindamycin', 'D-Test!', 1]] }
 s 519574
 ! 519574 D-zone ;; 519574 cross-resistance
 ? 5 | Baby wird unter Chloramphenicol grau und kalt. Was fehlt ihm? | Reife Glucuronidierung | Vitamin K | Reife Thrombozyten
 w Die unreife Leber kann das Mittel nicht abbauen.
-t Das heißt Gray-Syndrom. Die Leber koppelt Chloramphenicol sonst an Glucuronsäure, damit es ausgeschieden werden kann. Bei Neugeborenen reicht dafür weder die Leber noch die Niere.¶Eine andere gefürchtete Folge von Chloramphenicol ist die aplastische Anämie: Das Knochenmark stellt die Blutbildung ein.
+t Gray-Syndrom:: Das heißt Gray-Syndrom. Die Leber koppelt Chloramphenicol sonst an Glucuronsäure, damit es ausgeschieden werden kann. Bei Neugeborenen reicht dafür weder die Leber noch die Niere.¶Knochenmark:: Eine andere gefürchtete Folge von Chloramphenicol ist die aplastische Anämie: Das Knochenmark stellt die Blutbildung ein.¶Zeichen:: Aufgeblähter Bauch, Erbrechen, niedrige Temperatur, Kreislaufversagen.¶Therapie:: Sofort absetzen.¶Zwei Arten am Knochenmark:: Die eine hängt von der Dosis ab und erholt sich. Die aplastische Anämie ist selten, unberechenbar und oft tödlich.
 d { s: ['Leber unreif', 'Mittel staut sich', 'graue Haut'], h: 0 }
 s 448133 555966
 ! 448133 glucuronidation ;; 448133 ashen ;; 448133 kidneys ;; 555966 aplastic
 F Milch bremst | Kalzium, Eisen, Zink und Magnesium halten Doxycyclin im Darm fest. Zwei bis drei Stunden Abstand helfen.
-t Diese Metalle verbinden sich mit dem Antibiotikum zu einem Komplex, den der Darm schlecht aufnimmt. Fachleute nennen das Chelatbildung.¶Dasselbe gilt für Fluorchinolone wie Ciprofloxacin: nicht zusammen mit Milchprodukten, Säureblockern mit Aluminium oder Magnesium und Eisentabletten nehmen.
+t Mechanismus:: Diese Metalle verbinden sich mit dem Antibiotikum zu einem Komplex, den der Darm schlecht aufnimmt. Fachleute nennen das Chelatbildung.¶Auch bei:: Dasselbe gilt für Fluorchinolone wie Ciprofloxacin: nicht zusammen mit Milchprodukten, Säureblockern mit Aluminium oder Magnesium und Eisentabletten nehmen.¶Praxis:: Doxycyclin am besten nüchtern mit einem großen Glas Wasser.¶Oft übersehen:: Mittel gegen Sodbrennen und Eisentabletten.
 d { s: ['Doxycyclin + Kalzium', 'Komplex', 'kaum Aufnahme'], h: 1 }
 s 555888 557777 535454
 ! 555888 2 to 3 hours ;; 557777 chelation ;; 535454 dairy
 ## spezialantibiotika | Weitere Antibiotika
 ? 1 | Wofür ist Vancomycin vor allem bekannt? | Schwere Infektionen mit MRSA | Pilzinfektionen | Harnwegsinfekte mit E. coli
 w Es wirkt nur gegen grampositive Bakterien.
-t Vancomycin ist ein Glykopeptid. Es hängt sich an das Ende der Zellwandbausteine, an zwei Moleküle D-Alanin. So kann die Wand nicht wachsen.¶Grampositiv heißt: Das Bakterium hat eine dicke Wand aus Peptidoglykan und färbt sich in der Gramfärbung blau. Dazu gehören Staphylokokken, Streptokokken und Enterokokken.
+t Mechanismus:: Vancomycin ist ein Glykopeptid. Es hängt sich an das Ende der Zellwandbausteine, an zwei Moleküle D-Alanin. So kann die Wand nicht wachsen.¶Grampositiv:: Grampositiv heißt: Das Bakterium hat eine dicke Wand aus Peptidoglykan und färbt sich in der Gramfärbung blau. Dazu gehören Staphylokokken, Streptokokken und Enterokokken.¶Einsatz:: MRSA, Endokarditis, Meningitis zusammen mit Ceftriaxon, und geschluckt bei C. difficile.¶Kontrolle:: Spiegel und Kreatinin.¶Nebenwirkungen:: Niere, Ohr, Rötung bei zu schneller Infusion.
 d { p: ['MRSA', 'Streptokokken', 'Enterokokken'], h: 0, t: 'Vancomycin wirkt gegen' }
 s 459263 545311
 ! 459263 MRSA&gram-positive ;; 459263 D-alanyl
 ? 1 | Ciprofloxacin: Welche Schmerzen sind ein Warnzeichen? | An der Achillessehne | Am Ohrläppchen | An den Zähnen
 w Fluorchinolone können Sehnen schädigen und reißen lassen.
-t Am häufigsten reißt die Achillessehne. Gefährdet sind vor allem Ältere, Menschen mit Kortison, mit Nierenschwäche oder nach einer Organtransplantation.¶Bei Sehnenschmerz setzt man das Mittel ab. Weitere mögliche Schäden betreffen Nerven, Psyche und Blutzucker. Sie können bleiben, deshalb nutzt man die Gruppe zurückhaltend.
+t Sehnen:: Am häufigsten reißt die Achillessehne. Gefährdet sind vor allem Ältere, Menschen mit Kortison, mit Nierenschwäche oder nach einer Organtransplantation.¶Regel:: Bei Sehnenschmerz setzt man das Mittel ab. Weitere mögliche Schäden betreffen Nerven, Psyche und Blutzucker. Sie können bleiben, deshalb nutzt man die Gruppe zurückhaltend.¶Weitere ernste Risiken:: Riss einer erweiterten Aorta, QT-Verlängerung, Krampfanfälle.¶Stärke:: Ciprofloxacin ist unter den Chinolonen am stärksten gegen Pseudomonas.
 d { s: ['Fluorchinolon', 'Sehnenschmerz', 'absetzen'], h: 1 }
 s 535454 557777
 ! 535454 Achilles ;; 557777 corticosteroids&tendon ;; 557777 irreversible
 ? 2 | Welches Enzym blockieren Fluorchinolone? | DNA-Gyrase | RNA-Polymerase | Transpeptidase
 w Ohne sie kann das Bakterium seine DNA nicht verdoppeln.
-t Beim Kopieren verdrillt sich die DNA. Die Gyrase löst diese Spannung, die Topoisomerase IV trennt danach die beiden fertigen Kopien.¶Fluorchinolone halten beide Enzyme auf der DNA fest. Es entstehen Brüche im Strang, und das Bakterium stirbt.
+t Zwei Enzyme:: Beim Kopieren verdrillt sich die DNA. Die Gyrase löst diese Spannung, die Topoisomerase IV trennt danach die beiden fertigen Kopien.¶Wirkung:: Fluorchinolone halten beide Enzyme auf der DNA fest. Es entstehen Brüche im Strang, und das Bakterium stirbt.¶Schwerpunkt:: Bei gramnegativen Keimen trifft es vor allem die Gyrase, bei grampositiven die Topoisomerase IV.¶Resistenz:: Mutationen an diesen Enzymen oder Pumpen, die das Mittel hinauswerfen.¶Beispiele:: Ciprofloxacin, Levofloxacin, Moxifloxacin.
 d { s: ['Gyrase fest', 'DNA bricht', 'Bakterium stirbt'], h: 0 }
 s 557777
 ! 557777 gyrase regulates ;; 557777 strand breaks
 ? 2 | Metronidazol: Worauf verzichten? | Alkohol | Kaffee | Käse
 w Beides zusammen kann Übelkeit, Flush und Herzrasen auslösen.
-t Diese Beschwerden kennt man von Disulfiram, einem Mittel gegen Alkoholsucht. Berichte darüber gibt es auch bei Metronidazol. Empfohlen wird, bis drei Tage nach der letzten Dosis auf Alkohol zu verzichten.¶Typisch sind außerdem ein metallischer Geschmack und bei langer Einnahme Nervenschäden an Händen und Füßen.
+t Reaktion:: Diese Beschwerden kennt man von Disulfiram, einem Mittel gegen Alkoholsucht. Berichte darüber gibt es auch bei Metronidazol. Empfohlen wird, bis drei Tage nach der letzten Dosis auf Alkohol zu verzichten.¶Weitere Nebenwirkungen:: Typisch sind außerdem ein metallischer Geschmack und bei langer Einnahme Nervenschäden an Händen und Füßen.¶Versteckter Alkohol:: Auch Produkte, die Alkohol oder Propylenglykol enthalten, zählen mit.¶Dunkler Urin:: Harmlos.
 d { p: ['kein Alkohol', 'Metallgeschmack', 'Übelkeit'], h: 0 }
 s 539728
 ! 539728 disulfiram ;; 539728 three days ;; 539728 metallic
 ? 2 | Metronidazol wirkt vor allem gegen … | Anaerobier und Protozoen | Viren und Prionen | Hefen und Schimmelpilze
 w In der Zelle wird es umgebaut und zerstört die DNA.
-t Anaerobier sind Bakterien, die ohne Sauerstoff leben, zum Beispiel im Darm oder in Abszessen. Protozoen sind Einzeller wie Trichomonaden und Giardien.¶In der Zelle entstehen aus Metronidazol freie Radikale. Sie zerbrechen die DNA.
+t Begriffe:: Anaerobier sind Bakterien, die ohne Sauerstoff leben, zum Beispiel im Darm oder in Abszessen. Protozoen sind Einzeller wie Trichomonaden und Giardien.¶Mechanismus:: In der Zelle entstehen aus Metronidazol freie Radikale. Sie zerbrechen die DNA.¶Einsatz:: Bauchinfektionen, Abszesse, bakterielle Vaginose, Trichomonaden, Giardien, H. pylori.
 d { s: ['in die Zelle', 'freie Radikale', 'DNA bricht'], h: 1 }
 s 539728
 ! 539728 anaerobic&protozoal ;; 539728 free radical ;; 539728 giardia ;; 539728 trichomon
 ? 3 | Vancomycin läuft, Gesicht und Hals werden rot. Was tun? | Stoppen, später langsamer | Nie wieder geben | Schneller infundieren
 w Das ist meist keine Allergie, sondern freigesetztes Histamin.
-t Vancomycin kann Mastzellen direkt zum Ausschütten von Histamin bringen, ganz ohne IgE-Antikörper. Es hängt vor allem vom Tempo ab.¶Vorbeugend lässt man es über mindestens 60 Minuten laufen. Nach einer Reaktion gibt man es deutlich langsamer. Früher hieß das Red-Man-Syndrom.
+t Mechanismus:: Vancomycin kann Mastzellen direkt zum Ausschütten von Histamin bringen, ganz ohne IgE-Antikörper. Es hängt vor allem vom Tempo ab.¶Tempo:: Vorbeugend lässt man es über mindestens 60 Minuten laufen. Nach einer Reaktion gibt man es deutlich langsamer. Früher hieß das Red-Man-Syndrom.¶Zeichen:: Juckreiz, Rötung an Gesicht, Hals und Brust, manchmal fällt der Blutdruck.¶Vorgehen:: Infusion langsamer, bei hohem Risiko vorher ein Antihistaminikum.¶Unterscheiden:: Eine echte Anaphylaxie läuft über IgE und ist etwas anderes.
 d { s: ['zu schnell', 'Histamin', 'Rötung, Juckreiz'], h: 0 }
 s 482506
 ! 482506 direct release ;; 482506 60 minutes ;; 482506 slower rate ;; 482506 formerly
 ? 3 | Cotrimoxazol: Welchen Stoffwechsel des Bakteriums trifft es doppelt? | Folsäure | Eisen | Cholesterin
 w Zwei Mittel bremsen zwei Schritte hintereinander.
-t Sulfamethoxazol hemmt den Aufbau von Dihydrofolat, Trimethoprim den nächsten Schritt zur aktiven Folsäure. Ohne sie kann das Bakterium keine DNA bauen.¶Cotrimoxazol ist auch das Mittel zur Behandlung und Vorbeugung der Pneumocystis-Pneumonie. Diese Lungenentzündung durch einen Pilz trifft Menschen mit schwacher Abwehr.
+t Zwei Schritte:: Sulfamethoxazol hemmt den Aufbau von Dihydrofolat, Trimethoprim den nächsten Schritt zur aktiven Folsäure. Ohne sie kann das Bakterium keine DNA bauen.¶Einsatz:: Cotrimoxazol ist auch das Mittel zur Behandlung und Vorbeugung der Pneumocystis-Pneumonie. Diese Lungenentzündung durch einen Pilz trifft Menschen mit schwacher Abwehr.¶Nebenwirkungen:: Ausschlag, hohes Kalium, Blutbildveränderung, selten Stevens-Johnson-Syndrom.¶Vorsicht:: Schwangerschaft und Neugeborene.¶G6PD-Mangel:: Kann eine Hämolyse auslösen.
 d { s: ['PABA', 'Dihydrofolat', 'aktive Folsäure'], h: 2 }
 s 513232
 ! 513232 sequential ;; 513232 dihydropteroate ;; 513232 dihydrofolate reductase ;; 513232 jirovecii&prophyl
 ? 3 | Cotrimoxazol plus ACE-Hemmer: Welcher Wert wird gefährlich? | Kalium steigt | Natrium steigt | Kalzium steigt
 w Trimethoprim hält Kalium im Körper zurück.
-t ACE-Hemmer und Sartane heben das Kalium ebenfalls an. Zusammen kann es gefährlich hoch werden, vor allem bei Älteren und bei schwacher Niere.¶Zu viel Kalium stört den Herzrhythmus. Deshalb kontrolliert man es in dieser Kombination.
+t Mechanismus:: ACE-Hemmer und Sartane heben das Kalium ebenfalls an. Zusammen kann es gefährlich hoch werden, vor allem bei Älteren und bei schwacher Niere.¶Kontrolle:: Zu viel Kalium stört den Herzrhythmus. Deshalb kontrolliert man es in dieser Kombination.¶Auch riskant mit:: Sartanen und Spironolacton.
 d { p: ['Trimethoprim', 'ACE-Hemmer', 'schwache Niere'], t: 'Kalium steigt durch' }
 s 513232 482473
 ! 513232 hyperkal&angiotensin ;; 513232 monitoring&potassium
 ? 4 | Linezolid zusammen mit einem SSRI: Was droht? | Serotoninsyndrom | Schlaganfall | Nierensteine
 w Linezolid hemmt nebenbei die Monoaminooxidase.
-t Dieses Enzym baut Serotonin ab. Ein SSRI hält zusätzlich Serotonin im Spalt zwischen den Nervenzellen. Zu viel davon macht Unruhe, Schwitzen und Muskelzucken.¶Linezolid ist ein Mittel gegen resistente grampositive Keime wie MRSA und VRE. Unter Behandlung kontrolliert man jede Woche das Blutbild, weil Blutzellen abfallen können.
+t Mechanismus:: Dieses Enzym baut Serotonin ab. Ein SSRI hält zusätzlich Serotonin im Spalt zwischen den Nervenzellen. Zu viel davon macht Unruhe, Schwitzen und Muskelzucken.¶Linezolid:: Linezolid ist ein Mittel gegen resistente grampositive Keime wie MRSA und VRE. Unter Behandlung kontrolliert man jede Woche das Blutbild, weil Blutzellen abfallen können.¶Essen:: Tyramin meiden, zum Beispiel viel gereiften Käse. Der Blutdruck kann sonst stark steigen.¶Nach mehr als vier Wochen:: Schäden an Nerven und Sehnerv sind möglich.
 d { z: [['SSRI', 'Serotonin bleibt'], ['Linezolid', 'kein Abbau', 1]] }
 s 539793
 ! 539793 monoamine ;; 539793 serotonin ;; 539793 weekly&blood
 ? 4 | Daptomycin: Bei welcher Infektion ist es ungeeignet? | Lungenentzündung | Hautinfektion | Bakterien im Blut
 w Gegen eine Pneumonie darf man es nicht einsetzen.
-t Daptomycin setzt sich in die Zellmembran grampositiver Bakterien. Die Spannung an der Membran bricht zusammen, und das Bakterium stirbt.¶Es kann Muskeln schädigen. Deshalb misst man wöchentlich die CK, ein Enzym aus Muskelzellen, und pausiert ein Statin am besten so lange.
+t Mechanismus:: Daptomycin setzt sich in die Zellmembran grampositiver Bakterien. Die Spannung an der Membran bricht zusammen, und das Bakterium stirbt.¶Muskeln:: Es kann Muskeln schädigen. Deshalb misst man wöchentlich die CK, ein Enzym aus Muskelzellen, und pausiert ein Statin am besten so lange.¶Warum nicht in der Lunge:: Das Surfactant in den Lungenbläschen macht es unwirksam.¶Einsatz:: MRSA im Blut, Endokarditis rechts, Hautinfektionen.¶Selten:: Eosinophile Pneumonie mit Fieber und Luftnot.
 d { z: [['Haut, Blut', 'möglich'], ['Lunge', 'nein', 1]] }
 s 470407
 ! 470407 should not be used to treat ;; 470407 depolarization ;; 470407 weekly ;; 470407 statin&discontinued
 ? 5 | VRE: Was ist an ihrer Zellwand anders? | D-Laktat statt D-Alanin | Keine Wand mehr | Chitin statt Peptidoglykan
 w An dieses Ende bindet Vancomycin viel schlechter.
-t Normal enden die Wandbausteine mit D-Alanin-D-Alanin. Bei VRE steht dort D-Alanin-D-Laktat. Das Schloss passt nicht mehr zum Schlüssel.¶VRE sind vor allem im Krankenhaus ein Problem. Als Alternativen kommen Linezolid und Daptomycin infrage.
+t Mechanismus:: Normal enden die Wandbausteine mit D-Alanin-D-Alanin. Bei VRE steht dort D-Alanin-D-Laktat. Das Schloss passt nicht mehr zum Schlüssel.¶Praxis:: VRE sind vor allem im Krankenhaus ein Problem. Als Alternativen kommen Linezolid und Daptomycin infrage.¶Gene:: Man teilt sie von VanA bis VanG ein.¶Risiko:: Lange im Krankenhaus, viele Antibiotika, Intensivstation.¶Schutz:: Hände desinfizieren und einfache Hygieneregeln.
 d { z: [['D-Ala-D-Ala', 'bindet'], ['D-Ala-D-Lac', 'bindet kaum', 1]] }
 s 513233 539793
 ! 513233 lactate ;; 539793 IDSA ;; 513233 daptomycin
 ? 5 | Ciprofloxacin plus Tizanidin: Warum verboten? | Tizanidin steigt gefährlich an | Beide machen Blutungen | Ciprofloxacin wird zerstört
 w Ciprofloxacin hemmt CYP1A2. Der Blutdruck kann abfallen.
-t CYP1A2 ist ein Leberenzym, das Tizanidin abbaut, ein Mittel gegen Muskelverspannung. Ciprofloxacin bremst dieses Enzym. Tizanidin häuft sich an, man wird sehr müde, Blutdruck und Puls sinken.¶Auch Theophyllin und Koffein werden über CYP1A2 abgebaut und steigen dann an.
+t Mechanismus:: CYP1A2 ist ein Leberenzym, das Tizanidin abbaut, ein Mittel gegen Muskelverspannung. Ciprofloxacin bremst dieses Enzym. Tizanidin häuft sich an, man wird sehr müde, Blutdruck und Puls sinken.¶Weitere Mittel:: Auch Theophyllin und Koffein werden über CYP1A2 abgebaut und steigen dann an.¶Alltag:: Kaffee kann unter Ciprofloxacin stärker wirken.¶Merke:: Cipro hemmt 1A2.
 d { s: ['CYP1A2 gehemmt', 'Tizanidin steigt', 'Blutdruck fällt'], h: 0 }
 s 535454
 ! 535454 tizanidine&contraind ;; 535454 CYP1A2
 F Seife statt Spray | Gegen die Sporen von C. difficile hilft Händewaschen mit Wasser und Seife. Desinfektionsmittel allein reicht nicht.
-t Sporen sind eine Dauerform des Bakteriums. In ihr überlebt es Monate oder Jahre auf Türklinken und Geräten.¶Zur Behandlung eignet sich Fidaxomicin oder Vancomycin zum Schlucken, jeweils 10 Tage. Geschlucktes Vancomycin gelangt kaum ins Blut. Es wirkt also genau dort, wo man es braucht: im Darm.
+t Sporen:: Sporen sind eine Dauerform des Bakteriums. In ihr überlebt es Monate oder Jahre auf Türklinken und Geräten.¶Therapie:: Zur Behandlung eignet sich Fidaxomicin oder Vancomycin zum Schlucken, jeweils 10 Tage. Geschlucktes Vancomycin gelangt kaum ins Blut. Es wirkt also genau dort, wo man es braucht: im Darm.¶Rückfall:: Bei etwa 15 bis 30 von 100. Hilft nichts mehr, kommt eine Stuhltransplantation infrage.¶Auslöser weglassen:: Wenn möglich, das andere Antibiotikum beenden.
 d { z: [['Desinfektion', 'reicht nicht'], ['Seife', 'spült Sporen ab', 1]] }
 s 431054 459263
 ! 431054 soap ;; 431054 fidaxomicin&10 ;; 431054 months or even ;; 459263 bioavailability
 F Seltener Notfall | Fieber, wunder Mund und Blasen nach einem neuen Mittel: Das kann ein Stevens-Johnson-Syndrom sein.
-t Dabei löst sich die Oberhaut ab, und fast immer sind Schleimhäute betroffen. Bis 10 % der Körperfläche heißt es Stevens-Johnson-Syndrom, über 30 % toxische epidermale Nekrolyse.¶Meist beginnt es 4 Tage bis 4 Wochen nach dem neuen Medikament. Häufige Auslöser sind Antibiotika wie Sulfonamide, Mittel gegen Epilepsie und Allopurinol. Das auslösende Mittel muss sofort weg.
+t Haut:: Dabei löst sich die Oberhaut ab, und fast immer sind Schleimhäute betroffen. Bis 10 % der Körperfläche heißt es Stevens-Johnson-Syndrom, über 30 % toxische epidermale Nekrolyse.¶Auslöser:: Meist beginnt es 4 Tage bis 4 Wochen nach dem neuen Medikament. Häufige Auslöser sind Antibiotika wie Sulfonamide, Mittel gegen Epilepsie und Allopurinol. Das auslösende Mittel muss sofort weg.¶Zeichen:: Die Haut löst sich bei leichtem Reiben (Nikolski-Zeichen).¶Behandlung:: Flüssigkeit gibt man ähnlich wie bei einer Verbrennung.¶Einschätzen:: Mit dem SCORTEN.¶Danach:: Das Mittel und Verwandte nie wieder.
 d { b: [['SJS', 10, '< 10 %'], ['TEN', 30, '> 30 %']], t: 'abgelöste Haut' }
 s 459323
 ! 459323 less than 10% ;; 459323 4 days and 4 weeks ;; 459323 allopurinol ;; 459323 discontinu|withdraw ;; 459323 sulf
 ## tbmittel | Tuberkulose
 ? 1 | Tuberkulose: Mit wie vielen Mitteln startet man in der Regel? | Vier | Einem | Zwei
 w Isoniazid, Rifampicin, Pyrazinamid und Ethambutol.
-t Alle vier zusammen gibt man zwei Monate lang. Danach folgen vier Monate mit Isoniazid und Rifampicin.¶Der Grund für die Kombination: Mit nur einem Mittel überleben einzelne unempfindliche Bakterien und vermehren sich. So entstehen resistente Stämme.
+t Ablauf:: Alle vier zusammen gibt man zwei Monate lang. Danach folgen vier Monate mit Isoniazid und Rifampicin.¶Warum vier:: Der Grund für die Kombination: Mit nur einem Mittel überleben einzelne unempfindliche Bakterien und vermehren sich. So entstehen resistente Stämme.¶Merkhilfe:: RIPE: Rifampicin, Isoniazid, Pyrazinamid, Ethambutol.¶Vor dem Start:: Leberwerte und Sehtest.
 d { l: [['Monat 1–2', '4 Mittel', 1], ['Monat 3–6', '2 Mittel']] }
 s 557666 557488
 ! 557666 two months ;; 557666 additional four ;; 557617 monotherapy&resistance
 ? 1 | Urin, Schweiß und Tränen werden orange. Welches Mittel? | Rifampicin | Ethambutol | Isoniazid
 w Das ist harmlos, sollte aber vorher erklärt werden.
-t Rifampicin verteilt sich im ganzen Körper und färbt Urin, Schweiß, Speichel, Tränen und Auswurf rötlich-orange.¶Es blockiert die RNA-Polymerase der Bakterien. Dieses Enzym schreibt die DNA in Boten-RNA ab. Ohne sie entstehen keine Proteine.
+t Verteilung:: Rifampicin verteilt sich im ganzen Körper und färbt Urin, Schweiß, Speichel, Tränen und Auswurf rötlich-orange.¶Mechanismus:: Es blockiert die RNA-Polymerase der Bakterien. Dieses Enzym schreibt die DNA in Boten-RNA ab. Ohne sie entstehen keine Proteine.¶Praxis:: Weiche Kontaktlinsen können sich dauerhaft verfärben.¶Weitere Nebenwirkung:: Schäden an der Leber.¶Wechselwirkung:: Viele Mittel wirken schwächer.
 d { p: ['Urin', 'Schweiß', 'Tränen', 'Speichel'], t: 'färben sich orange' }
 s 557488
 ! 557488 orange-red ;; 557488 RNA polymerase
 ? 2 | Isoniazid: Welches Vitamin gibt man dazu? | Vitamin B6 | Vitamin C | Vitamin D
 w Es schützt die Nerven.
-t Isoniazid stört den Stoffwechsel von Vitamin B6, auch Pyridoxin genannt. Fehlt es, kribbeln Füße und Hände. Das nennt man periphere Neuropathie.¶Isoniazid selbst verhindert den Bau von Mykolsäuren. Diese langen Fettsäuren machen die Wand der Tuberkulosebakterien so widerstandsfähig.
+t Vitamin:: Isoniazid stört den Stoffwechsel von Vitamin B6, auch Pyridoxin genannt. Fehlt es, kribbeln Füße und Hände. Das nennt man periphere Neuropathie.¶Mechanismus:: Isoniazid selbst verhindert den Bau von Mykolsäuren. Diese langen Fettsäuren machen die Wand der Tuberkulosebakterien so widerstandsfähig.¶Überdosis:: Sehr hohe Dosen machen Krampfanfälle.
 d { s: ['Isoniazid', 'B6 fehlt', 'Füße kribbeln'], h: 1 }
 s 557617
 ! 557617 pyridoxine&neuropathy ;; 557617 mycolic
 ? 2 | Unter Ethambutol: Was soll man sofort melden? | Schlechteres Sehen | Orangen Urin | Hunger
 w Ethambutol kann den Sehnerv schädigen.
-t Das heißt Optikusneuropathie. Das Mittel wird dann sofort abgesetzt. Oft erholt sich das Sehen, es gibt aber auch bleibende Schäden. Deshalb prüft man Sehschärfe und Farbsehen schon vorher.¶Ethambutol verlässt den Körper über die Niere. Bei Nierenschwäche sammelt es sich an, und das Risiko steigt.
+t Auge:: Das heißt Optikusneuropathie. Das Mittel wird dann sofort abgesetzt. Oft erholt sich das Sehen, es gibt aber auch bleibende Schäden. Deshalb prüft man Sehschärfe und Farbsehen schon vorher.¶Niere:: Ethambutol verlässt den Körper über die Niere. Bei Nierenschwäche sammelt es sich an, und das Risiko steigt.¶Erstes Zeichen:: Rot und Grün sind schwer zu unterscheiden.¶Risiko steigt mit:: Dosis und Dauer.¶Mechanismus:: Es stört den Bau der Zellwand (Arabinogalaktan).¶Kleine Kinder:: Unter 13 wird es laut Quelle nicht empfohlen.
 d { s: ['Ethambutol', 'Sehnerv', 'Farben blass'], h: 1 }
 s 559050
 ! 559050 visual symptoms ;; 559050 renal insufficiency ;; 559050 colou?r ;; 559050 recover|revers
 ? 2 | Gichtanfall unter Tuberkulosetherapie. Welches Mittel passt? | Pyrazinamid | Rifampicin | Isoniazid
 w Es lässt die Harnsäure steigen.
-t Harnsäure kann in Gelenken auskristallisieren. Das löst den Gichtanfall aus.¶Empfohlen wird, die Harnsäure unter Pyrazinamid regelmäßig zu messen. Pyrazinamid ist eine Vorstufe und wird erst im Körper zu Pyrazincarbonsäure, der aktiven Form.
+t Mechanismus:: Harnsäure kann in Gelenken auskristallisieren. Das löst den Gichtanfall aus.¶Pyrazinamid:: Empfohlen wird, die Harnsäure unter Pyrazinamid regelmäßig zu messen. Pyrazinamid ist eine Vorstufe und wird erst im Körper zu Pyrazincarbonsäure, der aktiven Form.¶Leber:: Auch Pyrazinamid belastet sie. Darum Leberwerte messen.
 d { s: ['Pyrazinamid', 'Harnsäure steigt', 'Gicht'], h: 1 }
 s 557666
 ! 557666 gout ;; 557666 pyrazinoic
 ? 3 | Isoniazid und Rifampicin schaden beide welchem Organ? | Leber | Milz | Schilddrüse
 w Deshalb kontrolliert man die Leberwerte.
-t Unter Isoniazid steigen die Leberwerte bei bis zu 20 % leicht an, meist ohne Beschwerden. Selten entsteht eine schwere Hepatitis, also eine Leberentzündung.¶Alle vier Standardmittel gelten als belastend für die Leber. Warnzeichen sind Fieber, Müdigkeit, Übelkeit und Erbrechen. Dann nimmt man Isoniazid nicht einfach weiter.
+t Leberwerte:: Unter Isoniazid steigen die Leberwerte bei bis zu 20 % leicht an, meist ohne Beschwerden. Selten entsteht eine schwere Hepatitis, also eine Leberentzündung.¶Warnzeichen:: Alle vier Standardmittel gelten als belastend für die Leber. Warnzeichen sind Fieber, Müdigkeit, Übelkeit und Erbrechen. Dann nimmt man Isoniazid nicht einfach weiter.¶Zahlen:: Die Werte können auf das Fünffache steigen, ohne dass man etwas merkt.¶Nach dem Absetzen:: Die meisten erholen sich ganz, es dauert aber Wochen.
 d { b: [['INH: leichter Anstieg', 20, 'bis 20 %']] }
 s 557617 557666
 ! 557617 20% ;; 557666 hepatotoxic ;; 557617 jaundice|dark urine
 ? 3 | Pille und Rifampicin: Was passiert? | Die Pille schützt schlechter | Die Pille wirkt stärker | Rifampicin wirkt nicht mehr
 w Rifampicin beschleunigt den Abbau in der Leber.
-t Rifampicin kurbelt die Bildung von Leberenzymen an, vor allem CYP3A4. Fachleute nennen das Enzyminduktion. Viele Mittel werden dann schneller abgebaut, auch Gerinnungshemmer und Mittel gegen HIV.¶Wer mit Hormonen verhütet, braucht in dieser Zeit eine andere Methode.
+t Mechanismus:: Rifampicin kurbelt die Bildung von Leberenzymen an, vor allem CYP3A4. Fachleute nennen das Enzyminduktion. Viele Mittel werden dann schneller abgebaut, auch Gerinnungshemmer und Mittel gegen HIV.¶Folge:: Wer mit Hormonen verhütet, braucht in dieser Zeit eine andere Methode.¶Dauer:: Die Wirkung hält noch etwa zwei Wochen nach dem Absetzen an.¶Weitere betroffene Mittel:: Methadon, Morphin und Oxycodon. Dann droht ein Entzug.¶Merke:: Rifampicin räumt auf.
 d { s: ['Rifampicin', 'mehr CYP3A4', 'Hormon fällt'], h: 1 }
 s 557488
 ! 557488 inducer ;; 557488 contracept ;; 557488 warfarin|anticoag ;; 557488 HIV|protease
 ? 4 | Gelenkschmerz und Ausschlag unter Isoniazid. Was wird nachgeahmt? | Lupus | Masern | Borreliose
 w Das nennt man medikamentösen Lupus.
-t Isoniazid wird in der Leber durch Acetylierung abgebaut: Ein Enzym hängt eine kleine Essigsäuregruppe an. Manche Menschen tun das genetisch bedingt langsam.¶Bei diesen Langsamacetylierern bleibt der Spiegel länger hoch. Manche Fachleute sehen bei ihnen ein höheres Risiko für den medikamentösen Lupus.
+t Abbau:: Isoniazid wird in der Leber durch Acetylierung abgebaut: Ein Enzym hängt eine kleine Essigsäuregruppe an. Manche Menschen tun das genetisch bedingt langsam.¶Risiko:: Bei diesen Langsamacetylierern bleibt der Spiegel länger hoch. Manche Fachleute sehen bei ihnen ein höheres Risiko für den medikamentösen Lupus.¶Zeichen:: Gelenkschmerz, Fieber, Rippenfellentzündung, Ausschlag.¶Labor:: ANA und Antikörper gegen Histone.¶Verlauf:: Nach dem Absetzen geht es weg.¶Weitere Auslöser:: Hydralazin und Procainamid.
 d { z: [['schnell', 'kurzer Spiegel'], ['langsam', 'langer Spiegel', 1]], t: 'Acetylierung' }
-s 557617
+s 557617 441889
 ! 557617 lupus ;; 557617 NAT2
 ? 5 | Wann spricht man von MDR-Tuberkulose? | Bei Resistenz gegen Isoniazid und Rifampicin | Bei Resistenz gegen Ethambutol allein | Bei HIV
 w MDR steht für multidrug-resistant.
-t Isoniazid und Rifampicin tragen die Standardtherapie über die ganzen sechs Monate. Fallen beide aus, braucht man andere Mittel, zum Beispiel Linezolid oder moderne Fluorchinolone.¶Resistenzen entstehen unter anderem, wenn die Tabletten nicht über die ganze Zeit genommen werden.
+t Folge:: Isoniazid und Rifampicin tragen die Standardtherapie über die ganzen sechs Monate. Fallen beide aus, braucht man andere Mittel, zum Beispiel Linezolid oder moderne Fluorchinolone.¶Ursache:: Resistenzen entstehen unter anderem, wenn die Tabletten nicht über die ganze Zeit genommen werden.¶Neue Mittel:: Bedaquilin, Pretomanid und Linezolid zusammen.
 d { z: [['Isoniazid', 'wirkt nicht', 1], ['Rifampicin', 'wirkt nicht', 1]], t: 'MDR heißt' }
 s 557666 539793
 ! 557666 MDR-TB ;; 539793 MDR ;; 557666 fluoroquin|moxiflox|levoflox
 F Schutz nach Kontakt | Rifampicin kann Meningokokken aus dem Nasenrachen entfernen. Dafür reichen zwei Tage.
-t Manche Menschen tragen Meningokokken in der Nase, ohne krank zu sein. Sie können andere anstecken, bei denen dann eine Hirnhautentzündung entsteht.¶Rifampicin nimmt man dafür zweimal täglich über zwei Tage.
+t Träger:: Manche Menschen tragen Meningokokken in der Nase, ohne krank zu sein. Sie können andere anstecken, bei denen dann eine Hirnhautentzündung entsteht.¶Einnahme:: Rifampicin nimmt man dafür zweimal täglich über zwei Tage.¶Auch gegen:: Haemophilus influenzae im Rachen, um kleine Kinder zu schützen.
 d { l: [['Tag 1', '2 Gaben'], ['Tag 2', '2 Gaben'], ['danach', 'Nase frei', 1]] }
 s 557488
 ! 557488 nasopharynx
 ## virostatika | Virusmittel
 ? 1 | Aciclovir hilft gegen … | Herpesviren | Grippeviren | Magen-Darm-Viren
 w Zum Beispiel Lippenherpes, Genitalherpes und Gürtelrose.
-t Aciclovir sieht einem DNA-Baustein ähnlich. Es stört den Bau neuer Virus-DNA.¶Am wichtigsten ist es bei der Herpes-Enzephalitis, einer Hirnentzündung. Schon beim Verdacht beginnt man sofort mit Infusionen und behandelt 14 bis 21 Tage.
+t Mechanismus:: Aciclovir sieht einem DNA-Baustein ähnlich. Es stört den Bau neuer Virus-DNA.¶Notfall:: Am wichtigsten ist es bei der Herpes-Enzephalitis, einer Hirnentzündung. Schon beim Verdacht beginnt man sofort mit Infusionen und behandelt 14 bis 21 Tage.¶Warum so gezielt:: Erst ein Enzym des Virus, die Thymidinkinase, macht es aktiv. Gesunde Zellen bleiben verschont.¶Verwandt:: Valaciclovir ist eine Vorstufe und wird besser aufgenommen.¶Grenze:: Es heilt nicht. Die Viren bleiben ein Leben lang im Körper.
 d { p: ['Genitalherpes', 'Gürtelrose', 'Herpes-Enzephalitis'], h: 2 }
 s 542180 557643 441824
 ! 542180 genital&enceph ;; 557643 14 to 21 ;; 557643 promptly ;; 441824 acyclovir
 ? 1 | Oseltamivir gegen Grippe: Wann sollte man anfangen? | In den ersten 48 Stunden | Nach einer Woche | Erst wenn das Fieber weg ist
 w Früh begonnen verkürzt es die Beschwerden etwas.
-t Der Gewinn liegt bei einem halben Tag bis drei Tagen. Wichtig ist es vor allem für Menschen mit hohem Risiko und im Krankenhaus.¶Es hemmt die Neuraminidase. Mit diesem Enzym lösen sich neue Viren von der Zelle, um die nächste zu befallen. Häufigste Nebenwirkung ist Übelkeit mit Erbrechen.
+t Nutzen:: Der Gewinn liegt bei einem halben Tag bis drei Tagen. Wichtig ist es vor allem für Menschen mit hohem Risiko und im Krankenhaus.¶Mechanismus:: Es hemmt die Neuraminidase. Mit diesem Enzym lösen sich neue Viren von der Zelle, um die nächste zu befallen. Häufigste Nebenwirkung ist Übelkeit mit Erbrechen.¶Dosis:: 75 mg, bei schwacher Niere angepasst.¶Für wen:: Schwangere, sehr Junge, Alte und Menschen mit chronischer Krankheit.¶Impfung:: Ein Lebendimpfstoff wirkt schlechter, wenn man kurz danach Oseltamivir nimmt.
 d { l: [['0 h', 'Beschwerden'], ['bis 48 h', 'Start', 1], ['später', 'wenig Nutzen']] }
 s 539909
 ! 539909 48 hours ;; 539909 0.5 to 3 ;; 539909 neuraminidase inhib ;; 539909 release of progeny
 ? 2 | HIV-Therapie: Wie startet man üblicherweise? | Mehrere Mittel zusammen | Ein einziges Mittel | Nur ein Impfstoff
 w Typisch sind drei Mittel aus mindestens zwei Klassen.
-t Oft kombiniert man zwei Hemmer der reversen Transkriptase mit einem Integrasehemmer. Die reverse Transkriptase schreibt die Virus-RNA in DNA um. Die Integrase baut diese DNA dann in das Erbgut der Zelle ein.¶Ziel ist, dass sich das Virus dauerhaft nicht mehr vermehrt.
+t Kombination:: Oft kombiniert man zwei Hemmer der reversen Transkriptase mit einem Integrasehemmer. Die reverse Transkriptase schreibt die Virus-RNA in DNA um. Die Integrase baut diese DNA dann in das Erbgut der Zelle ein.¶Ziel:: Ziel ist, dass sich das Virus dauerhaft nicht mehr vermehrt.¶Beginn:: So früh wie möglich, auch wenn es einem gut geht.¶Beispiel:: Dolutegravir plus Tenofovir und Emtricitabin.¶Merke:: Nicht nachweisbar heißt sexuell nicht übertragbar.
 d { s: ['Virus-RNA', 'DNA', 'ins Erbgut'], t: 'hier bremsen die Mittel' }
 s 513308
 ! 513308 minimum of 2 ;; 513308 common combinations ;; 513308 integrating ;; 513308 suppression
 ? 2 | Aciclovir als Infusion: Wie schützt man die Nieren? | Viel trinken, langsam geben | Diuretikum statt Wasser | Schnell spritzen
 w Sonst bilden sich Kristalle in der Niere.
-t Im Nierentubulus, dem feinen Harnkanälchen, kann es auskristallisieren und ihn verstopfen. Die Folge ist eine akute Nierenschädigung.¶Bei Nierenschwäche passt man die Dosis an.
+t Mechanismus:: Im Nierentubulus, dem feinen Harnkanälchen, kann es auskristallisieren und ihn verstopfen. Die Folge ist eine akute Nierenschädigung.¶Dosis:: Bei Nierenschwäche passt man die Dosis an.¶Praxis:: Viel Flüssigkeit und langsam laufen lassen.
 d { s: ['Aciclovir', 'Kristalle', 'Tubulus verstopft'], h: 1 }
 s 542180 557643
 ! 542180 crystal ;; 557643 hydrat|fluid&acyclovir ;; 557643 creatinine clearance
 ? 3 | Abacavir: Was testet man vor der ersten Tablette? | HLA-B*57:01 | Faktor-V-Leiden | Blutgruppe
 w Träger können lebensgefährlich überempfindlich reagieren.
-t HLA sind Erkennungsmoleküle auf Körperzellen. Wer die Variante B*57:01 trägt, hat ein hohes Risiko, auf Abacavir überempfindlich zu reagieren.¶Wer positiv ist, bekommt kein Abacavir. Wer einmal so reagiert hat, bekommt es nie wieder, egal wie der Test ausfiel.
+t Gen:: HLA sind Erkennungsmoleküle auf Körperzellen. Wer die Variante B*57:01 trägt, hat ein hohes Risiko, auf Abacavir überempfindlich zu reagieren.¶Regel:: Wer positiv ist, bekommt kein Abacavir. Wer einmal so reagiert hat, bekommt es nie wieder, egal wie der Test ausfiel.¶Gruppe:: Abacavir ist ein NRTI.
 d { z: [['negativ', 'möglich'], ['positiv', 'kein Abacavir', 1]], t: 'HLA-B*57:01' }
 s 537117
 ! 537117 positive for the HLA-B ;; 537117 permanently
 ? 3 | HIV-Therapie wirkt, plötzlich flammt eine Infektion auf. Was ist das? | IRIS | Resistentes HIV | Tablettenallergie
 w Die Abwehr wird wieder stark und reagiert heftig.
-t IRIS heißt Immunrekonstitutions-Syndrom. Erreger, die vorher unbemerkt im Körper waren, werden jetzt bekämpft. Das macht die Entzündung.¶Oft klingt es von selbst ab. Man lindert die Beschwerden und behandelt die Infektion. Gefährdet ist vor allem, wer mit sehr wenigen CD4-Zellen startet.
+t Mechanismus:: IRIS heißt Immunrekonstitutions-Syndrom. Erreger, die vorher unbemerkt im Körper waren, werden jetzt bekämpft. Das macht die Entzündung.¶Vorgehen:: Oft klingt es von selbst ab. Man lindert die Beschwerden und behandelt die Infektion. Gefährdet ist vor allem, wer mit sehr wenigen CD4-Zellen startet.¶Typische Erreger:: Tuberkulose, Kryptokokken, CMV.¶Schwerer Verlauf:: Kortison kann helfen.¶Wann häufiger:: Wenn beim Start schon eine Infektion im Körper schlummert.
 d { s: ['HIV sinkt', 'Abwehr erholt sich', 'Entzündung'], h: 1 }
-s 513308
+s 513308 567803
 ! 513308 IRIS ;; 513308 IRIS&continu
 ? 3 | Zidovudin: Welche Nebenwirkung ist typisch? | Anämie | Hoher Blutdruck | Haarwuchs
 w Es bremst das Knochenmark.
-t Im Knochenmark entstehen die Blutzellen. Zidovudin kann rote und weiße Zellen abfallen lassen. Das hängt von der Dosis ab und bessert sich meist nach dem Absetzen.¶Zidovudin war 1987 das erste zugelassene Mittel gegen HIV.
+t Knochenmark:: Im Knochenmark entstehen die Blutzellen. Zidovudin kann rote und weiße Zellen abfallen lassen. Das hängt von der Dosis ab und bessert sich meist nach dem Absetzen.¶Geschichte:: Zidovudin war 1987 das erste zugelassene Mittel gegen HIV.¶Blutbild:: Die roten Zellen werden groß (makrozytär).¶Weitere Folge:: Selten Laktatazidose und Leberschaden.¶Heute noch wichtig:: Es schützt das Kind davor, sich bei der Mutter anzustecken.
 d { s: ['Knochenmark', 'weniger Zellen', 'Anämie'], h: 2 }
-s 554419 513308
+s 554419 513308 565879
 ! 554419 usually reversible ;; 513308 1987 ;; 513308 dose-dependent bone
 ? 4 | Welche Mutation macht Herpesviren gegen Aciclovir resistent? | Virale Thymidinkinase | Neuraminidase | Integrase
 w Dieses Virusenzym braucht Aciclovir, um aktiv zu werden.
-t Eine zweite Möglichkeit ist eine Mutation in der DNA-Polymerase, dem eigentlichen Ziel. Bei gesunder Abwehr ist beides selten, bei schwacher Abwehr häufiger.¶Dann hilft Foscarnet. Es ähnelt Pyrophosphat und greift die Polymerase direkt an. Sein großer Nachteil ist die Schädigung der Niere.
+t Zweiter Weg:: Eine zweite Möglichkeit ist eine Mutation in der DNA-Polymerase, dem eigentlichen Ziel. Bei gesunder Abwehr ist beides selten, bei schwacher Abwehr häufiger.¶Ausweg:: Dann hilft Foscarnet. Es ähnelt Pyrophosphat und greift die Polymerase direkt an. Sein großer Nachteil ist die Schädigung der Niere.¶Wer betroffen ist:: Vor allem Menschen nach Transplantation oder mit HIV.¶Foscarnet stört Salze:: Kalzium, Magnesium, Kalium und Phosphat jede Woche messen.¶Auch wichtig:: Valaciclovir hilft dann ebenfalls nicht, es braucht dasselbe Enzym.
 d { s: ['Aciclovir', 'Thymidinkinase', 'aktive Form'], h: 1 }
 s 557643 556108
 ! 557643 thymidine ;; 556108 pyrophosphate ;; 556108 resist&acyclovir ;; 556108 nephrotox ;; 556108 polymerase
 ? 4 | Efavirenz: Womit musst du rechnen? | Lebhafte Träume | Ohrensausen | Haarausfall
 w Es wirkt auf das Gehirn.
-t Möglich sind auch Schlafstörungen und schlechte Konzentration. Selten kommt es zu Gedanken an Suizid. Deshalb fragt man bei jeder Kontrolle nach der Psyche.¶Efavirenz gehört zu den NNRTI. Diese Mittel hemmen die reverse Transkriptase, ohne wie ein DNA-Baustein auszusehen.
+t Weitere Zeichen:: Möglich sind auch Schlafstörungen und schlechte Konzentration. Selten kommt es zu Gedanken an Suizid. Deshalb fragt man bei jeder Kontrolle nach der Psyche.¶Gruppe:: Efavirenz gehört zu den NNRTI. Diese Mittel hemmen die reverse Transkriptase, ohne wie ein DNA-Baustein auszusehen.¶Praxis:: Auf leeren Magen nehmen, denn mit Essen steigt der Spiegel.¶Verlauf:: Oft wird es nach zwei bis vier Wochen besser.¶Weitere Nebenwirkung:: Ausschlag.
 d { p: ['Träume', 'Schlaflosigkeit', 'Stimmung'], h: 0 }
 s 542316
 ! 542316 dreams ;; 542316 monitoring in all ;; 542316 reverse transcriptase
 ? 5 | Vor Maraviroc: Was muss man wissen? | Korezeptor des HIV | Blutgruppe | Impfstatus
 w Es wirkt nur bei Viren, die CCR5 nutzen.
-t HIV braucht zum Andocken CD4 und einen zweiten Rezeptor auf der T-Zelle, den Korezeptor. Das ist CCR5 oder CXCR4.¶Maraviroc besetzt CCR5. Der Tropismustest zeigt vorher, ob das Virus diesen Weg überhaupt nimmt.
+t Eintritt:: HIV braucht zum Andocken CD4 und einen zweiten Rezeptor auf der T-Zelle, den Korezeptor. Das ist CCR5 oder CXCR4.¶Test:: Maraviroc besetzt CCR5. Der Tropismustest zeigt vorher, ob das Virus diesen Weg überhaupt nimmt.¶Merke:: CCR5 ist die Tür, Maraviroc das Schloss davor.¶Einordnung:: Maraviroc gehört zu den Eintrittshemmern und ist kein Mittel für den Start.
 d { z: [['CCR5', 'Maraviroc wirkt', 1], ['CXCR4', 'wirkt nicht']] }
 s 513308
 ! 513308 tropism ;; 513308 CXCR4
 F Heilbare Virusinfektion | Chronische Hepatitis C lässt sich heute mit Tabletten heilen.
-t Früher spritzte man Interferon und gab Ribavirin dazu. Das half nur 40 bis 60 % und machte viele Nebenwirkungen.¶Seit 2011 gibt es direkt wirkende Mittel, kurz DAA. Sie blockieren die Virusenzyme. Als geheilt gilt, wer nach der Behandlung dauerhaft kein Virus mehr im Blut hat.
+t Früher:: Früher spritzte man Interferon und gab Ribavirin dazu. Das half nur 40 bis 60 % und machte viele Nebenwirkungen.¶Heute:: Seit 2011 gibt es direkt wirkende Mittel, kurz DAA. Sie blockieren die Virusenzyme. Als geheilt gilt, wer nach der Behandlung dauerhaft kein Virus mehr im Blut hat.¶Namen lesen:: Endung -previr: Protease. -asvir: NS5A. -buvir: Polymerase.¶Beispiel:: Sofosbuvir plus Ledipasvir in einer Tablette.¶Vorher testen:: Hepatitis B, denn sie kann dabei aufflammen.
 d { l: [['früher', 'Spritzen'], ['seit 2011', 'Tabletten', 1]] }
 s 430897
 ! 430897 2011 ;; 430897 40% to 60% ;; 430897 sustained ;; 430897 all-oral
 ## antimykotika | Pilzmittel
 ? 1 | Fluconazol: Was fehlt dem Pilz danach? | Ergosterol | Peptidoglykan | Cholesterin
 w Ergosterol hält die Pilzmembran dicht.
-t Ergosterol hat beim Pilz dieselbe Aufgabe wie Cholesterin bei uns. Weil Menschen es nicht haben, ist es ein gutes Ziel.¶Azole wie Fluconazol hemmen das Enzym 14α-Demethylase, das Lanosterol zu Ergosterol umbaut. Die Membran wird durchlässig.
+t Ziel:: Ergosterol hat beim Pilz dieselbe Aufgabe wie Cholesterin bei uns. Weil Menschen es nicht haben, ist es ein gutes Ziel.¶Mechanismus:: Azole wie Fluconazol hemmen das Enzym 14α-Demethylase, das Lanosterol zu Ergosterol umbaut. Die Membran wird durchlässig.¶Einsatz:: Candida und Kryptokokken.¶Nebenwirkungen:: Leberwerte, QT-Zeit, viele Wechselwirkungen.¶Merke:: -conazol hinten: Azol.
 d { s: ['Lanosterol', '14α-Demethylase', 'Ergosterol'], h: 1 }
 s 551581
 ! 551581 cholesterol in humans ;; 551581 lanosterol
 ? 1 | Scheidenpilz: Wie oft nimmt man Fluconazol 150 mg? | Einmal | Eine Woche lang | Drei Monate lang
 w Eine einzige Dosis reicht hier meist.
-t Bei anderen Pilzinfektionen braucht man mehrere Dosen. Die Halbwertszeit liegt bei etwa 24 Stunden, deshalb genügt dann eine Gabe pro Tag.¶Candida krusei ist gegen Fluconazol unempfindlich, Candida glabrata spricht schlechter an.
+t Andere Infektionen:: Bei anderen Pilzinfektionen braucht man mehrere Dosen. Die Halbwertszeit liegt bei etwa 24 Stunden, deshalb genügt dann eine Gabe pro Tag.¶Resistenz:: Candida krusei ist gegen Fluconazol unempfindlich, Candida glabrata spricht schlechter an.¶In der Schwangerschaft:: Fluconazol eher meiden.
 d { z: [['Scheidenpilz', '1 Dosis', 1], ['andere', 'mehrere Dosen']] }
 s 537158
 ! 537158 150 mg ;; 537158 24 hours ;; 537158 krusei
 ? 2 | Nagelpilz: Welches Mittel zum Schlucken wirkt am besten? | Terbinafin | Aciclovir | Nystatin
 w Am Zehennagel dauert die Behandlung bis zu 12 Wochen.
-t Terbinafin hemmt die Squalenepoxidase, einen frühen Schritt zum Ergosterol. Fingernägel brauchen etwa 6, Zehennägel bis zu 12 Wochen, denn sie wachsen langsam.¶Bei einer aktiven oder chronischen Leberkrankheit gibt man es nicht. Manche schmecken eine Zeit lang schlecht.
+t Mechanismus:: Terbinafin hemmt die Squalenepoxidase, einen frühen Schritt zum Ergosterol. Fingernägel brauchen etwa 6, Zehennägel bis zu 12 Wochen, denn sie wachsen langsam.¶Vorsicht:: Bei einer aktiven oder chronischen Leberkrankheit gibt man es nicht. Manche schmecken eine Zeit lang schlecht.¶Vorher beweisen:: Erst sichern, dass es wirklich ein Pilz ist.¶Leber:: Schäden treten meist nach etwa einem Monat auf.
 d { l: [['Finger', '6 Wochen'], ['Zehen', 'bis 12 Wochen', 1]] }
 s 545218
 ! 545218 most effective ;; 545218 twelve|12 weeks ;; 545218 squalene ;; 545218 liver disease ;; 545218 taste
 ? 2 | Amphotericin B: Welches Organ muss man schützen? | Niere | Schilddrüse | Lunge
 w Es ist nephrotoxisch.
-t Amphotericin B bindet an Ergosterol und bohrt Kanäle in die Pilzmembran. Ionen laufen aus, der Pilz stirbt. Ein wenig bindet es auch an menschliches Cholesterin. Daher kommt die Giftigkeit.¶In Fettkügelchen verpackt, als liposomales Amphotericin B, schadet es der Niere weniger.
+t Mechanismus:: Amphotericin B bindet an Ergosterol und bohrt Kanäle in die Pilzmembran. Ionen laufen aus, der Pilz stirbt. Ein wenig bindet es auch an menschliches Cholesterin. Daher kommt die Giftigkeit.¶Liposomal:: In Fettkügelchen verpackt, als liposomales Amphotericin B, schadet es der Niere weniger.¶Während der Infusion:: Fieber, Schüttelfrost und Kopfschmerz nach ein bis drei Stunden.¶Schutz:: Kochsalzlösung vorher, Kreatinin, Kalium und Magnesium messen.¶Einsatz:: Lebensbedrohliche Pilzinfektionen.
 d { s: ['bindet Ergosterol', 'Kanal in der Membran', 'Pilz stirbt'], h: 1 }
 s 482327
 ! 482327 ion channels ;; 482327 cholesterol in human ;; 482327 less nephrotoxic
 ? 3 | Caspofungin: Was greift es an? | Die Zellwand des Pilzes | Den Zellkern des Pilzes | Die Ribosomen des Pilzes
 w Es hemmt den Aufbau von β-Glucan.
-t Caspofungin gehört zu den Echinocandinen. β-Glucan ist ein Zuckergerüst in der Pilzwand. Menschliche Zellen haben weder Wand noch dieses Enzym.¶Man setzt es zum Beispiel bei schweren Candida-Infektionen ein.
+t Mechanismus:: Caspofungin gehört zu den Echinocandinen. β-Glucan ist ein Zuckergerüst in der Pilzwand. Menschliche Zellen haben weder Wand noch dieses Enzym.¶Einsatz:: Man setzt es zum Beispiel bei schweren Candida-Infektionen ein.¶Verwandt:: Anidulafungin.¶Gabe:: Nur in die Vene.¶Verträglichkeit:: Gut, manchmal steigen die Leberwerte.
 d { z: [['Azole', 'Membran'], ['Caspofungin', 'Wand', 1]] }
 s 545140
 ! 545140 glucan ;; 545140 candidemia
 ? 3 | Tacrolimus plus neues Azol: Was macht der Spiegel? | Er steigt | Er fällt | Er bleibt gleich
 w Azole hemmen das Leberenzym CYP3A4.
-t Tacrolimus unterdrückt nach Transplantationen die Abstoßung. CYP3A4 baut es ab. Bremst ein Azol dieses Enzym, häuft sich Tacrolimus an.¶Deshalb misst man den Spiegel und senkt die Dosis. Ähnliches gilt für Ciclosporin und Midazolam.
+t Mechanismus:: Tacrolimus unterdrückt nach Transplantationen die Abstoßung. CYP3A4 baut es ab. Bremst ein Azol dieses Enzym, häuft sich Tacrolimus an.¶Praxis:: Deshalb misst man den Spiegel und senkt die Dosis. Ähnliches gilt für Ciclosporin und Midazolam.¶Zu viel Tacrolimus:: Es schadet der Niere und bremst die Abwehr zu stark.¶Nach dem Azol:: Der Spiegel fällt wieder. Dann droht eine Abstoßung, wenn man die Dosis nicht anpasst.
 d { s: ['Azol', 'CYP3A4 gehemmt', 'Tacrolimus steigt'], h: 1 }
 s 551581
 ! 551581 tacrolimus ;; 551581 CYP3A4&inhibitor
 ? 4 | Kryptokokken-Meningitis: Amphotericin B plus …? | Flucytosin | Terbinafin | Griseofulvin
 w Zusammen wirken sie stärker und verhindern Resistenzen.
-t Kryptokokken sind Hefen, die vor allem bei HIV das Gehirn befallen. Nach der ersten Phase folgt Fluconazol, erst zur Festigung, dann zur Vorbeugung.¶Flucytosin wird in der Pilzzelle zu 5-Fluorouracil und stört den Bau von DNA. Es kann das Knochenmark bremsen.
+t Ablauf:: Kryptokokken sind Hefen, die vor allem bei HIV das Gehirn befallen. Nach der ersten Phase folgt Fluconazol, erst zur Festigung, dann zur Vorbeugung.¶Flucytosin:: Flucytosin wird in der Pilzzelle zu 5-Fluorouracil und stört den Bau von DNA. Es kann das Knochenmark bremsen.¶Nachweis:: Antigen im Blut und im Gehirnwasser, dazu eine Kultur.¶Hirndruck:: Man misst den Druck schon bei der ersten Punktion.
 d { l: [['Beginn', 'AmB + Flucytosin', 1], ['danach', 'Fluconazol']] }
-s 537158 557607
+s 537158 557607 525986
 ! 537158 flucytosine ;; 557607 synergistic ;; 557607 5-fluorouracil ;; 557607 marrow
 ? 5 | Amphotericin B: Welches Elektrolyt fällt oft und stört Digoxin? | Kalium | Natrium | Chlorid
 w Zu wenig Kalium macht Digoxin giftiger.
-t Zeichen für zu wenig Kalium sind schwache Muskeln, Krämpfe, Schläfrigkeit und Veränderungen im EKG. Zusammen mit Digoxin drohen Rhythmusstörungen.¶Unter Amphotericin B kontrolliert man deshalb Niere und Elektrolyte.
+t Zeichen:: Zeichen für zu wenig Kalium sind schwache Muskeln, Krämpfe, Schläfrigkeit und Veränderungen im EKG. Zusammen mit Digoxin drohen Rhythmusstörungen.¶Kontrolle:: Unter Amphotericin B kontrolliert man deshalb Niere und Elektrolyte.¶Plan:: Erst täglich, später wöchentlich Kalium und Magnesium messen.
 d { s: ['Amphotericin B', 'Kalium fällt', 'Digoxin giftiger'], h: 1 }
 s 482327 470568
 ! 482327 hypokalemia ;; 470568 hypokal ;; 482327 electrolyt|potassium
 F Das Pilzfett | Pilze haben Ergosterol in der Membran, wir haben Cholesterin. Dieser kleine Unterschied macht viele Pilzmittel erst möglich.
-t Beide Stoffe machen eine Zellmembran stabil. Azole bremsen die Herstellung von Ergosterol, Amphotericin B bindet direkt daran.¶Das zweite gute Ziel ist β-Glucan in der Pilzwand. Auch das Enzym dafür gibt es bei Säugetieren nicht.
+t Zwei Wege:: Beide Stoffe machen eine Zellmembran stabil. Azole bremsen die Herstellung von Ergosterol, Amphotericin B bindet direkt daran.¶Zweites Ziel:: Das zweite gute Ziel ist β-Glucan in der Pilzwand. Auch das Enzym dafür gibt es bei Säugetieren nicht.¶Terbinafin:: Es greift noch früher ein, an der Squalenepoxidase.¶Merke:: Membran: Azole, Terbinafin, Amphotericin. Wand: Echinocandine.
 d { p: ['Ergosterol', 'β-Glucan'], t: 'nur beim Pilz' }
-s 551581 545140
+s 551581 545140 545218 482327
 ! 551581 not a component ;; 545140 not present in mamm
 ## antiparasitika | Malaria, Würmer und Krätze
 ? 1 | Schwere Malaria: Welches Mittel in die Vene? | Artesunat | Penicillin | Mebendazol
 w Es ist das wichtigste Mittel bei schwerer Malaria.
-t Die meisten schweren Fälle verursacht Plasmodium falciparum. Befallene rote Blutzellen kleben in kleinen Gefäßen fest, zum Beispiel im Gehirn.¶Man gibt Artesunat sofort, nach 12 und nach 24 Stunden. Sobald Schlucken geht, folgen Tabletten.
+t Mechanismus:: Die meisten schweren Fälle verursacht Plasmodium falciparum. Befallene rote Blutzellen kleben in kleinen Gefäßen fest, zum Beispiel im Gehirn.¶Ablauf:: Man gibt Artesunat sofort, nach 12 und nach 24 Stunden. Sobald Schlucken geht, folgen Tabletten.¶Schwer heißt:: Starke Blutarmut, Unterzucker, Übersäuerung, Nierenschaden oder sehr viele Parasiten.¶Nach der Therapie:: Das Blutbild weiter prüfen, denn später kann eine Hämolyse kommen.
 d { l: [['0 h', '1. Dosis', 1], ['12 h', '2. Dosis'], ['24 h', '3. Dosis']] }
 s 555962
 ! 555962 at 12 hours ;; 555962 majority&falciparum ;; 555962 sequest ;; 555962 oral&tolerat
 ? 1 | Madenwürmer beim Kind: Welches Mittel passt? | Mebendazol | Amoxicillin | Chloroquin
 w Eine Einzeldosis Mebendazol lähmt den Wurm.
-t Mebendazol blockiert Tubulin. Daraus baut die Darmzelle des Wurms ihr inneres Gerüst. Er kann keinen Zucker mehr aufnehmen, legt keine Eier mehr und stirbt.¶Der menschliche Darm nimmt weniger als 10 % auf. Darum ist es gut verträglich. Hilft es nach drei Wochen nicht, wiederholt man es.
+t Mechanismus:: Mebendazol blockiert Tubulin. Daraus baut die Darmzelle des Wurms ihr inneres Gerüst. Er kann keinen Zucker mehr aufnehmen, legt keine Eier mehr und stirbt.¶Verträglichkeit:: Der menschliche Darm nimmt weniger als 10 % auf. Darum ist es gut verträglich. Hilft es nach drei Wochen nicht, wiederholt man es.¶Nachweis:: Klebestreifen am After, bei Zweifel wiederholen.¶Dazu gehört:: Bettwäsche, Kleidung und Handtücher waschen.
 d { s: ['Tubulin blockiert', 'kein Zucker', 'Wurm stirbt'], h: 0 }
-s 557705
+s 557705 536974
 ! 557705 pinworm ;; 557705 tubulin&polymer ;; 557705 ten|10% ;; 557705 three weeks
 ? 2 | Krätze: Was ist die erste Wahl? | Permethrin-Creme | Kortisoncreme | Penicillin
 w Nach einer Woche wiederholt man sie.
-t Krätze, auch Skabies, entsteht durch Milben, die Gänge in die Haut graben. Bei der ersten Ansteckung juckt es erst nach 4 bis 6 Wochen.¶Der Juckreiz kann auch nach erfolgreicher Behandlung noch Wochen anhalten. Ivermectin als Tablette ist die Alternative, zum Beispiel wenn die Creme nicht hilft.
+t Krankheit:: Krätze, auch Skabies, entsteht durch Milben, die Gänge in die Haut graben. Bei der ersten Ansteckung juckt es erst nach 4 bis 6 Wochen.¶Verlauf:: Der Juckreiz kann auch nach erfolgreicher Behandlung noch Wochen anhalten. Ivermectin als Tablette ist die Alternative, zum Beispiel wenn die Creme nicht hilft.¶Typische Stellen:: Zwischen den Fingern, Handgelenke, Achseln, Nabel, Genitalbereich.¶Anwendung:: Den Körper eincremen und nach 8 bis 14 Stunden abwaschen.¶Dazu gehört:: Alle engen Kontakte gleichzeitig behandeln.
 d { l: [['Tag 0', 'Creme', 1], ['Tag 7', 'noch einmal']] }
-s 544306
+s 544306 553150
 ! 544306 first-line ;; 544306 4-6 weeks ;; 544306 post-scab ;; 544306 oral ivermectin
 ? 2 | Chloroquin: Was vergiftet den Malariaerreger? | Freies Häm | Zu viel Zucker | Alkohol
 w Der Erreger kann das Häm nicht mehr entsorgen.
-t Der Parasit frisst Hämoglobin, den roten Blutfarbstoff. Übrig bleibt giftiges Häm. Normalerweise verpackt er es zu Kristallen, dem Hämozoin.¶Chloroquin verhindert das Verpacken, und das Häm tötet ihn. In vielen Gegenden ist P. falciparum aber inzwischen resistent.
+t Mechanismus:: Der Parasit frisst Hämoglobin, den roten Blutfarbstoff. Übrig bleibt giftiges Häm. Normalerweise verpackt er es zu Kristallen, dem Hämozoin.¶Resistenz:: Chloroquin verhindert das Verpacken, und das Häm tötet ihn. In vielen Gegenden ist P. falciparum aber inzwischen resistent.¶Heute:: Gegen resistente Erreger nimmt man Kombinationen mit Artemisinin.
 d { s: ['Häm', 'keine Kristalle', 'Parasit stirbt'], h: 1 }
 s 551512 555962
 ! 551512 hemozoin ;; 551512 toxic effects ;; 555962 chloroquine&resist
 ? 3 | Malaria kommt nach Monaten zurück. Wo war der Erreger? | In der Leber | Im Gehirn | In der Milz
 w Diese Ruheformen heißen Hypnozoiten.
-t Man behandelt sie bei Plasmodium vivax und Plasmodium ovale. Ohne diese Behandlung kann die Malaria wiederkommen.¶Gegen die Ruheformen gibt man zusätzlich Primaquin. Vorher muss man wissen, ob ein G6PD-Mangel besteht.
+t Welche Arten:: Man behandelt sie bei Plasmodium vivax und Plasmodium ovale. Ohne diese Behandlung kann die Malaria wiederkommen.¶Therapie:: Gegen die Ruheformen gibt man zusätzlich Primaquin. Vorher muss man wissen, ob ein G6PD-Mangel besteht.¶Wo sie liegen:: In der Leber.¶Dauer:: Primaquin meist 14 Tage.
 d { s: ['Blut', 'Leber: Ruheform', 'Rückfall'], h: 1 }
 s 470158
 ! 470158 hypnozoites ;; 470158 vivax&ovale ;; 470158 G6PD
 ? 3 | Nach Primaquin wird der Urin dunkel und die Haut gelb. Welcher Mangel? | G6PD | Vitamin B12 | Laktase
 w Die roten Blutzellen zerfallen.
-t G6PD ist ein Enzym, das rote Blutzellen vor Sauerstoffradikalen schützt. Fehlt es, verklumpt das Hämoglobin zu Heinz-Körpern, und die Zelle zerfällt. Das nennt man Hämolyse.¶Auslöser sind bestimmte Medikamente, Infekte und Ackerbohnen, auch Favabohnen genannt.
+t Mechanismus:: G6PD ist ein Enzym, das rote Blutzellen vor Sauerstoffradikalen schützt. Fehlt es, verklumpt das Hämoglobin zu Heinz-Körpern, und die Zelle zerfällt. Das nennt man Hämolyse.¶Auslöser:: Auslöser sind bestimmte Medikamente, Infekte und Ackerbohnen, auch Favabohnen genannt.¶Vererbung:: Über das X-Chromosom, darum meist Männer.¶Häufig in:: Afrika, Mittelmeerraum, Asien.¶Vorsicht auch mit:: Nitrofurantoin.¶Falle:: Direkt nach dem Schub kann der Test normal sein.
 d { s: ['Primaquin', 'Radikale', 'Hämolyse'], h: 2 }
 s 470315 470158
 ! 470315 fava ;; 470315 Heinz ;; 470158 hemolytic
 ? 4 | Chloroquin über Jahre: Was wird regelmäßig kontrolliert? | Die Netzhaut | Das Trommelfell | Die Gallenblase
 w Es kann die Netzhaut schädigen.
-t Frühe Zeichen sind Probleme beim Wechsel zwischen Nähe und Ferne und schlechteres Sehen. Der Schaden kann bleiben.¶Wichtig ist das vor allem in der Rheumatologie. Dort nimmt man Chloroquin oder Hydroxychloroquin jahrelang gegen Lupus und Rheuma.
+t Frühe Zeichen:: Frühe Zeichen sind Probleme beim Wechsel zwischen Nähe und Ferne und schlechteres Sehen. Der Schaden kann bleiben.¶Wo:: Wichtig ist das vor allem in der Rheumatologie. Dort nimmt man Chloroquin oder Hydroxychloroquin jahrelang gegen Lupus und Rheuma.¶Bild:: Ein Ring wie eine Zielscheibe um die Stelle des schärfsten Sehens.¶Risiko steigt mit:: Dosis über 5 mg pro Kilogramm, mehr als fünf Jahren, Nierenschwäche.¶Kontrolle:: Am Anfang und nach fünf Jahren jedes Jahr.
 d { s: ['Jahre', 'Netzhaut', 'Sehen schlechter'], h: 1 }
 s 551512 537086
 ! 551512 retinal ;; 551512 lupus ;; 537086 screening ;; 537086 irreversible
 ? 4 | Welches Malariamittel meidet man bei Depression oder Psychose? | Mefloquin | Atovaquon-Proguanil | Doxycyclin
 w Es kann schwere psychische Reaktionen auslösen.
-t Beschrieben sind Psychosen, Suizidgedanken und Krampfanfälle. Außerdem kann es den Puls verlangsamen und die QT-Zeit verlängern.¶Bei Resistenz gegen Chloroquin gibt es auch Atovaquon-Proguanil. Es stört die Mitochondrien des Parasiten und seine Folsäure.
+t Risiken:: Beschrieben sind Psychosen, Suizidgedanken und Krampfanfälle. Außerdem kann es den Puls verlangsamen und die QT-Zeit verlängern.¶Alternative:: Bei Resistenz gegen Chloroquin gibt es auch Atovaquon-Proguanil. Es stört die Mitochondrien des Parasiten und seine Folsäure.¶Vorteil:: In der Schwangerschaft möglich.
 d { p: ['Psychose', 'Krampfanfall', 'QT länger'], t: 'Risiken von Mefloquin' }
 s 470158
 ! 470158 neuropsychiatric ;; 470158 bradycardia ;; 470158 atovaquone selectively
 ? 5 | Schwere Malaria und Chinin: Welcher Wert kann abstürzen? | Blutzucker | Kalzium | Natrium
 w Unterzuckerung gehört zu schwerer Malaria, Chinin verstärkt sie.
-t Bei schwerer Malaria misst man den Blutzucker immer mit. Kinder sind häufiger betroffen als Erwachsene, sie bekommen auch öfter Krampfanfälle.¶Steht Artesunat nicht bereit, gilt Artemether als bessere Wahl gegenüber Chinin.
+t Blutzucker:: Bei schwerer Malaria misst man den Blutzucker immer mit. Kinder sind häufiger betroffen als Erwachsene, sie bekommen auch öfter Krampfanfälle.¶Wahl:: Steht Artesunat nicht bereit, gilt Artemether als bessere Wahl gegenüber Chinin.¶Schwere Zeichen im Labor:: Unterzucker, Übersäuerung, viel Laktat, schwere Blutarmut, Nierenschaden.
 d { s: ['Malaria', 'Chinin', 'Unterzuckerung'], h: 2 }
 s 555962
 ! 555962 hypoglycemia&quinine ;; 555962 preference to quinine
 F Bohne und Malariamittel | Favabohnen und Primaquin können dieselbe Krise auslösen: Bei G6PD-Mangel zerfallen rote Blutzellen.
-t Der Mangel wird über das X-Chromosom vererbt. Oft liest man, er schütze vor schwerer Malaria. In Auswertungen vieler Studien ist das unsicher, belegt ist höchstens ein teilweiser Schutz vor leichter Malaria.¶Die meisten Betroffenen merken im Alltag nichts, bis ein Auslöser dazukommt.
+t Vererbung:: Der Mangel wird über das X-Chromosom vererbt. Oft liest man, er schütze vor schwerer Malaria. In Auswertungen vieler Studien ist das unsicher, belegt ist höchstens ein teilweiser Schutz vor leichter Malaria.¶Alltag:: Die meisten Betroffenen merken im Alltag nichts, bis ein Auslöser dazukommt.¶Zeichen:: Dunkler Urin, gelbe Haut, Blässe und Müdigkeit.¶Therapie:: Auslöser weg, viel trinken, bei schwerer Blutarmut Blut geben.
 d { p: ['Favabohnen', 'Primaquin', 'Infekt'], t: 'Auslöser' }
 s 470315
 ! 470315 X-linked|X chrom ;; 470315 malaria&protect ;; 470315 asymptomatic

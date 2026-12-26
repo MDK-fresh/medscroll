@@ -2,115 +2,115 @@
 ## pharmabasics | Grundlagen
 ? 1 | Was passiert nach einer Halbwertszeit? | Die Konzentration ist halbiert | Der Stoff ist ganz weg | Die Wirkung ist doppelt
 w Nach jeder weiteren Halbwertszeit halbiert sich der Rest noch einmal.
-t Nach zwei Halbwertszeiten ist noch ein Viertel da, nach drei ein Achtel.¶Das gilt für die meisten Medikamente, weil sie nach einer Kinetik erster Ordnung verschwinden: Pro Zeit geht immer derselbe Anteil weg.¶Verlängert ist die Halbwertszeit zum Beispiel, wenn Niere oder Leber schlecht arbeiten.
+t Rechnung:: Nach zwei Halbwertszeiten ist noch ein Viertel da, nach drei ein Achtel.¶Kinetik:: Das gilt für die meisten Medikamente, weil sie nach einer Kinetik erster Ordnung verschwinden: Pro Zeit geht immer derselbe Anteil weg.¶Wann länger:: Verlängert ist die Halbwertszeit zum Beispiel, wenn Niere oder Leber schlecht arbeiten.¶Steady State:: Nach vier bis fünf Halbwertszeiten ist der Spiegel stabil. Genauso lange dauert es, bis das Mittel wieder draußen ist.¶Formel:: Halbwertszeit = 0,7 mal Verteilungsvolumen, geteilt durch Clearance.
 d { l: [['Start', '100 %'], ['1 HWZ', '50 %', 1], ['2 HWZ', '25 %'], ['3 HWZ', '12,5 %']] }
-s 554498 557744
+s 554498 557744 545280
 ! 554498 half&50% ;; 557744 first-order ;; 557744 half-life&kidney|liver
 ? 1 | Welches Organ baut die meisten Medikamente um? | Leber | Milz | Lunge | Haut
 w Viele Stoffe werden wasserlöslich und können raus.
-t Der Umbau läuft oft in zwei Phasen. Phase I verändert das Molekül, zum Beispiel durch Oxidation mit Cytochrom-P450-Enzymen. Phase II hängt etwas an, zum Beispiel Glucuronsäure.¶Danach übernimmt meist die Niere und scheidet das Produkt mit dem Urin aus.
+t Zwei Phasen:: Der Umbau läuft oft in zwei Phasen. Phase I verändert das Molekül, zum Beispiel durch Oxidation mit Cytochrom-P450-Enzymen. Phase II hängt etwas an, zum Beispiel Glucuronsäure.¶Ausscheidung:: Danach übernimmt meist die Niere und scheidet das Produkt mit dem Urin aus.¶Wer weniger abbaut:: Neugeborene, ältere Menschen und alle mit kranker Leber.¶Gene:: Manche Menschen haben schnelle, manche langsame Enzyme. Darum wirkt dieselbe Dosis verschieden.¶Sonderfall:: Manchmal ist das Produkt wirksamer oder giftiger als das Ausgangsmittel, zum Beispiel bei Paracetamol in Überdosis.
 d { s: ['fettlöslich', 'Leber: Phase I und II', 'wasserlöslich', 'Niere'], h: 1 }
 s 547662 442023
 ! 547662 chief organ&kidney ;; 442023 phase I&phase II ;; 547662 cytochrome&oxidative
 ? 2 | Was ist der First-Pass-Effekt? | Abbau vor dem Kreislauf | Ausscheidung über die Lunge | Bindung an Albumin
 w Darm und Leber bauen einen Teil schon vorher ab.
-t Deshalb braucht man von manchen Mitteln als Tablette viel mehr als in die Vene. Morphin ist ein Beispiel.¶Umgehen lässt sich der Effekt, wenn man das Mittel anders gibt: in die Vene, unter die Zunge, über die Haut oder rektal.
+t Folge:: Deshalb braucht man von manchen Mitteln als Tablette viel mehr als in die Vene. Morphin ist ein Beispiel.¶Umgehen:: Umgehen lässt sich der Effekt, wenn man das Mittel anders gibt: in die Vene, unter die Zunge, über die Haut oder rektal.¶Der Weg:: Darm, Pfortader, Leber, erst dann der ganze Körper.¶Kranke Leber:: Baut sie schlechter ab, kommt mehr Wirkstoff an. Dann braucht man oft eine kleinere Dosis.¶Weitere Beispiele:: Nitroglyzerin, Propranolol, Lidocain.
 d { s: ['Tablette', 'Darm', 'Leber: Teil abgebaut', 'Kreislauf'], h: 2 }
 s 551679
 ! 551679 morphine&first-pass ;; 551679 oral&larger ;; 551679 sublingual|rectal|transdermal
 ? 2 | Wie groß ist die Bioverfügbarkeit bei Gabe in die Vene? | 100 % | 50 % | Hängt von der Leber ab
 w In der Vene kommt alles direkt im Kreislauf an.
-t Bioverfügbarkeit ist der Anteil einer Dosis, der unverändert im Kreislauf ankommt.¶Bei Tabletten ist sie kleiner, weil nicht alles aufgenommen wird und ein Teil beim ersten Durchgang durch Darm und Leber verloren geht.
+t Definition:: Bioverfügbarkeit ist der Anteil einer Dosis, der unverändert im Kreislauf ankommt.¶Tabletten:: Bei Tabletten ist sie kleiner, weil nicht alles aufgenommen wird und ein Teil beim ersten Durchgang durch Darm und Leber verloren geht.¶Kurz F genannt:: F reicht von 0 bis 100 %.¶Rechnung:: Dosis als Tablette = Dosis in der Vene geteilt durch F.¶Bild:: Man vergleicht die Flächen unter den Kurven (AUC) nach Tablette und nach Spritze.
 d { b: [['Vene', 100, '100 %'], ['Tablette', 45, 'weniger']] }
 s 557852
 ! 557852 intravenous&100|entire|complete ;; 557852 bioavailability&fraction|percentage|proportion
 ? 3 | Wann ist bei fester Dosierung der Gleichgewichtsspiegel etwa erreicht? | Nach 4–5 Halbwertszeiten | Nach 1 Halbwertszeit | Nach 20 Halbwertszeiten
 w Steady State heißt: Es kommt so viel hinein, wie hinausgeht.
-t Willst du nicht so lange warten, gibst du am Anfang eine größere Aufsättigungsdosis (Loading Dose). Danach folgt die kleinere Erhaltungsdosis.¶Blutspiegel misst man am besten erst im Steady State, sonst sind sie noch nicht aussagekräftig.
+t Aufsättigung:: Willst du nicht so lange warten, gibst du am Anfang eine größere Aufsättigungsdosis (Loading Dose). Danach folgt die kleinere Erhaltungsdosis.¶Blutspiegel:: Blutspiegel misst man am besten erst im Steady State, sonst sind sie noch nicht aussagekräftig.¶Zahl merken:: Nach vier bis fünf Halbwertszeiten sind etwa 95 % erreicht.¶Loading Dose:: Sie hängt vom Verteilungsvolumen ab.¶Erhaltungsdosis:: Sie hängt von der Clearance ab.¶Merke:: Mehr Dosis macht den Spiegel höher, aber nicht schneller stabil.
 d { l: [['1 HWZ', '50 %'], ['2 HWZ', '75 %'], ['3 HWZ', '88 %'], ['4–5 HWZ', 'Steady State', 1]] }
-s 553132 557744
+s 553132 557744 557418 545280
 ! 553132 steady&(4|5|four|five).*half ;; 557744 steady&half-li ;; 553132 loading dose ;; 553132 monitoring&steady state
 ? 3 | Grapefruitsaft: Was macht er mit CYP3A4? | Er hemmt es | Er kurbelt es an | Gar nichts
 w Mittel, die über CYP3A4 abgebaut werden, können steigen.
-t Das passiert vor allem in der Darmwand, und schon kleine Mengen Saft reichen.¶Hemmer sind auch Diltiazem und Erythromycin. Folge: mehr Wirkstoff, mehr Nebenwirkungen.¶Das Gegenteil sind Induktoren wie Johanniskraut. Sie beschleunigen den Abbau, und das Mittel wirkt schwächer.
+t Wo:: Das passiert vor allem in der Darmwand, und schon kleine Mengen Saft reichen.¶Weitere Hemmer:: Hemmer sind auch Diltiazem und Erythromycin. Folge: mehr Wirkstoff, mehr Nebenwirkungen.¶Gegenteil:: Das Gegenteil sind Induktoren wie Johanniskraut. Sie beschleunigen den Abbau, und das Mittel wirkt schwächer.¶Gefährliche Partner:: Simvastatin, einige Kalziumblocker und Mittel nach Transplantation.¶Merke:: Hemmer: Spiegel rauf. Induktor: Spiegel runter.
 d { s: ['Grapefruit', 'CYP3A4 gehemmt', 'Spiegel steigt'], h: 1 }
 s 557698 547662
 ! 557698 grapefruit&3A4&small|inhibit ;; 547662 diltiazem ;; 547662 John&|induc
 ? 3 | Johanniskraut dazu: Was passiert mit Mitteln, die CYP3A4 abbaut? | Sie wirken schwächer | Sie wirken stärker | Sie kristallisieren aus
 w Johanniskraut kurbelt CYP3A4 an. Die Spiegel fallen.
-t Das nennt man Enzyminduktion. Die Zelle hat mehr Enzym und baut schneller ab.¶Auch Rifampicin macht das. In der Quelle steht als Beispiel, dass Rifampicin den Spiegel von Imatinib senkt.¶Frage deshalb immer auch nach pflanzlichen Mitteln.
+t Mechanismus:: Das nennt man Enzyminduktion. Die Zelle hat mehr Enzym und baut schneller ab.¶Weiterer Induktor:: Auch Rifampicin macht das. In der Quelle steht als Beispiel, dass Rifampicin den Spiegel von Imatinib senkt.¶Praxis:: Frage deshalb immer auch nach pflanzlichen Mitteln.¶Was ausfallen kann:: Die Pille, Blutverdünner, Mittel nach Transplantation und gegen HIV.
 d { s: ['Johanniskraut', 'mehr CYP3A4', 'Spiegel fällt'], h: 1 }
 s 557698 442023
 ! 557698 John's&3A4 ;; 442023 rifampin&imatinib
 ? 4 | Kinetik nullter Ordnung: Was gilt? | Feste Menge pro Zeit | Fester Anteil pro Zeit | Gar kein Abbau
 w Zum Beispiel bei Alkohol.
-t Die abbauenden Enzyme sind dann voll ausgelastet. Mehr Wirkstoff heißt nicht mehr schnellerer Abbau.¶Das ist gefährlich: Schon eine kleine Dosiserhöhung kann den Spiegel stark steigen lassen.¶Bei der Kinetik erster Ordnung geht dagegen immer derselbe Anteil weg.
+t Mechanismus:: Die abbauenden Enzyme sind dann voll ausgelastet. Mehr Wirkstoff heißt nicht mehr schnellerer Abbau.¶Gefahr:: Das ist gefährlich: Schon eine kleine Dosiserhöhung kann den Spiegel stark steigen lassen.¶Vergleich:: Bei der Kinetik erster Ordnung geht dagegen immer derselbe Anteil weg.¶Beispiele:: Alkohol, Phenytoin und ASS in hoher Dosis.¶Merke:: Erste Ordnung: gleicher Anteil pro Stunde. Nullte Ordnung: gleiche Menge pro Stunde.
 d { z: [['0. Ordnung', 'feste Menge', 1], ['1. Ordnung', 'fester Anteil']] }
-s 557744 554498 553132
+s 557744 554498 553132 551520
 ! 557744 zero-order ;; 554498 zero-order&ethanol ;; 553132 phenytoin
 ? 4 | Sehr großes Verteilungsvolumen. Wo steckt der Wirkstoff vor allem? | Im Gewebe | Im Blutplasma | Im Urin
 w Bei Amiodaron und Digoxin ist das so.
-t Das Verteilungsvolumen ist eine Rechengröße: Menge im Körper geteilt durch Konzentration im Plasma. Es kann viel größer sein als der Körper selbst.¶Zwei Folgen: Eine Dialyse holt solche Stoffe kaum heraus, denn im Blut ist fast nichts. Und die Halbwertszeit ist bei gleicher Clearance länger.
+t Definition:: Das Verteilungsvolumen ist eine Rechengröße: Menge im Körper geteilt durch Konzentration im Plasma. Es kann viel größer sein als der Körper selbst.¶Zwei Folgen:: Zwei Folgen: Eine Dialyse holt solche Stoffe kaum heraus, denn im Blut ist fast nichts. Und die Halbwertszeit ist bei gleicher Clearance länger.¶Klein:: Große oder stark an Eiweiß gebundene Stoffe bleiben im Blut, zum Beispiel Heparin und Warfarin.¶Groß:: Fettlösliche Stoffe verteilen sich ins Gewebe.¶Nutzen:: Mit dem Verteilungsvolumen rechnet man die Aufsättigungsdosis aus.
 d { z: [['klein', 'bleibt im Plasma'], ['groß', 'sitzt im Gewebe', 1]] }
 s 545280 553132
 ! 545280 amiodarone&digoxin&hemodialysis ;; 545280 high Vd&longer ;; 553132 apparent volume
 ? 5 | Schwache Säure überdosiert. Wie beschleunigst du die Ausscheidung? | Urin alkalisieren | Urin ansäuern | Weniger trinken lassen
 w In basischem Urin ist die Säure geladen und wird nicht zurückgeholt.
-t Geladene Teilchen kommen schlecht durch Zellmembranen. Sie bleiben im Urin gefangen, das nennt man Ionenfalle.¶Salicylate wie ASS sind schwache Säuren. Bei einer Vergiftung gehört Natriumbikarbonat zur Behandlung, auch gegen die Übersäuerung des Blutes.¶Bei schwachen Basen ist es umgekehrt, sie gehen in saurem Urin schneller weg.
+t Ionenfalle:: Geladene Teilchen kommen schlecht durch Zellmembranen. Sie bleiben im Urin gefangen, das nennt man Ionenfalle.¶Beispiel:: Salicylate wie ASS sind schwache Säuren. Bei einer Vergiftung gehört Natriumbikarbonat zur Behandlung, auch gegen die Übersäuerung des Blutes.¶Umgekehrt:: Bei schwachen Basen ist es umgekehrt, sie gehen in saurem Urin schneller weg.¶Merke:: Sauer in basisch, basisch in sauer: dann bleibt es im Urin.¶Achtung:: Beim Basischmachen kann das Kalium fallen. Darum kontrolliert man es mit.
 d { s: ['Bikarbonat', 'Urin basisch', 'Säure geladen', 'bleibt im Urin'], h: 2 }
 s 547662 499879
 ! 547662 weakly acidic ;; 499879 bicarbonate&urin
 F Prodrug | Manche Mittel sind beim Schlucken noch unwirksam. Erst der Körper macht daraus den Wirkstoff, zum Beispiel aus Codein Morphin.
-t Das hat eine Kehrseite: Wer das nötige Enzym kaum hat, spürt wenig. Wer sehr viel davon hat, bekommt zu viel Wirkstoff.¶Bei Codein ist es CYP2D6. Bei ultraschnellen Verstoffwechslern gibt es das Gen dafür mehrfach.
+t Kehrseite:: Das hat eine Kehrseite: Wer das nötige Enzym kaum hat, spürt wenig. Wer sehr viel davon hat, bekommt zu viel Wirkstoff.¶Beispiel:: Bei Codein ist es CYP2D6. Bei ultraschnellen Verstoffwechslern gibt es das Gen dafür mehrfach.¶Weitere Prodrugs:: Clopidogrel, viele ACE-Hemmer wie Enalapril, Levodopa.¶Wozu:: Die Vorstufe wird besser aufgenommen oder kommt leichter ans Ziel.
 d { s: ['Codein', 'CYP2D6', 'Morphin'], h: 1 }
-s 557698 557744
+s 557698 557744 557405
 ! 557698 codeine&2D6 ;; 557698 ultrarapid ;; 557744 prodrug
 ## sympathikus | Sympathikus
 ? 1 | Was macht die Aktivierung von β1-Rezeptoren? | Schnellerer, stärkerer Herzschlag | Enge Bronchien | Enge Pupillen und Darmkrämpfe
 w β1 sitzt vor allem am Herzen.
-t Merkhilfe: Ein Herz, β1. Zwei Lungen, β2.¶Am Herzen steigen Frequenz und Kraft. In der Niere lösen β1-Rezeptoren die Freisetzung von Renin aus, und das hebt den Blutdruck.
+t Merkhilfe:: Merkhilfe: Ein Herz, β1. Zwei Lungen, β2.¶Wirkung:: Am Herzen steigen Frequenz und Kraft. In der Niere lösen β1-Rezeptoren die Freisetzung von Renin aus, und das hebt den Blutdruck.¶G-Protein:: β1 koppelt an Gs, cAMP steigt, und mehr Kalzium strömt in die Zelle.¶Wer aktiviert:: Adrenalin, Noradrenalin, Dobutamin.¶Wer blockiert:: Metoprolol und Bisoprolol.
 d { p: ['β1: Herz', 'β2: Bronchien', 'α1: Gefäße'], h: 0 }
 s 534230 532906
 ! 534230 beta-1&chronotropic ;; 532906 renin ;; 532906 beta-1&heart
 ? 1 | α1-Rezeptoren an Gefäßen: Was passiert? | Gefäße verengen sich | Gefäße weiten sich | Nichts
 w Der Blutdruck steigt.
-t α1 lässt glatte Muskeln zusammenziehen. Auch die Pupille wird dadurch weit.¶Phenylephrin wirkt fast nur an α1. Noradrenalin wirkt an α1, α2 und β1.¶α1-Blocker machen das Gegenteil: Gefäße und Prostata entspannen sich.
+t Mechanismus:: α1 lässt glatte Muskeln zusammenziehen. Auch die Pupille wird dadurch weit.¶Mittel:: Phenylephrin wirkt fast nur an α1. Noradrenalin wirkt an α1, α2 und β1.¶Gegenteil:: α1-Blocker machen das Gegenteil: Gefäße und Prostata entspannen sich.¶Nebenwirkung am Herzen:: Steigt der Druck stark, bremst der Körper den Puls (Reflexbradykardie).¶Alltag:: Abschwellende Nasensprays wirken auch so. Zu lange genommen schwillt die Nase erst recht zu.
 d { s: ['α1 aktiviert', 'glatter Muskel zieht zusammen', 'Blutdruck steigt'], h: 0 }
 s 534230 556066
 ! 534230 alpha-1&mydriasis ;; 534230 selectively&alpha-1 ;; 534230 norepinephrine binds ;; 556066 smooth muscle&relax
 ? 2 | Septischer Schock, Volumen reicht nicht. Welcher Vasopressor zuerst? | Noradrenalin | Dobutamin | Dopamin
 w Es verengt die Gefäße über α1 und stützt über β1 das Herz.
-t Beim septischen Schock sind die Gefäße zu weit. Noradrenalin greift genau dort an.¶Es wirkt nur wenige Minuten und läuft deshalb als Dauerinfusion.¶Gerät es neben die Vene, verengt es dort die Gefäße, und Gewebe kann absterben.
+t Warum:: Beim septischen Schock sind die Gefäße zu weit. Noradrenalin greift genau dort an.¶Gabe:: Es wirkt nur wenige Minuten und läuft deshalb als Dauerinfusion.¶Vorsicht:: Gerät es neben die Vene, verengt es dort die Gefäße, und Gewebe kann absterben.¶Ziel:: Mittlerer Blutdruck von mindestens 65 mmHg.¶Reicht es nicht:: Vasopressin oder Adrenalin dazu.¶Kontrolle:: Laktat, Urinmenge, Puls und Haut.¶Merke:: Erst Flüssigkeit, dann Noradrenalin.
 d { p: ['α1: Gefäße eng', 'β1: Herz stärker'], t: 'Noradrenalin', h: 0 }
-s 537259
+s 537259 430939
 ! 537259 first-line&sepsis|septic ;; 537259 half-life ;; 537259 extravasation&necrosis
 ? 2 | Tamsulosin bei großer Prostata: Welche Rezeptoren blockiert es? | α1 | β2 | M3
 w Die glatten Muskeln an Prostata und Blasenhals entspannen sich.
-t Erkennungszeichen dieser Gruppe ist die Endung „-osin“.¶Typische Nebenwirkung ist ein Blutdruckabfall beim Aufstehen, vor allem nach der ersten Dosis. Bei Tamsulosin, Alfuzosin und Silodosin ist er seltener.¶Vor einer Operation am Grauen Star sollte man das Mittel erwähnen: Es kann die Iris schlaff machen.
+t Name:: Erkennungszeichen dieser Gruppe ist die Endung „-osin“.¶Blutdruck:: Typische Nebenwirkung ist ein Blutdruckabfall beim Aufstehen, vor allem nach der ersten Dosis. Bei Tamsulosin, Alfuzosin und Silodosin ist er seltener.¶Auge:: Vor einer Operation am Grauen Star sollte man das Mittel erwähnen: Es kann die Iris schlaff machen.¶Wirkt schnell:: Oft schon nach Tagen. Die Prostata wird aber nicht kleiner.¶Zum Vergleich:: Finasterid verkleinert die Prostata, braucht aber Monate.¶Selten:: Weniger oder rückwärts laufender Samenerguss.
 d { s: ['α1 blockiert', 'Blasenhals entspannt', 'Urin fließt besser'], h: 0 }
 s 556066
 ! 556066 -osin ;; 556066 tamsulosin&orthostatic ;; 556066 iris ;; 556066 prostat&smooth muscle|bladder neck
 ? 3 | Clonidin plötzlich abgesetzt. Was droht? | Starker Blutdruckanstieg | Unterzuckerung | Gerinnungsstörung
 w Deshalb schleicht man es aus.
-t Clonidin aktiviert α2-Rezeptoren im Gehirn. Der Sympathikus wird gedrosselt, Blutdruck und Puls sinken.¶Hört man plötzlich auf, schießt die Aktivität zurück.¶Nebenwirkungen sind Müdigkeit, langsamer Puls und zu niedriger Blutdruck. Das ist vor allem bei älteren Menschen ein Problem.
+t Mechanismus:: Clonidin aktiviert α2-Rezeptoren im Gehirn. Der Sympathikus wird gedrosselt, Blutdruck und Puls sinken.¶Absetzen:: Hört man plötzlich auf, schießt die Aktivität zurück.¶Nebenwirkungen:: Nebenwirkungen sind Müdigkeit, langsamer Puls und zu niedriger Blutdruck. Das ist vor allem bei älteren Menschen ein Problem.¶Weitere Nebenwirkung:: Mundtrockenheit.¶Auch genutzt bei:: Entzug, ADHS und in der Narkose.¶Besonders gefährlich:: Clonidin zusammen mit einem Betablocker absetzen. Dann steigt der Druck noch stärker.
 d { s: ['Clonidin weg', 'Sympathikus schießt hoch', 'Blutdruck steigt'], h: 0 }
 s 459124
 ! 459124 taper|abrupt&rebound ;; 459124 alpha-2&sympathetic outflow ;; 459124 dry mouth
 ? 3 | Phäochromozytom: Womit wird vor der Operation zuerst blockiert? | α-Blocker | β-Blocker | Beide gleichzeitig
 w Ein Betablocker allein kann den Blutdruck gefährlich steigen lassen.
-t Der Tumor schüttet Noradrenalin und Adrenalin aus. β2-Rezeptoren weiten Gefäße. Blockiert man sie zuerst, bleibt nur die verengende α-Wirkung übrig.¶Darum zuerst der α-Blocker, zum Beispiel Phenoxybenzamin. Ein Betablocker kommt erst danach, wenn der Puls zu schnell ist.
+t Mechanismus:: Der Tumor schüttet Noradrenalin und Adrenalin aus. β2-Rezeptoren weiten Gefäße. Blockiert man sie zuerst, bleibt nur die verengende α-Wirkung übrig.¶Reihenfolge:: Darum zuerst der α-Blocker, zum Beispiel Phenoxybenzamin. Ein Betablocker kommt erst danach, wenn der Puls zu schnell ist.¶Dauer:: Der Alphablocker läuft 7 bis 14 Tage vor der Operation, dazu viel trinken und Salz.¶Merke:: Alpha vor Beta, wie im Alphabet.
 d { l: [['zuerst', 'α-Blocker', 1], ['dann', 'β-Blocker'], ['danach', 'Operation']] }
 s 557801 589700 556066
 ! 557801 pheochromocytoma ;; 589700 β-blocker|β-adrenergic&α ;; 556066 phenoxybenzamine
 ? 3 | Welches Mittel stärkt vor allem die Herzkraft? | Dobutamin | Phenylephrin | Clonidin
 w Es aktiviert β1-Rezeptoren am Herzen.
-t Die Kraft des Herzens steigt, es wirft mehr Blut aus. Der Blutdruck ändert sich oft kaum, denn der Gefäßwiderstand sinkt etwas.¶Es wird bei schwerer Herzschwäche kurzfristig eingesetzt, auch beim Stressecho.¶Nebenwirkungen: schneller Puls und Rhythmusstörungen.
+t Wirkung:: Die Kraft des Herzens steigt, es wirft mehr Blut aus. Der Blutdruck ändert sich oft kaum, denn der Gefäßwiderstand sinkt etwas.¶Einsatz:: Es wird bei schwerer Herzschwäche kurzfristig eingesetzt, auch beim Stressecho.¶Nebenwirkungen:: Nebenwirkungen: schneller Puls und Rhythmusstörungen.¶Vergleich:: Dobutamin für die Kraft, Noradrenalin für den Druck.¶Wirkdauer:: Nur Minuten, darum als Dauerinfusion.
 d { s: ['β1', 'mehr Kraft', 'mehr Auswurf'], h: 0 }
 s 470431
 ! 470431 inotropic&beta|β-1 ;; 470431 stress echo ;; 470431 cardiac output&(SVR|resistance) ;; 470431 arrhythm|ectop
 ? 4 | An welches G-Protein koppeln α1-Rezeptoren? | Gq | Gs | Gi
 w Über Phospholipase C steigen IP3 und Kalzium.
-t Der Überblick:¶α1: Gq, mehr Kalzium.
+t Der Überblick:¶α1: Gq, mehr Kalzium.¶α2:: Gi, weniger cAMP.¶β1, β2 und β3:: Gs, mehr cAMP.¶Merke:: Die Reihenfolge α1, α2, β ergibt q, i, s.¶Was Gq macht:: IP3 öffnet Kalziumspeicher, und der glatte Muskel zieht sich zusammen.
 α2: Gi, weniger cAMP.
 β1 und β2: Gs, mehr cAMP.¶Eselsbrücke in der Reihenfolge α1, α2, β1, β2: „q, i, s, s“.
 d { z: [['α1', 'Gq', 1], ['α2', 'Gi'], ['β1', 'Gs'], ['β2', 'Gs']] }
@@ -118,349 +118,349 @@ s 534230
 ! 534230 Gq&Gi ;; 534230 Gs ;; 534230 IP3 ;; 534230 cAMP
 ? 5 | Kokain und Brustschmerz: Was ist eher ungünstig? | Betablocker | Benzodiazepin | Nitroglyzerin
 w Fällt β weg, bleibt α: Herzkranzgefäße können enger werden.
-t Kokain ist ein indirektes Sympathomimetikum: Es erhöht die Menge an Noradrenalin und Adrenalin an den Rezeptoren.¶Zuerst gibt man Benzodiazepine und Nitroglyzerin. Reicht das nicht, kommt der α-Blocker Phentolamin infrage.
+t Mechanismus:: Kokain ist ein indirektes Sympathomimetikum: Es erhöht die Menge an Noradrenalin und Adrenalin an den Rezeptoren.¶Vorgehen:: Zuerst gibt man Benzodiazepine und Nitroglyzerin. Reicht das nicht, kommt der α-Blocker Phentolamin infrage.¶Was Kokain am Herzen tut:: Schneller Puls, hoher Druck, enge Herzkranzgefäße und mehr Gerinnsel. Alles zusammen kann einen Infarkt machen.¶Trotzdem prüfen:: EKG und Troponin wie immer.¶Zeichen:: Weite Pupillen, Schwitzen, Unruhe.
 d { s: ['Betablocker', 'α ohne Gegenspieler', 'Koronarien eng'], h: 1 }
 s 556066 534230
 ! 556066 unopposed ;; 556066 phentolamine&benzodiazepines ;; 556066 cases&less favorable
 F Zu viel des Guten | β2-Mimetika wie Salbutamol weiten die Bronchien. Sie können aber auch Kalium senken, Zittern machen und das Herz rasen lassen.
-t β2-Rezeptoren sitzen nicht nur in der Lunge, sondern auch in Muskeln und Gefäßen.¶Das Kalium wandert in die Zellen. Bei zu hohem Kalium nutzt man das sogar aus.
+t Wo sie sitzen:: β2-Rezeptoren sitzen nicht nur in der Lunge, sondern auch in Muskeln und Gefäßen.¶Kalium:: Das Kalium wandert in die Zellen. Bei zu hohem Kalium nutzt man das sogar aus.¶Weitere Nebenwirkungen:: Kopfschmerz, Unruhe, manchmal höherer Blutzucker.
 d { p: ['Bronchien weit', 'Kalium sinkt', 'Zittern', 'Herzrasen'], h: 0 }
 s 559069 482272
 ! 559069 hypokal&trem|tachy ;; 482272 potassium|hyperkal
 ## parasympathikus | Parasympathikus
 ? 1 | Welcher Botenstoff wirkt am Parasympathikus? | Acetylcholin | Noradrenalin | Dopamin
 w Er bindet an muskarinische Rezeptoren der Organe.
-t Aktiviert heißt das: enge Pupille, langsamer Puls, mehr Speichel, aktiver Darm und volle Kraft beim Wasserlassen.¶Abgebaut wird Acetylcholin im Spalt von der Acetylcholinesterase. Hemmt man sie, wirkt es länger.
+t Wirkung:: Aktiviert heißt das: enge Pupille, langsamer Puls, mehr Speichel, aktiver Darm und volle Kraft beim Wasserlassen.¶Abbau:: Abgebaut wird Acetylcholin im Spalt von der Acetylcholinesterase. Hemmt man sie, wirkt es länger.¶Rezeptoren:: M2 am Herzen, M3 vor allem an Drüsen und glatten Muskeln.¶Nikotinische Rezeptoren:: Sie sitzen am Muskel und in den Schaltstellen des vegetativen Nervensystems.¶Merke:: Rest and digest, also ruhen und verdauen.
 d { s: ['Acetylcholin', 'Muskarinrezeptor', 'Ruhe und Verdauung'], h: 0 }
-s 482433 544336
+s 482433 544336 553130
 ! 544336 acetylcholine&parasympathetic|muscarinic ;; 544336 break|hydroly|degrad&acetylcholin ;; 544336 bradycardia&saliv|secret
 ? 1 | Atropin: Was macht es mit dem Puls? | Es beschleunigt ihn | Es verlangsamt ihn | Nichts
 w Es blockiert die Bremse, die der Vagusnerv am Herzen ausübt.
-t Atropin ist ein Gegenspieler von Acetylcholin an muskarinischen Rezeptoren.¶Es wird bei langsamem Puls mit Beschwerden gegeben. Nach einer Herztransplantation wirkt es nicht, denn dort fehlt der Einfluss des Vagus.
+t Mechanismus:: Atropin ist ein Gegenspieler von Acetylcholin an muskarinischen Rezeptoren.¶Einsatz:: Es wird bei langsamem Puls mit Beschwerden gegeben. Nach einer Herztransplantation wirkt es nicht, denn dort fehlt der Einfluss des Vagus.¶Dosis:: 1 mg in die Vene, alle drei bis fünf Minuten, höchstens 3 mg.¶Falle:: Sehr kleine Mengen können den Puls erst verlangsamen.¶Nebenwirkungen:: Trockener Mund, weite Pupillen, Harnverhalt, Verwirrtheit im Alter.¶Vorsicht:: Engwinkelglaukom.
 d { s: ['Atropin', 'Vagus blockiert', 'Puls steigt'], h: 1 }
 s 470551
 ! 470551 competitive&muscarinic ;; 470551 symptomatic bradycardia ;; 470551 transplant
 ? 2 | Trockener Mund, weite Pupillen, rote Haut, verwirrt. Vergiftung? | Anticholinergika | Opioide | Organophosphate
 w Dazu passen Harnverhalt, schneller Puls und ein stiller Darm.
-t Häufigste Auslöser sind Antihistaminika. Auch trizyklische Antidepressiva und Tollkirsche kommen infrage.¶Wichtig zur Unterscheidung: Die Haut ist trocken. Bei Kokain oder Amphetamin schwitzt man.¶Gegen starke Unruhe gibt man zuerst Benzodiazepine.
+t Auslöser:: Häufigste Auslöser sind Antihistaminika. Auch trizyklische Antidepressiva und Tollkirsche kommen infrage.¶Unterschied:: Wichtig zur Unterscheidung: Die Haut ist trocken. Bei Kokain oder Amphetamin schwitzt man.¶Therapie:: Gegen starke Unruhe gibt man zuerst Benzodiazepine.¶EKG gehört dazu:: Ein breiter QRS-Komplex spricht für Trizyklika. Dann hilft Natriumbikarbonat.¶Körpertemperatur:: Ohne Schweiß wird man heiß. Kühlen ist wichtig.
 d { p: ['trocken', 'heiß', 'rot', 'weite Pupillen', 'verwirrt'], t: 'Anticholinerges Syndrom' }
 s 534798
 ! 534798 antihistamines ;; 534798 sweating ;; 534798 benzodiazepines ;; 534798 urinary retention|flush|hyperthermia ;; 534798 tricyclic|nightshade|belladonna|jimson
 ? 2 | Pestizid, viel Speichel, enge Pupillen, langsamer Puls. Verdacht? | Organophosphate | Atropin | Kokain
 w Acetylcholin wird nicht mehr abgebaut.
-t Alles läuft über: Speichel, Tränen, Schweiß, Schleim in den Bronchien, Durchfall.¶Gefährlich ist vor allem die Atmung: Schleim und enge Bronchien, dazu gelähmte Atemmuskeln.
+t Klinik:: Alles läuft über: Speichel, Tränen, Schweiß, Schleim in den Bronchien, Durchfall.¶Gefahr:: Gefährlich ist vor allem die Atmung: Schleim und enge Bronchien, dazu gelähmte Atemmuskeln.¶Muskeln:: Erst Zucken, dann Schwäche und Lähmung.¶Schutz:: Kleidung ausziehen, Haut waschen, selbst Handschuhe tragen.¶Test:: Man misst die Cholinesterase im Blut, wartet aber nicht darauf.
 d { p: ['Speichel', 'Tränen', 'enge Pupillen', 'Bradykardie', 'Bronchialschleim'], h: 2 }
 s 470430 482433
 ! 482433 bradycardia ;; 470430 acetylcholinesterase&inhibit|inactiv ;; 470430 saliv&lacrim ;; 470430 respiratory failure|bronchorrhea ;; 470430 pesticide|insecticide
 ? 3 | Organophosphatvergiftung: Was gibt man zuerst gegen den Schleim? | Atropin | Neostigmin | Naloxon
 w So viel, bis die Atemwege trocken werden.
-t Atropin blockiert die muskarinischen Rezeptoren. Gegen gelähmte Muskeln hilft es nicht, denn dort sitzen nikotinische Rezeptoren.¶Dafür gibt es Pralidoxim. Es holt das Gift vom Enzym, solange die Bindung noch frisch ist.¶Bei Krämpfen gibt man Benzodiazepine.
+t Atropin:: Atropin blockiert die muskarinischen Rezeptoren. Gegen gelähmte Muskeln hilft es nicht, denn dort sitzen nikotinische Rezeptoren.¶Pralidoxim:: Dafür gibt es Pralidoxim. Es holt das Gift vom Enzym, solange die Bindung noch frisch ist.¶Krämpfe:: Bei Krämpfen gibt man Benzodiazepine.¶Dosis:: Man verdoppelt Atropin alle paar Minuten, bis die Lunge trocken ist.¶Falle:: Es zählt nur, ob Lunge und Atemwege trocken werden, nicht der Puls oder die Pupille.
 d { p: ['Atropin: Schleim', 'Pralidoxim: Enzym', 'Benzodiazepin: Krämpfe'], h: 0 }
 s 470551 470430
 ! 470551 secretions ;; 470430 pralidoxime ;; 470551 pralidoxime ;; 470430 benzodiazepine|diazepam
 ? 3 | Pilocarpin ins Auge: Wogegen? | Hoher Augeninnendruck | Trockene Netzhaut | Grauer Star
 w Es zieht den Ziliarmuskel zusammen. Das Kammerwasser fließt besser ab.
-t Pilocarpin aktiviert muskarinische Rezeptoren. Die Pupille wird eng.¶Als Tablette hilft es gegen Mundtrockenheit, zum Beispiel beim Sjögren-Syndrom oder nach Bestrahlung.¶Typische Nebenwirkung ist Schwitzen.
+t Mechanismus:: Pilocarpin aktiviert muskarinische Rezeptoren. Die Pupille wird eng.¶Tablette:: Als Tablette hilft es gegen Mundtrockenheit, zum Beispiel beim Sjögren-Syndrom oder nach Bestrahlung.¶Nebenwirkung:: Typische Nebenwirkung ist Schwitzen.¶Akuter Anfall:: Auch beim akuten Winkelblockglaukom wird es eingesetzt.¶Störend:: Die enge Pupille lässt weniger Licht hinein.
 d { s: ['Ziliarmuskel zieht', 'Abfluss offen', 'Druck sinkt'], h: 2 }
 s 556128
 ! 556128 ciliary|aqueous ;; 556128 glaucoma ;; 556128 xerostomia|dry mouth|Sj ;; 556128 sweat
 ? 3 | Neostigmin nach einer Narkose: Wozu? | Muskeln wieder wecken | Schlaf vertiefen | Blutdruck senken
 w Mehr Acetylcholin verdrängt das Relaxans.
-t Das klappt bei nicht depolarisierenden Relaxanzien wie Rocuronium.¶Acetylcholin steigt aber überall. Der Puls würde fallen und Speichel fließen. Deshalb gibt man gleichzeitig ein Anticholinergikum. Atropin sollte griffbereit sein.
+t Wann:: Das klappt bei nicht depolarisierenden Relaxanzien wie Rocuronium.¶Schutz:: Acetylcholin steigt aber überall. Der Puls würde fallen und Speichel fließen. Deshalb gibt man gleichzeitig ein Anticholinergikum. Atropin sollte griffbereit sein.¶Alternative:: Sugammadex fängt Rocuronium direkt ein. Dann braucht man kein Atropin.¶Kontrolle:: Man misst mit kleinen Stromreizen, ob die Muskeln wieder arbeiten.¶Auch genutzt bei:: Myasthenia gravis und Darmlähmung nach Operation.
 d { s: ['Esterase gehemmt', 'mehr Acetylcholin', 'Muskel arbeitet'], h: 1 }
-s 470596 544336
+s 470596 544336 470263
 ! 470596 reversing&neuromuscular ;; 470596 glycopyrrolate|atropine ;; 470596 bradycardia
 ? 4 | Anticholinerge Vergiftung: Welches Gegenmittel kommt ins Gehirn? | Physostigmin | Neostigmin | Pralidoxim
 w Es hemmt die Acetylcholinesterase auch hinter der Blut-Hirn-Schranke.
-t Neostigmin ist geladen und kommt nicht ins Gehirn. Gegen Verwirrtheit hilft es deshalb nicht.¶Vorher ein EKG machen: Ist der QRS-Komplex verbreitert oder wurden Mittel geschluckt, die ihn verbreitern, darf man Physostigmin nicht geben.
+t Warum nicht Neostigmin:: Neostigmin ist geladen und kommt nicht ins Gehirn. Gegen Verwirrtheit hilft es deshalb nicht.¶Vorsicht:: Vorher ein EKG machen: Ist der QRS-Komplex verbreitert oder wurden Mittel geschluckt, die ihn verbreitern, darf man Physostigmin nicht geben.¶Risiken:: Langsamer Puls, Krämpfe, viel Schleim in den Bronchien. Darum langsam spritzen und Atropin bereithalten.¶Wirkdauer:: Kürzer als bei vielen Giften. Die Verwirrtheit kann wiederkommen.
 d { z: [['Physostigmin', 'erreicht das Gehirn', 1], ['Neostigmin', 'bleibt draußen']] }
 s 534798 545261 470596
 ! 534798 physostigmine ;; 545261 blood-brain|tertiary ;; 545261 tricyclic|TCA ;; 470596 blood-brain|quaternary|ionized
 ? 5 | Warum muss Pralidoxim früh gegeben werden? | Die Bindung des Gifts altert | Es zerfällt im Licht | Atropin baut es ab
 w Nach der Alterung lässt sich das Enzym nicht mehr befreien.
-t Organophosphate binden an die Acetylcholinesterase. Am Anfang kann Pralidoxim sie wieder lösen.¶Mit der Zeit wird die Bindung dauerhaft. Das nennt man „Aging“. Dann muss der Körper neues Enzym bilden.¶Pralidoxim gibt man zusammen mit Atropin.
+t Mechanismus:: Organophosphate binden an die Acetylcholinesterase. Am Anfang kann Pralidoxim sie wieder lösen.¶Aging:: Mit der Zeit wird die Bindung dauerhaft. Das nennt man „Aging“. Dann muss der Körper neues Enzym bilden.¶Kombination:: Pralidoxim gibt man zusammen mit Atropin.¶Wie schnell:: Das hängt vom Gift ab. Darum zählt jede Minute.¶Wo es hilft:: Vor allem an den Muskeln, also auch an den Atemmuskeln.¶Merke:: Atropin trocknet, Pralidoxim repariert.
 d { l: [['früh', 'Enzym rettbar', 1], ['später', 'Bindung dauerhaft']] }
 s 470430
 ! 470430 aging|age ;; 470430 pralidoxime&atropine
 F Alle Hähne auf | Ein cholinerger Überschuss lässt alles laufen: Speichel, Tränen, Urin, Stuhl. Dazu enge Pupillen und ein langsamer Puls.
-t Der Grund: Acetylcholin steuert Drüsen, Darm, Blase, Pupille und Herz.¶Das Gegenstück ist das anticholinerge Syndrom: alles trocken, Haut rot und heiß, Pupillen weit, Blase voll.¶Im Englischen heißt der Merkspruch: „red as a beet, dry as a bone, blind as a bat, mad as a hatter“.
+t Grund:: Der Grund: Acetylcholin steuert Drüsen, Darm, Blase, Pupille und Herz.¶Gegenstück:: Das Gegenstück ist das anticholinerge Syndrom: alles trocken, Haut rot und heiß, Pupillen weit, Blase voll.¶Merkspruch:: Im Englischen heißt der Merkspruch: „red as a beet, dry as a bone, blind as a bat, mad as a hatter“.¶Auslöser:: Insektizide, Nervengifte und zu viel von Mitteln wie Pyridostigmin.
 d { z: [['cholinerg', 'alles läuft', 1], ['anticholinerg', 'alles trocken']] }
 s 482433 534798
 ! 482433 SLUDGE|saliv&lacrim ;; 482433 miosis|bradycardia
 ## betablocker | Betablocker
 ? 1 | Was machen Betablocker mit dem Puls? | Sie senken ihn | Sie steigern ihn | Nichts
 w Sie blockieren β1-Rezeptoren am Herzen.
-t Das Herz schlägt langsamer und mit weniger Kraft. Es braucht dann weniger Sauerstoff, und das hilft bei Angina pectoris.¶Zusätzlich setzt die Niere weniger Renin frei. Auch dadurch sinkt der Blutdruck.
+t Wirkung:: Das Herz schlägt langsamer und mit weniger Kraft. Es braucht dann weniger Sauerstoff, und das hilft bei Angina pectoris.¶Niere:: Zusätzlich setzt die Niere weniger Renin frei. Auch dadurch sinkt der Blutdruck.¶Einsatz:: Koronare Herzkrankheit, Herzschwäche, Vorhofflimmern, Migräne, Glaukom als Tropfen.¶Nebenwirkungen:: Langsamer Puls, Müdigkeit, kalte Hände.¶Nicht geben bei:: AV-Block höheren Grades und schwerem Asthma.
 d { s: ['β1 blockiert', 'Puls und Kraft sinken', 'weniger O₂-Bedarf'], h: 0 }
 s 532906
 ! 532906 renin&decreas ;; 532906 oxygen|demand|heart rate
 ? 1 | Welcher Betablocker wirkt NICHT selektiv auf β1? | Propranolol | Metoprolol | Bisoprolol
 w Propranolol blockiert β1 und β2.
-t „Kardioselektiv“ heißt: Das Mittel wirkt vor allem auf β1 am Herzen. Dazu gehören Metoprolol, Bisoprolol und Atenolol.¶In hoher Dosis geht diese Auswahl verloren.¶Propranolol ist außerdem sehr fettlöslich und kommt ins Gehirn. Man nutzt es bei Zittern und zur Vorbeugung von Migräne.
+t Kardioselektiv:: „Kardioselektiv“ heißt: Das Mittel wirkt vor allem auf β1 am Herzen. Dazu gehören Metoprolol, Bisoprolol und Atenolol.¶Dosis:: In hoher Dosis geht diese Auswahl verloren.¶Propranolol:: Propranolol ist außerdem sehr fettlöslich und kommt ins Gehirn. Man nutzt es bei Zittern und zur Vorbeugung von Migräne.¶Merkhilfe:: Von A bis M eher selektiv (Atenolol, Bisoprolol, Metoprolol), ab N eher nicht (Nadolol, Propranolol).¶Weitere Einsätze von Propranolol:: Blutende Krampfadern vorbeugen und Schilddrüsenüberfunktion.
 d { z: [['Propranolol', 'β1 und β2', 1], ['Metoprolol', 'vor allem β1']] }
 s 532906 557801 448097
 ! 532906 atenolol&bisoprolol ;; 557801 nonselective ;; 448097 specificity&lost ;; 557801 lipophilic ;; 557801 tremor
 ? 2 | Warum können Betablocker bei Asthma gefährlich werden? | Bronchien werden eng | Schleim trocknet aus | Atemzentrum wird gebremst
 w Vor allem nicht selektive Betablocker sind ein Problem.
-t β2-Rezeptoren halten die Bronchien offen. Blockiert man sie, ziehen sich die Muskeln der Bronchien zusammen.¶Normalerweise hält Adrenalin die Bronchien über β2 weit. Diese Hilfe fällt weg, und das Asthma kann sich verschlechtern.¶Ist ein Betablocker wegen des Herzens nötig, nimmt man eher einen kardioselektiven und wägt im Einzelfall ab.
+t Mechanismus:: β2-Rezeptoren halten die Bronchien offen. Blockiert man sie, ziehen sich die Muskeln der Bronchien zusammen.¶Folge:: Normalerweise hält Adrenalin die Bronchien über β2 weit. Diese Hilfe fällt weg, und das Asthma kann sich verschlechtern.¶Praxis:: Ist ein Betablocker wegen des Herzens nötig, nimmt man eher einen kardioselektiven und wägt im Einzelfall ab.¶Augentropfen zählen mit:: Auch Timolol, das man als Augentropfen gibt, blockiert β2.
 d { s: ['β2 blockiert', 'Muskel zieht zusammen', 'Bronchien eng'], h: 0 }
 s 559069 532906
 ! 559069 bronchoconstriction&asthma ;; 532906 asthma|bronchospasm
 ? 2 | Diabetes und Betablocker: Was wird leicht übersehen? | Unterzuckerung | Harnwegsinfekt | Hautausschlag
 w Herzrasen und Zittern als Warnzeichen fallen weg.
-t Bei Unterzuckerung schüttet der Körper Adrenalin aus. Das macht Herzklopfen und Zittern. Betablocker dämpfen das. Den Zucker sollte man deshalb öfter messen.¶Betablocker können außerdem die Freisetzung von Zucker aus der Leber bremsen.
+t Mechanismus:: Bei Unterzuckerung schüttet der Körper Adrenalin aus. Das macht Herzklopfen und Zittern. Betablocker dämpfen das. Den Zucker sollte man deshalb öfter messen.¶Leber:: Betablocker können außerdem die Freisetzung von Zucker aus der Leber bremsen.¶Trotzdem Glukose messen:: Auf das Gefühl allein kann man sich nicht mehr verlassen.¶Trotzdem erlaubt:: Nach Infarkt oder bei Herzschwäche überwiegt der Nutzen. Dann nimmt man eher ein selektives Mittel.
 d { s: ['Zucker fällt', 'Adrenalin steigt', 'Warnzeichen gedämpft'], h: 2 }
 s 559069 532906 448097
 ! 559069 mask ;; 532906 hypoglyc ;; 448097 glycogenolysis ;; 557801 sweat|diaphor
 ? 3 | Welcher Betablocker blockiert zusätzlich α1? | Carvedilol | Metoprolol | Atenolol
 w Dadurch weitet er auch die Gefäße.
-t Carvedilol blockiert β1, β2 und α1. Der Widerstand in den Gefäßen sinkt, und das Herz muss gegen weniger Druck pumpen.¶Labetalol macht das auch.¶Bei Herzinsuffizienz mit verminderter Pumpfunktion haben sich nur einzelne Betablocker bewährt: Carvedilol, Bisoprolol und Metoprololsuccinat.
+t Wirkung:: Carvedilol blockiert β1, β2 und α1. Der Widerstand in den Gefäßen sinkt, und das Herz muss gegen weniger Druck pumpen.¶Auch:: Labetalol macht das auch.¶Herzschwäche:: Bei Herzinsuffizienz mit verminderter Pumpfunktion haben sich nur einzelne Betablocker bewährt: Carvedilol, Bisoprolol und Metoprololsuccinat.¶So beginnt man:: Mit sehr kleiner Dosis, alle zwei Wochen steigern. Nicht starten, wenn die Lunge gerade voll Wasser ist.¶Nebenwirkung:: Schwindel beim Aufstehen. Mit dem Essen nehmen hilft.
 d { p: ['β1', 'β2', 'α1'], t: 'Carvedilol blockiert', h: 2 }
 s 534868 534787
 ! 534868 alpha-1 ;; 534868 bisoprolol&succinate ;; 534787 alpha
 ? 3 | Betablocker nach Jahren plötzlich weggelassen. Was droht? | Angina oder Herzinfarkt | Nierensteine | Schlafkrankheit
 w Man schleicht sie deshalb langsam aus.
-t Unter Dauerblockade bildet der Körper mehr β-Rezeptoren. Fällt die Blockade plötzlich weg, reagiert das Herz überempfindlich auf Adrenalin.¶Das nennt man Rebound. Gefährlich ist es vor allem bei koronarer Herzkrankheit.
+t Mechanismus:: Unter Dauerblockade bildet der Körper mehr β-Rezeptoren. Fällt die Blockade plötzlich weg, reagiert das Herz überempfindlich auf Adrenalin.¶Rebound:: Das nennt man Rebound. Gefährlich ist es vor allem bei koronarer Herzkrankheit.¶Folgen:: Herzrasen, hoher Druck, Angina, im schlimmsten Fall ein Infarkt.¶So geht es richtig:: Über ein bis zwei Wochen kleiner werdende Dosen.
 d { s: ['abrupt gestoppt', 'Herz überempfindlich', 'Angina'], h: 1 }
 s 532923 557801
 ! 532923 abrupt ;; 557801 abrupt ;; 532923 upregul|exacerbat ;; 557801 upregul|hypersens|sensitiv
 ? 3 | Propranolol bei Hyperthyreose: Was macht es zusätzlich? | Bremst T4 zu T3 | Zerstört die Schilddrüse | Bindet Jod
 w Vor allem lindert es Herzrasen und Zittern.
-t T3 ist das stärker wirksame Hormon. Es entsteht im Körper aus T4.¶Propranolol behandelt also die Beschwerden, nicht die Ursache. Dafür braucht es ein Thyreostatikum wie Thiamazol.
+t Hormone:: T3 ist das stärker wirksame Hormon. Es entsteht im Körper aus T4.¶Grenze:: Propranolol behandelt also die Beschwerden, nicht die Ursache. Dafür braucht es ein Thyreostatikum wie Thiamazol.¶Welches Enzym:: Die Deiodase, die ein Jod abspaltet.¶Auch in der thyreotoxischen Krise:: Dort ist Propranolol ein fester Teil der Therapie.¶Asthma:: Dann nimmt man eher ein kardioselektives Mittel.
 d { s: ['T4', 'Umwandlung gehemmt', 'weniger T3'], h: 1 }
 s 557801 545223
 ! 557801 T4&T3 ;; 545223 hyperthyroidism&methimazole
 ? 4 | Schwere Vergiftung mit Betablockern: Welches Gegenmittel? | Glukagon | Naloxon | Flumazenil
 w Es stärkt das Herz auf einem Weg, den Betablocker nicht versperren.
-t Glukagon braucht die blockierten β-Rezeptoren nicht. Herzkraft und Puls können wieder steigen. Gute Studien dazu gibt es allerdings nicht, und viele müssen danach erbrechen.¶Weitere Möglichkeiten sind Kalzium, Adrenalin oder Noradrenalin und hoch dosiertes Insulin zusammen mit Glukose.¶Atropin hilft oft nicht ausreichend.
+t Mechanismus:: Glukagon braucht die blockierten β-Rezeptoren nicht. Herzkraft und Puls können wieder steigen. Gute Studien dazu gibt es allerdings nicht, und viele müssen danach erbrechen.¶Weitere Mittel:: Weitere Möglichkeiten sind Kalzium, Adrenalin oder Noradrenalin und hoch dosiertes Insulin zusammen mit Glukose.¶Atropin:: Atropin hilft oft nicht ausreichend.¶Zeichen der Vergiftung:: Langsamer Puls, niedriger Druck, Verwirrtheit, Unterzucker.¶Oft kombiniert:: Kommt ein Kalziumblocker dazu, wird es besonders gefährlich.¶Letzte Rettung:: ECMO, also eine künstliche Herz-Lungen-Maschine.
 d { s: ['β blockiert', 'Glukagon', 'Herz schlägt kräftiger'], h: 1 }
-s 448097 470551
+s 448097 470551 559195
 ! 448097 glucagon&cAMP|cyclic ;; 448097 vomit ;; 448097 insulin ;; 470551 glucagon&first-line ;; 448097 calcium
 ? 5 | Propranolol-Überdosis mit breitem QRS. Welcher Kanal ist betroffen? | Natriumkanal | Kaliumkanal | Chloridkanal
 w Man nennt das membranstabilisierende Wirkung.
-t Werden Natriumkanäle blockiert, breitet sich die Erregung in den Kammern langsamer aus. Der QRS-Komplex wird breit.¶Natriumbikarbonat ist dann eine Option.¶Sotalol blockiert dagegen Kaliumkanäle. Dort verlängert sich die QT-Zeit.
+t Mechanismus:: Werden Natriumkanäle blockiert, breitet sich die Erregung in den Kammern langsamer aus. Der QRS-Komplex wird breit.¶Therapie:: Natriumbikarbonat ist dann eine Option.¶Sotalol:: Sotalol blockiert dagegen Kaliumkanäle. Dort verlängert sich die QT-Zeit.¶Gehirn:: Propranolol ist sehr fettlöslich. In Überdosis macht es auch Krampfanfälle und Bewusstlosigkeit.¶Merke:: QRS breit: Natrium. QT lang: Kalium.
 d { z: [['Propranolol', 'QRS breit', 1], ['Sotalol', 'QT lang']] }
 s 448097 534832
 ! 448097 membrane stabilizing ;; 448097 QRS ;; 448097 bicarbonate ;; 534832 QT&potassium|prolong
 F Lampenfieber | Propranolol dämpft Herzklopfen, Zittern und Schwitzen. Manche Musiker nehmen es deshalb vor Auftritten.
-t Es wirkt auf die körperlichen Zeichen der Angst, nicht auf die Gedanken.¶Offiziell zugelassen ist es dafür in den USA nicht, man nennt das „off-label“.
+t Wirkung:: Es wirkt auf die körperlichen Zeichen der Angst, nicht auf die Gedanken.¶Zulassung:: Offiziell zugelassen ist es dafür in den USA nicht, man nennt das „off-label“.¶Warum gerade dieses:: Es ist fettlöslich und blockiert auch β2. Darüber entsteht das Zittern der Hände.¶Vorsicht:: Nicht bei Asthma und nicht bei langsamem Puls.
 d { p: ['Herzklopfen', 'Zittern', 'Schwitzen'], t: 'Propranolol dämpft' }
 s 532906
 ! 532906 stage fright ;; 532906 musicians
 ## raas | ACE-Hemmer und Sartane
 ? 1 | Was blockieren ACE-Hemmer? | Bildung von Angiotensin II | Angiotensin-Rezeptor | Freisetzung von Adrenalin
 w Das Enzym ACE macht aus Angiotensin I sonst Angiotensin II.
-t Angiotensin II verengt Gefäße und lässt die Nebenniere Aldosteron ausschütten. Aldosteron hält Salz und Wasser zurück.¶Fehlt Angiotensin II, sinkt der Blutdruck auf beiden Wegen.¶Erkennungszeichen ist die Endung „-pril“, zum Beispiel Ramipril.
+t RAAS:: Angiotensin II verengt Gefäße und lässt die Nebenniere Aldosteron ausschütten. Aldosteron hält Salz und Wasser zurück.¶Wirkung:: Fehlt Angiotensin II, sinkt der Blutdruck auf beiden Wegen.¶Name:: Erkennungszeichen ist die Endung „-pril“, zum Beispiel Ramipril.¶Einsatz:: Bluthochdruck, Herzschwäche, nach Infarkt, Eiweiß im Urin bei Diabetes.¶Nebenwirkungen:: Husten, hohes Kalium, Schwindel, selten Angioödem.¶Niere schützen:: Der Druck im Filter sinkt, und es geht weniger Eiweiß verloren.
 d { s: ['Angiotensin I', 'ACE', 'Angiotensin II'], h: 1 }
 s 430896
 ! 430896 conversion&angiotensin ;; 430896 aldosterone ;; 430896 ramipril
 ? 1 | Trockener Reizhusten seit dem neuen Blutdruckmittel. Welches? | ACE-Hemmer | Betablocker | Thiazid
 w Bradykinin wird langsamer abgebaut und reizt die Atemwege.
-t ACE baut normalerweise auch Bradykinin ab, einen Botenstoff, der Gefäße weitet. Wird das Enzym gehemmt, sammelt er sich an.¶Der Husten beginnt nach einer Woche bis sechs Monaten. Nach dem Absetzen verschwindet er oft in wenigen Tagen, manchmal erst nach einem Monat.¶Ein Ersatz sind Sartane. Sie greifen nicht in den Abbau von Bradykinin ein.
+t Mechanismus:: ACE baut normalerweise auch Bradykinin ab, einen Botenstoff, der Gefäße weitet. Wird das Enzym gehemmt, sammelt er sich an.¶Verlauf:: Der Husten beginnt nach einer Woche bis sechs Monaten. Nach dem Absetzen verschwindet er oft in wenigen Tagen, manchmal erst nach einem Monat.¶Ersatz:: Ein Ersatz sind Sartane. Sie greifen nicht in den Abbau von Bradykinin ein.¶Wie oft:: Bei etwa 10 bis 20 von 100 Menschen.¶Hustensaft hilft nicht:: Nur das Absetzen hilft.¶Vorher denken an:: Asthma, Reflux, Herzschwäche und Lungenkrebs.
 d { s: ['ACE gehemmt', 'Bradykinin steigt', 'Husten'], h: 1 }
 s 430896 537027
 ! 430896 cough&bradykinin ;; 430896 cough&(discontinu|resol|week) ;; 537027 cough
 ? 2 | Wo greifen Sartane an? | Am AT1-Rezeptor | Am Enzym ACE | An der Reninbildung
 w Angiotensin II ist noch da, kann aber nicht mehr andocken.
-t Die Gefäße weiten sich, und es wird weniger Aldosteron ausgeschüttet.¶Der AT2-Rezeptor bleibt frei. Er wirkt eher gefäßerweiternd.¶Beispiele sind Candesartan, Losartan und Valsartan.
+t Wirkung:: Die Gefäße weiten sich, und es wird weniger Aldosteron ausgeschüttet.¶AT2:: Der AT2-Rezeptor bleibt frei. Er wirkt eher gefäßerweiternd.¶Beispiele:: Beispiele sind Candesartan, Losartan und Valsartan.¶Vorteil:: Kaum Husten und selten Angioödem.¶Gleich wie ACE-Hemmer:: Kalium kann steigen, und in der Schwangerschaft sind sie verboten.¶Nicht beide zusammen:: ACE-Hemmer plus Sartan schadet der Niere mehr, als es nützt.
 d { s: ['Angiotensin II', 'AT1 blockiert', 'Gefäße weiter'], h: 1 }
 s 537027
 ! 537027 AT1&selectiv|block ;; 537027 AT2&vasodilation ;; 537027 candesartan
 ? 2 | Welchen Blutwert musst du unter ACE-Hemmern kontrollieren? | Kalium und Kreatinin | Harnsäure und Kalzium | Bilirubin und Lipase
 w Kalium kann steigen, die Nierenfunktion kann sich ändern.
-t Weniger Aldosteron heißt: Die Niere scheidet weniger Kalium aus.¶Besonders aufpassen muss man bei Nierenschwäche und zusammen mit kaliumsparenden Diuretika wie Spironolacton oder Kaliumtabletten.
+t Mechanismus:: Weniger Aldosteron heißt: Die Niere scheidet weniger Kalium aus.¶Vorsicht:: Besonders aufpassen muss man bei Nierenschwäche und zusammen mit kaliumsparenden Diuretika wie Spironolacton oder Kaliumtabletten.¶Wann messen:: Vor dem Start und ein bis zwei Wochen danach.¶Kreatinin:: Ein kleiner Anstieg am Anfang ist häufig und meist harmlos.¶Vorsicht mit NSAR:: Ibuprofen und ähnliche Mittel belasten die Niere zusätzlich.
 d { s: ['weniger Aldosteron', 'weniger K⁺ im Urin', 'K⁺ im Blut steigt'], h: 2 }
 s 430896 537027
 ! 430896 potassium&creatinine|renal ;; 430896 hyperkalemia ;; 537027 potassium-sparing
 ? 2 | Kinderwunsch oder schwanger: Was tun mit dem ACE-Hemmer? | Absetzen und wechseln | Dosis verdoppeln | Unverändert lassen
 w Er kann die Nieren des Kindes schädigen.
-t Vor allem im zweiten und dritten Drittel der Schwangerschaft drohen zu wenig Fruchtwasser, Nierenversagen und der Tod des Kindes.¶Für Sartane und Sacubitril gilt dasselbe.
+t Risiko:: Vor allem im zweiten und dritten Drittel der Schwangerschaft drohen zu wenig Fruchtwasser, Nierenversagen und der Tod des Kindes.¶Gilt auch für:: Für Sartane und Sacubitril gilt dasselbe.¶Ersatz in der Schwangerschaft:: Zum Beispiel Labetalol oder Nifedipin.¶Warum:: Die Niere des Kindes braucht Angiotensin II, um sich zu entwickeln und Urin zu bilden. Aus diesem Urin besteht das Fruchtwasser.
 d { p: ['ACE-Hemmer', 'Sartane', 'Sacubitril'], t: 'Nicht in der Schwangerschaft' }
-s 430896 537027 507904
+s 430896 537027 507904 430766
 ! 430896 pregnan&(fetal|trimester|contraindic) ;; 430896 oligohydramnios|renal failure|skull ;; 537027 pregnan&contraindic ;; 507904 pregnan
 ? 3 | Lippe und Zunge schwellen an, seit Monaten Ramipril. Ursache? | Bradykinin | Histamin | Leukotriene
 w Ein Angioödem. ACE-Hemmer sofort absetzen.
-t Bradykinin macht Gefäße durchlässig, und Flüssigkeit tritt ins Gewebe. Anders als bei der Allergie ist nicht Histamin der Auslöser. Adrenalin, Kortison und Antihistaminika helfen deshalb oft schlecht.¶Gefährlich wird es, wenn der Kehlkopf anschwillt. Dann müssen die Atemwege gesichert werden.¶Wer das einmal hatte, darf nie wieder einen ACE-Hemmer bekommen.
+t Mechanismus:: Bradykinin macht Gefäße durchlässig, und Flüssigkeit tritt ins Gewebe. Anders als bei der Allergie ist nicht Histamin der Auslöser. Adrenalin, Kortison und Antihistaminika helfen deshalb oft schlecht.¶Gefahr:: Gefährlich wird es, wenn der Kehlkopf anschwillt. Dann müssen die Atemwege gesichert werden.¶Regel:: Wer das einmal hatte, darf nie wieder einen ACE-Hemmer bekommen.¶Unterschied zur Allergie:: Kein Juckreiz und keine Quaddeln.¶Zeitpunkt:: Oft in der ersten Woche, möglich aber jederzeit.¶Mögliche Hilfe:: Icatibant blockiert den Bradykinin-Rezeptor.
 d { z: [['Bradykinin', 'ACE-Hemmer', 1], ['Histamin', 'Allergie']] }
 s 538489 430896
 ! 538489 ACE&bradykinin ;; 538489 antihistamine|urticaria|prurit ;; 538489 airway ;; 430896 angioedema&contraindic|history ;; 538489 years|months|any time
 ? 3 | Bei welchem Gefäßproblem sind ACE-Hemmer gefährlich? | Beidseitige Nierenarterienstenose | Krampfadern beidseits | Einseitige Karotisstenose
 w Die Niere braucht dann Angiotensin II, um den Filterdruck zu halten.
-t Angiotensin II verengt das abführende Gefäß am Nierenkörperchen (Vas efferens). So bleibt der Druck im Filter hoch, auch wenn vorn wenig Blut ankommt.¶Fällt das weg, sinkt die Filtration, und es droht akutes Nierenversagen.
+t Mechanismus:: Angiotensin II verengt das abführende Gefäß am Nierenkörperchen (Vas efferens). So bleibt der Druck im Filter hoch, auch wenn vorn wenig Blut ankommt.¶Folge:: Fällt das weg, sinkt die Filtration, und es droht akutes Nierenversagen.¶Gemeint ist:: Verengung beider Nierenarterien oder der Arterie einer Einzelniere.¶Hinweise:: Schwer einstellbarer Blutdruck, Strömungsgeräusch am Bauch, starker Kreatininanstieg nach dem Start.¶Merke:: Efferens weit, Filterdruck weg.
 d { s: ['Stenose', 'Vas efferens weitet sich', 'Filtration fällt'], h: 1 }
-s 430896 537027
+s 430896 537027 430718
 ! 430896 stenosis ;; 430896 efferent ;; 537027 efferent|stenosis
 ? 4 | Sacubitril dazu: Welches Enzym wird gehemmt? | Neprilysin | ACE | Renin
 w Natriuretische Peptide werden langsamer abgebaut.
-t Diese Peptide (zum Beispiel BNP) weiten Gefäße und lassen die Niere Salz ausscheiden. Mehr davon entlastet das Herz.¶Neprilysin baut auch Angiotensin II ab. Darum kombiniert man Sacubitril mit Valsartan, das den AT1-Rezeptor blockiert.
+t Mechanismus:: Diese Peptide (zum Beispiel BNP) weiten Gefäße und lassen die Niere Salz ausscheiden. Mehr davon entlastet das Herz.¶Partner:: Neprilysin baut auch Angiotensin II ab. Darum kombiniert man Sacubitril mit Valsartan, das den AT1-Rezeptor blockiert.¶Name:: Die Kombination heißt ARNI.¶Nutzen:: Bei HFrEF weniger Todesfälle und Klinikaufnahmen als mit Enalapril.¶Nebenwirkungen:: Niedriger Blutdruck, hohes Kalium.¶Laborfalle:: BNP steigt durch das Mittel. Zur Kontrolle nimmt man NT-proBNP.
 d { s: ['Neprilysin gehemmt', 'mehr BNP', 'Herz entlastet'], h: 0 }
 s 507904
 ! 507904 neprilysin&natriuretic ;; 507904 neprilysin&angiotensin&(degrad|break|increase|II)
 ? 5 | Umstellung von ACE-Hemmer auf Sacubitril/Valsartan: Wie lange Pause? | 36 Stunden | Keine Pause | 14 Tage
 w Sonst steigt das Risiko für ein Angioödem.
-t Beide Enzyme, ACE und Neprilysin, bauen Bradykinin ab. Hemmt man beide gleichzeitig, sammelt es sich stark an.¶Wer schon einmal ein Angioödem unter ACE-Hemmer oder Sartan hatte, soll Sacubitril nicht bekommen.¶Kommt man von einem Sartan, ist diese Pause nicht nötig.
+t Mechanismus:: Beide Enzyme, ACE und Neprilysin, bauen Bradykinin ab. Hemmt man beide gleichzeitig, sammelt es sich stark an.¶Verboten bei:: Wer schon einmal ein Angioödem unter ACE-Hemmer oder Sartan hatte, soll Sacubitril nicht bekommen.¶Sartan:: Kommt man von einem Sartan, ist diese Pause nicht nötig.¶Rechne so:: Letzte Tablette ACE-Hemmer, 36 Stunden warten, dann Sacubitril/Valsartan.¶Andersherum gilt dasselbe:: Auch beim Wechsel zurück 36 Stunden warten.
 d { l: [['letzter ACE-Hemmer', 'Stopp'], ['36 h', 'Start Sacubitril', 1]] }
 s 507904
 ! 507904 36 ;; 507904 angioedema&history ;; 507904 bradykinin
 F Der Urahn | Captopril war der erste ACE-Hemmer und wurde 1981 zugelassen.
-t Captopril wirkt nur kurz. Man muss es mehrmals am Tag nehmen.¶Bei den meisten Nachfolgern, zum Beispiel Ramipril oder Lisinopril, reicht einmal täglich. Alle erkennt man an der Endung „-pril“.
+t Wirkdauer:: Captopril wirkt nur kurz. Man muss es mehrmals am Tag nehmen.¶Nachfolger:: Bei den meisten Nachfolgern, zum Beispiel Ramipril oder Lisinopril, reicht einmal täglich. Alle erkennt man an der Endung „-pril“.¶Besondere Nebenwirkung:: Manche schmecken vorübergehend weniger.
 d { z: [['Captopril', 'mehrmals täglich'], ['Ramipril', 'meist einmal', 1]] }
-s 430896
+s 430896 535386
 ! 430896 1981 ;; 430896 once daily|once a day
 ## diuretika | Diuretika
 ? 1 | Wo wirkt Furosemid? | Aufsteigende Henle-Schleife | Proximaler Tubulus | Absteigende Henle-Schleife
 w Es hemmt dort den Transporter NKCC2.
-t NKCC2 holt Natrium, Kalium und zwei Chlorid aus dem Urin zurück. Wird er blockiert, bleibt viel Salz im Urin und zieht Wasser mit.¶Schleifendiuretika sind sehr stark. In hoher Dosis droht ein großer Verlust an Wasser und Salzen. Man nutzt sie bei Ödemen, zum Beispiel durch Herzschwäche.
+t Transporter:: NKCC2 holt Natrium, Kalium und zwei Chlorid aus dem Urin zurück. Wird er blockiert, bleibt viel Salz im Urin und zieht Wasser mit.¶Einsatz:: Schleifendiuretika sind sehr stark. In hoher Dosis droht ein großer Verlust an Wasser und Salzen. Man nutzt sie bei Ödemen, zum Beispiel durch Herzschwäche.¶Nebenwirkungen:: Niedriges Kalium, niedriges Magnesium, Gicht, Hörschaden.¶Verwandte:: Torasemid und Bumetanid.¶Tipp:: Morgens nehmen, sonst muss man nachts raus.
 d { s: ['NKCC2 gehemmt', 'Salz bleibt im Urin', 'Wasser folgt'], h: 0 }
-s 546656 499921
+s 546656 499921 430766
 ! 546656 Henle ;; 546656 (NKCC|Na-K-Cl|sodium-potassium|Na\+/K) ;; 546656 edema&heart ;; 546656 potent|powerful
 ? 1 | Wo wirken Thiazide? | Distaler Tubulus | Henle-Schleife | Glomerulus
 w Sie hemmen den Natrium-Chlorid-Transporter.
-t Dort wird nur noch ein kleiner Teil des Natriums zurückgeholt. Thiazide wirken deshalb schwächer als Schleifendiuretika.¶Dafür eignen sie sich gut gegen Bluthochdruck. Beispiele sind Hydrochlorothiazid und Chlortalidon.
+t Stärke:: Dort wird nur noch ein kleiner Teil des Natriums zurückgeholt. Thiazide wirken deshalb schwächer als Schleifendiuretika.¶Einsatz:: Dafür eignen sie sich gut gegen Bluthochdruck. Beispiele sind Hydrochlorothiazid und Chlortalidon.¶Ort:: Am Anfang des distalen Tubulus.¶Was steigt:: Kalzium, Zucker, Harnsäure, Blutfette.¶Was fällt:: Natrium und Kalium.¶Grenze:: Bei sehr schwacher Niere nimmt man eher Schleifendiuretika.
 d { z: [['Henle', 'Furosemid'], ['distal', 'Thiazide', 1], ['Sammelrohr', 'Spironolacton']] }
 s 532918
 ! 532918 distal&chloride ;; 532918 chlorthalidone ;; 532918 hypertension&first
 ? 2 | Furosemid und Thiazide: Welcher Wert sinkt typischerweise? | Kalium | Harnsäure | Blutzucker
 w Zu wenig Kalium kann Herzrhythmusstörungen machen.
-t Mehr Natrium erreicht das Sammelrohr. Dort wird es gegen Kalium getauscht, und Kalium geht verloren.¶Oft fällt auch Magnesium. Harnsäure steigt dagegen, und das kann einen Gichtanfall auslösen.
+t Mechanismus:: Mehr Natrium erreicht das Sammelrohr. Dort wird es gegen Kalium getauscht, und Kalium geht verloren.¶Weitere Salze:: Oft fällt auch Magnesium. Harnsäure steigt dagegen, und das kann einen Gichtanfall auslösen.¶Zeichen:: Schwäche, Wadenkrämpfe, Verstopfung, Herzstolpern.¶Gegenmittel:: Kaliumreich essen, Kalium geben oder Spironolacton dazu.
 d { p: ['K⁺ sinkt', 'Mg²⁺ sinkt', 'Harnsäure steigt'], h: 0 }
 s 546656 532918
 ! 546656 hypokalemia ;; 532918 hypokalemia ;; 532918 uric|gout ;; 546656 magnes ;; 532918 collecting|distal&potassium
 ? 2 | Spironolacton: Welche Nebenwirkung stört Männer? | Brustwachstum | Haarausfall | Husten
 w Es bindet auch an Rezeptoren für Sexualhormone.
-t Spironolacton blockiert den Aldosteronrezeptor im Sammelrohr. Natrium geht verloren, Kalium bleibt im Körper. Zu viel Kalium ist die gefährlichste Nebenwirkung.¶Stört das Brustwachstum, kann man auf Eplerenon wechseln.
+t Mechanismus:: Spironolacton blockiert den Aldosteronrezeptor im Sammelrohr. Natrium geht verloren, Kalium bleibt im Körper. Zu viel Kalium ist die gefährlichste Nebenwirkung.¶Alternative:: Stört das Brustwachstum, kann man auf Eplerenon wechseln.¶Einsatz:: Herzschwäche, Leberzirrhose mit Aszites, zu viel Aldosteron, schwer einstellbarer Hochdruck.¶Bei Frauen:: Zyklusstörungen. Man nutzt die Wirkung aber auch gegen Akne und starken Haarwuchs.¶Kontrolle:: Kalium und Kreatinin.
 d { s: ['Aldosteron blockiert', 'Na⁺ raus', 'K⁺ bleibt'], h: 0 }
 s 554421
 ! 554421 gynecomastia ;; 554421 aldosterone&(collecting|distal|receptor) ;; 554421 hyperkalemia ;; 554421 eplerenone
 ? 3 | Kalzium im Urin: Was macht Hydrochlorothiazid? | Es senkt es | Es erhöht es | Nichts
 w Deshalb hilft es, neue Kalziumsteine zu vermeiden.
-t Unter Thiaziden holt die Niere mehr Kalzium zurück. Der Urin enthält weniger, das Blut eher mehr.¶Bei Schleifendiuretika ist es umgekehrt: Kalzium geht mit dem Urin verloren.
+t Thiazid:: Unter Thiaziden holt die Niere mehr Kalzium zurück. Der Urin enthält weniger, das Blut eher mehr.¶Schleifendiuretikum:: Bei Schleifendiuretika ist es umgekehrt: Kalzium geht mit dem Urin verloren.¶Merkspruch:: Loops lose calcium: Schleifendiuretika verlieren Kalzium.¶Vorsicht:: Thiazide nicht bei hohem Kalzium geben.
 d { z: [['Thiazid', 'Ca²⁺ bleibt', 1], ['Furosemid', 'Ca²⁺ geht raus']] }
 s 532918 430766 546656
 ! 532918 calcium&(urin|stone|reabsor|hypercalc) ;; 430766 calcium&(stone|urin|hypercal) ;; 546656 calcium&(excre|hypocal|urin|loss)
 ? 3 | Acetazolamid: Welches Enzym hemmt es? | Carboanhydrase | ACE | Cyclooxygenase
 w Bikarbonat geht mit dem Urin verloren.
-t Das Blut wird dadurch leicht sauer. Das regt die Atmung an, und deshalb hilft es gegen Höhenkrankheit.¶Im Auge entsteht weniger Kammerwasser, der Druck sinkt. Auch bei Glaukom wird es eingesetzt.¶Typische Nebenwirkung: Kribbeln in Fingern und Zehen.
+t Säure:: Das Blut wird dadurch leicht sauer. Das regt die Atmung an, und deshalb hilft es gegen Höhenkrankheit.¶Auge:: Im Auge entsteht weniger Kammerwasser, der Druck sinkt. Auch bei Glaukom wird es eingesetzt.¶Nebenwirkung:: Typische Nebenwirkung: Kribbeln in Fingern und Zehen.¶Ort:: Im proximalen Tubulus.¶Auch genutzt bei:: Zu hohem Hirndruck ohne Tumor (Pseudotumor cerebri).¶Weitere Risiken:: Niedriges Kalium, Nierensteine. Vorsicht bei Sulfonamid-Allergie.
 d { s: ['Carboanhydrase gehemmt', 'Bikarbonat geht raus', 'Blut wird saurer'], h: 0 }
 s 532282
 ! 532282 carbonic anhydrase&bicarbonate ;; 532282 altitude|mountain ;; 532282 glaucoma ;; 532282 paresthesia ;; 532282 acidosis
 ? 4 | Zu schnell gespritztes Furosemid: Was kann leiden? | Das Gehör | Der Geruchssinn | Die Netzhaut
 w Das Risiko steigt zusammen mit Aminoglykosiden wie Gentamicin.
-t Man nennt das Ototoxizität. Zeichen sind Ohrgeräusche und Hörverlust. Das kann sich zurückbilden, aber auch bleiben.¶Hohe Dosen gibt man deshalb langsam in die Vene. Bei Nierenschwäche ist besondere Vorsicht nötig.
+t Name:: Man nennt das Ototoxizität. Zeichen sind Ohrgeräusche und Hörverlust. Das kann sich zurückbilden, aber auch bleiben.¶Vorbeugen:: Hohe Dosen gibt man deshalb langsam in die Vene. Bei Nierenschwäche ist besondere Vorsicht nötig.¶Weitere Risiken:: Andere Mittel, die dem Ohr schaden, zum Beispiel Etacrynsäure.
 d { p: ['schnelle Gabe', 'hohe Dosis', 'Aminoglykosid dazu'], t: 'Risiko fürs Gehör' }
 s 499921 546656
 ! 499921 ototoxic|tinnitus|hearing ;; 499921 aminoglycoside ;; 546656 ototoxic
 ? 4 | Hirndruck: Wie wirkt Mannitol? | Osmotisch, es zieht Wasser | Es blockiert NKCC2 | Es hemmt Aldosteron
 w Wasser wandert aus dem Gehirn ins Blut.
-t Mannitol ist ein Zuckeralkohol, der im Blut bleibt und dort Wasser anzieht. In der Niere wird es gefiltert, aber nicht zurückgeholt. Der Urin nimmt dann viel Wasser mit.¶Weil zuerst Flüssigkeit ins Blut strömt, ist es bei schwerer Herzschwäche oder Lungenödem ungünstig.
+t Mechanismus:: Mannitol ist ein Zuckeralkohol, der im Blut bleibt und dort Wasser anzieht. In der Niere wird es gefiltert, aber nicht zurückgeholt. Der Urin nimmt dann viel Wasser mit.¶Vorsicht:: Weil zuerst Flüssigkeit ins Blut strömt, ist es bei schwerer Herzschwäche oder Lungenödem ungünstig.¶Daneben tun:: Kopf hochlagern, gut beatmen, Blutdruck stützen.¶Kontrolle:: Natrium, Osmolalität und Nierenwerte.¶Grenze:: Ab einer Osmolalität von 320 mosm/l nimmt man etwas anderes, zum Beispiel konzentrierte Kochsalzlösung.
 d { s: ['Mannitol im Blut', 'Wasser verlässt das Gehirn', 'Druck sinkt'], h: 1 }
 s 470392
 ! 470392 osmo&(brain|intracranial|water) ;; 470392 reabsor|filtered ;; 470392 (pulmonary edema|heart failure)
 ? 5 | Renaler Diabetes insipidus: Was macht ein Thiazid mit der Urinmenge? | Sie sinkt | Sie steigt | Sie bleibt gleich
 w Paradox: Ein Diuretikum, das den Urin weniger werden lässt.
-t Beim nephrogenen Diabetes insipidus reagiert die Niere nicht auf ADH, das Hormon, das Wasser spart. Betroffene scheiden große Mengen dünnen Urin aus.¶Thiazide entziehen dem Körper zuerst etwas Volumen. Die Niere hält danach vorn im Nierenkanälchen mehr zurück, und weniger Flüssigkeit kommt hinten an.
+t Problem:: Beim nephrogenen Diabetes insipidus reagiert die Niere nicht auf ADH, das Hormon, das Wasser spart. Betroffene scheiden große Mengen dünnen Urin aus.¶Mechanismus:: Thiazide entziehen dem Körper zuerst etwas Volumen. Die Niere hält danach vorn im Nierenkanälchen mehr zurück, und weniger Flüssigkeit kommt hinten an.¶Dazu gehört:: Wenig Salz und wenig Eiweiß essen.¶Zentral ist anders:: Dort gibt man Desmopressin.
 d { s: ['weniger Volumen', 'proximal mehr zurückgeholt', 'weniger Urin'], h: 1 }
-s 532918 430766 bNdi
+s 532918 430766 bNdi 470458
 ! 532918 diabetes insipidus ;; 430766 insipidus ;; 532918 proximal
 F Alarm fürs Herz | Schleifendiuretika senken Kalium. Wer dazu Digoxin nimmt, kann leichter eine Digoxin-Vergiftung bekommen.
-t Digoxin hemmt eine Pumpe in der Herzmuskelzelle, die Natrium-Kalium-ATPase. Ist wenig Kalium im Blut, reagiert das Herz empfindlicher darauf.¶Auch ein niedriges Magnesium ist ungünstig. Deshalb kontrolliert man bei dieser Kombination die Blutsalze.
+t Mechanismus:: Digoxin hemmt eine Pumpe in der Herzmuskelzelle, die Natrium-Kalium-ATPase. Ist wenig Kalium im Blut, reagiert das Herz empfindlicher darauf.¶Magnesium:: Auch ein niedriges Magnesium ist ungünstig. Deshalb kontrolliert man bei dieser Kombination die Blutsalze.¶Frühe Zeichen:: Übelkeit, Appetitlosigkeit, Sehstörungen, langsamer oder unregelmäßiger Puls.¶Merke:: Digoxin mag kein niedriges Kalium.
 d { s: ['Furosemid', 'Kalium sinkt', 'Digoxin wirkt stärker'], h: 1 }
 s 546656 556025
 ! 546656 digoxin ;; 556025 potassium|hypokal ;; 556025 magnes ;; 556025 compet|ATPase
 ## kalziumnitrate | Kalziumblocker und Nitrate
 ? 1 | Amlodipin: Was macht es mit den Gefäßen? | Es weitet sie | Es verengt sie | Nichts
 w Es blockiert Kalziumkanäle in der Gefäßwand.
-t Muskelzellen brauchen Kalzium, um sich zusammenzuziehen. Strömt weniger ein, entspannt sich die Gefäßwand, und der Blutdruck sinkt.¶Amlodipin gehört zu den Dihydropyridinen. Man erkennt sie an der Endung „-dipin“. Sie wirken vor allem an Gefäßen und kaum am Herzen.
+t Mechanismus:: Muskelzellen brauchen Kalzium, um sich zusammenzuziehen. Strömt weniger ein, entspannt sich die Gefäßwand, und der Blutdruck sinkt.¶Gruppe:: Amlodipin gehört zu den Dihydropyridinen. Man erkennt sie an der Endung „-dipin“. Sie wirken vor allem an Gefäßen und kaum am Herzen.¶Einsatz:: Bluthochdruck, Angina, Raynaud-Syndrom.¶Nebenwirkungen:: Geschwollene Knöchel, Hitzegefühl, Kopfschmerz.¶Wirkdauer:: Lang, eine Tablette am Tag reicht.¶Beim Herzen:: Es bremst den Puls kaum.
 d { s: ['Ca²⁺-Kanal zu', 'Gefäßmuskel entspannt', 'Blutdruck sinkt'], h: 0 }
-s 482473 519508
+s 482473 519508 537052
 ! 482473 dihydropyridine&vaso|vascular|peripheral ;; 519508 calcium&smooth muscle
 ? 1 | Welcher Kalziumblocker bremst vor allem das Herz? | Verapamil | Amlodipin | Nifedipin
 w Er verlangsamt den Sinusknoten und die Überleitung im AV-Knoten.
-t Verapamil und Diltiazem sind keine Dihydropyridine. Sie senken Puls und Herzkraft.¶Man nutzt sie zum Beispiel bei schnellem Vorhofflimmern.¶Bei Herzinsuffizienz mit verminderter Pumpfunktion sind sie ungünstig, denn sie schwächen den Herzmuskel zusätzlich.
+t Gruppe:: Verapamil und Diltiazem sind keine Dihydropyridine. Sie senken Puls und Herzkraft.¶Einsatz:: Man nutzt sie zum Beispiel bei schnellem Vorhofflimmern.¶Vorsicht:: Bei Herzinsuffizienz mit verminderter Pumpfunktion sind sie ungünstig, denn sie schwächen den Herzmuskel zusätzlich.¶Nicht mit Betablocker:: Zusammen droht ein AV-Block.¶Nebenwirkung:: Verstopfung.¶Auch genutzt bei:: Cluster-Kopfschmerz zur Vorbeugung.¶Merke:: Dipine für die Gefäße, Verapamil fürs Herz.
 d { z: [['Verapamil', 'Herz', 1], ['Amlodipin', 'Gefäße']] }
 s 482473 538495
 ! 482473 verapamil&diltiazem ;; 538495 (AV|atrioventricular)&slow|conduct ;; 538495 ejection fraction|heart failure|ventricular dysfunction
 ? 2 | Dicke Knöchel seit dem neuen Blutdruckmittel. Welches passt? | Amlodipin | Ramipril | Metoprolol
 w Mehr Druck in den Kapillaren drückt Wasser ins Gewebe.
-t Diese Ödeme kommen von den Gefäßen, nicht von zu viel Wasser im Körper. Je höher die Dosis, desto häufiger sind sie.¶Ein ACE-Hemmer oder Sartan dazu senkt das Risiko.¶Weitere Nebenwirkungen der Dihydropyridine sind Kopfschmerz, Hitzegefühl im Gesicht und Schwindel.
+t Mechanismus:: Diese Ödeme kommen von den Gefäßen, nicht von zu viel Wasser im Körper. Je höher die Dosis, desto häufiger sind sie.¶Hilfe:: Ein ACE-Hemmer oder Sartan dazu senkt das Risiko.¶Außerdem:: Weitere Nebenwirkungen der Dihydropyridine sind Kopfschmerz, Hitzegefühl im Gesicht und Schwindel.¶Wie gut hilft das:: Die Ödeme werden seltener, verschwinden aber nicht immer ganz.
 d { s: ['Arteriole weit', 'Kapillardruck steigt', 'Wasser im Gewebe'], h: 1 }
 s 482473 519508
 ! 519508 edema ;; 482473 edema ;; 482473 flushing|headache ;; 519508 women|female|dose&edema
 ? 2 | Nitroglyzerin bei Angina pectoris: Was entlastet das Herz am meisten? | Weite Venen, weniger Vorlast | Langsamerer Puls | Dünneres Blut
 w Das nennt man Senkung der Vorlast.
-t Aus Nitroglyzerin entsteht Stickstoffmonoxid (NO). Es erhöht cGMP in der Gefäßmuskelzelle, und sie entspannt sich.¶Kommt weniger Blut zum Herzen, ist die Wand weniger gespannt und braucht weniger Sauerstoff.¶Unter der Zunge wirkt es in wenigen Minuten, weil es die Leber umgeht.
+t Mechanismus:: Aus Nitroglyzerin entsteht Stickstoffmonoxid (NO). Es erhöht cGMP in der Gefäßmuskelzelle, und sie entspannt sich.¶Entlastung:: Kommt weniger Blut zum Herzen, ist die Wand weniger gespannt und braucht weniger Sauerstoff.¶Unter der Zunge:: Unter der Zunge wirkt es in wenigen Minuten, weil es die Leber umgeht.¶Anwendung:: Man kann alle fünf Minuten wiederholen, bis es besser wird. Bleibt der Schmerz, ist es ein Notfall.¶Nicht geben bei:: Niedrigem Blutdruck, Infarkt der rechten Kammer, enger Aortenklappe, Sildenafil.
 d { s: ['NO', 'cGMP steigt', 'Venen weit', 'Vorlast sinkt'], h: 3 }
 s 482382 551679
 ! 482382 nitric oxide ;; 482382 cGMP|cyclic guanosine ;; 482382 preload ;; 551679 nitroglycerin ;; 482382 minute
 ? 2 | Nitroglyzerin: Welche Nebenwirkung ist am häufigsten? | Kopfschmerz | Husten | Haarausfall
 w Auch die Gefäße am Kopf werden weit.
-t Er kann pochend und stark sein und sofort beginnen. Dazu kommen Schwindel, Übelkeit und Blutdruckabfall.¶Das Herz schlägt oft reflexartig schneller, weil der Blutdruck fällt.
+t Kopfschmerz:: Er kann pochend und stark sein und sofort beginnen. Dazu kommen Schwindel, Übelkeit und Blutdruckabfall.¶Reflex:: Das Herz schlägt oft reflexartig schneller, weil der Blutdruck fällt.¶Gefährlich:: Ohnmacht durch niedrigen Blutdruck. Darum beim Sprühen sitzen.
 d { p: ['Kopfschmerz', 'Schwindel', 'Blutdruckabfall'], h: 0 }
 s 482382
 ! 482382 headache ;; 482382 hypotension|dizz ;; 482382 reflex|tachycardia ;; 482382 sit
 ? 3 | Welches Mittel darf man NICHT mit Nitraten nehmen? | Sildenafil | Ibuprofen | Pantoprazol
 w Zusammen kann der Blutdruck lebensgefährlich abfallen.
-t Nitrate lassen cGMP entstehen. Sildenafil hemmt die Phosphodiesterase 5, die cGMP abbaut. Beides zusammen weitet die Gefäße extrem.¶Frage deshalb vor jedem Nitrospray nach Potenzmitteln. Nach Sildenafil müssen mindestens 24 Stunden vergangen sein.
+t Mechanismus:: Nitrate lassen cGMP entstehen. Sildenafil hemmt die Phosphodiesterase 5, die cGMP abbaut. Beides zusammen weitet die Gefäße extrem.¶Praxis:: Frage deshalb vor jedem Nitrospray nach Potenzmitteln. Nach Sildenafil müssen mindestens 24 Stunden vergangen sein.¶Wer fragt schon danach:: Sildenafil wird auch bei Lungenhochdruck gegeben, auch Frauen.¶Bei Brustschmerz:: Dem Notarzt immer sagen.
 d { s: ['Nitrat: mehr cGMP', 'Sildenafil: kein Abbau', 'Blutdruck stürzt ab'], h: 2 }
 s 482382 558978
 ! 482382 sildenafil|phosphodiesterase ;; 558978 nitrate ;; 482382 24|48 ;; 558978 24|48&nitr
 ? 3 | Warum legt man bei Nitraten jeden Tag eine Pause ein? | Sonst lässt die Wirkung nach | Sonst sinkt das Kalium | Sonst droht Abhängigkeit
 w Das nennt man Nitrattoleranz.
-t Bei Dauergabe reagieren die Gefäße immer weniger. Das gilt besonders für Dauerinfusionen.¶Darum plant man lange nitratfreie Zeiten ein und gibt das Mittel nicht rund um die Uhr.
+t Mechanismus:: Bei Dauergabe reagieren die Gefäße immer weniger. Das gilt besonders für Dauerinfusionen.¶Praxis:: Darum plant man lange nitratfreie Zeiten ein und gibt das Mittel nicht rund um die Uhr.¶Beispiel:: Isosorbiddinitrat in Retardform nimmt man so, dass jeden Tag viele Stunden frei bleiben.
 d { l: [['Nitrat', 'wirkt'], ['Pause', 'Gefäße reagieren wieder', 1], ['Nitrat', 'wirkt erneut']] }
-s 482382
+s 482382 557839
 ! 482382 tolerance ;; 482382 nitrate-free|nitrate free|hour&patch
 ? 4 | Verapamil plus Betablocker: Was droht? | AV-Block | Vorhofflimmern | Blutdruckkrise
 w Beide bremsen dieselbe Stelle, den AV-Knoten.
-t Auch die Herzkraft kann stark sinken, und der Blutdruck fällt. Die Kombination braucht deshalb gute Gründe und genaue Kontrolle.¶Mit Amlodipin ist das anders: Es lässt sich mit einem Betablocker kombinieren, wenn einer allein nicht reicht.
+t Folgen:: Auch die Herzkraft kann stark sinken, und der Blutdruck fällt. Die Kombination braucht deshalb gute Gründe und genaue Kontrolle.¶Mit Amlodipin:: Mit Amlodipin ist das anders: Es lässt sich mit einem Betablocker kombinieren, wenn einer allein nicht reicht.¶Zeichen:: Schwindel, Ohnmacht, sehr langsamer Puls.¶Im EKG:: Langes PR-Intervall bis zum kompletten AV-Block.¶Merke:: Verapamil und Betablocker sind keine Freunde.
 d { p: ['Verapamil', 'Betablocker'], t: 'Beide bremsen den AV-Knoten', h: [0, 1] }
 s 538495 482473
 ! 538495 beta-blocker|β-blocker ;; 482473 beta-blocker|β-blocker ;; 538495 AV block|heart block
 ? 5 | Nitroprussid lange und hoch dosiert: Welche Vergiftung droht? | Cyanid | Blei | Methanol
 w Beim Abbau wird Cyanid frei.
-t Nitroprussid weitet Arterien und Venen und wirkt fast sofort. Man nutzt es im hypertensiven Notfall, immer mit genauer Blutdruckmessung.¶Der Körper entgiftet Cyanid zu Thiocyanat, das die Niere ausscheidet. Bei hoher Dosis reicht das nicht. Warnzeichen ist eine Laktatazidose.¶Als Gegenmittel kommt Natriumthiosulfat infrage.
+t Wirkung:: Nitroprussid weitet Arterien und Venen und wirkt fast sofort. Man nutzt es im hypertensiven Notfall, immer mit genauer Blutdruckmessung.¶Entgiftung:: Der Körper entgiftet Cyanid zu Thiocyanat, das die Niere ausscheidet. Bei hoher Dosis reicht das nicht. Warnzeichen ist eine Laktatazidose.¶Gegenmittel:: Als Gegenmittel kommt Natriumthiosulfat infrage.¶Was Cyanid tut:: Es blockiert die Atmungskette. Die Zelle bekommt keinen Sauerstoff mehr genutzt.¶Gefährdet:: Menschen mit kranker Niere oder Leber.¶Schutz:: So kurz und so niedrig wie möglich, vor Licht schützen.¶Auch möglich:: Hydroxocobalamin.
 d { s: ['Nitroprussid', 'Cyanid', 'Thiocyanat', 'Niere'], h: 1 }
 s 557487
 ! 557487 cyanide&toxic ;; 557487 thiocyanate ;; 557487 thiosulfate|hydroxocobalamin ;; 557487 acidosis|lactate ;; 557487 emergenc|crisis
 F Darm im Schlafmodus | Verstopfung ist die typische Nebenwirkung von Verapamil. Auch die Darmmuskeln brauchen Kalzium.
-t Ältere Menschen sind besonders anfällig, dazu für Schwindel und niedrigen Blutdruck.¶Bei Amlodipin stehen andere Nebenwirkungen im Vordergrund: geschwollene Knöchel, Kopfschmerz und Hitzegefühl.
+t Wer:: Ältere Menschen sind besonders anfällig, dazu für Schwindel und niedrigen Blutdruck.¶Zum Vergleich:: Bei Amlodipin stehen andere Nebenwirkungen im Vordergrund: geschwollene Knöchel, Kopfschmerz und Hitzegefühl.¶Grund zum Wechseln:: Stört es sehr, kommt ein anderes Mittel infrage.
 d { s: ['Ca²⁺-Kanal zu', 'Darmmuskel träge', 'Verstopfung'], h: 2 }
 s 482473 538495
 ! 482473 constipation ;; 482473 constipation
 ## antiarrhythmika | Herzrhythmus und Digoxin
 ? 1 | Was stoppt eine AV-Knoten-Tachykardie oft in Sekunden? | Adenosin | Aspirin | Digoxin
 w Es blockiert den AV-Knoten ganz kurz.
-t Man spritzt es schnell in eine große Vene und spült sofort nach. Die Halbwertszeit ist extrem kurz.¶Viele spüren dabei Brustdruck, Hitze oder ein Gefühl von drohendem Unheil. Das ist unangenehm, geht aber in Sekunden vorbei. Man sollte es vorher ankündigen.
+t Anwendung:: Man spritzt es schnell in eine große Vene und spült sofort nach. Die Halbwertszeit ist extrem kurz.¶Gefühl:: Viele spüren dabei Brustdruck, Hitze oder ein Gefühl von drohendem Unheil. Das ist unangenehm, geht aber in Sekunden vorbei. Man sollte es vorher ankündigen.¶Vorher:: Pressen oder den Valsalva-Versuch probieren.¶Dosis:: 6 mg, danach 12 mg, wenn es nicht reicht.¶Nicht bei:: Schwerem Asthma und AV-Block höheren Grades.¶Koffein:: Es schwächt die Wirkung.
 d { l: [['0 s', 'schnell spritzen'], ['Sekunden', 'AV-Knoten blockiert', 1], ['< 1 min', 'vorbei']] }
 s 519049
 ! 519049 half-life|10 seconds ;; 519049 doom|chest|flush ;; 519049 supraventricular&(terminat|convers|treat|first) ;; 519049 flush&saline|rapid
 ? 1 | Digoxin: Was macht es mit der Herzkraft? | Es steigert sie | Es senkt sie | Nichts
 w Gleichzeitig wird der Puls langsamer.
-t Digoxin hemmt die Natrium-Kalium-ATPase. In der Zelle steigt Natrium, dadurch bleibt mehr Kalzium drin, und der Muskel zieht kräftiger.¶Den Puls senkt es über den Vagusnerv, der den AV-Knoten bremst. Deshalb nutzt man es auch bei Vorhofflimmern.
+t Mechanismus:: Digoxin hemmt die Natrium-Kalium-ATPase. In der Zelle steigt Natrium, dadurch bleibt mehr Kalzium drin, und der Muskel zieht kräftiger.¶Puls:: Den Puls senkt es über den Vagusnerv, der den AV-Knoten bremst. Deshalb nutzt man es auch bei Vorhofflimmern.¶Spiegel:: Der Bereich ist eng. Bei schwacher Niere sinkt die Dosis.¶Im EKG:: Muldenförmige ST-Senkung ist normal unter Digoxin, kein Zeichen der Vergiftung.
 d { s: ['Na⁺/K⁺-ATPase gehemmt', 'mehr Ca²⁺ in der Zelle', 'mehr Kraft'], h: 0 }
 s 556025
 ! 556025 ATPase&(calcium|contract|force) ;; 556025 vagal|parasympath ;; 556025 atrial fibrillation
 ? 2 | Übelkeit, gelb-grüne Farbränder und langsamer Puls. Welche Vergiftung? | Digoxin | Paracetamol | Eisen
 w Gelb-grünes Sehen heißt Xanthopsie.
-t Am häufigsten sind Beschwerden im Magen-Darm-Trakt. Am Herzen sind fast alle Rhythmusstörungen möglich.¶Gefährdet sind Menschen mit Nierenschwäche, denn Digoxin wird über die Niere ausgeschieden. Der Abstand zwischen wirksamer und giftiger Dosis ist klein.
+t Klinik:: Am häufigsten sind Beschwerden im Magen-Darm-Trakt. Am Herzen sind fast alle Rhythmusstörungen möglich.¶Wer:: Gefährdet sind Menschen mit Nierenschwäche, denn Digoxin wird über die Niere ausgeschieden. Der Abstand zwischen wirksamer und giftiger Dosis ist klein.¶Was die Vergiftung fördert:: Niedriges Kalium, niedriges Magnesium, Amiodaron, Verapamil, Makrolide.¶Test:: Digoxinspiegel, Kalium, Kreatinin, EKG.¶Therapie:: Absetzen, Salze ausgleichen, bei Gefahr Antikörper.
 d { p: ['Übelkeit', 'Farbsehen', 'Herzklopfen', 'Ohnmacht'], t: 'Digoxin-Vergiftung', h: 1 }
 s 470568 556025
 ! 470568 vis|yellow|xanth ;; 470568 nausea|anorexia ;; 556025 renal ;; 556025 narrow
 ? 2 | Lange Amiodaron: Welches Organ kontrolliert man regelmäßig? | Schilddrüse | Milz | Prostata
 w Amiodaron kann eine Unter- oder Überfunktion auslösen.
-t Die Unterfunktion ist fast doppelt so häufig. Empfohlen sind Schilddrüsenwerte vor dem Start und danach alle 6 Monate.¶Dazu kommen Lunge, Leber, Augen und Haut: Lungenschäden sind die gefährlichste Folge, Ablagerungen in der Hornhaut bekommen mindestens 90 %, und die Haut wird empfindlich gegen Sonne.
+t Schilddrüse:: Die Unterfunktion ist fast doppelt so häufig. Empfohlen sind Schilddrüsenwerte vor dem Start und danach alle 6 Monate.¶Weitere Organe:: Dazu kommen Lunge, Leber, Augen und Haut: Lungenschäden sind die gefährlichste Folge, Ablagerungen in der Hornhaut bekommen mindestens 90 %, und die Haut wird empfindlich gegen Sonne.¶Warum die Schilddrüse:: Amiodaron enthält viel Jod.¶Kontrolle:: Leberwerte regelmäßig, Röntgen der Lunge vor dem Start und dann jedes Jahr.¶Haut:: Sie kann blaugrau werden. Sonnenschutz hilft.
 d { p: ['Schilddrüse', 'Lunge', 'Leber', 'Auge', 'Haut'], t: 'Amiodaron kontrollieren', h: 0 }
 s 482154
 ! 482154 thyroid&iod ;; 482154 pulmonary (fibrosis|toxicity) ;; 482154 cornea ;; 482154 photosens|blue|skin ;; 482154 liver|hepat
 ? 3 | Wie lange bleibt Amiodaron im Körper? | Wochen bis Monate | Wenige Stunden | Zwei Tage
 w Es lagert sich vor allem in Fett und anderen Geweben ein.
-t Die Halbwertszeit beträgt mehrere Wochen. Nach dem Absetzen kann die Wirkung noch ein bis drei Monate anhalten.¶Auch Wechselwirkungen bleiben: Amiodaron hemmt den Abbau von Warfarin und erhöht den Digoxin-Spiegel.
+t Halbwertszeit:: Die Halbwertszeit beträgt mehrere Wochen. Nach dem Absetzen kann die Wirkung noch ein bis drei Monate anhalten.¶Wechselwirkungen:: Auch Wechselwirkungen bleiben: Amiodaron hemmt den Abbau von Warfarin und erhöht den Digoxin-Spiegel.¶Aufsättigung:: Darum beginnt man mit hoher Dosis über Wochen.¶Warfarin und Digoxin:: Man senkt oft die Dosis und kontrolliert INR und Spiegel.¶Merke:: Nebenwirkungen verschwinden auch nur langsam.
 d { l: [['Absetzen', 'Tag 0'], ['nach Wochen', 'noch halb da', 1]] }
 s 482154
 ! 482154 half-life ;; 482154 warfarin ;; 482154 digoxin ;; 482154 adipose|fat|lipo
 ? 3 | Klasse III der Antiarrhythmika: Welcher Kanal wird blockiert? | Kaliumkanal | Natriumkanal | Kalziumkanal
 w Die Herzzelle bleibt länger erregt, die QT-Zeit wird länger.
-t Die Vaughan-Williams-Einteilung:¶Klasse I: Natriumkanäle, zum Beispiel Flecainid.
+t Vaughan-Williams kurz:: I Natrium, II Betablocker, III Kalium, IV Kalzium.¶Beispiele:: I Flecainid und Lidocain, II Metoprolol, III Amiodaron und Sotalol, IV Verapamil.¶Mechanismus:: Kalium strömt aus der Zelle und beendet die Erregung. Ist der Kanal zu, dauert sie länger.¶Risiko:: Torsade de pointes, vor allem bei Sotalol.¶Merke:: Some Block Potassium Channels: Sodium, Beta, Potassium, Calcium.
 Klasse II: Betablocker.
 Klasse III: Kaliumkanäle, zum Beispiel Amiodaron und Sotalol.
 Klasse IV: Kalziumkanäle, zum Beispiel Verapamil.
@@ -469,138 +469,138 @@ s 482322
 ! 482322 class III&potassium ;; 482322 class I&sodium ;; 482322 class IV|calcium channel
 ? 3 | QT-Zeit zu lang: Welche gefährliche Rhythmusstörung droht? | Torsade de pointes | Vorhofflimmern | AV-Block I. Grades
 w Die Zacken drehen sich im EKG um die Nulllinie.
-t Auslöser sind zum Beispiel Sotalol, manche Antibiotika wie Makrolide und Antipsychotika wie Haloperidol. Niedriges Kalium und Magnesium erhöhen das Risiko.¶Behandelt wird mit Magnesium in die Vene. Das auslösende Mittel wird abgesetzt, Kalium und Magnesium werden ausgeglichen. Bricht der Kreislauf zusammen, wird defibrilliert.
+t Auslöser:: Auslöser sind zum Beispiel Sotalol, manche Antibiotika wie Makrolide und Antipsychotika wie Haloperidol. Niedriges Kalium und Magnesium erhöhen das Risiko.¶Therapie:: Behandelt wird mit Magnesium in die Vene. Das auslösende Mittel wird abgesetzt, Kalium und Magnesium werden ausgeglichen. Bricht der Kreislauf zusammen, wird defibrilliert.¶Grenze:: Normal ist ein QTc bis etwa 470 ms bei Männern und 480 ms bei Frauen.¶Wer gefährdet ist:: Menschen mit langsamem Puls, niedrigem Kalium oder angeborenem Long-QT-Syndrom.¶Praxis:: Vor einem zweiten QT-Mittel ein EKG schreiben und Kalium prüfen.
 d { s: ['QT verlängert', 'Extraschlag', 'Torsade de pointes'], h: 2 }
-s 459388 534832
+s 459388 534832 482322
 ! 459388 QT&(macrolide|antipsychotic|sotalol|drug) ;; 459388 magnesium ;; 459388 hypokal ;; 459388 twist|isoelectric
 ? 4 | Schwere Digoxin-Vergiftung, Kalium 6,5. Gegenmittel? | Digoxin-Antikörper | Naloxon | Protamin
 w Die Fab-Fragmente fangen Digoxin im Blut ab.
-t Bei akuter Vergiftung steigt das Kalium, weil die Pumpe in allen Zellen gehemmt ist. Es zeigt an, wie schwer die Vergiftung ist.¶Nach dem Antikörper kann das Kalium schnell fallen, denn die Pumpen arbeiten wieder. Deshalb wird es engmaschig kontrolliert.
+t Kalium:: Bei akuter Vergiftung steigt das Kalium, weil die Pumpe in allen Zellen gehemmt ist. Es zeigt an, wie schwer die Vergiftung ist.¶Kontrolle:: Nach dem Antikörper kann das Kalium schnell fallen, denn die Pumpen arbeiten wieder. Deshalb wird es engmaschig kontrolliert.¶Wann geben:: Gefährliche Rhythmusstörung, Organversagen, Kalium über 5 bei akuter Vergiftung.¶Laborfalle:: Nach dem Antikörper stimmt der gemessene Digoxinspiegel nicht mehr.
 d { s: ['Fab bindet Digoxin', 'Pumpe arbeitet wieder', 'Kalium fällt'], h: 0 }
 s 556101 470568
 ! 556101 potassium|hyperkal ;; 556101 hypokal ;; 556101 bind ;; 470568 potassium|hyperkal
 ? 5 | Welches Antiarrhythmikum erhöhte nach Infarkt die Sterblichkeit? | Flecainid | Metoprolol | Amiodaron
 w Das zeigte die CAST-Studie.
-t Man wollte Extraschläge nach einem Infarkt unterdrücken. Das gelang, aber es starben mehr Menschen als mit Placebo.¶Flecainid ist deshalb bei struktureller Herzkrankheit tabu. Bei gesundem Herzen wird es weiter gegen Vorhofflimmern eingesetzt.¶Die Lehre: Ein schöneres EKG ist noch kein besseres Leben.
+t Studie:: Man wollte Extraschläge nach einem Infarkt unterdrücken. Das gelang, aber es starben mehr Menschen als mit Placebo.¶Flecainid:: Flecainid ist deshalb bei struktureller Herzkrankheit tabu. Bei gesundem Herzen wird es weiter gegen Vorhofflimmern eingesetzt.¶Lehre:: Die Lehre: Ein schöneres EKG ist noch kein besseres Leben.¶Mechanismus:: Es blockiert Natriumkanäle, die Erregung läuft langsamer. Das kann neue Rhythmusstörungen auslösen.¶Strukturelle Herzkrankheit heißt:: Nach Infarkt, Herzschwäche, dicke Herzwand.¶Kontrolle:: EKG auf die Breite des QRS-Komplexes.
 d { s: ['weniger Extraschläge', 'trotzdem mehr Todesfälle'], h: 1 }
 s 542291 482322
 ! 542291 CAST|Suppression Trial ;; 542291 structural ;; 542291 mortality ;; 542291 atrial fibrillation
 F Aus dem Garten | Digoxin stammt aus dem Fingerhut. Van Gogh soll ihn gegen Ödeme genommen haben, und manche erklären damit seine gelben Lichthöfe.
-t Gelb-grünes Sehen ist ein klassisches, aber seltenes Zeichen einer Digoxin-Vergiftung. Ob es Van Goghs „Sternennacht“ wirklich beeinflusst hat, ist nur eine Vermutung.¶Ähnliche Herzglykoside stecken auch im Oleander. Eine Vergiftung damit sieht ähnlich aus.
+t Vermutung:: Gelb-grünes Sehen ist ein klassisches, aber seltenes Zeichen einer Digoxin-Vergiftung. Ob es Van Goghs „Sternennacht“ wirklich beeinflusst hat, ist nur eine Vermutung.¶Oleander:: Ähnliche Herzglykoside stecken auch im Oleander. Eine Vergiftung damit sieht ähnlich aus.¶Name:: Fingerhut heißt auf Latein Digitalis.
 d { s: ['Fingerhut', 'Digoxin', 'Herz'], h: 0 }
 s 470568 556025
 ! 470568 foxglove|digitalis|plant ;; 470568 oleander|lily ;; 556025 foxglove|digitalis
 ## plaettchen | Plättchenhemmer und Lyse
 ? 1 | Was hemmt ASS in den Thrombozyten? | COX-1 | Vitamin K | Thrombin
 w Dann fehlt Thromboxan A2, und die Plättchen verklumpen schlechter.
-t ASS verändert das Enzym dauerhaft. Thrombozyten können kaum neues bilden. Die Wirkung hält deshalb so lange, wie das Plättchen lebt, also etwa 7 bis 10 Tage.¶Dafür reicht eine niedrige Dosis. Gegen Schmerzen braucht man mehr.
+t Dauer:: ASS verändert das Enzym dauerhaft. Thrombozyten können kaum neues bilden. Die Wirkung hält deshalb so lange, wie das Plättchen lebt, also etwa 7 bis 10 Tage.¶Dosis:: Dafür reicht eine niedrige Dosis. Gegen Schmerzen braucht man mehr.¶Einsatz:: Nach Herzinfarkt, Schlaganfall, Stent und bei pAVK.¶Nebenwirkung:: Blutungen, vor allem im Magen. Bei Risiko dazu ein Säureblocker.¶Dosis merken:: Etwa 100 mg am Tag reichen für die Plättchen.
 d { s: ['COX-1 gehemmt', 'kein Thromboxan A2', 'weniger Verklumpung'], h: 0 }
 s 519032 bAsa
 ! 519032 thromboxane ;; 519032 irrevers ;; 519032 7|8|10&days&platelet
 ? 1 | Clopidogrel: Welchen Rezeptor blockiert es? | P2Y12 | β1 | AT1
 w Das ist der ADP-Rezeptor auf den Thrombozyten.
-t ADP ist ein Signal, mit dem Plättchen sich gegenseitig rufen. Ist P2Y12 besetzt, bleibt die Verstärkung aus.¶Clopidogrel bindet dauerhaft. Prasugrel wirkt an derselben Stelle.¶Zusammen mit ASS nennt man das duale Plättchenhemmung, zum Beispiel nach einem Stent.
+t Mechanismus:: ADP ist ein Signal, mit dem Plättchen sich gegenseitig rufen. Ist P2Y12 besetzt, bleibt die Verstärkung aus.¶Bindung:: Clopidogrel bindet dauerhaft. Prasugrel wirkt an derselben Stelle.¶Duale Hemmung:: Zusammen mit ASS nennt man das duale Plättchenhemmung, zum Beispiel nach einem Stent.¶Ticagrelor:: Es wirkt am selben Rezeptor, ist aber anders gebaut. Es ist ein Ersatz, wenn Clopidogrel nicht geht.¶Vor Operationen:: Etwa fünf Tage vorher absetzen, wenn es geht.¶Nach einem Stent:: Nie ohne Rücksprache weglassen, sonst droht ein Verschluss.
 d { s: ['ADP', 'P2Y12 blockiert', 'keine Verstärkung'], h: 1 }
 s 470539 557427
 ! 470539 P2Y12 ;; 557427 P2Y12 ;; 470539 dual|stent ;; 470539 irrevers
 ? 2 | Kind mit Grippe oder Windpocken und Fieber. Welches Mittel meiden? | ASS | Paracetamol | Ibuprofen
 w Es droht das Reye-Syndrom.
-t Dabei werden Leber und Gehirn schwer geschädigt. Typisch sind eine plötzliche Störung des Gehirns und ein akutes Leberversagen.¶Es ist selten, aber sehr gefährlich. Kindern mit Virusinfekt gibt man deshalb kein ASS. Eine Ausnahme ist das Kawasaki-Syndrom, eine Gefäßentzündung bei Kleinkindern.
+t Krankheit:: Dabei werden Leber und Gehirn schwer geschädigt. Typisch sind eine plötzliche Störung des Gehirns und ein akutes Leberversagen.¶Regel:: Es ist selten, aber sehr gefährlich. Kindern mit Virusinfekt gibt man deshalb kein ASS. Eine Ausnahme ist das Kawasaki-Syndrom, eine Gefäßentzündung bei Kleinkindern.¶Klinik:: Erst scheint der Infekt vorbei, dann kommen heftiges Erbrechen, Schläfrigkeit und Krämpfe.¶Labor:: Ammoniak und Leberwerte hoch.
 d { p: ['Virusinfekt', 'ASS'], t: 'Risiko Reye-Syndrom', h: 1 }
-s 519032
+s 519032 526101
 ! 519032 Reye ;; 519032 Kawasaki ;; 519032 encephalopathy|liver&brain|hepat
 ? 2 | ASS und Asthma: Was kann passieren? | Schwerer Asthmaanfall | Besserung des Asthmas | Nichts
 w Vor allem bei Menschen mit Nasenpolypen.
-t Wird COX gehemmt, entstehen aus der Arachidonsäure mehr Leukotriene. Sie verengen die Bronchien.¶Asthma, Nasenpolypen und diese Reaktion heißen zusammen Samter-Trias. Auch andere NSAR können sie auslösen.
+t Mechanismus:: Wird COX gehemmt, entstehen aus der Arachidonsäure mehr Leukotriene. Sie verengen die Bronchien.¶Name:: Asthma, Nasenpolypen und diese Reaktion heißen zusammen Samter-Trias. Auch andere NSAR können sie auslösen.¶Therapie:: Möglich ist eine Gewöhnung an ASS in kleinen Schritten.
 d { s: ['COX gehemmt', 'mehr Leukotriene', 'Bronchien eng'], h: 1 }
 s 519032
 ! 519032 asthma&polyp|Samter|bronchosp ;; 519032 leukotriene
 ? 3 | Clopidogrel wirkt bei manchen schlecht. Woran liegt das? | Variante von CYP2C19 | Zu viel Vitamin K | Blutgruppe
 w Clopidogrel ist ein Prodrug und muss erst in der Leber aktiviert werden.
-t Wer wenig aktives CYP2C19 hat, bildet weniger Wirkstoff. Die Plättchen bleiben aktiver, und das Risiko für Stentthrombosen steigt.¶Auch Omeprazol hemmt CYP2C19 und kann die Wirkung schwächen.
+t Gen:: Wer wenig aktives CYP2C19 hat, bildet weniger Wirkstoff. Die Plättchen bleiben aktiver, und das Risiko für Stentthrombosen steigt.¶Omeprazol:: Auch Omeprazol hemmt CYP2C19 und kann die Wirkung schwächen.¶Alternative:: Prasugrel oder Ticagrelor. Sie brauchen CYP2C19 kaum.¶Häufigkeit:: Die Genvariante ist in Asien besonders verbreitet.
 d { s: ['Clopidogrel', 'CYP2C19', 'aktiver Wirkstoff'], h: 1 }
 s 470539
 ! 470539 2C19 ;; 470539 omeprazole ;; 470539 prodrug
 ? 3 | Alteplase: Wie löst sie ein Gerinnsel auf? | Macht Plasminogen zu Plasmin | Hemmt Thrombin | Blockiert Plättchen
 w Plasmin schneidet das Fibrin im Gerinnsel.
-t Alteplase ist im Labor hergestelltes t-PA, ein körpereigenes Eiweiß. Sie wirkt vor allem dort, wo Fibrin liegt.¶Größte Gefahr ist eine Blutung, besonders im Gehirn. Tumoren oder Gefäßfehlbildungen im Gehirn sind Gründe, sie nicht zu geben.
+t Mittel:: Alteplase ist im Labor hergestelltes t-PA, ein körpereigenes Eiweiß. Sie wirkt vor allem dort, wo Fibrin liegt.¶Gefahr:: Größte Gefahr ist eine Blutung, besonders im Gehirn. Tumoren oder Gefäßfehlbildungen im Gehirn sind Gründe, sie nicht zu geben.¶Einsatz:: Schlaganfall bis 4,5 Stunden nach Beginn, Lungenembolie mit Schock, Infarkt ohne schnellen Katheter.¶Verboten bei:: Frischer Blutung, früherer Hirnblutung, großer Operation vor Kurzem.¶Kontrolle:: Blutdruck unter 185/110 vor dem Start beim Schlaganfall.
 d { s: ['Plasminogen', 'Plasmin', 'Fibrin zerfällt'], h: 1 }
-s 499977
+s 499977 482376
 ! 499977 plasminogen&plasmin ;; 499977 fibrin ;; 499977 intracranial ;; 499977 active&bleed
 ? 3 | Tranexamsäure: Was macht sie? | Bremst den Fibrinabbau | Löst Gerinnsel auf | Hemmt Vitamin K
 w Sie ist also das Gegenstück zur Lyse.
-t Tranexamsäure besetzt Bindestellen am Plasminogen. Es kann sich nicht mehr an Fibrin heften, und das Gerinnsel bleibt stabil.¶Eingesetzt wird sie bei starker Regelblutung, nach schweren Verletzungen und bei Operationen. Nach einem Trauma soll sie innerhalb der ersten 3 Stunden gegeben werden.
+t Mechanismus:: Tranexamsäure besetzt Bindestellen am Plasminogen. Es kann sich nicht mehr an Fibrin heften, und das Gerinnsel bleibt stabil.¶Einsatz:: Eingesetzt wird sie bei starker Regelblutung, nach schweren Verletzungen und bei Operationen. Nach einem Trauma soll sie innerhalb der ersten 3 Stunden gegeben werden.¶Nebenwirkungen:: Übelkeit, Durchfall. In hoher Dosis Krampfanfälle.¶Risiko:: Thrombosen und Lungenembolie. Darum nicht bei frischer Thrombose.¶Merke:: Alteplase löst, Tranexamsäure hält.
 d { z: [['Alteplase', 'löst auf'], ['Tranexamsäure', 'hält fest', 1]] }
 s 532909
 ! 532909 lysine|plasminogen ;; 532909 menorrhagia|menstrual ;; 532909 3 hours|three hours
 ? 4 | Prasugrel: Bei wem ist es kontraindiziert? | Nach Schlaganfall oder TIA | Bei Diabetes mit Insulin | Bei leichtem Asthma
 w Dort überwiegt das Risiko für Hirnblutungen.
-t Prasugrel wirkt stärker und zuverlässiger als Clopidogrel, macht aber auch mehr Blutungen.¶Vorsicht gilt auch ab 75 Jahren und bei einem Gewicht unter 60 kg.¶Vor einer geplanten Operation setzt man es mindestens 7 Tage vorher ab.
+t Vergleich:: Prasugrel wirkt stärker und zuverlässiger als Clopidogrel, macht aber auch mehr Blutungen.¶Vorsicht:: Vorsicht gilt auch ab 75 Jahren und bei einem Gewicht unter 60 kg.¶Operation:: Vor einer geplanten Operation setzt man es mindestens 7 Tage vorher ab.¶Einsatz:: Akutes Koronarsyndrom mit Stent, zusammen mit ASS.¶Merke:: Schlaganfall oder TIA früher: kein Prasugrel.
 d { p: ['Schlaganfall/TIA: nein', 'ab 75 J.: Vorsicht', '< 60 kg: Vorsicht'], h: 0 }
 s 557427
 ! 557427 stroke|TIA|transient ;; 557427 75 ;; 557427 60 kg ;; 557427 clopidogrel ;; 557427 CABG|surgery
 ? 5 | Eptifibatid und Tirofiban: Woran binden sie? | Glykoprotein IIb/IIIa | P2Y12 | Antithrombin
 w Dieser Rezeptor verbindet Plättchen über Fibrinogen miteinander.
-t Damit blockieren sie den letzten gemeinsamen Schritt der Verklumpung, egal welches Signal am Anfang stand.¶Man gibt sie nur in die Vene, vor allem rund um Eingriffe an den Herzkranzgefäßen.¶Neben Blutungen kann auch die Zahl der Thrombozyten plötzlich fallen.
+t Mechanismus:: Damit blockieren sie den letzten gemeinsamen Schritt der Verklumpung, egal welches Signal am Anfang stand.¶Gabe:: Man gibt sie nur in die Vene, vor allem rund um Eingriffe an den Herzkranzgefäßen.¶Risiko:: Neben Blutungen kann auch die Zahl der Thrombozyten plötzlich fallen.¶Einordnung:: ASS trifft Thromboxan, Clopidogrel trifft ADP. Diese hier treffen die Brücke selbst.¶Passende Krankheit:: Beim Morbus Glanzmann fehlt genau dieser Rezeptor von Geburt an.¶Niere:: Bei Nierenschwäche sinkt die Dosis.
 d { s: ['Plättchen', 'IIb/IIIa mit Fibrinogen', 'Plättchen'], h: 1 }
-s 554376
+s 554376 541066
 ! 554376 fibrinogen ;; 554376 thrombocytopenia ;; 554376 final|common ;; 554376 percutaneous|PCI ;; 554376 tirofiban&eptifibatide
 F Altes Hausmittel | Die Geschichte von ASS beginnt mit Pflanzen, die Salicylate enthalten, zum Beispiel Weidenrinde.
-t Die Idee ist alt: Salicylate aus Pflanzen wurden schon lange gegen Fieber und Schmerzen genutzt.¶Heute ist ASS niedrig dosiert vor allem ein Mittel, das Gefäße offen hält.
+t Geschichte:: Die Idee ist alt: Salicylate aus Pflanzen wurden schon lange gegen Fieber und Schmerzen genutzt.¶Heute:: Heute ist ASS niedrig dosiert vor allem ein Mittel, das Gefäße offen hält.¶Aspirin:: 1899 brachte Bayer Acetylsalicylsäure unter diesem Namen heraus.¶Warum Acetyl:: Diese Gruppe überträgt ASS auf das Enzym COX und schaltet es dauerhaft ab.
 d { l: [['früher', 'Weidenrinde'], ['heute', 'ASS', 1]] }
 s 519032
 ! 519032 willow|plant|bark
 ## lipidsenker | Lipidsenker
 ? 1 | Welches Enzym hemmen Statine? | HMG-CoA-Reduktase | Lipoproteinlipase | Cyclooxygenase
 w Die Leber bildet dann weniger Cholesterin.
-t Sie holt sich Ersatz aus dem Blut und baut dafür mehr LDL-Rezeptoren ein. So sinkt das LDL.¶Man erkennt Statine an der Endung „-statin“, zum Beispiel Atorvastatin und Simvastatin.
+t Mechanismus:: Sie holt sich Ersatz aus dem Blut und baut dafür mehr LDL-Rezeptoren ein. So sinkt das LDL.¶Name:: Man erkennt Statine an der Endung „-statin“, zum Beispiel Atorvastatin und Simvastatin.¶Schritt:: HMG-CoA wird zu Mevalonat. Das ist der langsamste und wichtigste Schritt.¶Einsatz:: Nach Infarkt oder Schlaganfall, bei Diabetes und hohem Risiko.¶Nebenwirkungen:: Muskelschmerz, höhere Leberwerte, etwas mehr Diabetes.¶Schwangerschaft:: Dann meist absetzen.
 d { s: ['Statin', 'weniger Cholesterin in der Leber', 'mehr LDL-Rezeptoren'], h: 0 }
 s 430940
 ! 430940 HMG-CoA ;; 430940 LDL receptor ;; 430940 atorvastatin
 ? 1 | Statin neu, jetzt Muskelschmerzen. Welchen Blutwert prüfst du? | CK | Amylase | TSH zuerst
 w Die Kreatinkinase steigt, wenn Muskelzellen Schaden nehmen.
-t Muskelschmerzen sind die bekannteste Nebenwirkung. Meist ist sie harmlos.¶Sehr selten zerfallen Muskeln (Rhabdomyolyse). Warnzeichen sind starke Schwäche und dunkler Urin. Dann stoppt man das Statin sofort.
+t Häufig:: Muskelschmerzen sind die bekannteste Nebenwirkung. Meist ist sie harmlos.¶Selten:: Sehr selten zerfallen Muskeln (Rhabdomyolyse). Warnzeichen sind starke Schwäche und dunkler Urin. Dann stoppt man das Statin sofort.¶Was das Risiko erhöht:: Hohe Dosis, Alter, Nierenschwäche, Unterfunktion der Schilddrüse, Wechselwirkungen.¶Danach:: Oft geht es mit einem anderen Statin oder einer kleineren Dosis.
 d { z: [['Muskelschmerz', 'häufig'], ['Rhabdomyolyse', 'sehr selten', 1]] }
 s 430940 448168
 ! 430940 creatine kinase|CK ;; 430940 rhabdomyolysis ;; 430940 myalgia|muscle pain ;; 448168 dark|tea ;; 448168 statin
 ? 2 | Ezetimib: Wo wirkt es? | Im Dünndarm | In der Niere | Im Muskel
 w Es blockiert die Aufnahme von Cholesterin.
-t Zielstruktur ist der Transporter NPC1L1 in der Darmwand.¶Allein senkt es das LDL nur mäßig, um 13 bis 20 %. Zusammen mit einem Statin ergänzen sich beide: Das eine bremst die Herstellung, das andere die Aufnahme.
+t Ziel:: Zielstruktur ist der Transporter NPC1L1 in der Darmwand.¶Wirkung:: Allein senkt es das LDL nur mäßig, um 13 bis 20 %. Zusammen mit einem Statin ergänzen sich beide: Das eine bremst die Herstellung, das andere die Aufnahme.¶Einsatz:: Wenn das Statin allein nicht reicht oder nicht vertragen wird.¶Nebenwirkungen:: Selten, vor allem Magen-Darm-Beschwerden.¶Reihenfolge:: Statin, dann Ezetimib, dann PCSK9-Hemmer.
 d { z: [['Statin', 'Herstellung'], ['Ezetimib', 'Aufnahme', 1]] }
 s 532879
 ! 532879 NPC1L1|Niemann ;; 532879 18%|percent|LDL&%  ;; 532879 statin&combin
 ? 2 | Welche Lipidsenker senken vor allem die Triglyzeride? | Fibrate | Statine | Ezetimib
 w Sie aktivieren den Rezeptor PPAR-α.
-t Dadurch arbeitet die Lipoproteinlipase stärker und baut Triglyzeride ab. HDL steigt etwas.¶Statine senken vor allem das LDL und verändern Triglyzeride nur wenig.¶Seltene Nebenwirkungen der Fibrate sind Muskelschäden, Gallensteine und Thrombosen.
+t Mechanismus:: Dadurch arbeitet die Lipoproteinlipase stärker und baut Triglyzeride ab. HDL steigt etwas.¶Vergleich:: Statine senken vor allem das LDL und verändern Triglyzeride nur wenig.¶Nebenwirkungen:: Seltene Nebenwirkungen der Fibrate sind Muskelschäden, Gallensteine und Thrombosen.¶Beispiele:: Fenofibrat, Bezafibrat, Gemfibrozil.¶Wann:: Bei sehr hohen Triglyzeriden, denn sie können eine Pankreatitis auslösen.
 d { s: ['PPAR-α', 'mehr Lipoproteinlipase', 'Triglyzeride sinken'], h: 2 }
-s 547756
+s 547756 559219 545266
 ! 547756 PPAR ;; 547756 lipoprotein lipase ;; 547756 pancreatitis ;; 547756 gallstone|cholelith|gallbladder
 ? 3 | Simvastatin und Erythromycin zusammen: Warum gefährlich? | Statinspiegel steigt | Kalium fällt | Blut gerinnt schlechter
 w Erythromycin hemmt CYP3A4, Muskelschäden drohen.
-t Simvastatin, Atorvastatin und Lovastatin werden über CYP3A4 abgebaut. Hemmer wie Erythromycin oder Grapefruitsaft lassen ihren Spiegel steigen.¶Das ist eine der wichtigsten Wechselwirkungen in der Praxis. Steht ein Statin auf der Liste, lohnt sich vor jedem neuen Antibiotikum ein kurzer Blick.
+t Mechanismus:: Simvastatin, Atorvastatin und Lovastatin werden über CYP3A4 abgebaut. Hemmer wie Erythromycin oder Grapefruitsaft lassen ihren Spiegel steigen.¶Praxis:: Das ist eine der wichtigsten Wechselwirkungen in der Praxis. Steht ein Statin auf der Liste, lohnt sich vor jedem neuen Antibiotikum ein kurzer Blick.¶Statine mit weniger Risiko:: Rosuvastatin wird kaum über CYP3A4 abgebaut.¶Weitere Hemmer:: Zum Beispiel Verapamil und Diltiazem.
 d { s: ['CYP3A4 gehemmt', 'Simvastatin steigt', 'Muskelschaden'], h: 0 }
-s 430940 551495 557698
+s 430940 551495 557698 430779 532919
 ! 430940 3A4 ;; 542212 3A4 ;; 551495 3A4|statin ;; 430940 pravastatin
 ? 3 | Welche Kombination erhöht das Risiko für Muskelzerfall besonders? | Simvastatin + Gemfibrozil | Simvastatin + Ezetimib | Simvastatin + Vitamin D
 w Gemfibrozil bremst den Abbau. Kontraindiziert!
-t Gemfibrozil ist ein Fibrat. Braucht man wirklich beides, kann man Fenofibrat oder Bezafibrat nehmen.¶Muskelzerfall heißt Rhabdomyolyse. Dabei gelangt Myoglobin ins Blut, färbt den Urin dunkel und kann die Nieren schädigen.
+t Alternative:: Gemfibrozil ist ein Fibrat. Braucht man wirklich beides, kann man Fenofibrat oder Bezafibrat nehmen.¶Folge:: Muskelzerfall heißt Rhabdomyolyse. Dabei gelangt Myoglobin ins Blut, färbt den Urin dunkel und kann die Nieren schädigen.¶Warnzeichen:: Schwere Beine, Muskelschmerz, cola-farbener Urin.¶Behandlung:: Beide Mittel stoppen und viel Flüssigkeit in die Vene.¶Labor:: CK sehr hoch, Kalium hoch, Kreatinin steigt.
 d { p: ['Statin', 'Gemfibrozil'], t: 'Risiko Rhabdomyolyse', h: 1 }
-s 430940 547756 448168
+s 430940 547756 448168 545266
 ! 547756 gemfib ;; 547756 fenofibrate ;; 430940 gemfibrozil ;; 430940 hypothyroid|risk factor|elderly|age
 ? 4 | PCSK9-Hemmer: Was bewirken sie am LDL-Rezeptor? | Er wird seltener abgebaut | Er wird zerstört | Er wird blockiert
 w Es bleiben mehr Rezeptoren auf der Leberzelle und fischen LDL heraus.
-t PCSK9 ist ein Eiweiß, das LDL-Rezeptoren in den Abbau schickt. Antikörper wie Evolocumab und Alirocumab fangen es ab.¶Das LDL sinkt dadurch um etwa 50 bis 60 %. Gegeben werden sie als Spritze unter die Haut, alle zwei bis vier Wochen.
+t Mechanismus:: PCSK9 ist ein Eiweiß, das LDL-Rezeptoren in den Abbau schickt. Antikörper wie Evolocumab und Alirocumab fangen es ab.¶Wirkung:: Das LDL sinkt dadurch um etwa 50 bis 60 %. Gegeben werden sie als Spritze unter die Haut, alle zwei bis vier Wochen.¶Für wen:: Familiäre Hypercholesterinämie und sehr hohes Risiko, wenn Statin plus Ezetimib nicht reichen.¶Nebenwirkung:: Reizung an der Einstichstelle.
 d { s: ['PCSK9 abgefangen', 'Rezeptor bleibt', 'LDL sinkt'], h: 1 }
 s 448100
 ! 448100 receptor&degrad|recycl ;; 448100 evolocumab&alirocumab ;; 448100 LDL&(50|60)% ;; 448100 weeks|monthly
 ? 5 | Statin längst abgesetzt, Muskeln weiter schwach, CK hoch. Woran denken? | Antikörper gegen HMG-CoA-Reduktase | Kaliummangel | Vitamin-B12-Mangel
 w Sehr selten löst ein Statin eine Autoimmunerkrankung der Muskeln aus.
-t Sie heißt immunvermittelte nekrotisierende Myopathie. Das Besondere: Das Immunsystem greift ein körpereigenes Enzym an. Deshalb reicht es nicht, das Statin wegzulassen.¶Man braucht dann Medikamente, die das Immunsystem dämpfen.
+t Krankheit:: Sie heißt immunvermittelte nekrotisierende Myopathie. Das Besondere: Das Immunsystem greift ein körpereigenes Enzym an. Deshalb reicht es nicht, das Statin wegzulassen.¶Therapie:: Man braucht dann Medikamente, die das Immunsystem dämpfen.¶Test:: Antikörper gegen HMG-CoA-Reduktase.¶Klinik:: Schwäche an Hüften und Schultern, Treppen fallen schwer.¶Unterschied zur einfachen Nebenwirkung:: Die geht nach dem Absetzen in Wochen weg.
 d { z: [['üblich', 'besser nach Absetzen'], ['autoimmun', 'bleibt trotz Absetzen', 1]] }
 s 430940 542212
 ! 430940 autoimmune|necrotizing|immune-mediated ;; 542212 autoimmune|necrotizing|immune-mediated ;; 430940 antibod
 F Nach dem Abendbrot | Simvastatin nimmt man am besten abends. Der Körper stellt nachts am meisten Cholesterin her.
-t Simvastatin hat eine kurze Halbwertszeit, deshalb zählt der Zeitpunkt.¶Atorvastatin und Rosuvastatin wirken lange. Hier ist die Tageszeit egal.
+t Simvastatin:: Simvastatin hat eine kurze Halbwertszeit, deshalb zählt der Zeitpunkt.¶Andere:: Atorvastatin und Rosuvastatin wirken lange. Hier ist die Tageszeit egal.¶Halbwertszeiten:: Simvastatin kurz, Atorvastatin etwa 14 Stunden.¶Merke:: Kurze Statine abends, lange wann du willst.
 d { z: [['Simvastatin', 'abends', 1], ['Atorvastatin', 'egal wann']] }
-s 430940 542212
+s 430940 542212 430779
 ! 430940 evening|night|bedtime ;; 542212 evening|night|bedtime|time of day
