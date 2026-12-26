@@ -15,6 +15,9 @@ for (const f of readdirSync(new URL('../img', import.meta.url))) if (!gebraucht.
 // Ausführliche Erklärungen: jeder Eintrag trifft genau eine Karte
 const M = await import('../js/mehr.js'), lang = new Set, worte = [];
 for (const [t, L] of Object.entries(M.MEHR)) for (const [start, text, src = []] of L) { const m = cards.filter(c => c.topic === t && (c.text || c.title).startsWith(start)); if (m.length !== 1 || lang.has(m[0]?.id)) bad.push(`Mehr ${t}: ${start} (${m.length})`); else lang.add(m[0].id); for (const k of src) { if (!S[k]) bad.push('Mehr Quelle ' + k); used.add(k); } worte.push(text.split(/\s+/).length); if (/[—–] /.test(text)) bad.push('Strich ' + start); }
+// Fachwörter der Bibliothek: Quelle vorhanden, Karte bekommt höchstens fünf
+for (const [, name, , k] of (await import('../js/neu.js')).BEGRIFFE) { if (!S[k]) bad.push('Begriff ' + name); used.add(k); }
+for (const c of cards) if (M.begriffe(c).length > 5) bad.push('Begriffe ' + c.id);
 console.log({ lang: lang.size, langOhne: cards.length - lang.size, worteMin: Math.min(...worte), worteMax: Math.max(...worte), themenOffen: E.TOPICS.filter(t => cards.some(c => c.topic === t.id && !lang.has(c.id))).map(t => t.id).join(' ') });
 console.log({ mitBild: P.ZU.filter(x => typeof x[2] === 'string').length, schaubild: P.ZU.filter(x => typeof x[2] !== 'string').length, bildfragen: E.QUESTIONS.filter(x => x.pic).length, ohne: cards.filter(c => !seen.has(c.id)).map(c => c.text || c.title) });
 console.log({q,f,us,topics:ids.size,bad,unused:Object.keys(S).filter(k=>!used.has(k)),correctMuchLonger:lt});

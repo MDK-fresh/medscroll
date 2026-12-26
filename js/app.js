@@ -1,7 +1,7 @@
 import { SOURCES } from './sources.js';
 import * as E from './engine.js';
 import { el, picture, visual } from './schaubild.js';
-import { mehr } from './mehr.js';
+import { mehr, begriffe } from './mehr.js';
 
 const KEY = 'medscroll', $ = id => document.getElementById(id), feed = $('feed'), sheet = $('sheet'), lib = $('lib');
 const read = () => { try { return localStorage.getItem(KEY); } catch { return null; } };
@@ -182,13 +182,17 @@ function libList() {
   }
   lib.replaceChildren(box);
 }
+function glossar(c) {
+  const quelle = k => { const a = link(k); a.replaceChildren('Quelle'); return a; }, l = begriffe(c);
+  return l.length ? [el('section', 'begriffe', el('h3', '', 'Begriffe'), ...l.map(([n, t, k]) => el('p', '', el('b', '', n), ' ', t, '\u00a0', quelle(k))))] : [];
+}
 function libCard(c, y) {
   const back = el('button', 'zur', '‹ Bibliothek'), m = mehr(c), box = el('article', 'lang'); box.dataset.s = c.subject;
   back.onclick = () => { libList(); lib.scrollTop = y; };
   box.append(libBar(back, 'Fertig'), meta(c, c.kind === 'q' ? E.LEVELS[c.level] : 'Fakt'), el('h2', '', silben(c.text || c.title)));
   if (c.kind === 'q') box.append(el('p', 'antwort', c.options[0]));
   const show = visual(c) || (c.pic && picture(c.pic));
-  box.append(el('p', 'kurz', c.kind === 'q' ? c.why : c.body), ...[show].filter(Boolean), ...(m?.text || []).map(t => el('p', '', t)), ...[usa(c), sources(c)].filter(Boolean));
+  box.append(el('p', 'kurz', c.kind === 'q' ? c.why : c.body), ...[show].filter(Boolean), ...(m?.text || []).map(t => el('p', '', t)), ...glossar(c), ...[usa(c), sources(c)].filter(Boolean));
   if (m?.src.length) box.querySelector('.src').append(...m.src.map(k => link(k)));
   lib.replaceChildren(box); lib.scrollTop = 0;
 }

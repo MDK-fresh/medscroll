@@ -4,11 +4,12 @@
 //   w kurze Erklärung    t langer Text für die Bibliothek    d Schaubild (siehe js/bilder.js)
 //   s Quellen, die erste steht auf der Karte: StatPearls-Nummer (inhalt/statpearls.json) oder Schlüssel aus js/sources.js
 //   ! Notiz: Quelle und Suchwörter für den Beleg
+// inhalt/begriffe.txt: Suchwort | Begriff | Erklärung | StatPearls-Nummer, erscheint nur in der Bibliothek
 import { readFileSync, readdirSync, writeFileSync } from 'node:fs';
 const dir = new URL('../inhalt/', import.meta.url), SP = JSON.parse(readFileSync(new URL('statpearls.json', dir)));
 const FACH = {}, MEHR = {}, ZU = [], QUELLEN = {};
 const src = k => { if (!/^\d+$/.test(k)) return k; if (!SP[k]) throw Error('StatPearls ' + k); const [t, , alt] = SP[k]; QUELLEN['n' + k] = { k: 'StatPearls ' + t, t: `StatPearls: ${t}`, u: `https://www.ncbi.nlm.nih.gov/books/NBK${k}/`, ...(alt && { x: 'archiviert, wird nicht mehr aktualisiert' }) }; return 'n' + k; };
-for (const f of readdirSync(dir).filter(f => f.endsWith('.txt')).sort()) {
+for (const f of readdirSync(dir).filter(f => f.endsWith('.txt') && f !== 'begriffe.txt').sort()) {
   let fach, thema, c, tag; const karten = [];
   for (const l of readFileSync(new URL(f, dir), 'utf8').split('\n')) {
     const m = /^(@|##|[?Fwtds!]) (.*)$/.exec(l);
@@ -30,11 +31,16 @@ for (const f of readdirSync(dir).filter(f => f.endsWith('.txt')).sort()) {
     if (d) ZU.push([id, start, new Function(`return ${d}`)()]);
   }
 }
+const BEGRIFFE = readFileSync(new URL('begriffe.txt', dir), 'utf8').split('\n').filter(l => l && l[0] !== '#').map(l => {
+  const [rx, name, text, nr] = l.split(' | '); new RegExp(rx);
+  if (!nr || text.length > 130) throw Error('Begriff ' + l); return [rx, name, text, src(nr)];
+});
 const j = x => JSON.stringify(x), liste = a => '[\n' + a.map(x => '  ' + j(x) + ',\n').join('') + ']';
 writeFileSync(new URL('../js/neu.js', import.meta.url), `// Erzeugt von tools/build-inhalt.mjs aus inhalt/*.txt. Nicht von Hand ändern.
 export const FACH = {\n${Object.entries(FACH).map(([k, v]) => `${k}: ${liste(v)},\n`).join('')}};
 export const MEHR_NEU = {\n${Object.entries(MEHR).map(([k, v]) => `${k}: ${liste(v)},\n`).join('')}};
 export const ZU_NEU = ${liste(ZU)};
+export const BEGRIFFE = ${liste(BEGRIFFE)};
 export const QUELLEN_NEU = {\n${Object.entries(QUELLEN).map(([k, v]) => `${k}: ${j(v)},\n`).join('')}};
 `);
 console.log({ themen: Object.values(FACH).flat().length, karten: ZU.length });

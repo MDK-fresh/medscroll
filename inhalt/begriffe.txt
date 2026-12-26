@@ -1,0 +1,275 @@
+# Suchwort im Text | Begriff | Erklärung in einfachen Worten | Quelle (StatPearls-Nummer oder Schlüssel aus js/sources.js)
+systol | Systole | Das Herz zieht sich zusammen und wirft Blut aus. Der obere Blutdruckwert entsteht jetzt. | 459327
+diastol | Diastole | Das Herz erschlafft und füllt sich. Der untere Blutdruckwert gehört dazu. | 459327
+Ejektionsfraktion | Ejektionsfraktion | Anteil des Blutes in der linken Kammer, den ein Herzschlag auswirft. | 558940
+NT-proBNP | NT-proBNP | Bluttest: Steigt, wenn Herzkammern gedehnt werden. | 556136
+Natriuretische Peptide | Natriuretische Peptide | Hormone des Herzens, die Salz und Wasser über die Niere ausschwemmen. | 556136
+Vorhofflimmern | Vorhofflimmern | Die Vorhöfe zucken ungeordnet, der Puls wird unregelmäßig. Es können Gerinnsel entstehen. | 526072
+Rhythmusstörung | Rhythmusstörung | Das Herz schlägt zu schnell, zu langsam oder unregelmäßig. | 558923
+QT-Zeit | QT-Zeit | Abschnitt im EKG. Ist er zu lang, drohen gefährliche Rhythmusstörungen. | 459388
+Torsade | Torsade de pointes | Schnelle Rhythmusstörung der Kammern, bei der sich die EKG-Zacken um die Linie zu drehen scheinen. | 459388
+QRS | QRS-Komplex | Zacken im EKG, wenn sich die Erregung in den Herzkammern ausbreitet. | 559054
+AV-Knoten | AV-Knoten | Schaltstelle zwischen Vorhöfen und Kammern. Er bremst den Strom kurz. | 519049
+koronar | Koronararterien | Sie versorgen den Herzmuskel mit Blut. | 534790
+Renin-Angiotensin | Renin-Angiotensin-System | Hormonkette aus Niere und Leber, die Gefäße verengt und Salz im Körper hält. | 470410
+Aldosteron | Aldosteron | Hormon der Nebenniere. Es hält Natrium im Körper und schickt Kalium in den Urin. | 470339
+ACE-Hemmer | ACE-Hemmer | Sie verhindern, dass Angiotensin II entsteht. Der Blutdruck sinkt. | 430896
+Sartane?\b | Sartane | Sie blockieren den Rezeptor für Angiotensin II. | 537027
+Betablocker | Betablocker | Sie schirmen Betarezeptoren vor Adrenalin ab. Das Herz schlägt ruhiger. | 532906
+Diuretik | Diuretika | Mittel, die mehr Salz und Wasser über den Urin ausscheiden lassen. | 499921
+SGLT2 | SGLT2-Hemmer | Sie lassen Zucker mit dem Urin verschwinden. | 576405
+HFrEF | HFrEF | Herzschwäche mit verminderter Auswurfkraft: EF bis 40 %. | 556025
+HbA1c | HbA1c | Anteil des Hämoglobins, an dem Zucker klebt. Er zeigt den Blutzucker der letzten 2 bis 3 Monate. | 549816
+Ketoazidose | Ketoazidose | Ohne Insulin baut der Körper Fett zu Ketonen ab. Das Blut wird sauer. | 560723
+Laktatazidose | Laktatazidose | Zu viel Milchsäure macht das Blut sauer. | 470202
+Metformin | Metformin | Diabetesmittel, das vor allem die Zuckerbildung in der Leber bremst. | 537322
+GLP-1 | GLP-1 | Darmhormon, das nach dem Essen Insulin anregt und satt macht. | 551568
+Betazellen | Betazellen | Zellen der Bauchspeicheldrüse, die Insulin bilden. | 560688
+Glukagon | Glukagon | Gegenspieler von Insulin. Es hebt den Blutzucker. | 537082
+Fournier | Fournier-Gangrän | Schwere Infektion, die Gewebe im Genitalbereich absterben lässt. | 576405
+Makrolid | Makrolide | Antibiotika wie Azithromycin. Sie stoppen den Eiweißbau der Bakterien. | 551495
+Fluorchinolon | Fluorchinolone | Antibiotika wie Ciprofloxacin. Sie stören die DNA der Bakterien. | 557777
+Legionell | Legionellen | Bakterien aus warmem Wasser. Eingeatmet machen sie eine Lungenentzündung. | 430807
+Sepsis | Sepsis | Der Körper reagiert so heftig auf eine Infektion, dass Organe versagen. | 430939
+D-Dimer | D-Dimere | Bruchstücke von aufgelöstem Fibrin. Sind sie niedrig, ist eine Thrombose unwahrscheinlich. | 507708
+\bFibrin\b | Fibrin | Eiweißfäden, die ein Blutgerinnsel zusammenhalten. | 545295
+Thrombose | Thrombose | Ein Blutgerinnsel verstopft ein Gefäß, oft eine tiefe Beinvene. | 507708
+Embolie | Embolie | Ein Gerinnsel löst sich und verstopft weiter vorn ein Gefäß. | 499997
+Heparin | Heparin | Gerinnungshemmer zum Spritzen. Er verstärkt Antithrombin. | 538247
+Vitamin-K-Antagonist | Vitamin-K-Antagonisten | Phenprocoumon und Warfarin. Die Leber bildet dann schwächere Gerinnungsfaktoren. | 536983
+Spirometrie | Spirometrie | Atemtest: Man misst, wie viel Luft man wie schnell auspusten kann. | 560526
+FEV1 | FEV1 | Luftmenge, die man in der ersten Sekunde kräftig ausatmet. | 560526
+Tiffeneau | Tiffeneau-Index | FEV1 geteilt durch die gesamte ausgeatmete Menge. Niedrig heißt: Atemwege verengt. | 482339
+Kortikosteroid|Glukokortikoid|\bKortison | Kortikosteroide | Kortisonmittel. Sie bremsen Entzündungen. | 531462
+Beta-2 | Beta-2-Rezeptoren | Schalter in den Bronchien. Aktiviert man sie, werden die Atemwege weit. | 557801
+Thrombektomie | Thrombektomie | Ein Katheter zieht das Gerinnsel aus dem Hirngefäß. | 499997
+(?<![a-zäöü])Lyse\b | Lyse | Ein Medikament löst das Gerinnsel auf. | 499977
+Alteplase | Alteplase | Mittel, das Gerinnsel auflöst. Es macht aus Plasminogen Plasmin. | 499977
+Penumbra | Penumbra | Hirngewebe um den Infarkt: schlecht durchblutet, aber noch zu retten. | 535369
+Aspiration | Aspiration | Essen, Speichel oder Mageninhalt gelangt in die Lunge. | 470459
+Hemikraniektomie | Hemikraniektomie | Man entfernt vorübergehend ein Stück Schädelknochen, damit das Gehirn Platz hat. | 535369
+fokale | Fokaler Anfall | Er beginnt an einer Stelle in einer Hirnhälfte. | 500005
+generalisiert | Generalisierter Anfall | Beide Hirnhälften sind von Anfang an beteiligt. | 554496
+Benzodiazepin | Benzodiazepine | Beruhigungsmittel wie Lorazepam. Sie verstärken den Bremsstoff GABA. | 537022
+\bGABA\b | GABA | Wichtigster hemmender Botenstoff im Gehirn. | 513311
+Status epilepticus | Status epilepticus | Ein Anfall, der länger als 5 Minuten dauert oder ohne Erholung wiederkehrt. | 554496
+EEG | EEG | Elektroden am Kopf messen die Hirnströme. | 563295
+Liquor | Liquor | Nervenwasser, das Gehirn und Rückenmark umspült. | 519007
+Lumbalpunktion | Lumbalpunktion | Mit einer Nadel entnimmt man Nervenwasser im unteren Rücken. | 557553
+Meningokokken | Meningokokken | Bakterien, die Hirnhautentzündung und Blutvergiftung auslösen. | 549849
+Listerien | Listerien | Bakterien aus Lebensmitteln. Gefährlich in der Schwangerschaft, im Alter und bei schwacher Abwehr. | 534838
+Meningismus | Meningismus | Der Nacken lässt sich kaum beugen, weil die Hirnhäute gereizt sind. | 470351
+Bradykinese | Bradykinese | Bewegungen werden langsamer und kleiner. | 470193
+Dyskinesi | Dyskinesien | Unwillkürliche, überschießende Bewegungen. | 448207
+Dopaminagonist | Dopaminagonisten | Mittel, die Dopaminrezeptoren direkt anschalten. | 551686
+MAO-B | MAO-B-Hemmer | Sie bremsen ein Enzym, das Dopamin abbaut. | 526094
+\bLevodopa | Levodopa | Vorstufe von Dopamin, die ins Gehirn gelangt. | 482140
+\bAura\b | Aura | Vorübergehende Sehstörungen, Kribbeln oder Sprachprobleme rund um die Migräne. | 554611
+Triptan | Triptane | Migränemittel. Sie aktivieren 5-HT1B- und 5-HT1D-Rezeptoren und verengen Gefäße im Kopf. | 554507
+CGRP | CGRP | Botenstoff, der bei Migräne Gefäße weitet und Schmerz weiterleitet. | 560787
+oligoklonal | Oligoklonale Banden | Antikörper im Nervenwasser, die nicht im Blut sind. Sie sprechen für Entzündung im Gehirn. | 499849
+Plasmapherese | Plasmapherese | Blutwäsche, die schädliche Antikörper aus dem Plasma entfernt. | 560566
+Myelin | Myelin | Isolierhülle der Nervenfasern. Sie macht die Leitung schnell. | 541009
+Dystonie | Dystonie | Muskeln verkrampfen und ziehen in eine schiefe Haltung. | 448144
+Akathisie | Akathisie | Quälende Unruhe. Man kann nicht still sitzen. | 531462
+Spätdyskinesie | Spätdyskinesien | Unwillkürliche Bewegungen, oft im Gesicht, nach langer Einnahme. | 448207
+Prolaktin | Prolaktin | Hormon der Hirnanhangsdrüse für die Milchbildung. Dopamin bremst es. | 507829
+Agranulozytose | Agranulozytose | Es fehlen fast alle Neutrophilen. Schon harmlose Keime werden gefährlich. | 559275
+Neutropeni | Neutropenie | Zu wenige Neutrophile, also Abwehrzellen gegen Bakterien. | 559275
+SSRI | SSRI | Antidepressiva wie Sertralin. Sie halten Serotonin länger im Spalt zwischen Nervenzellen. | 554406
+Trizykl | Trizyklika | Ältere Antidepressiva wie Amitriptylin mit vielen Nebenwirkungen am Herzen. | 539884
+Serotoninsyndrom | Serotoninsyndrom | Zu viel Serotonin: Unruhe, Schwitzen, Zuckungen und Fieber. | 554406
+Klonus | Klonus | Rhythmische Zuckungen, wenn man einen Muskel dehnt. | 534862
+Malignes neuroleptisches | Malignes neuroleptisches Syndrom | Notfall unter Antipsychotika: Fieber, starre Muskeln, Verwirrtheit. | 482282
+Antithrombin | Antithrombin | Körpereigene Bremse der Blutgerinnung. | 545295
+CYP2D6 | CYP2D6 | Leberenzym, das viele Medikamente umbaut. Manche Menschen haben kaum davon. | 537060
+mastzell | Mastzellen | Abwehrzellen voller Histamin. Bei Allergie schütten sie es aus. | 499904
+\bHistamin | Histamin | Botenstoff aus Mastzellen. Er macht Jucken, Rötung und Schwellung. | 538188
+Antihistaminik | Antihistaminika | Mittel, die H1-Rezeptoren für Histamin blockieren. | 538188
+Tryptase | Tryptase | Enzym aus Mastzellen, das nach einer Anaphylaxie im Blut steigt. | 538489
+Zystitis | Zystitis | Blasenentzündung. | 519537
+Pyelonephritis | Pyelonephritis | Entzündung des Nierenbeckens, meist mit Fieber und Flankenschmerz. | 519537
+Halbwertszeit | Halbwertszeit | Zeit, bis nur noch die Hälfte des Stoffes im Blut ist. | 554498
+Karpaltunnel | Karpaltunnel | Enger Kanal am Handgelenk, durch den der Nervus medianus und neun Sehnen ziehen. | 448179
+\bMedianus | Nervus medianus | Nerv für Daumenballen und Gefühl an Daumen, Zeige- und Mittelfinger. | 448084
+Ulnaris | Nervus ulnaris | Nerv für den Kleinfinger und die meisten kleinen Handmuskeln. | 499892
+N(\.|ervus) radialis | Nervus radialis | Nerv, der Hand und Finger streckt. | 534840
+peroneus|fibularis communis | Nervus fibularis (peroneus) | Nerv am Wadenbeinköpfchen. Er hebt den Fuß. | 532968
+N(\.|ervus) tibialis | Nervus tibialis | Nerv, der den Fuß zum Boden drückt und die Fußsohle versorgt. | 537028
+N(\.|ervus) femoralis | Nervus femoralis | Nerv, der das Knie streckt. | 546704
+Ischiadicus | Nervus ischiadicus | Dickster Nerv des Körpers. Er zieht hinten durch den Oberschenkel. | 507908
+Glut[äe]us | Glutäusmuskeln | Gesäßmuskeln. Der Gluteus medius hält beim Gehen das Becken gerade. | 557509
+Papillarmuskel | Papillarmuskeln | Zapfen in der Herzkammer. Ihre Sehnenfäden halten die Segelklappen fest. | 557802
+Pulmonalklappe | Pulmonalklappe | Taschenklappe zwischen rechter Kammer und Lungenarterie. | 547706
+Septum | Septum | Scheidewand, hier zwischen der rechten und linken Herzhälfte. | 470256
+okulomotor | Nervus oculomotorius | III. Hirnnerv. Er bewegt das Auge, hebt das Lid und verengt die Pupille. | 537126
+oculomotorius | Nervus oculomotorius | III. Hirnnerv. Er bewegt das Auge, hebt das Lid und verengt die Pupille. | 537126
+trochlearis | Nervus trochlearis | IV. Hirnnerv. Er steuert nur den oberen schrägen Augenmuskel. | 537244
+abducens | Nervus abducens | VI. Hirnnerv. Er bewegt das Auge nach außen. | 470353
+trigeminus | Nervus trigeminus | V. Hirnnerv. Gefühl im Gesicht und Kraft zum Kauen. | 470353
+facialis | Nervus facialis | VII. Hirnnerv. Er bewegt die Mimik. | 526119
+hypoglossus | Nervus hypoglossus | XII. Hirnnerv. Er bewegt die Zunge. | 532869
+vagus | Nervus vagus | X. Hirnnerv. Er zieht vom Kopf bis in den Bauch und bremst das Herz. | 537171
+Leistenkanal | Leistenkanal | Gang durch die Bauchwand. Beim Mann läuft darin der Samenstrang. | 470204
+Leistenring | Leistenring | Öffnung am Anfang und am Ende des Leistenkanals. | 470204
+Leistenband | Leistenband | Band vom Beckenkamm zum Schambein. Es bildet den Boden des Leistenkanals. | 542321
+Hernie | Hernie | Bauchinhalt drückt sich durch eine Lücke in der Bauchwand. | 513332
+Pfortader | Pfortader | Vene, die Blut vom Darm und von der Milz zur Leber bringt. | 534157
+Truncus coeliacus | Truncus coeliacus | Erster großer Ast der Bauchaorta für Magen, Leber und Milz. | 459241
+(A\.|Arteria) mesenterica superior | Arteria mesenterica superior | Sie versorgt den Dünndarm und den Anfang des Dickdarms. | 519560
+(A\.|Arteria) mesenterica inferior | Arteria mesenterica inferior | Sie versorgt den letzten Teil des Dickdarms. | 482156
+Kapillar | Kapillaren | Feinste Blutgefäße. Hier wechseln Sauerstoff und Nährstoffe ins Gewebe. | 546578
+Glykolyse | Glykolyse | Abbau von Glukose zu Pyruvat im Zellsaft. Bringt netto 2 ATP. | 482303
+\bATP\b | ATP | Der Energieträger der Zelle. | 545201
+NADH | NADH | Überträger, der Elektronen zur Atmungskette bringt. | 553192
+FADH | FADH₂ | Überträger, der Elektronen zu Komplex II bringt. | 553192
+Pyruvat | Pyruvat | Endprodukt der Glykolyse. Mit Sauerstoff geht es weiter in die Mitochondrien. | 482303
+(?<!D-)\bLaktat\b | Laktat | Entsteht aus Pyruvat, wenn Sauerstoff fehlt. | 545201
+Acetyl-CoA | Acetyl-CoA | Zwei Kohlenstoffe an Coenzym A. Startstoff des Citratzyklus. | 541072
+Citratzyklus | Citratzyklus | Kreis aus acht Schritten im Mitochondrium. Er liefert Elektronen für die Atmungskette. | 541072
+Mitochondri | Mitochondrien | Kraftwerke der Zelle. Hier entsteht das meiste ATP. | 470170
+Zytosol | Zytosol | Der Zellsaft außerhalb der Mitochondrien. | 482303
+Atmungskette | Atmungskette | Eiweißkomplexe in der inneren Mitochondrienmembran. Sie reichen Elektronen bis zum Sauerstoff weiter. | 553192
+Entkoppler | Entkoppler | Stoffe, die Protonen an der ATP-Synthase vorbeilassen. Statt ATP entsteht Wärme. | 553192
+ATP-Synthase | ATP-Synthase | Enzym, das mit dem Protonengefälle ATP baut. | 526105
+\bHarnstoff | Harnstoff | Ungiftige Form, in der der Körper Stickstoff über den Urin loswird. | 513323
+Ammoniak | Ammoniak | Giftiges Abbauprodukt von Eiweiß. Es schadet vor allem dem Gehirn. | 557504
+Ornithin | Ornithin | Trägerstoff im Harnstoffzyklus. Er wird am Ende wieder frei. | 513323
+allosterisch | Allosterisch | Ein Stoff bindet abseits des aktiven Zentrums und verändert das Enzym. | 539802
+\bLDL | LDL | Teilchen, das Cholesterin von der Leber ins Gewebe bringt. Viel davon fördert Verkalkung. | 500010
+\bHDL | HDL | Teilchen, das Cholesterin aus dem Gewebe zur Leber zurückbringt. | 525952
+Chylomikron | Chylomikronen | Fetttröpfchen, die Nahrungsfett vom Darm ins Blut bringen. | 553193
+Lipoproteinlipase | Lipoproteinlipase | Enzym an der Gefäßwand. Es spaltet Triglyzeride aus Blutfetten. | 537040
+Triglyzerid | Triglyzeride | Speicherfett: drei Fettsäuren an einem Glyzerin. | 525952
+Xanth(om|elasm) | Xanthome | Gelbliche Fettablagerungen in Haut oder Sehnen. | 556009
+\bStatin | Statine | Sie hemmen den Cholesterinbau. Die Leber holt mehr LDL aus dem Blut. | 448100
+HMG-CoA | HMG-CoA-Reduktase | Schlüsselenzym beim Bau von Cholesterin. Statine hemmen es. | 513326
+Thiamin | Thiamin | Vitamin B1. Ohne es stockt die Energiegewinnung, vor allem im Gehirn. | 482360
+Wernicke | Wernicke-Enzephalopathie | Vitamin-B1-Mangel im Gehirn: Verwirrtheit, unsicherer Gang, gestörte Augenbewegungen. | 470344
+Beriberi | Beriberi | Vitamin-B1-Mangel mit Nervenschäden oder Herzschwäche. | 482360
+Folsäure | Folsäure | Vitamin für den Bau neuer DNA. Fehlt es, werden Blutzellen zu groß. | 535377
+Anämie | Anämie | Blutarmut: Es fehlt Hämoglobin, also Transportkraft für Sauerstoff. | 499994
+Hämoglobin | Hämoglobin | Roter Blutfarbstoff. Sein Eisen trägt den Sauerstoff. | 558904
+hämoly | Hämolyse | Rote Blutzellen zerfallen zu früh. | 558904
+Erythrozyt | Erythrozyten | Rote Blutzellen. Sie tragen Sauerstoff. | 558904
+Thrombozyt | Thrombozyten | Blutplättchen. Sie verschließen kleine Wunden. | 557800
+Reverse Transkriptase|Transkriptase | Transkriptase | Enzym, das aus RNA wieder DNA macht. HIV braucht es. | 554419
+Carboxylierung | Carboxylierung | Ein Enzym hängt eine Säuregruppe an. Erst dann arbeiten manche Gerinnungsfaktoren. | 536983
+Bikarbonat | Bikarbonat | Wichtigster Säurepuffer im Blut. | 507807
+(?<!keto)(?<!laktat)azidose | Azidose | Das Blut ist zu sauer. | 507807
+Hyponatriämie | Hyponatriämie | Zu wenig Natrium im Blut. Folgen sind Übelkeit, Verwirrtheit und Krämpfe. | 554582
+Rhabdomyolyse | Rhabdomyolyse | Muskeln zerfallen. Ihr Farbstoff kann die Niere verstopfen. | 448168
+Myokarditis | Myokarditis | Entzündung des Herzmuskels. | 441847
+Acetylcholinesterase | Acetylcholinesterase | Enzym, das den Botenstoff Acetylcholin abbaut. | 513257
+\bAcetylcholin\b | Acetylcholin | Botenstoff für Muskeln, Drüsen und Gedächtnis. | 557825
+Synap | Synapse | Kontaktstelle, an der eine Nervenzelle der nächsten ein Signal gibt. | 526047
+Noradrenalin | Noradrenalin | Stressbotenstoff. Er verengt Gefäße und treibt das Herz an. | 589700
+\bSerotonin\b | Serotonin | Botenstoff für Stimmung, Schlaf und Darm. | 545168
+\bDopamin\b | Dopamin | Botenstoff für Bewegung, Antrieb und Belohnung. | 538242
+Ultraschall des Herzens | Echokardiografie | Ultraschall des Herzens. Zeigt Klappen und Pumpkraft. | 558940
+Weißkittel | Weißkittelhypertonie | Der Blutdruck ist nur in der Praxis hoch, sonst normal. | hyp
+maskierte Hypertonie | Maskierte Hypertonie | In der Praxis ist der Blutdruck normal, zu Hause ist er zu hoch. | hyp
+Glukosetoleranz | Glukosetoleranztest | Man trinkt Zuckerlösung und misst danach, wie gut der Körper sie verarbeitet. | 532915
+Hyperglyk | Hyperglykämie | Zu viel Zucker im Blut. | 430900
+Unterzucker | Unterzucker | Zu wenig Zucker im Blut: Zittern, Schwitzen, Verwirrtheit, im Extrem Bewusstlosigkeit. | 534841
+\bSensitiv(e|ität|itäten)?\b(?! für) | Sensitivität | Anteil der Kranken, die ein Test richtig erkennt. | 557491
+[Ss]pezifität | Spezifität | Anteil der Gesunden, die ein Test richtig als gesund erkennt. | 557491
+\bGiemen | Giemen | Pfeifendes Atemgeräusch durch verengte Bronchien. | 482454
+Zyanose | Zyanose | Blaue Haut oder Lippen, weil Hämoglobin ohne Sauerstoff im Blut ist. | 559167
+Sauerstoffsättigung | Sauerstoffsättigung | Anteil des Hämoglobins, der mit Sauerstoff beladen ist. | 538336
+Pleuraerguss | Pleuraerguss | Flüssigkeit zwischen Lunge und Rippenfell. | 448189
+Bronchodilat | Bronchodilatatoren | Mittel, die die Bronchien weit stellen. | 519028
+Opioidrezeptor|µ-Rezeptor | Opioidrezeptoren | Schalter auf Nervenzellen. Der µ-Rezeptor dämpft Schmerz, aber auch die Atmung. | 546642
+Atemdepression|flache Atmung | Atemdepression | Die Atmung wird zu flach oder zu langsam. | 546642
+Naloxon | Naloxon | Gegenmittel, das Opioide vom Rezeptor verdrängt. | stOp
+\bAdrenalin | Adrenalin | Stresshormon aus dem Nebennierenmark. Es treibt das Herz an und weitet die Bronchien. | 507716
+Anaphylaxie | Anaphylaxie | Schwere allergische Reaktion des ganzen Körpers, die lebensgefährlich werden kann. | 482124
+Bakteriurie|Bakterien im Urin | Asymptomatische Bakteriurie | Bakterien im Urin, ohne dass etwas brennt oder wehtut. | 441848
+E\. coli | E. coli | Darmbakterium. Gelangt es in die Harnwege, ist es der häufigste Auslöser von Harnwegsinfekten. | 564298
+Fallhand | Fallhand | Die Hand hängt herab, weil die Handstrecker ausfallen. | 532993
+Humerus | Humerus | Oberarmknochen. An seinem Schaft liegt der Nervus radialis direkt an. | 448074
+Plexus brachialis | Plexus brachialis | Nervengeflecht aus C5 bis Th1 für den ganzen Arm. | 531473
+Sinus coronarius | Sinus coronarius | Größte Herzvene. Sie sammelt Blut aus dem Herzmuskel und mündet in den rechten Vorhof. | 557566
+Fazialisparese | Fazialisparese | Lähmung der Gesichtsmuskeln. | 482290
+Blinzelreflex|Kornealreflex|Lidschlussreflex | Kornealreflex | Berührt man die Hornhaut, schließen sich beide Augen. | 534247
+Trendelenburg | Trendelenburg-Zeichen | Beim Stehen auf einem Bein sinkt das Becken zur anderen Seite ab. | 555987
+piriformis | Musculus piriformis | Muskel tief im Gesäß. Der Ischiasnerv zieht meist direkt darunter durch. | 448172
+Fallfuß|Fußheber | Fallfuß | Die Fußspitze hängt herab, weil die Fußheber ausfallen. | 554393
+Portale Hypertension|Pfortaderhochdruck | Portale Hypertension | Zu hoher Druck in der Pfortader, meist durch eine vernarbte Leber. | 507718
+Varizen|Umgehungskreisl | Varizen | Erweiterte Venen. In der Speiseröhre können sie lebensgefährlich bluten. | 448078
+Varikozele | Varikozele | Erweiterte Venen am Hoden, meist links. | 448113
+X-Chromosom|X-chromosomal | X-chromosomal | Das veränderte Gen liegt auf dem X-Chromosom. Männer haben nur eines und erkranken eher. | 557383
+Schwere Depression|depressive Episode | Depressive Episode | Gedrückte Stimmung oder kaum Interesse über mindestens zwei Wochen, dazu weitere Beschwerden. | 559078
+Schizophrenie|Psychose | Psychose | Man nimmt die Wirklichkeit anders wahr, hört zum Beispiel Stimmen oder ist von Falschem überzeugt. | 539864
+\bClozapin | Clozapin | Antipsychotikum für Fälle, in denen andere nicht helfen. Es kann die Abwehrzellen einbrechen lassen. | 535399
+Optikusneuritis|Sehnerventzündung | Optikusneuritis | Entzündung des Sehnervs: Sehen verschlechtert sich, Augenbewegungen schmerzen. | 557853
+REM-Schlaf | REM-Schlaf | Schlafphase mit lebhaften Träumen, in der die Muskeln normalerweise schlaff sind. | 531454
+Arteriosklerose|Atherosklerose|Verkalkung | Atherosklerose | Fett und Entzündung verengen die Arterien. | 507799
+Verhaltenstherapie | Verhaltenstherapie | Gesprächstherapie, die an Gedanken und Verhalten arbeitet. | 470241
+\bPenicillin(?!allergie) | Penicilline | Antibiotika, die den Aufbau der Bakterienwand stören. | 554560
+Blut-Hirn-Schranke | Blut-Hirn-Schranke | Dichte Gefäßwand, die viele Stoffe vom Gehirn fernhält. | 557721
+Basalganglien | Basalganglien | Kerne tief im Gehirn, die Bewegungen steuern. | 537141
+Aktionspotenzial | Aktionspotenzial | Kurzes elektrisches Signal einer Nerven- oder Muskelzelle. | 538143
+Osteoporose | Osteoporose | Knochen verlieren Dichte und brechen leichter. | 538531
+Delir\b | Delir | Plötzliche Verwirrtheit mit gestörter Aufmerksamkeit. | 470399
+Ödem | Ödem | Wasser sammelt sich im Gewebe, zum Beispiel in den Beinen. | 554452
+Aszites|Bauchwasser | Aszites | Flüssigkeit im Bauchraum, oft bei kranker Leber. | 470482
+Extrapyramidal|Bewegungsstörung | Extrapyramidale Störungen | Bewegungsstörungen durch Dopaminmangel oder -blockade, etwa Zittern oder Krämpfe. | 534115
+Orthostati|Blutdruckabfall beim Aufstehen | Orthostatische Hypotonie | Beim Aufstehen fällt der Blutdruck ab, einem wird schwindelig. | 448192
+Hypothalamus | Hypothalamus | Schaltzentrale im Gehirn für Hormone, Temperatur, Hunger und Schlaf. | 535380
+Hypophyse|Hirnanhangsdrüse | Hypophyse | Hirnanhangsdrüse. Sie steuert viele andere Hormondrüsen. | 459247
+Nebenniere | Nebennieren | Drüsen auf den Nieren. Sie bilden Cortisol, Aldosteron und Adrenalin. | 537260
+Addison-Krise | Addison-Krise | Lebensgefährlicher Mangel an Cortisol: Der Blutdruck bricht ein. | 499968
+Antikörper | Antikörper | Eiweiße der B-Zellen, die genau ein Ziel erkennen. | 513460
+(?<!para)Sympathi(kus|sch) | Sympathikus | Teil des Nervensystems für Stress: Herz schneller, Pupillen weit. | 538516
+Parasympathi | Parasympathikus | Teil des Nervensystems für Ruhe: Verdauung an, Herz langsamer. | 538516
+Prostaglandin | Prostaglandine | Botenstoffe, die Schmerz, Fieber und Entzündung fördern und den Magen schützen. | 553155
+Harnsäure | Harnsäure | Abbauprodukt der Purine. Zu viel davon kann als Kristall ausfallen. | 546606
+Glaukom | Glaukom | Schaden am Sehnerv, oft durch zu hohen Augendruck. | 585060
+Hepatische Enzephalopathie | Hepatische Enzephalopathie | Die kranke Leber entgiftet zu wenig, das Gehirn wird langsam und verwirrt. | 557504
+Aktivierungsenergie | Aktivierungsenergie | Hürde, die eine Reaktion nehmen muss. Enzyme machen sie niedriger. | ltKin
+\bKm\b|Km-Wert | Km-Wert | Substratmenge, bei der ein Enzym halb so schnell arbeitet wie maximal. | ltKin
+\bVmax | Vmax | Höchste Geschwindigkeit, die das Enzym erreicht. | ltKin
+[Ss]ubstrat | Substrat | Der Stoff, den ein Enzym umwandelt. | ltKin
+(?<!nicht)(?<!un)kompetitiv | Kompetitive Hemmung | Der Hemmstoff streitet mit dem Substrat um denselben Platz. Mehr Substrat hilft. | ltKin
+Affinität | Affinität | Wie fest ein Stoff an sein Ziel bindet. | ltKin
+Intrinsic|perniziös | Intrinsic Factor | Eiweiß aus dem Magen. Ohne es nimmt der Darm kaum Vitamin B12 auf. | 546655
+Kollagen | Kollagen | Stützeiweiß in Haut, Knochen und Gefäßen. Sein Bau braucht Vitamin C. | 507709
+Skorbut | Skorbut | Vitamin-C-Mangel: blutendes Zahnfleisch, schlecht heilende Wunden. | 493187
+[Zz]entrale (Fazialis)?parese|Pyramidenbahn | Erstes Motoneuron | Es zieht vom Gehirn ins Rückenmark. Ein Schaden macht Muskeln steif und Reflexe lebhaft. | 537305
+[Pp]eriphere (Läsion|Parese) | Zweites Motoneuron | Es zieht vom Rückenmark zum Muskel. Ein Schaden macht Muskeln schlaff und dünn. | 539814
+Angina pectoris | Angina pectoris | Enge in der Brust, weil der Herzmuskel zu wenig Blut bekommt. | 559016
+Herzinfarkt|Myokardinfarkt | Herzinfarkt | Ein Herzkranzgefäß ist verschlossen, Herzmuskel stirbt ab. | 553168
+Asthma\b(?!-) | Asthma | Entzündete, überempfindliche Bronchien, die sich anfallsweise verengen. | 430901
+Osmo(se|tisch) | Osmose | Wasser fließt dorthin, wo mehr gelöste Teilchen sind. | 557609
+Teratogen|schadet dem (Kind|Ungeborenen) | Teratogen | Stoff, der beim ungeborenen Kind Fehlbildungen auslösen kann. | 553086
+Magengeschwür | Magengeschwür | Tiefer Defekt in der Magenschleimhaut. Häufige Ursachen sind Helicobacter und NSAR. | 534792
+Gerinnungsfaktor | Gerinnungsfaktoren | Eiweiße aus der Leber, die nacheinander aktiv werden, bis das Blut gerinnt. | 536983
+Stroke Unit | Stroke Unit | Station, auf der ein Team auf Schlaganfälle spezialisiert ist und rund um die Uhr überwacht. | 535369
+McDonald | McDonald-Kriterien | Regeln, nach denen man Multiple Sklerose mit Symptomen, MRT und Nervenwasser feststellt. | 499849
+Multiple Sklerose|\bMS\b | Multiple Sklerose | Das Immunsystem greift die Hüllen der Nerven in Gehirn und Rückenmark an. | 499849
+Primär progredient | Primär progredient | Die Beschwerden nehmen von Anfang an stetig zu, ohne klare Schübe. | 499849
+\bEpilepsie | Epilepsie | Krankheit mit Neigung zu wiederholten Anfällen. | 430765
+Schlaganfall | Schlaganfall | Ein Teil des Gehirns bekommt plötzlich zu wenig Blut, oder ein Hirngefäß blutet. | 535369
+Parkinson | Parkinson-Krankheit | Nervenzellen, die Dopamin bilden, gehen zugrunde. Folgen sind Zittern, Steifheit und Langsamkeit. | 470193
+Migräne | Migräne | Anfälle von starkem, oft pochendem Kopfschmerz mit Übelkeit und Lichtscheu. | 560787
+Meningitis | Meningitis | Entzündung der Hirnhäute. | 459360
+Pneumonie | Pneumonie | Lungenentzündung: Erreger sitzen im Lungengewebe. | 470459
+(?<!pulmonale |portale )\bHypertonie|Bluthochdruck | Hypertonie | Dauerhaft zu hoher Blutdruck. | 539859
+Herzinsuffizienz|Herzschwäche | Herzinsuffizienz | Das Herz pumpt oder füllt sich nicht gut genug für den Bedarf des Körpers. | hi
+Quadrizeps|Kniestreck | Quadrizeps | Großer Muskel vorn am Oberschenkel, der das Knie streckt. Sein Nerv ist der Femoralis. | 546704
+V3 \(N|\(V3\)|Ast V3|mandibularis | Nervus mandibularis (V3) | Dritter Ast des Trigeminus. Er fühlt am Unterkiefer und bewegt die Kaumuskeln. | 507820
+V1 \(N|\(V1\)|Ast V1|N\. ophthalmicus | Nervus ophthalmicus (V1) | Erster Ast des Trigeminus. Er fühlt an Stirn und Auge. | 470353
+Orotsäure | Orotsäure | Entsteht, wenn sich beim OTC-Mangel Carbamoylphosphat staut. | 537257
+Citrullin | Citrullin | Zwischenprodukt im Harnstoffzyklus aus Ornithin und Carbamoylphosphat. | 513323
+Pellagra|Niacin | Niacin | Vitamin B3. Bei Mangel droht Pellagra mit Hautausschlag, Durchfall und Verwirrtheit. | bPell
+Nierenschwäche|Niereninsuffizienz | Nierenschwäche | Die Niere filtert zu wenig. Abfallstoffe und manche Medikamente stauen sich. | opCkd
+biphasisch | Biphasischer Verlauf | Nach der Besserung kommen die Beschwerden ohne neuen Kontakt zurück. | 482124
+Urinkultur | Urinkultur | Man lässt Bakterien aus dem Urin wachsen und sieht, welches Antibiotikum wirkt. | 441848
+(?<!ob die )\bResistenz(en)?\b | Resistenz | Das Antibiotikum wirkt gegen diese Bakterien nicht mehr. | 513277
+Hornhaut | Hornhaut | Durchsichtige vordere Schicht des Auges. | 534247
+Cyanid|Zyanid|Blausäure | Cyanid | Blockiert die Atmungskette. Die Zelle kann Sauerstoff nicht mehr nutzen. | 507796
+Diabetes mellitus|Typ-2-Diabetes | Typ-2-Diabetes | Der Körper spricht schlecht auf Insulin an, und die Bauchspeicheldrüse kommt nicht nach. | 430900
+Typ-1-Diabetes | Typ-1-Diabetes | Das Immunsystem zerstört die Betazellen. Insulin fehlt. | 507713
+Heterozygot|eine Genkopie|Genkopie | Heterozygot | Nur eine der beiden Genkopien ist verändert. | 556009
+Dialyse | Dialyse | Eine Maschine reinigt das Blut, wenn die Niere das nicht schafft oder Gift raus muss. | 482121
