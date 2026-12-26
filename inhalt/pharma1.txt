@@ -1,19 +1,19 @@
 @ pharma
 ## pharmabasics | Grundlagen
-? 1 | Was passiert nach einer Halbwertszeit? | Die Konzentration ist halbiert | Das Medikament ist ganz weg | Die Wirkung ist verdoppelt
+? 1 | Was passiert nach einer Halbwertszeit? | Die Konzentration ist halbiert | Der Stoff ist ganz weg | Die Wirkung ist doppelt
 w Nach jeder weiteren Halbwertszeit halbiert sich der Rest noch einmal.
 t Nach zwei Halbwertszeiten ist noch ein Viertel da, nach drei ein Achtel.¶Das gilt für die meisten Medikamente, weil sie nach einer Kinetik erster Ordnung verschwinden: Pro Zeit geht immer derselbe Anteil weg.¶Verlängert ist die Halbwertszeit zum Beispiel, wenn Niere oder Leber schlecht arbeiten.
 d { l: [['Start', '100 %'], ['1 HWZ', '50 %', 1], ['2 HWZ', '25 %'], ['3 HWZ', '12,5 %']] }
 s 554498 557744
 ! 554498 half&50% ;; 557744 first-order ;; 557744 half-life&kidney|liver
 ? 1 | Welches Organ baut die meisten Medikamente um? | Leber | Milz | Lunge | Haut
-w Sie macht viele Stoffe wasserlöslicher, damit der Körper sie ausscheiden kann.
+w Viele Stoffe werden wasserlöslich und können raus.
 t Der Umbau läuft oft in zwei Phasen. Phase I verändert das Molekül, zum Beispiel durch Oxidation mit Cytochrom-P450-Enzymen. Phase II hängt etwas an, zum Beispiel Glucuronsäure.¶Danach übernimmt meist die Niere und scheidet das Produkt mit dem Urin aus.
 d { s: ['fettlöslich', 'Leber: Phase I und II', 'wasserlöslich', 'Niere'], h: 1 }
 s 547662 442023
 ! 547662 chief organ&kidney ;; 442023 phase I&phase II ;; 547662 cytochrome&oxidative
-? 2 | Was ist der First-Pass-Effekt? | Abbau vor Erreichen des Kreislaufs | Ausscheidung über die Lunge | Bindung an Albumin
-w Nach dem Schlucken geht der Wirkstoff erst durch Darm und Leber. Ein Teil wird dort schon abgebaut.
+? 2 | Was ist der First-Pass-Effekt? | Abbau vor dem Kreislauf | Ausscheidung über die Lunge | Bindung an Albumin
+w Darm und Leber bauen einen Teil schon vorher ab.
 t Deshalb braucht man von manchen Mitteln als Tablette viel mehr als in die Vene. Morphin ist ein Beispiel.¶Umgehen lässt sich der Effekt, wenn man das Mittel anders gibt: in die Vene, unter die Zunge, über die Haut oder rektal.
 d { s: ['Tablette', 'Darm', 'Leber: Teil abgebaut', 'Kreislauf'], h: 2 }
 s 551679
@@ -31,7 +31,7 @@ d { l: [['1 HWZ', '50 %'], ['2 HWZ', '75 %'], ['3 HWZ', '88 %'], ['4–5 HWZ', '
 s 553132 557744
 ! 553132 steady&(4|5|four|five).*half ;; 557744 steady&half-li ;; 553132 loading dose ;; 553132 monitoring&steady state
 ? 3 | Grapefruitsaft: Was macht er mit CYP3A4? | Er hemmt es | Er kurbelt es an | Gar nichts
-w Die Spiegel von Mitteln, die über CYP3A4 abgebaut werden, können dadurch steigen.
+w Mittel, die über CYP3A4 abgebaut werden, können steigen.
 t Das passiert vor allem in der Darmwand, und schon kleine Mengen Saft reichen.¶Hemmer sind auch Diltiazem und Erythromycin. Folge: mehr Wirkstoff, mehr Nebenwirkungen.¶Das Gegenteil sind Induktoren wie Johanniskraut. Sie beschleunigen den Abbau, und das Mittel wirkt schwächer.
 d { s: ['Grapefruit', 'CYP3A4 gehemmt', 'Spiegel steigt'], h: 1 }
 s 557698 547662
@@ -42,8 +42,8 @@ t Das nennt man Enzyminduktion. Die Zelle hat mehr Enzym und baut schneller ab.�
 d { s: ['Johanniskraut', 'mehr CYP3A4', 'Spiegel fällt'], h: 1 }
 s 557698 442023
 ! 557698 John's&3A4 ;; 442023 rifampin&imatinib
-? 4 | Kinetik nullter Ordnung: Was gilt? | Pro Zeit geht eine feste Menge weg | Pro Zeit geht ein fester Anteil weg | Es wird nichts abgebaut
-w So ist es bei Alkohol. Auch bei Phenytoin kann der Abbau in die Sättigung kommen.
+? 4 | Kinetik nullter Ordnung: Was gilt? | Feste Menge pro Zeit | Fester Anteil pro Zeit | Gar kein Abbau
+w Zum Beispiel bei Alkohol.
 t Die abbauenden Enzyme sind dann voll ausgelastet. Mehr Wirkstoff heißt nicht mehr schnellerer Abbau.¶Das ist gefährlich: Schon eine kleine Dosiserhöhung kann den Spiegel stark steigen lassen.¶Bei der Kinetik erster Ordnung geht dagegen immer derselbe Anteil weg.
 d { z: [['0. Ordnung', 'feste Menge', 1], ['1. Ordnung', 'fester Anteil']] }
 s 557744 554498 553132
@@ -66,7 +66,7 @@ d { s: ['Codein', 'CYP2D6', 'Morphin'], h: 1 }
 s 557698 557744
 ! 557698 codeine&2D6 ;; 557698 ultrarapid ;; 557744 prodrug
 ## sympathikus | Sympathikus
-? 1 | Was macht die Aktivierung von β1-Rezeptoren? | Herz schlägt schneller und stärker | Bronchien ziehen sich zusammen | Pupille wird eng, Darm arbeitet
+? 1 | Was macht die Aktivierung von β1-Rezeptoren? | Schnellerer, stärkerer Herzschlag | Enge Bronchien | Enge Pupillen und Darmkrämpfe
 w β1 sitzt vor allem am Herzen.
 t Merkhilfe: Ein Herz, β1. Zwei Lungen, β2.¶Am Herzen steigen Frequenz und Kraft. In der Niere lösen β1-Rezeptoren die Freisetzung von Renin aus, und das hebt den Blutdruck.
 d { p: ['β1: Herz', 'β2: Bronchien', 'α1: Gefäße'], h: 0 }
@@ -117,7 +117,7 @@ d { z: [['α1', 'Gq', 1], ['α2', 'Gi'], ['β1', 'Gs'], ['β2', 'Gs']] }
 s 534230
 ! 534230 Gq&Gi ;; 534230 Gs ;; 534230 IP3 ;; 534230 cAMP
 ? 5 | Kokain und Brustschmerz: Was ist eher ungünstig? | Betablocker | Benzodiazepin | Nitroglyzerin
-w Fällt β weg, bleibt die α-Wirkung. Die Herzkranzgefäße können sich verengen.
+w Fällt β weg, bleibt α: Herzkranzgefäße können enger werden.
 t Kokain ist ein indirektes Sympathomimetikum: Es erhöht die Menge an Noradrenalin und Adrenalin an den Rezeptoren.¶Zuerst gibt man Benzodiazepine und Nitroglyzerin. Reicht das nicht, kommt der α-Blocker Phentolamin infrage.
 d { s: ['Betablocker', 'α ohne Gegenspieler', 'Koronarien eng'], h: 1 }
 s 556066 534230
@@ -140,14 +140,14 @@ t Atropin ist ein Gegenspieler von Acetylcholin an muskarinischen Rezeptoren.¶E
 d { s: ['Atropin', 'Vagus blockiert', 'Puls steigt'], h: 1 }
 s 470551
 ! 470551 competitive&muscarinic ;; 470551 symptomatic bradycardia ;; 470551 transplant
-? 2 | Trockener Mund, weite Pupillen, heiße rote Haut, verwirrt. Welche Vergiftung? | Anticholinergika | Opioide | Organophosphate
+? 2 | Trockener Mund, weite Pupillen, rote Haut, verwirrt. Vergiftung? | Anticholinergika | Opioide | Organophosphate
 w Dazu passen Harnverhalt, schneller Puls und ein stiller Darm.
 t Häufigste Auslöser sind Antihistaminika. Auch trizyklische Antidepressiva und Tollkirsche kommen infrage.¶Wichtig zur Unterscheidung: Die Haut ist trocken. Bei Kokain oder Amphetamin schwitzt man.¶Gegen starke Unruhe gibt man zuerst Benzodiazepine.
 d { p: ['trocken', 'heiß', 'rot', 'weite Pupillen', 'verwirrt'], t: 'Anticholinerges Syndrom' }
 s 534798
 ! 534798 antihistamines ;; 534798 sweating ;; 534798 benzodiazepines ;; 534798 urinary retention|flush|hyperthermia ;; 534798 tricyclic|nightshade|belladonna|jimson
-? 2 | Pestizid am Feld, viel Speichel, enge Pupillen, langsamer Puls. Verdacht? | Organophosphate | Atropin | Kokain
-w Sie blockieren die Acetylcholinesterase. Acetylcholin überschwemmt den Körper.
+? 2 | Pestizid, viel Speichel, enge Pupillen, langsamer Puls. Verdacht? | Organophosphate | Atropin | Kokain
+w Acetylcholin wird nicht mehr abgebaut.
 t Alles läuft über: Speichel, Tränen, Schweiß, Schleim in den Bronchien, Durchfall.¶Gefährlich ist vor allem die Atmung: Schleim und enge Bronchien, dazu gelähmte Atemmuskeln.
 d { p: ['Speichel', 'Tränen', 'enge Pupillen', 'Bradykardie', 'Bronchialschleim'], h: 2 }
 s 470430 482433
@@ -164,8 +164,8 @@ t Pilocarpin aktiviert muskarinische Rezeptoren. Die Pupille wird eng.¶Als Tabl
 d { s: ['Ziliarmuskel zieht', 'Abfluss offen', 'Druck sinkt'], h: 2 }
 s 556128
 ! 556128 ciliary|aqueous ;; 556128 glaucoma ;; 556128 xerostomia|dry mouth|Sj ;; 556128 sweat
-? 3 | Neostigmin nach einer Narkose: Wozu? | Hebt die Muskelrelaxierung auf | Vertieft den Schlaf | Senkt den Blutdruck
-w Es hemmt die Acetylcholinesterase. Mehr Acetylcholin verdrängt das Relaxans.
+? 3 | Neostigmin nach einer Narkose: Wozu? | Muskeln wieder wecken | Schlaf vertiefen | Blutdruck senken
+w Mehr Acetylcholin verdrängt das Relaxans.
 t Das klappt bei nicht depolarisierenden Relaxanzien wie Rocuronium.¶Acetylcholin steigt aber überall. Der Puls würde fallen und Speichel fließen. Deshalb gibt man gleichzeitig ein Anticholinergikum. Atropin sollte griffbereit sein.
 d { s: ['Esterase gehemmt', 'mehr Acetylcholin', 'Muskel arbeitet'], h: 1 }
 s 470596 544336
@@ -200,7 +200,7 @@ t „Kardioselektiv“ heißt: Das Mittel wirkt vor allem auf β1 am Herzen. Daz
 d { z: [['Propranolol', 'β1 und β2', 1], ['Metoprolol', 'vor allem β1']] }
 s 532906 557801 448097
 ! 532906 atenolol&bisoprolol ;; 557801 nonselective ;; 448097 specificity&lost ;; 557801 lipophilic ;; 557801 tremor
-? 2 | Warum können Betablocker bei Asthma gefährlich werden? | β2-Blockade verengt die Bronchien | Sie trocknen den Schleim aus | Sie senken den Sauerstoff im Blut
+? 2 | Warum können Betablocker bei Asthma gefährlich werden? | Bronchien werden eng | Schleim trocknet aus | Atemzentrum wird gebremst
 w Vor allem nicht selektive Betablocker sind ein Problem.
 t β2-Rezeptoren halten die Bronchien offen. Blockiert man sie, ziehen sich die Muskeln der Bronchien zusammen.¶Normalerweise hält Adrenalin die Bronchien über β2 weit. Diese Hilfe fällt weg, und das Asthma kann sich verschlechtern.¶Ist ein Betablocker wegen des Herzens nötig, nimmt man eher einen kardioselektiven und wägt im Einzelfall ab.
 d { s: ['β2 blockiert', 'Muskel zieht zusammen', 'Bronchien eng'], h: 0 }
@@ -224,8 +224,8 @@ t Unter Dauerblockade bildet der Körper mehr β-Rezeptoren. Fällt die Blockade
 d { s: ['abrupt gestoppt', 'Herz überempfindlich', 'Angina'], h: 1 }
 s 532923 557801
 ! 532923 abrupt ;; 557801 abrupt ;; 532923 upregul|exacerbat ;; 557801 upregul|hypersens|sensitiv
-? 3 | Propranolol bei Hyperthyreose: Was macht es zusätzlich? | Hemmt die Umwandlung von T4 zu T3 | Zerstört die Schilddrüse | Bindet Jod
-w Das passiert bei höheren Dosen. Vor allem lindert es Herzrasen und Zittern.
+? 3 | Propranolol bei Hyperthyreose: Was macht es zusätzlich? | Bremst T4 zu T3 | Zerstört die Schilddrüse | Bindet Jod
+w Vor allem lindert es Herzrasen und Zittern.
 t T3 ist das stärker wirksame Hormon. Es entsteht im Körper aus T4.¶Propranolol behandelt also die Beschwerden, nicht die Ursache. Dafür braucht es ein Thyreostatikum wie Thiamazol.
 d { s: ['T4', 'Umwandlung gehemmt', 'weniger T3'], h: 1 }
 s 557801 545223
@@ -248,7 +248,7 @@ d { p: ['Herzklopfen', 'Zittern', 'Schwitzen'], t: 'Propranolol dämpft' }
 s 532906
 ! 532906 stage fright ;; 532906 musicians
 ## raas | ACE-Hemmer und Sartane
-? 1 | Was blockieren ACE-Hemmer? | Die Bildung von Angiotensin II | Den Angiotensin-Rezeptor | Die Freisetzung von Adrenalin
+? 1 | Was blockieren ACE-Hemmer? | Bildung von Angiotensin II | Angiotensin-Rezeptor | Freisetzung von Adrenalin
 w Das Enzym ACE macht aus Angiotensin I sonst Angiotensin II.
 t Angiotensin II verengt Gefäße und lässt die Nebenniere Aldosteron ausschütten. Aldosteron hält Salz und Wasser zurück.¶Fehlt Angiotensin II, sinkt der Blutdruck auf beiden Wegen.¶Erkennungszeichen ist die Endung „-pril“, zum Beispiel Ramipril.
 d { s: ['Angiotensin I', 'ACE', 'Angiotensin II'], h: 1 }
@@ -279,12 +279,12 @@ d { p: ['ACE-Hemmer', 'Sartane', 'Sacubitril'], t: 'Nicht in der Schwangerschaft
 s 430896 537027 507904
 ! 430896 pregnan&(fetal|trimester|contraindic) ;; 430896 oligohydramnios|renal failure|skull ;; 537027 pregnan&contraindic ;; 507904 pregnan
 ? 3 | Lippe und Zunge schwellen an, seit Monaten Ramipril. Ursache? | Bradykinin | Histamin | Leukotriene
-w Das ist ein Angioödem durch den ACE-Hemmer. Der wichtigste Schritt ist, ihn abzusetzen.
+w Ein Angioödem. ACE-Hemmer sofort absetzen.
 t Bradykinin macht Gefäße durchlässig, und Flüssigkeit tritt ins Gewebe. Anders als bei der Allergie ist nicht Histamin der Auslöser. Adrenalin, Kortison und Antihistaminika helfen deshalb oft schlecht.¶Gefährlich wird es, wenn der Kehlkopf anschwillt. Dann müssen die Atemwege gesichert werden.¶Wer das einmal hatte, darf nie wieder einen ACE-Hemmer bekommen.
 d { z: [['Bradykinin', 'ACE-Hemmer', 1], ['Histamin', 'Allergie']] }
 s 538489 430896
 ! 538489 ACE&bradykinin ;; 538489 antihistamine|urticaria|prurit ;; 538489 airway ;; 430896 angioedema&contraindic|history ;; 538489 years|months|any time
-? 3 | Bei welchem Gefäßproblem sind ACE-Hemmer gefährlich? | Beidseitige Nierenarterienstenose | Krampfadern an beiden Beinen | Karotisstenose auf einer Seite
+? 3 | Bei welchem Gefäßproblem sind ACE-Hemmer gefährlich? | Beidseitige Nierenarterienstenose | Krampfadern beidseits | Einseitige Karotisstenose
 w Die Niere braucht dann Angiotensin II, um den Filterdruck zu halten.
 t Angiotensin II verengt das abführende Gefäß am Nierenkörperchen (Vas efferens). So bleibt der Druck im Filter hoch, auch wenn vorn wenig Blut ankommt.¶Fällt das weg, sinkt die Filtration, und es droht akutes Nierenversagen.
 d { s: ['Stenose', 'Vas efferens weitet sich', 'Filtration fällt'], h: 1 }
@@ -308,7 +308,7 @@ d { z: [['Captopril', 'mehrmals täglich'], ['Ramipril', 'meist einmal', 1]] }
 s 430896
 ! 430896 1981 ;; 430896 once daily|once a day
 ## diuretika | Diuretika
-? 1 | Wo wirkt Furosemid? | Aufsteigender Schenkel der Henle-Schleife | Proximaler Tubulus nahe am Glomerulus | Sammelrohr kurz vor dem Nierenbecken
+? 1 | Wo wirkt Furosemid? | Aufsteigende Henle-Schleife | Proximaler Tubulus | Absteigende Henle-Schleife
 w Es hemmt dort den Transporter NKCC2.
 t NKCC2 holt Natrium, Kalium und zwei Chlorid aus dem Urin zurück. Wird er blockiert, bleibt viel Salz im Urin und zieht Wasser mit.¶Schleifendiuretika sind sehr stark. In hoher Dosis droht ein großer Verlust an Wasser und Salzen. Man nutzt sie bei Ödemen, zum Beispiel durch Herzschwäche.
 d { s: ['NKCC2 gehemmt', 'Salz bleibt im Urin', 'Wasser folgt'], h: 0 }
@@ -344,7 +344,7 @@ t Das Blut wird dadurch leicht sauer. Das regt die Atmung an, und deshalb hilft 
 d { s: ['Carboanhydrase gehemmt', 'Bikarbonat geht raus', 'Blut wird saurer'], h: 0 }
 s 532282
 ! 532282 carbonic anhydrase&bicarbonate ;; 532282 altitude|mountain ;; 532282 glaucoma ;; 532282 paresthesia ;; 532282 acidosis
-? 4 | Schnell gespritztes Furosemid in hoher Dosis: Was kann geschädigt werden? | Das Gehör | Der Geruchssinn | Die Netzhaut
+? 4 | Zu schnell gespritztes Furosemid: Was kann leiden? | Das Gehör | Der Geruchssinn | Die Netzhaut
 w Das Risiko steigt zusammen mit Aminoglykosiden wie Gentamicin.
 t Man nennt das Ototoxizität. Zeichen sind Ohrgeräusche und Hörverlust. Das kann sich zurückbilden, aber auch bleiben.¶Hohe Dosen gibt man deshalb langsam in die Vene. Bei Nierenschwäche ist besondere Vorsicht nötig.
 d { p: ['schnelle Gabe', 'hohe Dosis', 'Aminoglykosid dazu'], t: 'Risiko fürs Gehör' }
@@ -356,7 +356,7 @@ t Mannitol ist ein Zuckeralkohol, der im Blut bleibt und dort Wasser anzieht. In
 d { s: ['Mannitol im Blut', 'Wasser verlässt das Gehirn', 'Druck sinkt'], h: 1 }
 s 470392
 ! 470392 osmo&(brain|intracranial|water) ;; 470392 reabsor|filtered ;; 470392 (pulmonary edema|heart failure)
-? 5 | Diabetes insipidus der Niere und ein Thiazid. Was passiert mit der Urinmenge? | Sie sinkt | Sie steigt | Sie bleibt gleich
+? 5 | Renaler Diabetes insipidus: Was macht ein Thiazid mit der Urinmenge? | Sie sinkt | Sie steigt | Sie bleibt gleich
 w Paradox: Ein Diuretikum, das den Urin weniger werden lässt.
 t Beim nephrogenen Diabetes insipidus reagiert die Niere nicht auf ADH, das Hormon, das Wasser spart. Betroffene scheiden große Mengen dünnen Urin aus.¶Thiazide entziehen dem Körper zuerst etwas Volumen. Die Niere hält danach vorn im Nierenkanälchen mehr zurück, und weniger Flüssigkeit kommt hinten an.
 d { s: ['weniger Volumen', 'proximal mehr zurückgeholt', 'weniger Urin'], h: 1 }
@@ -381,12 +381,12 @@ d { z: [['Verapamil', 'Herz', 1], ['Amlodipin', 'Gefäße']] }
 s 482473 538495
 ! 482473 verapamil&diltiazem ;; 538495 (AV|atrioventricular)&slow|conduct ;; 538495 ejection fraction|heart failure|ventricular dysfunction
 ? 2 | Dicke Knöchel seit dem neuen Blutdruckmittel. Welches passt? | Amlodipin | Ramipril | Metoprolol
-w Es weitet die kleinen Arterien. Mehr Druck in den Kapillaren drückt Wasser ins Gewebe.
+w Mehr Druck in den Kapillaren drückt Wasser ins Gewebe.
 t Diese Ödeme kommen von den Gefäßen, nicht von zu viel Wasser im Körper. Je höher die Dosis, desto häufiger sind sie.¶Ein ACE-Hemmer oder Sartan dazu senkt das Risiko.¶Weitere Nebenwirkungen der Dihydropyridine sind Kopfschmerz, Hitzegefühl im Gesicht und Schwindel.
 d { s: ['Arteriole weit', 'Kapillardruck steigt', 'Wasser im Gewebe'], h: 1 }
 s 482473 519508
 ! 519508 edema ;; 482473 edema ;; 482473 flushing|headache ;; 519508 women|female|dose&edema
-? 2 | Nitroglyzerin bei Angina pectoris: Was entlastet das Herz am meisten? | Venen weiten sich, weniger Blut kommt zurück | Der Sinusknoten feuert langsamer | Das Blut wird dünner und fließt leichter
+? 2 | Nitroglyzerin bei Angina pectoris: Was entlastet das Herz am meisten? | Weite Venen, weniger Vorlast | Langsamerer Puls | Dünneres Blut
 w Das nennt man Senkung der Vorlast.
 t Aus Nitroglyzerin entsteht Stickstoffmonoxid (NO). Es erhöht cGMP in der Gefäßmuskelzelle, und sie entspannt sich.¶Kommt weniger Blut zum Herzen, ist die Wand weniger gespannt und braucht weniger Sauerstoff.¶Unter der Zunge wirkt es in wenigen Minuten, weil es die Leber umgeht.
 d { s: ['NO', 'cGMP steigt', 'Venen weit', 'Vorlast sinkt'], h: 3 }
@@ -410,7 +410,7 @@ t Bei Dauergabe reagieren die Gefäße immer weniger. Das gilt besonders für Da
 d { l: [['Nitrat', 'wirkt'], ['Pause', 'Gefäße reagieren wieder', 1], ['Nitrat', 'wirkt erneut']] }
 s 482382
 ! 482382 tolerance ;; 482382 nitrate-free|nitrate free|hour&patch
-? 4 | Verapamil plus Betablocker: Was droht? | AV-Block und sehr langsamer Puls | Vorhofflimmern mit Herzrasen | Plötzlich sehr hoher Blutdruck
+? 4 | Verapamil plus Betablocker: Was droht? | AV-Block | Vorhofflimmern | Blutdruckkrise
 w Beide bremsen dieselbe Stelle, den AV-Knoten.
 t Auch die Herzkraft kann stark sinken, und der Blutdruck fällt. Die Kombination braucht deshalb gute Gründe und genaue Kontrolle.¶Mit Amlodipin ist das anders: Es lässt sich mit einem Betablocker kombinieren, wenn einer allein nicht reicht.
 d { p: ['Verapamil', 'Betablocker'], t: 'Beide bremsen den AV-Knoten', h: [0, 1] }
@@ -428,7 +428,7 @@ d { s: ['Ca²⁺-Kanal zu', 'Darmmuskel träge', 'Verstopfung'], h: 2 }
 s 482473 538495
 ! 482473 constipation ;; 482473 constipation
 ## antiarrhythmika | Herzrhythmus und Digoxin
-? 1 | Welches Mittel stoppt viele Anfälle von AV-Knoten-Tachykardie in Sekunden? | Adenosin | Aspirin | Digoxin
+? 1 | Was stoppt eine AV-Knoten-Tachykardie oft in Sekunden? | Adenosin | Aspirin | Digoxin
 w Es blockiert den AV-Knoten ganz kurz.
 t Man spritzt es schnell in eine große Vene und spült sofort nach. Die Halbwertszeit ist extrem kurz.¶Viele spüren dabei Brustdruck, Hitze oder ein Gefühl von drohendem Unheil. Das ist unangenehm, geht aber in Sekunden vorbei. Man sollte es vorher ankündigen.
 d { l: [['0 s', 'schnell spritzen'], ['Sekunden', 'AV-Knoten blockiert', 1], ['< 1 min', 'vorbei']] }
@@ -473,13 +473,13 @@ t Auslöser sind zum Beispiel Sotalol, manche Antibiotika wie Makrolide und Anti
 d { s: ['QT verlängert', 'Extraschlag', 'Torsade de pointes'], h: 2 }
 s 459388 534832
 ! 459388 QT&(macrolide|antipsychotic|sotalol|drug) ;; 459388 magnesium ;; 459388 hypokal ;; 459388 twist|isoelectric
-? 4 | Schwere Digoxin-Vergiftung mit Kalium von 6,5 mmol/l. Was ist das Gegenmittel? | Digoxin-Antikörper | Naloxon | Protamin
+? 4 | Schwere Digoxin-Vergiftung, Kalium 6,5. Gegenmittel? | Digoxin-Antikörper | Naloxon | Protamin
 w Die Fab-Fragmente fangen Digoxin im Blut ab.
 t Bei akuter Vergiftung steigt das Kalium, weil die Pumpe in allen Zellen gehemmt ist. Es zeigt an, wie schwer die Vergiftung ist.¶Nach dem Antikörper kann das Kalium schnell fallen, denn die Pumpen arbeiten wieder. Deshalb wird es engmaschig kontrolliert.
 d { s: ['Fab bindet Digoxin', 'Pumpe arbeitet wieder', 'Kalium fällt'], h: 0 }
 s 556101 470568
 ! 556101 potassium|hyperkal ;; 556101 hypokal ;; 556101 bind ;; 470568 potassium|hyperkal
-? 5 | Nach Herzinfarkt: Welches Antiarrhythmikum erhöhte in einer Studie die Sterblichkeit? | Flecainid | Metoprolol | Amiodaron
+? 5 | Welches Antiarrhythmikum erhöhte nach Infarkt die Sterblichkeit? | Flecainid | Metoprolol | Amiodaron
 w Das zeigte die CAST-Studie.
 t Man wollte Extraschläge nach einem Infarkt unterdrücken. Das gelang, aber es starben mehr Menschen als mit Placebo.¶Flecainid ist deshalb bei struktureller Herzkrankheit tabu. Bei gesundem Herzen wird es weiter gegen Vorhofflimmern eingesetzt.¶Die Lehre: Ein schöneres EKG ist noch kein besseres Leben.
 d { s: ['weniger Extraschläge', 'trotzdem mehr Todesfälle'], h: 1 }
@@ -515,19 +515,19 @@ t Wird COX gehemmt, entstehen aus der Arachidonsäure mehr Leukotriene. Sie vere
 d { s: ['COX gehemmt', 'mehr Leukotriene', 'Bronchien eng'], h: 1 }
 s 519032
 ! 519032 asthma&polyp|Samter|bronchosp ;; 519032 leukotriene
-? 3 | Clopidogrel wirkt bei manchen schlecht. Woran liegt das? | An einer Variante von CYP2C19 | An zu viel Vitamin K | An der Blutgruppe
+? 3 | Clopidogrel wirkt bei manchen schlecht. Woran liegt das? | Variante von CYP2C19 | Zu viel Vitamin K | Blutgruppe
 w Clopidogrel ist ein Prodrug und muss erst in der Leber aktiviert werden.
 t Wer wenig aktives CYP2C19 hat, bildet weniger Wirkstoff. Die Plättchen bleiben aktiver, und das Risiko für Stentthrombosen steigt.¶Auch Omeprazol hemmt CYP2C19 und kann die Wirkung schwächen.
 d { s: ['Clopidogrel', 'CYP2C19', 'aktiver Wirkstoff'], h: 1 }
 s 470539
 ! 470539 2C19 ;; 470539 omeprazole ;; 470539 prodrug
-? 3 | Alteplase: Wie löst sie ein Gerinnsel auf? | Sie macht aus Plasminogen Plasmin | Sie hemmt Thrombin | Sie blockiert Plättchen
+? 3 | Alteplase: Wie löst sie ein Gerinnsel auf? | Macht Plasminogen zu Plasmin | Hemmt Thrombin | Blockiert Plättchen
 w Plasmin schneidet das Fibrin im Gerinnsel.
 t Alteplase ist im Labor hergestelltes t-PA, ein körpereigenes Eiweiß. Sie wirkt vor allem dort, wo Fibrin liegt.¶Größte Gefahr ist eine Blutung, besonders im Gehirn. Tumoren oder Gefäßfehlbildungen im Gehirn sind Gründe, sie nicht zu geben.
 d { s: ['Plasminogen', 'Plasmin', 'Fibrin zerfällt'], h: 1 }
 s 499977
 ! 499977 plasminogen&plasmin ;; 499977 fibrin ;; 499977 intracranial ;; 499977 active&bleed
-? 3 | Tranexamsäure: Was macht sie? | Sie bremst den Abbau von Fibrin | Sie löst Gerinnsel auf | Sie hemmt Vitamin K
+? 3 | Tranexamsäure: Was macht sie? | Bremst den Fibrinabbau | Löst Gerinnsel auf | Hemmt Vitamin K
 w Sie ist also das Gegenstück zur Lyse.
 t Tranexamsäure besetzt Bindestellen am Plasminogen. Es kann sich nicht mehr an Fibrin heften, und das Gerinnsel bleibt stabil.¶Eingesetzt wird sie bei starker Regelblutung, nach schweren Verletzungen und bei Operationen. Nach einem Trauma soll sie innerhalb der ersten 3 Stunden gegeben werden.
 d { z: [['Alteplase', 'löst auf'], ['Tranexamsäure', 'hält fest', 1]] }
@@ -575,14 +575,14 @@ t Dadurch arbeitet die Lipoproteinlipase stärker und baut Triglyzeride ab. HDL 
 d { s: ['PPAR-α', 'mehr Lipoproteinlipase', 'Triglyzeride sinken'], h: 2 }
 s 547756
 ! 547756 PPAR ;; 547756 lipoprotein lipase ;; 547756 pancreatitis ;; 547756 gallstone|cholelith|gallbladder
-? 3 | Simvastatin und Erythromycin zusammen: Warum gefährlich? | CYP3A4 wird gehemmt, Statin steigt | Beide senken Kalium | Beide verdünnen das Blut
-w Damit steigt das Risiko für Muskelschäden.
+? 3 | Simvastatin und Erythromycin zusammen: Warum gefährlich? | Statinspiegel steigt | Kalium fällt | Blut gerinnt schlechter
+w Erythromycin hemmt CYP3A4, Muskelschäden drohen.
 t Simvastatin, Atorvastatin und Lovastatin werden über CYP3A4 abgebaut. Hemmer wie Erythromycin oder Grapefruitsaft lassen ihren Spiegel steigen.¶Das ist eine der wichtigsten Wechselwirkungen in der Praxis. Steht ein Statin auf der Liste, lohnt sich vor jedem neuen Antibiotikum ein kurzer Blick.
 d { s: ['CYP3A4 gehemmt', 'Simvastatin steigt', 'Muskelschaden'], h: 0 }
 s 430940 551495 557698
 ! 430940 3A4 ;; 542212 3A4 ;; 551495 3A4|statin ;; 430940 pravastatin
 ? 3 | Welche Kombination erhöht das Risiko für Muskelzerfall besonders? | Simvastatin + Gemfibrozil | Simvastatin + Ezetimib | Simvastatin + Vitamin D
-w Gemfibrozil bremst den Abbau von Simvastatin. Die Kombination ist kontraindiziert.
+w Gemfibrozil bremst den Abbau. Kontraindiziert!
 t Gemfibrozil ist ein Fibrat. Braucht man wirklich beides, kann man Fenofibrat oder Bezafibrat nehmen.¶Muskelzerfall heißt Rhabdomyolyse. Dabei gelangt Myoglobin ins Blut, färbt den Urin dunkel und kann die Nieren schädigen.
 d { p: ['Statin', 'Gemfibrozil'], t: 'Risiko Rhabdomyolyse', h: 1 }
 s 430940 547756 448168
@@ -593,7 +593,7 @@ t PCSK9 ist ein Eiweiß, das LDL-Rezeptoren in den Abbau schickt. Antikörper wi
 d { s: ['PCSK9 abgefangen', 'Rezeptor bleibt', 'LDL sinkt'], h: 1 }
 s 448100
 ! 448100 receptor&degrad|recycl ;; 448100 evolocumab&alirocumab ;; 448100 LDL&(50|60)% ;; 448100 weeks|monthly
-? 5 | Statin seit Monaten abgesetzt, trotzdem Muskelschwäche und hohe CK. Woran denken? | Antikörper gegen HMG-CoA-Reduktase | Kaliummangel durch ein Diuretikum | Vitamin-B12-Mangel durch Metformin
+? 5 | Statin längst abgesetzt, Muskeln weiter schwach, CK hoch. Woran denken? | Antikörper gegen HMG-CoA-Reduktase | Kaliummangel | Vitamin-B12-Mangel
 w Sehr selten löst ein Statin eine Autoimmunerkrankung der Muskeln aus.
 t Sie heißt immunvermittelte nekrotisierende Myopathie. Das Besondere: Das Immunsystem greift ein körpereigenes Enzym an. Deshalb reicht es nicht, das Statin wegzulassen.¶Man braucht dann Medikamente, die das Immunsystem dämpfen.
 d { z: [['üblich', 'besser nach Absetzen'], ['autoimmun', 'bleibt trotz Absetzen', 1]] }

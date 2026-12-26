@@ -22,6 +22,9 @@ for (const f of readdirSync(dir).filter(f => f.endsWith('.txt')).sort()) {
   for (const { thema: [id, , qs, fs], art, teile, w, t, d, s } of karten) {
     const start = teile[art === '?' ? 1 : 0], [q, ...mehr] = (s || '').split(/\s+/).map(src);
     if (!t || !s || (art === '?' && (!w || teile.length < 4))) throw Error(`${f}: ${start}`);
+    // Karten im Feed bleiben kurz, Einzelheiten gehören in den langen Text
+    const lang = art === '?' ? start.length > 75 || w.length > 75 || teile.slice(2).some(x => x.length > 44) : teile[1].length > 135;
+    if (lang) throw Error(`${f}: zu lang für den Feed: ${start}`);
     if (art === '?') qs.push([+teile[0], start, teile.slice(2), w, q]); else fs.push([start, teile[1], q]);
     (MEHR[id] ||= []).push([start, t.replaceAll('¶', '\n\n'), ...(mehr.length ? [mehr] : [])]);
     if (d) ZU.push([id, start, new Function(`return ${d}`)()]);
