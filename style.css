@@ -45,7 +45,7 @@ h2 { font-size: clamp(23px, 6.6vw, 31px); line-height: 1.18; letter-spacing: -.0
 .src { font-size: 13px; color: var(--dim); display: flex; flex-wrap: wrap; gap: 0 14px }
 .src a { color: inherit; text-underline-offset: 3px; padding: 5px 0 } .src a.us { color: var(--usa) }
 .old { font-weight: 400; color: #e0b45c; margin-left: 6px }
-.fact p.body { font-size: 20px; line-height: 1.42 }
+.fact p.body, .ende p.body { font-size: 20px; line-height: 1.42 }
 .big { font-size: 17px; color: var(--dim) } .steps { display: grid; gap: 12px; padding: 0; list-style: none; font-size: 18px }
 .steps b { color: var(--fg) } .steps li { color: var(--dim) }
 .spark { position: fixed; z-index: 9; width: 8px; height: 8px; border-radius: 50%; pointer-events: none }

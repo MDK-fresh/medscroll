@@ -78,6 +78,7 @@ export function questionCard(c) {
       const box = b.getBoundingClientRect();
       burst(ev.clientX || box.x + box.width / 2, ev.clientY || box.y + box.height / 2, getComputedStyle(card).getPropertyValue('--c'));
     }
+    fill();
     if (r.levelUp) toast(`${TOPIC.get(c.topic)}: jetzt ${E.LEVELS[r.levelUp]}`);
     else if (r.rematch) toast('Rematch gewonnen');
     else if (b.ok && COMBO[S.combo]) toast(COMBO[S.combo]);
@@ -108,10 +109,23 @@ function introCard() {
   return card;
 }
 
-function add() { const c = E.nextCard(S, E.today()); if (c) feed.append(c.kind === 'q' ? questionCard(c) : factCard(c)); save(); }
+let extraDay = -1; // Tag, an dem bewusst mit Bekanntem weitergescrollt wird
+function endCard() {
+  const card = el('section', 'card ende'), b = el('button', 'opt', 'Trotzdem weiterscrollen');
+  b.onclick = () => { extraDay = E.today(); fill(); };
+  card.append(el('h2', '', 'Für heute hast du alles durch.'), el('p', 'body', 'Was du richtig hattest, ruht jetzt ein paar Wochen. Verpasste Fragen kommen ab morgen wieder.'), b,
+    el('p', 'hint', 'Dann kommen schwerere Fragen und bekannte, die ältesten zuerst'));
+  return card;
+}
+function add() {
+  const c = E.nextCard(S, E.today(), Math.random, extraDay === E.today());
+  feed.append(c.kind === 'q' ? questionCard(c) : c.kind === 'f' ? factCard(c) : endCard()); save();
+}
 function fill() {
+  const last = feed.lastElementChild;
+  if (last?.matches('.ende')) { if (E.nextQuestion(S, E.today(), Math.random, extraDay === E.today())) { add(); last.remove(); } else return; }
   const h = feed.clientHeight || 1, at = Math.round(feed.scrollTop / h);
-  while (feed.children.length < at + 3) { const n = feed.children.length; add(); if (feed.children.length === n) break; }
+  while (feed.children.length < at + 3) { const n = feed.children.length; add(); if (feed.children.length === n || feed.lastElementChild.matches('.ende')) break; }
 }
 let idle;
 feed.addEventListener('scroll', () => {
@@ -185,7 +199,7 @@ sheet.addEventListener('close', () => { if (dirty) { dirty = false; const at = M
 $('me').onclick = openSheet;
 
 stats(); if (!S.answered) feed.append(introCard()); fill();
-document.addEventListener('visibilitychange', () => { if (!document.hidden) { stats(); check(); } });
+document.addEventListener('visibilitychange', () => { if (!document.hidden) { stats(); fill(); check(); } });
 navigator.storage?.persist?.().catch(() => {});
 
 // Neue Version: noch nichts gemacht = sofort laden, sonst antippen

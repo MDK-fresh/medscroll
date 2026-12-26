@@ -28,8 +28,9 @@ export const QBYID = new Map(QUESTIONS.map(q => [q.id, q]));
 const BYTOPIC = new Map(TOPICS.map(t => [t.id, QUESTIONS.filter(q => q.topic === t.id)]));
 
 const START = 2;                       // Einstieg auf Physikum-Niveau
-const GAPS = [1, 3, 7, 16, 35, 70];    // Tage bis zur nächsten Wiederholung
-export const newState = () => ({ v: 1, topics: {}, q: {}, missed: {}, facts: {}, off: [], saved: [], recent: [], n: 0, right: 0, answered: 0, xp: 0, combo: 0, best: 0, day: { last: -1, streak: 0, count: 0 } });
+const REST = [28, 56, 112];            // Tage Ruhe nach einer richtigen Antwort
+const OLD_GAPS = [1, 3, 7, 16, 35, 70]; // frühere Abstände, nur noch zum Umrechnen alter Lernstände
+export const newState = () => ({ v: 1, rest: 1, topics: {}, q: {}, missed: {}, facts: {}, factDay: {}, off: [], saved: [], recent: [], n: 0, right: 0, answered: 0, xp: 0, combo: 0, best: 0, day: { last: -1, streak: 0, count: 0 } });
 export const today = (d = new Date()) => Math.floor((d.getTime() - d.getTimezoneOffset() * 6e4) / 864e5);
 export const topicState = (s, id) => s.topics[id] ||= { level: START, streak: 0 };
 const missedIn = (s, topic) => Object.keys(s.missed).filter(id => QBYID.get(id)?.topic === topic);
@@ -40,9 +41,9 @@ export function status(s, q, day) {
   if (m) return !m.need.length && day > m.day && !missed.some(id => QBYID.get(id).level < q.level) ? 'rematch' : null;
   if (missed.some(id => s.missed[id].need.includes(q.id))) return 'step';
   const cap = Math.min(6, ...missed.map(id => QBYID.get(id).level));
-  if (q.level >= cap || q.level > topicState(s, q.topic).level) return null;
   const r = s.q[q.id];
-  if (!r) return 'new';
+  if (q.level >= cap) return null;
+  if (!r) return q.level > topicState(s, q.topic).level ? 'stretch' : 'new';
   return r.due <= day ? 'review' : null;
 }
 
@@ -52,36 +53,45 @@ function weighted(list, rnd) {
   return list.at(-1)[0];
 }
 
-export function nextQuestion(s, day, rnd = Math.random) {
+export function nextQuestion(s, day, rnd = Math.random, extra = false) {
   const recent = s.recent.map(id => QBYID.get(id)).filter(Boolean);
   const lastSubject = recent.at(-1)?.subject;
-  const W = { rematch: 14, step: 9, review: 4 };
+  const W = { rematch: 14, step: 9 };
   const pool = QUESTIONS.filter(q => !s.off.includes(q.subject)).map(q => [q, status(s, q, day)]);
-  for (const gap of [4, 1]) {
-    const near = new Set(recent.slice(-gap).map(q => q.topic));
-    const list = pool.filter(([q, st]) => st && !near.has(q.topic) && !s.recent.slice(-12).includes(q.id))
-      .map(([q, st]) => [{ q, why: st }, (W[st] ?? (q.level === topicState(s, q.topic).level ? 5 : 2)) * (q.subject === lastSubject ? .3 : 1)]);
-    if (list.length) return weighted(list, rnd);
+  // Erst Ungesehenes und Verpasstes, dann Ungesehenes über der eigenen Stufe, erst danach Bekanntes, das lange genug geruht hat
+  for (const kinds of [['rematch', 'step', 'new'], ['stretch'], ['review']]) {
+    let open = pool.filter(([, st]) => kinds.includes(st));
+    if (kinds[0] === 'stretch') { const over = q => q.level - topicState(s, q.topic).level, min = Math.min(...open.map(([q]) => over(q))); open = open.filter(([q]) => over(q) === min); }
+    for (const [gap, same] of [[4, 12], [1, 12], [0, 4]]) {
+      const near = new Set(gap ? recent.slice(-gap).map(q => q.topic) : []), seen = s.recent.slice(-same);
+      const list = open.filter(([q]) => !near.has(q.topic) && !seen.includes(q.id))
+        .map(([q, st]) => [{ q, why: st }, (W[st] ?? (q.level === topicState(s, q.topic).level ? 5 : 2)) * (q.subject === lastSubject ? .3 : 1)]);
+      if (list.length) return weighted(list, rnd);
+    }
   }
-  // Alles für heute erledigt: Bekanntes zur freien Wiederholung, Verpasstes bleibt gesperrt
+  if (!extra) return null;
+  // Nur auf Wunsch: erst Ungesehenes aus gesperrten Themen, dann Bekanntes, das am längsten her ist. Verpasstes bleibt gesperrt
+  const locked = pool.filter(([q]) => !s.q[q.id] && !s.recent.slice(-4).includes(q.id));
+  if (locked.length) return weighted(locked.map(([q]) => [{ q, why: 'extra' }, 1 / q.level]), rnd);
   const known = pool.filter(([q]) => s.q[q.id] && !s.missed[q.id]);
-  const fresh = known.filter(([q]) => !s.recent.slice(-Math.min(20, known.length >> 1)).includes(q.id));
-  const list = (fresh.length ? fresh : known).map(([q]) => [{ q, why: 'extra' }, 1]);
-  return list.length ? weighted(list, rnd) : null;
+  const old = known.filter(([q]) => !s.recent.slice(-Math.min(20, known.length >> 1)).includes(q.id)).sort(([a], [b]) => s.q[a.id].due - s.q[b.id].due).slice(0, 10);
+  return old.length ? weighted(old.map(([q]) => [{ q, why: 'extra' }, 1]), rnd) : null;
 }
 
-export function nextFact(s, rnd = Math.random) {
-  const list = FACTS.filter(f => !s.off.includes(f.subject));
+export function nextFact(s, day, rnd = Math.random, extra = false) {
+  const all = FACTS.filter(f => !s.off.includes(f.subject)), list = extra ? all : all.filter(f => !(day - s.factDay[f.id] < REST[0]));
   if (!list.length) return null;
   const min = Math.min(...list.map(f => s.facts[f.id] || 0));
-  return weighted(list.filter(f => (s.facts[f.id] || 0) === min).map(f => [f, 1]), rnd);
+  const f = weighted(list.filter(f => (s.facts[f.id] || 0) === min).map(f => [f, 1]), rnd);
+  s.facts[f.id] = min + 1; s.factDay[f.id] = day;
+  return f;
 }
 
-export function nextCard(s, day, rnd = Math.random) {
-  s.n++;
-  if (s.n % 6 === 4) { const f = nextFact(s, rnd); if (f) { s.facts[f.id] = (s.facts[f.id] || 0) + 1; return f; } }
-  const pick = nextQuestion(s, day, rnd);
-  if (!pick) return nextFact(s, rnd);
+// Für heute nichts Neues mehr: { kind: 'end' }. Mit extra geht es trotzdem weiter
+export function nextCard(s, day, rnd = Math.random, extra = false) {
+  const pick = nextQuestion(s, day, rnd, extra);
+  if (!pick || ++s.n % 6 === 4) { const f = nextFact(s, day, rnd, extra); if (f) return f; }
+  if (!pick) return { kind: 'end' };
   s.recent.push(pick.q.id); s.recent = s.recent.slice(-40);
   return { ...pick.q, why2: pick.why };
 }
@@ -94,7 +104,8 @@ export function answer(s, q, correct, day) {
   const r = s.q[q.id] ||= { box: 0, due: day };
   if (correct) {
     s.right++; s.combo++; s.best = Math.max(s.best, s.combo);
-    if (r.due <= day) { r.due = day + GAPS[Math.min(r.box, GAPS.length - 1)]; r.box++; }
+    if (r.due <= day) r.box++;
+    r.due = Math.max(r.due, day + REST[Math.min(Math.max(r.box, 1), REST.length) - 1]);
     if (s.missed[q.id]) { delete s.missed[q.id]; out.rematch = true; }
     const open = missedIn(s, q.topic);
     for (const id of open) s.missed[id].need = s.missed[id].need.filter(x => x !== q.id);
@@ -109,8 +120,8 @@ export function answer(s, q, correct, day) {
   } else {
     s.combo = 0; r.box = 0; r.due = day + 1; t.streak = 0;
     t.level = Math.max(1, Math.min(t.level, q.level - 1));
-    // Erst müssen bis zu zwei Fragen der Stufe darunter sitzen
-    const need = BYTOPIC.get(q.topic).filter(x => x.level === q.level - 1 && !s.missed[x.id]).slice(0, 2).map(x => x.id);
+    // Erst müssen bis zu zwei Fragen der Stufe darunter sitzen. Was schon sitzt, wird nicht noch einmal gefragt
+    const need = BYTOPIC.get(q.topic).filter(x => x.level === q.level - 1 && !s.missed[x.id] && !s.q[x.id]?.box).slice(0, 2).map(x => x.id);
     s.missed[q.id] = { day, need };
   }
   return out;
@@ -120,6 +131,7 @@ export function answer(s, q, correct, day) {
 export function load(raw) {
   let s; try { s = JSON.parse(raw); } catch { s = null; }
   if (!s || s.v !== 1) return newState();
+  const alt = !s.rest;
   s = { ...newState(), ...s };
   const to = id => MOVED.get(id) ?? id, keys = o => Object.fromEntries(Object.entries(o).map(([k, v]) => [to(k), v]));
   s.q = keys(s.q); s.missed = keys(s.missed); s.recent = s.recent.map(to); s.saved = s.saved.map(to);
@@ -127,6 +139,14 @@ export function load(raw) {
   for (const id of Object.keys(s.missed)) {
     if (!QBYID.has(id)) delete s.missed[id];
     else s.missed[id].need = s.missed[id].need.filter(x => QBYID.has(x));
+  }
+  if (alt) { // Lernstand von vor der langen Ruhezeit: richtig Beantwortetes ab dem Tag der Antwort ruhen lassen
+    for (const [id, r] of Object.entries(s.q)) if (r.box) {
+      const day = s.recent.includes(id) ? s.day.last : r.due - OLD_GAPS[Math.min(r.box, OLD_GAPS.length) - 1];
+      r.due = Math.max(r.due, day + REST[Math.min(r.box, REST.length) - 1]);
+    }
+    for (const id of Object.keys(s.facts)) s.factDay[id] = s.day.last;
+    for (const m of Object.values(s.missed)) m.need = m.need.filter(x => !s.q[x]?.box);
   }
   return s;
 }
