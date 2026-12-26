@@ -892,6 +892,7 @@
 "555948": ["Bromocriptine", 2024, false],
 "555962": ["Severe Malaria", 2026, false],
 "555966": ["Chloramphenicol", 2023, true],
+"555971": ["Argatroban", 2023, false],
 "555987": ["Trendelenburg Sign", 2022, false],
 "555990": ["Physiology, Proteins", 2022, false],
 "555997": ["Simethicone", 2026, false],

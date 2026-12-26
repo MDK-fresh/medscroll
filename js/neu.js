@@ -1456,6 +1456,7 @@ pneumonie: [
   ["Wie lange wird eine leichte bis mittelschwere","Komplikationen:: Pleuraerguss, Empyem, Abszess, Sepsis.",["n430749","n534295"]],
   ["Wie sensitiv ist der Legionellen","Woher:: Aus Wassertröpfchen, zum Beispiel aus Duschen, Klimaanlagen, Whirlpools. Von Mensch zu Mensch nur sehr selten.\n\nTypisch:: Hohes Fieber, Durchfall, Verwirrtheit, niedriges Natrium.\n\nTherapie:: Levofloxacin oder Azithromycin. Der Keim lebt in Zellen, darum braucht man Mittel, die dort hineinkommen.",["n430807"]],
   ["Was siehst du auf diesem Röntgenbild","Typisches und atypisches Bild:: Pneumokokken: ein Lappen, plötzlich krank. Mykoplasmen und Viren: eher fleckig auf beiden Seiten, langsamer Beginn.\n\nFalle:: Auch Blut, Wasser oder ein Tumor können so weiß aussehen.",["n534295","n430749","n536927","n532239"]],
+  ["Leichte Pneumonie und Penicillinallergie","Schweregrad:: CRB-65 zählt Verwirrtheit, schnelle Atmung ab 30 pro Minute, niedrigen Blutdruck und Alter ab 65.\n\nVerlauf:: Husten und Müdigkeit bessern sich oft langsamer als das Fieber.",["n430749"]],
 ],
 vte: [
   ["Welche Bildgebung kommt","Klinik:: Ein Bein schwillt, schmerzt, wird warm und rot. Es kann aber auch fast nichts zu sehen sein.\n\nVirchow-Trias:: Langsamer Blutfluss, verletzte Gefäßwand, zu starke Gerinnung.\n\nGefahr:: Ein Stück löst sich und verstopft die Lunge.",["n539697","n560551"]],
@@ -1486,7 +1487,7 @@ antipsychotika: [
   ["Fieber, Rigor, Verwirrtheit","Labor:: Die Kreatinkinase (CK) steigt, weil Muskelzellen leiden.\n\nNeustart:: Frühestens zwei Wochen nach der Erholung, mit einem schwächeren Mittel, kleiner Dosis und ohne Lithium.",["n482282"]],
   ["Gesicherte Behandlungsresistenz","Der Preis:: Blutbildkontrollen, viel Speichel, Verstopfung und Gewichtszunahme.\n\nTempo:: Man steigert langsam. Zu schnelles Steigern macht eher Krampfanfälle.",["n535399"]],
   ["Wie oft kontrolliert man","Warum so eng am Anfang:: In den ersten 18 Wochen ist das Risiko am höchsten.\n\nWas noch dazugehört:: In den ersten vier Wochen an die Herzmuskelentzündung denken. Sie kann wie eine Grippe aussehen.",["n535399"]],
-  ["Innere Unruhe","Zeichen:: Ein Gefühl von Unruhe, meist in den Beinen. Man kann nicht stillsitzen.\n\nFalle:: Es sieht aus wie eine schlimmere Psychose. Erhöht man dann die Dosis, wird die Unruhe stärker.",["n519543"]],
+  ["Innere Unruhe","Zeichen:: Ein Gefühl von Unruhe, meist in den Beinen. Man kann nicht stillsitzen.\n\nFalle:: Man verwechselt sie leicht mit Angst oder Erregung. Gibt man dann mehr Antipsychotikum, wird sie schlimmer.",["n519543","n534115"]],
 ],
 antidepressiva: [
   ["Was hemmen SSRI","Häufige Nebenwirkungen:: Übelkeit, schlechter Schlaf, Kopfschmerz und Störungen der Sexualität.\n\nJunge Menschen:: Bis 25 Jahre fragt man am Anfang gezielt nach Suizidgedanken.\n\nGeduld:: Bis zur vollen Wirkung vergehen bis zu 6 Wochen.",["n554406"]],
@@ -1495,12 +1496,17 @@ antidepressiva: [
   ["Trizyklika-Vergiftung","Weitere Zeichen:: Schneller Puls, weite Pupillen, trockene Haut, Harnverhalt, Verwirrtheit und niedriger Blutdruck.\n\nMechanismus der Krämpfe:: Trizyklika blockieren auch GABA-A-Rezeptoren, die Bremse im Gehirn.",["n430931"]],
   ["Serotoninsyndrom oder malignes","Labor beim NMS:: Hohe Kreatinkinase und viele weiße Blutzellen.\n\nMerke:: Klonus und Durchfall sprechen für Serotonin, steife Muskeln für das Antipsychotikum.",["n482377","n482282"]],
   ["Besonders riskant","Merke:: Zwei Mittel mit Serotonin sind eines zu viel. Auch eine höhere Dosis oder ein Mittel, das den Abbau bremst, kann es auslösen.",["n482377"]],
+  ["Schwere depressive Episode","Warum beides:: Psychotherapie und Tabletten zusammen helfen mehr. Die Verhaltenstherapie beugt auch Rückfällen vor.\n\nElektrokrampftherapie:: Sie wirkt oft schneller als Medikamente und hilft, wenn diese versagen oder Suizidgefahr besteht.",["n430847"]],
+  ["Remission erreicht. Wie lange","Schutz vor Rückfall:: Neben dem Medikament hilft auch die Verhaltenstherapie, gesund zu bleiben.\n\nMerke:: Gut gehen heißt noch nicht absetzen.",["n430847"]],
 ],
 antikoagulanzien: [
   ["Gegen welches Vitamin","Tempo:: Der INR steigt schon nach 36 bis 72 Stunden, der volle Schutz kommt aber erst nach 5 bis 7 Tagen. Bis dahin gibt man bei einer frischen Thrombose Heparin dazu.\n\nMechanische Klappe:: In Mitralposition liegt das Ziel höher, bei einem INR von 3.",["n470313","n538247"]],
   ["Was hemmt Dabigatran","Ausscheidung:: Dabigatran verlässt den Körper vor allem über die Niere, Apixaban nur zu etwa 27 %.\n\nEinnahme:: Apixaban zweimal am Tag. Rivaroxaban in der Behandlungsdosis mit dem Essen.",["n507910","n557502"]],
   ["Womit antagonisiert man","Vorsicht mit Protamin:: Blutdruck und Puls können fallen, Allergien kommen vor. Gefährdet sind Menschen mit Fischallergie und wer schon einmal Protamin bekam.\n\nNiedermolekulares Heparin:: Hier hebt Protamin die Wirkung nur teilweise auf.",["n547753"]],
   ["Thrombozytenabfall ab etwa Tag 5","Weitere Nebenwirkungen von Heparin:: Blutung, hohes Kalium, Haarausfall und bei langer Gabe Knochenschwund.",["n538247"]],
+  ["Welche Gerinnungsfaktoren sind Vitamin-K","Wo sie entstehen:: In der Leber. Schon vorhandene Faktoren müssen erst verbraucht werden, darum wirkt Warfarin verzögert.\n\nMerke:: 2, 7, 9, 10 und dazu Protein C und S.",["n470313"]],
+  ["Akute HIT gesichert","Warum kein Warfarin:: In der akuten Phase können Venen im Bein verstopfen und Haut absterben.\n\nZeitpunkt:: In den ersten 10 Tagen ist das Thromboserisiko am höchsten.",["n482330"]],
+  ["Der 4T-Score","Nächster Schritt:: Bei mittlerem oder hohem Wert sucht man Antikörper. Ist das Ergebnis unklar, folgt ein Funktionstest.\n\nSonderform:: Eine HIT kann auch erst Tage bis Wochen nach dem Heparin beginnen.",["n482330"]],
 ],
 opioide: [
   ["Welcher Rezeptor vermittelt","Was in der Zelle passiert:: Kaliumkanäle öffnen sich, die Nervenzelle beruhigt sich und meldet weniger Schmerz.\n\nWeitere Nebenwirkungen:: Übelkeit, Juckreiz und bei langer Einnahme Gewöhnung.\n\nParadox:: Selten macht ein Opioid auf Dauer schmerzempfindlicher.",["n459161","n470415"]],
@@ -1510,12 +1516,18 @@ opioide: [
   ["Warum ist Morphin bei Niereninsuffizienz","Auch meiden:: Bei Gallenkolik, denn Morphin kann den Gallengang verkrampfen.\n\nKreislauf:: Es setzt Histamin frei, der Blutdruck kann fallen.",["n526115"]],
   ["Welches Enzym macht aus Codein","Gefahr für Kinder:: Kinder mit ultraschnellem Abbau sind nach Codein gestorben. Auch über die Muttermilch gab es Todesfälle.",["n526029"]],
   ["Was ist Buprenorphin","Anwendung:: Unter die Zunge, weil Darm und Leber es sonst stark abbauen.\n\nWeiterer Einsatz:: Behandlung der Opioidabhängigkeit.",["n459126"]],
+  ["Enge Pupillen, flache Atmung","Mechanismus:: Opioide reizen µ-Rezeptoren im Hirnstamm. Der Körper merkt nicht mehr, dass Kohlendioxid steigt, und atmet zu wenig.\n\nTodesursache:: Am Ende steht der Atemstillstand.",["n470415"]],
+  ["Tramadol kann mehr","Vergiftung:: Naloxon hilft auch hier, oft braucht man mehrere Dosen.\n\nKinder:: Bis 12 Jahre soll man Tramadol nicht geben.",["n470415","n537060"]],
 ],
 anaphylaxie: [
   ["Wichtigstes Medikament bei","Woran man sie erkennt:: Rasch Quaddeln oder Schwellung, dazu Luftnot, Blutdruckabfall oder heftige Beschwerden im Bauch.\n\nWas gefährlich ist:: Die erste Stunde. In ihr passieren die meisten Todesfälle.",["n482124"]],
   ["Welche Rezeptoren aktiviert","Dosis entscheidet:: Kleine Mengen reizen vor allem β-Rezeptoren, größere auch α-Rezeptoren an den Gefäßen.\n\nNebenwirkungen:: Herzrasen, Zittern, Angst, Kopfschmerz, hoher Blutdruck.",["n482160"]],
   ["Wann misst man Serum-Tryptase","Mechanismus der Anaphylaxie:: Das Allergen verbindet IgE auf den Mastzellen. Sie schütten Histamin, Tryptase und andere Stoffe aus.",["n482124"]],
   ["Zweite Welle","Zahlen:: Laut StatPearls in bis zu 20 % der Fälle, am häufigsten 8 bis 11 Stunden später.\n\nMerke:: Nach einer Anaphylaxie gibt es einen Autoinjektor mit und eine Übung, wie man ihn benutzt.",["n482124"]],
+  ["Keine Besserung nach der ersten","Wenn die Bronchien eng bleiben:: Salbutamol inhalieren, bei schwerem Verlauf Magnesium in die Vene.\n\nHäufiger Fehler:: Zu lange mit dem Adrenalin warten.",["n482124"]],
+  ["Häufigster Anaphylaxie-Auslöser","Typische Nahrungsmittel:: Erdnuss, Nüsse, Fisch, Schalentiere, Milch, Ei, Weizen und Soja.\n\nOhne Auslöser:: Findet man keinen, heißt sie idiopathisch.",["n482124"]],
+  ["Unter Betablocker wirkt","Blutdruck beachten:: Sind β-Rezeptoren blockiert, wirkt Adrenalin vor allem an α-Rezeptoren. Der Blutdruck kann dann stark steigen, man misst ihn eng.",["n482124"]],
+  ["Wie viel Adrenalin","Autoinjektor:: Ab 30 kg enthält er meist 0,3 mg.\n\nDanach:: Herzrasen, Zittern und Angst sind normal und gehen vorbei.",["n482160"]],
 ],
 antibiotika: [
   ["Häufigster Erreger von Harnwegs","Weg der Keime:: Sie wandern vom Darm über die Harnröhre in die Blase. Weil sie bei Frauen kurz ist, trifft es sie öfter.\n\nRisiken:: Sex, neue Partner, Spermizide, Wechseljahre und Diabetes.",["n470195"]],
@@ -1523,6 +1535,8 @@ antibiotika: [
   ["Welche Gruppe ist bei unkomplizierter","Nebenwirkungen der Fluorchinolone:: Sehnenriss, Nervenschäden, Störungen der Psyche. Eine Myasthenia gravis kann schlechter werden.",["n535454"]],
   ["Bakterien im Urin, aber keine","Wo es häufig ist:: Bei Älteren und bei Menschen mit Blasenkatheter. Oft leert sich die Blase nicht ganz.\n\nMerke:: Man behandelt Menschen, nicht den Urinbefund.",["n441848"]],
   ["Leichte bis mittelschwere Pyelonephritis","Zeichen:: Fieber, Flankenschmerz und Übelkeit, dazu oft Brennen beim Wasserlassen.\n\nGefahr:: Abszesse und Narben in der Niere, wenn man zu spät behandelt.",["n519537"]],
+  ["Bis zu welcher lokalen","Wie oft es wiederkommt:: Fast jede zweite Betroffene hat innerhalb eines Jahres einen weiteren Infekt.",["n470195"]],
+  ["Auch ohne Antibiotikum","Warum das geht:: Viele unkomplizierte Blasenentzündungen heilen von selbst.\n\nWarnzeichen:: Fieber, Flankenschmerz oder Übelkeit sprechen für eine Nierenbeckenentzündung.",["n470195","n519537"]],
 ],
 };
 export const ZU_NEU = [

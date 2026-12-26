@@ -632,8 +632,8 @@ s 535399
 t Warum so eng am Anfang:: In den ersten 18 Wochen ist das Risiko am höchsten.¶Was noch dazugehört:: In den ersten vier Wochen an die Herzmuskelentzündung denken. Sie kann wie eine Grippe aussehen.
 s 535399
 + antipsychotika | Innere Unruhe
-t Zeichen:: Ein Gefühl von Unruhe, meist in den Beinen. Man kann nicht stillsitzen.¶Falle:: Es sieht aus wie eine schlimmere Psychose. Erhöht man dann die Dosis, wird die Unruhe stärker.
-s 519543
+t Zeichen:: Ein Gefühl von Unruhe, meist in den Beinen. Man kann nicht stillsitzen.¶Falle:: Man verwechselt sie leicht mit Angst oder Erregung. Gibt man dann mehr Antipsychotikum, wird sie schlimmer.
+s 519543 534115
 + antidepressiva | Was hemmen SSRI
 t Häufige Nebenwirkungen:: Übelkeit, schlechter Schlaf, Kopfschmerz und Störungen der Sexualität.¶Junge Menschen:: Bis 25 Jahre fragt man am Anfang gezielt nach Suizidgedanken.¶Geduld:: Bis zur vollen Wirkung vergehen bis zu 6 Wochen.
 s 554406
@@ -712,3 +712,45 @@ s 441848
 + antibiotika | Leichte bis mittelschwere Pyelonephritis
 t Zeichen:: Fieber, Flankenschmerz und Übelkeit, dazu oft Brennen beim Wasserlassen.¶Gefahr:: Abszesse und Narben in der Niere, wenn man zu spät behandelt.
 s 519537
++ pneumonie | Leichte Pneumonie und Penicillinallergie
+t Schweregrad:: CRB-65 zählt Verwirrtheit, schnelle Atmung ab 30 pro Minute, niedrigen Blutdruck und Alter ab 65.¶Verlauf:: Husten und Müdigkeit bessern sich oft langsamer als das Fieber.
+s 430749
++ antidepressiva | Schwere depressive Episode
+t Warum beides:: Psychotherapie und Tabletten zusammen helfen mehr. Die Verhaltenstherapie beugt auch Rückfällen vor.¶Elektrokrampftherapie:: Sie wirkt oft schneller als Medikamente und hilft, wenn diese versagen oder Suizidgefahr besteht.
+s 430847
++ antidepressiva | Remission erreicht. Wie lange
+t Schutz vor Rückfall:: Neben dem Medikament hilft auch die Verhaltenstherapie, gesund zu bleiben.¶Merke:: Gut gehen heißt noch nicht absetzen.
+s 430847
++ antikoagulanzien | Welche Gerinnungsfaktoren sind Vitamin-K
+t Wo sie entstehen:: In der Leber. Schon vorhandene Faktoren müssen erst verbraucht werden, darum wirkt Warfarin verzögert.¶Merke:: 2, 7, 9, 10 und dazu Protein C und S.
+s 470313
++ antikoagulanzien | Akute HIT gesichert
+t Warum kein Warfarin:: In der akuten Phase können Venen im Bein verstopfen und Haut absterben.¶Zeitpunkt:: In den ersten 10 Tagen ist das Thromboserisiko am höchsten.
+s 482330
++ antikoagulanzien | Der 4T-Score
+t Nächster Schritt:: Bei mittlerem oder hohem Wert sucht man Antikörper. Ist das Ergebnis unklar, folgt ein Funktionstest.¶Sonderform:: Eine HIT kann auch erst Tage bis Wochen nach dem Heparin beginnen.
+s 482330
++ opioide | Enge Pupillen, flache Atmung
+t Mechanismus:: Opioide reizen µ-Rezeptoren im Hirnstamm. Der Körper merkt nicht mehr, dass Kohlendioxid steigt, und atmet zu wenig.¶Todesursache:: Am Ende steht der Atemstillstand.
+s 470415
++ opioide | Tramadol kann mehr
+t Vergiftung:: Naloxon hilft auch hier, oft braucht man mehrere Dosen.¶Kinder:: Bis 12 Jahre soll man Tramadol nicht geben.
+s 470415 537060
++ anaphylaxie | Keine Besserung nach der ersten
+t Wenn die Bronchien eng bleiben:: Salbutamol inhalieren, bei schwerem Verlauf Magnesium in die Vene.¶Häufiger Fehler:: Zu lange mit dem Adrenalin warten.
+s 482124
++ anaphylaxie | Häufigster Anaphylaxie-Auslöser
+t Typische Nahrungsmittel:: Erdnuss, Nüsse, Fisch, Schalentiere, Milch, Ei, Weizen und Soja.¶Ohne Auslöser:: Findet man keinen, heißt sie idiopathisch.
+s 482124
++ anaphylaxie | Unter Betablocker wirkt
+t Blutdruck beachten:: Sind β-Rezeptoren blockiert, wirkt Adrenalin vor allem an α-Rezeptoren. Der Blutdruck kann dann stark steigen, man misst ihn eng.
+s 482124
++ anaphylaxie | Wie viel Adrenalin
+t Autoinjektor:: Ab 30 kg enthält er meist 0,3 mg.¶Danach:: Herzrasen, Zittern und Angst sind normal und gehen vorbei.
+s 482160
++ antibiotika | Bis zu welcher lokalen
+t Wie oft es wiederkommt:: Fast jede zweite Betroffene hat innerhalb eines Jahres einen weiteren Infekt.
+s 470195
++ antibiotika | Auch ohne Antibiotikum
+t Warum das geht:: Viele unkomplizierte Blasenentzündungen heilen von selbst.¶Warnzeichen:: Fieber, Flankenschmerz oder Übelkeit sprechen für eine Nierenbeckenentzündung.
+s 470195 519537
