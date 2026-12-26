@@ -328,3 +328,147 @@ s 507718 554589
 + bauchgefaesse | Wohin fließt das Blut aus der markierten
 t Nussknacker:: Die linke Nierenvene liegt zwischen Aorta und oberer Darmarterie. Wird sie dort gedrückt, staut sich das Blut bis zum Hoden.¶Klinik:: Eine Varikozele ist oft harmlos, kann aber die Spermien verschlechtern.¶Achtung rechts:: Neu und nur rechts muss man die Niere ansehen.
 s 448113
++ schlaganfall | Verdacht auf Schlaganfall, Lyse
+t Nicht vergessen:: Blutzucker messen. Eine Unterzuckerung kann genau so aussehen und ist sofort behandelbar.¶Penumbra:: Um den toten Kern liegt Gewebe, das hungert, aber noch lebt. Lyse und Katheter wollen dieses Gewebe retten.¶Merke:: Erst das Bild, dann das Blut verdünnen.
+s 499997
++ schlaganfall | Wo sollen alle akuten
+t Warum es wirkt:: Ein eingespieltes Team erkennt Fieber, Schluckstörung, Vorhofflimmern und Hirnschwellung früh.¶Beine:: Bei gelähmten Menschen schützen aufblasbare Manschetten vor Thrombosen.¶TIA ernst nehmen:: Etwa die Hälfte der folgenden Schlaganfälle kommt in den ersten zwei Tagen.
+s 499997 459143
++ schlaganfall | Bis wann nach Symptombeginn
+t Was Lyse tut:: Alteplase macht aus Plasminogen Plasmin. Das löst Fibrin im Gerinnsel auf.¶Wann nicht:: Hirnblutung, frische Operation am Kopf, schwere Kopfverletzung, starke Blutungsneigung, nicht senkbarer Blutdruck.¶Merke:: Je früher, desto mehr Gehirn bleibt.
+s 499997 499977
++ schlaganfall | Auf welchen Wert soll der Blutdruck
+t Warum nicht tiefer:: Im Infarkt funktioniert die Selbstregelung der Gefäße nicht mehr. Fällt der Druck, bekommt die Penumbra weniger Blut.¶Warum nicht höher:: Dann drohen Blutung und Schwellung.¶Merke:: Mit Lyse 180/105, ohne Lyse bis 220/120.
+s 499997
++ schlaganfall | Sättigung 97 %
+t Was wirklich zählt:: Atemwege frei, Zucker im Rahmen, Fieber senken, Schlucktest, früh bewegen.¶Wer Sauerstoff braucht:: Menschen mit schwacher Atmung, Lungenentzündung oder eingeschränktem Bewusstsein, wenn die Sättigung sinkt.
+s 499997
++ schlaganfall | Wake-up-Stroke
+t Warum die DWI so schnell ist:: Hungernde Zellen schwellen an, und Wasser bewegt sich schlechter. Das sieht man in Minuten.¶Andere Situation:: Auch wer allein gefunden wird und nicht sprechen kann, hat eine unklare Uhr.¶Merke:: DWI hell, FLAIR normal heißt frisch.
+s 499997
++ schlaganfall | Großer Mediainfarkt
+t Klinik:: Halbseitige Lähmung, Blick zur kranken Hirnseite, dann zunehmende Schläfrigkeit und eine weite Pupille.¶Auch am Kleinhirn:: Schwillt es an, verschlechtert sich der Mensch schnell, weil hinten wenig Platz ist.¶Merke:: Der Knochen kommt später wieder hinein.
+s 499997 430722
++ schlaganfall | Zeitfenster bis 24 Stunden
+t So geht es:: Man schiebt einen Katheter durch die Arterien bis ins Gehirn und holt das Gerinnsel heraus.¶Woher es kommt:: Aus Plaques der Halsschlagader oder aus dem Herzen, oft bei Vorhofflimmern.¶Merke:: Kleines Gefäß Lyse, großes Gefäß Lyse plus Katheter.
+s 499997 556132
++ schlaganfall | Erst schlucken testen
+t Klinik:: Husten oder Würgen beim Trinken, oder etwas kommt aus der Nase zurück.¶Wie es weitergeht:: Angedickte Getränke, Schlucktraining mit der Logopädie. Bleibt es über Wochen, hilft eine Sonde durch die Bauchdecke (PEG).
+s 499997 559174
++ schlaganfall | In welchem Stromgebiet liegt
+t Drei Gebiete:: Mittlere Arterie: Arm, Gesicht, Sprache. Vordere: vor allem das Bein. Hintere: das Gesichtsfeld der Gegenseite.¶Früh im CT:: Am Anfang kann es normal aussehen. Die Diffusionswichtung im MRT zeigt den Infarkt schon nach Minuten.¶Merke:: Links im Bild ist rechts beim Menschen.
+s 537333 532296 556132
++ epilepsie | Ab welcher Dauer gilt
+t Was im Gehirn passiert:: Erregung durch Glutamat läuft weiter, die Bremse GABA versagt.¶Häufige Ursachen:: Vergessene Tabletten, Schlaganfall, Alkoholentzug, Infekt des Gehirns.¶Ohne Zuckungen:: Auch das gibt es. Jemand ist nur verwirrt oder wacht nicht auf. Dann hilft das EEG.
+s 430686 430765
++ epilepsie | Zungenbiss seitlich
+t Kein Beweis:: Einnässen kommt bei beiden vor und hilft kaum.¶Nach dem Anfall:: Manchmal ist eine Körperseite für Stunden schwach. Das heißt Todd-Parese und sieht aus wie ein Schlaganfall.¶Zahlen:: Nur etwa 22 % der Menschen mit epileptischem Anfall beißen sich seitlich auf die Zunge. Fehlt der Biss, schließt das nichts aus.
+s 430765 532238 554496
++ epilepsie | Welche Wirkstoffgruppe ist beim Status
+t Mechanismus:: Benzodiazepine verstärken GABA. Chlorid strömt in die Nervenzelle, und sie feuert schwerer.¶Gleichzeitig:: Atemwege sichern, Zucker messen, nach der Ursache suchen.¶Merke:: Zu wenig ist der häufigere Fehler als zu viel.
+s 430686 470159
++ epilepsie | Neu aufgetretene fokale
+t Fokal heißt:: Der Anfall beginnt an einer Stelle. Dort entscheidet sich, was man merkt: Zucken einer Hand, Kribbeln, komischer Geruch, abwesendes Nesteln.¶Lamotrigin langsam steigern:: Sonst droht ein schwerer Hautausschlag.¶Merke:: Fokal Lamotrigin, generalisiert Valproat, außer bei möglicher Schwangerschaft.
+s 430765 470442 564376
++ epilepsie | Anfall bei schwerer Hyponatriämie
+t Mechanismus:: Zu wenig Natrium im Blut zieht Wasser in die Hirnzellen. Sie schwellen an und feuern.¶Therapie:: Kleine Mengen starker Kochsalzlösung, dann langsam weiter. Zu schnelles Anheben schädigt die Brücke.¶Merke:: Erst die Ursache, dann die Frage nach Dauertabletten.
+s 470386 430765
++ epilepsie | Junge Frau mit Kinderwunsch
+t Warum nicht Valproat:: Es kann beim Kind Fehlbildungen wie einen offenen Rücken machen und die geistige Entwicklung stören.¶Nicht einfach absetzen:: Große Anfälle gefährden Mutter und Kind. Umstellen gehört in die Zeit vor der Schwangerschaft.¶Merke:: Verhütung und Kinderwunsch gehören in jedes Gespräch über Epilepsie.
+s 559112
++ epilepsie | Ab wann gilt eine Epilepsie
+t Vorher prüfen:: Werden die Tabletten genommen? Schlafmangel und Alkoholentzug lösen Anfälle aus.¶Warum es wichtig ist:: Wer trotz Tabletten Anfälle hat, hat ein höheres Risiko für einen plötzlichen Tod (SUDEP).¶Weiterer Weg:: Ein Schrittmacher am linken Vagusnerv kann Anfälle seltener machen.
+s 430765 430686 500005
++ epilepsie | EEG: schnell sein
+t Was es misst:: Elektroden auf der Kopfhaut zeigen die Ströme der Hirnrinde.¶Typisches Muster:: Spitze-Welle-Komplexe mit drei pro Sekunde passen zur Absence-Epilepsie bei Kindern.¶Trick:: Schnelles, tiefes Atmen kann eine Absence auslösen und so sichtbar machen.¶Merke:: Ein normales EEG schließt Epilepsie nicht aus.
+s 499867
++ meningitis | Welches Trio ist typisch
+t Warnzeichen auf der Haut:: Punktförmige Blutungen, die sich nicht wegdrücken lassen, sprechen für Meningokokken. Das ist sofort lebensgefährlich.¶Weitere Zeichen:: Verwirrtheit, Krampfanfälle, Lähmungen.¶Merke:: Kopfschmerz, Fieber, steifer Nacken: Zeit läuft.
+s 470351 549849
++ meningitis | Häufigster Erreger bei Erwachsenen
+t Je nach Alter:: Bei Neugeborenen sind es vor allem Streptokokken der Gruppe B und E. coli.¶Woher sie kommen:: Oft aus Ohr, Nebenhöhlen oder Lunge.¶Vorbeugen:: Impfungen gegen Pneumokokken, Meningokokken und Haemophilus haben die Zahlen stark gesenkt.
+s 470351
++ meningitis | Typischer Liquor
+t Viral:: Weniger Zellen, vor allem Lymphozyten, Zucker meist normal, Eiweiß eher leicht erhöht. Meist heilt es von allein, häufig sind Enteroviren.¶Tuberkulose:: Lymphozyten, sehr wenig Zucker, viel Eiweiß, langsamer Beginn.¶Merke:: Viel Laktat und wenig Zucker sprechen für Bakterien.
+s 545217 541015
++ meningitis | Kalkulierte Antibiose bei Erwachsenen
+t Wie die Keime hineinkommen:: Sie siedeln im Nasenrachen, gelangen ins Blut und von dort in die Hirnhäute.¶An Herpes denken:: Bei Wesensänderung, Sprachstörung oder Anfall gibt man zusätzlich Aciclovir, ohne auf das Ergebnis zu warten.¶Merke:: Ceftriaxon kann keine Listerien.
+s 557643 459360
++ meningitis | Keine Fokalneurologie, wach
+t Warum manchmal erst CT:: Ist der Druck oben zu hoch, kann das Gehirn beim Ablassen von Liquor eingeklemmt werden.¶Wo man sticht:: Zwischen L3 und L4 oder L4 und L5, unterhalb des Rückenmarks.¶Merke:: Das Antibiotikum wartet nie auf das CT.
+s 557553
++ meningitis | Pneumokokken nachgewiesen
+t Warum Kortison:: Die Entzündung selbst schadet dem Gehirn und dem Innenohr. Kortison dämpft sie. Darum gehört es an den Anfang.¶Nachsorge:: Hörtest, denn Schäden am Ohr sind häufig.¶Merke:: Dexamethason vor dem Antibiotikum, nicht Stunden danach.
+s 459360
++ meningitis | Wie lange muss man bei Meningokokken
+t Übertragung:: Durch Tröpfchen und Speichel bei engem Kontakt, nicht beim kurzen Vorbeigehen.¶Verlauf:: In Stunden können Schock, Hautblutungen und Ausfall der Nebennieren kommen (Waterhouse-Friderichsen-Syndrom).¶Risiko:: Fehlende Milz, Komplementdefekte, enge Unterkünfte.
+s 549849
++ meningitis | Drei Stunden, nicht mehr
+t Warum es eilt:: Ohne schnelle Therapie drohen Schock, Krampfanfälle, gestautes Hirnwasser und Thrombosen der Hirnvenen.¶Ablauf:: Blutkultur, Dexamethason, Antibiotikum, in genau dieser Reihenfolge, dann der Rest.¶Isolieren:: Bis Meningokokken ausgeschlossen oder 24 Stunden behandelt sind.
+s 549849 459360
++ parkinson | Welches Symptom MUSS
+t Was dahintersteckt:: In der Substantia nigra sterben Zellen, die Dopamin herstellen. Bei der Diagnose fehlen schon 50 bis 80 %.¶Im Alltag:: Kleine Schrift, starres Gesicht, leise Stimme, ein Arm schwingt nicht mit, kleine Schritte.¶Merke:: Langsam plus steif oder zittrig.
+s 470193
++ parkinson | Welcher Wirkstoff ist ein MAO-B
+t Mechanismus:: MAO-B baut Dopamin im Gehirn ab. Hemmt man sie, bleibt mehr davon übrig.¶Vorsicht:: Zusammen mit manchen Antidepressiva und Opioiden droht ein Serotonin-Syndrom.¶Merke:: Endung -gilin: MAO-B. Endung -capon: COMT.
+s 470193 526094
++ parkinson | Plötzliche Spielsucht
+t Mechanismus:: Die Mittel reizen auch das Belohnungssystem.¶Andere Formen:: Kaufrausch, Essanfälle, gesteigerte Sexualität. Danach fragt man bei jedem Termin.¶Weitere Nebenwirkungen:: Plötzliches Einschlafen, Trugbilder, geschwollene Beine, niedriger Blutdruck.
+s 551686 557539
++ parkinson | Parkinson-Demenz: Welches Medikament
+t Warum es passt:: Auch bei Parkinson fehlt im Gehirn Acetylcholin.¶Nebenwirkungen:: Vor allem Übelkeit. Rivastigmin gibt es auch als Pflaster.¶Meiden:: Haloperidol und Anticholinergika wie Biperiden. Haloperidol macht steif, Biperiden verwirrt.¶Merke:: Kommt die Demenz zuerst, denkt man an Lewy-Körper.
+s 482441 557438 519488 470399
++ parkinson | Jüngere Person, neu Parkinson
+t So wirkt Levodopa:: Es ist die Vorstufe von Dopamin und kommt durch die Blut-Hirn-Schranke. Ein zweiter Stoff wie Carbidopa oder Benserazid verhindert, dass es schon im Körper umgebaut wird.¶Einnahme:: Eine Stunde vor oder zwei Stunden nach eiweißreichem Essen.¶Merke:: Stärkstes Mittel gegen die Starre bleibt Levodopa.
+s 482140 470193
++ parkinson | Welche Dopaminagonisten
+t Warum nicht:: Ergoline können Herzklappen und Gewebe in Lunge und Bauch vernarben lassen.¶Wie Agonisten wirken:: Sie docken direkt am Dopaminrezeptor an und brauchen keine Umwandlung.¶Darreichung:: Rotigotin gibt es als Pflaster, Apomorphin als Spritze oder Pumpe.
+s 551686
++ parkinson | Sicheres Schlafzimmer
+t Praktisch:: Waffen, Glas und andere gefährliche Dinge weg vom Bett. Auch der Mensch daneben muss geschützt sein.¶Weitere frühe Zeichen:: Verstopfung, schlechtes Riechen und Depression, oft Jahre vor dem Zittern.¶Auslöser:: Manche Antidepressiva können die Störung verstärken.¶Merke:: Wer im Traum kämpft, gehört neurologisch untersucht.
+s 470193 534239
++ migraene | Welches Mittel wirkt gut belegt
+t Klinik:: 4 bis 72 Stunden, meist einseitig und pochend, schlimmer beim Treppensteigen, mit Übelkeit, Licht- und Lärmscheu.¶Mechanismus:: Gereizte Fasern des Trigeminus setzen CGRP frei. Das weitet Gefäße der Hirnhaut und macht Schmerz.¶Merke:: Früh und in voller Dosis nehmen.
+s 560787
++ migraene | Welche Analgetika sollen bei Migräne
+t Warum keine Opioide:: Sie machen abhängig, verstärken die Übelkeit und führen schon ab zehn Tagen im Monat zu Dauerkopfschmerz.¶Zusätzlich hilft:: Dunkler, ruhiger Raum, kaltes Tuch, Schlaf.¶Merke:: Opioid bei Migräne ist fast immer falsch.
+s 538150
++ migraene | Bei welcher Vorerkrankung
+t Normal bei Triptanen:: Enge in Brust und Hals, Kribbeln und Wärme kommen vor und sind meist harmlos.¶Wen man fragt:: Nach Rauchen, Bluthochdruck, Diabetes und Herzinfarkten in der Familie.¶Alternativen:: Lasmiditan oder Rimegepant, denn sie verengen keine Gefäße.
+s 560787 554507
++ migraene | Wann wirkt ein Triptan
+t Was die Aura ist:: Eine Welle verminderter Aktivität wandert langsam über die Hirnrinde.¶Klinik:: Zackige Lichter oder blinde Flecken, danach Kribbeln oder Sprachstörung. Sie wächst langsam und dauert höchstens etwa eine Stunde.¶Nicht verwechseln:: Beim Schlaganfall ist alles schlagartig da.
+s 560787 554611
++ migraene | Ab wie vielen Triptan-Tagen
+t Wer gefährdet ist:: Etwa 80 % der Betroffenen haben als Grundkrankheit eine Migräne.¶Ausweg:: Die Mittel absetzen und zugleich vorbeugen. In den ersten Tagen wird es oft schlimmer.¶Praktisch:: Ein Kopfschmerzkalender zeigt, wo man steht.¶Merke:: 10 Tage Triptane, 15 Tage einfache Mittel.
+s 538150
++ migraene | Wie lange darf man nach Lasmiditan
+t Mechanismus:: Es wirkt auf den Rezeptor 5-HT1F. Triptane wirken auf 1B und 1D, und 1B verengt Gefäße.¶Nebenwirkungen:: Schwindel, Müdigkeit, Kribbeln.¶Falle:: Man fühlt sich fit, ist es am Steuer aber nicht. Darum gelten die acht Stunden immer.
+s 560787
++ migraene | Blutdruckmittel gegen Migräne
+t Ziel:: Halb so viele Anfallstage. Ob es wirkt, sieht man erst nach etwa zwei bis drei Monaten.¶Ohne Tabletten:: Entspannung, Verhaltenstherapie, Biofeedback und Akupunktur.¶Auslöser:: Stress, Hormonschwankungen, ausgelassene Mahlzeiten, Schlafmangel.¶Nicht bei allen:: Betablocker passen nicht bei schwerem Asthma.
+s 560787 507873
++ ms | Was muss für die MS-Diagnose
+t Was MS ist:: Das Immunsystem greift im Gehirn und Rückenmark die Hüllen der Nerven an. Signale laufen langsamer oder gar nicht.¶Klinik:: Sehstörung, Kribbeln, Schwäche, Schwindel, Blasenprobleme, Müdigkeit.¶Merke:: Verschiedene Orte, verschiedene Zeiten, keine bessere Erklärung.
+s 499849
++ ms | Welcher Liquorbefund
+t Was dahintersteckt:: Abwehrzellen sind ins Gehirn eingewandert und bilden dort eigene Antikörper. Darum vergleicht man immer mit dem Blut.¶Sonst im Liquor:: Nur einzelne weiße Blutzellen, vor allem mononukleäre.¶Merke:: Banden nur im Liquor: Die Entzündung sitzt im Gehirn.
+s 499849
++ ms | Wie lange müssen Symptome mindestens
+t Uhthoff im Alltag:: Nach heißem Bad oder Sport sieht man schlechter. Beim Abkühlen wird es wieder gut.¶Lhermitte:: Kopf nach vorn beugen, und ein Stromschlag läuft den Rücken hinunter.¶Verlauf:: Schübe bilden sich ganz oder teilweise zurück.¶Merke:: 24 Stunden dauern, 30 Tage Abstand.
+s 499849
++ ms | Therapie des akuten MS-Schubs
+t Was es bringt:: Der Schub klingt schneller ab. Den langen Verlauf ändert Kortison nicht.¶Nebenwirkungen:: Schlaflosigkeit, Unruhe, hoher Zucker, Magenbeschwerden.¶Danach:: Eine dauerhafte Immuntherapie soll neue Schübe verhindern.¶Merke:: Schub Kortison, Verlauf Immuntherapie.
+s 499849 557853
++ ms | Schweres Defizit bleibt
+t Mechanismus:: Man filtert Antikörper aus dem Blut, die die Entzündung antreiben.¶Beispiel:: Ein Auge bleibt nach dem Kortison fast blind, oder die Beine bleiben gelähmt.¶Risiken:: Der Blutdruck kann abfallen, und Infekte werden häufiger.
+s 532254 557827
++ ms | Primär progrediente MS
+t Klinik:: Oft wird über Jahre das Gehen schlechter, mit steifen Beinen. Schübe fehlen.¶Mechanismus:: Ocrelizumab trifft CD20 auf B-Zellen.¶Vorher prüfen:: Hepatitis B, denn sie kann wieder aufflammen.¶Sekundär progredient:: So heißt es, wenn nach Jahren mit Schüben die Verschlechterung schleichend weitergeht.
+s 499849 547750
++ ms | Welche Region kam
+t Klinik am Sehnerv:: Ein Auge sieht in Tagen schlechter, Farben wirken blass, und das Bewegen tut weh. Meist bessert es sich in Wochen bis Monaten.¶Untersuchung:: Beim Wechsel der Lampe weitet sich die Pupille des kranken Auges (RAPD).¶Merke:: Fünf Orte, der Sehnerv ist neu.
+s 557853
++ ms | Nicht jede Optikusneuritis
+t Was für NMOSD spricht:: Beide Augen, starker Sehverlust, Entzündung im Rückenmark, unstillbarer Schluckauf oder Erbrechen.¶Falle:: Manche MS-Mittel verschlechtern eine NMOSD. Darum testet man vorher die Antikörper.¶Merke:: Aquaporin-4 und MOG im Blut bestimmen.
+s 557853 572108

@@ -1,633 +1,633 @@
 @ neuro
 ## demenz | Demenz
 ? 1 | Was ist die häufigste Ursache einer Demenz? | Alzheimer-Krankheit | Parkinson-Krankheit | Zu wenig Schlaf
-w Oft kommen Gefäßschäden noch dazu.
-t Demenz heißt: Das Denken lässt so stark nach, dass der Alltag nicht mehr klappt. Alzheimer ist die häufigste Form.¶Oft findet man mehrere Ursachen zugleich, am häufigsten Alzheimer und kranke Gefäße.
+w Sie steckt am häufigsten dahinter, oft zusammen mit Gefäßschäden.
+t Was es ist:: Demenz heißt: Das Denken lässt so stark nach, dass der Alltag nicht mehr klappt. Alzheimer ist die häufigste Form.¶Mischformen:: Oft findet man mehrere Ursachen zugleich, am häufigsten Alzheimer und kranke Gefäße.¶Alter:: Ab 65 verdoppelt sich die Häufigkeit von Alzheimer etwa alle fünf Jahre.¶Vaskuläre Demenz:: Sie entsteht durch Durchblutungsstörungen wie Schlaganfälle und wird oft stufenweise schlechter. Risiko: Bluthochdruck, Diabetes, hohes Cholesterin, Rauchen.¶Testen:: Der Montreal-Test (MoCA) dauert etwa zehn Minuten und findet auch leichte Störungen.¶Merke:: Alzheimer schleicht, vaskulär springt.
 d { p: ['Alzheimer', 'Gefäße', 'Lewy-Körper', 'Frontotemporal'], h: 0 }
 s 499922 557444
 ! 499922 most common&dementia ;; 557444 coexistent
 ? 1 | Was fällt bei Alzheimer meist als Erstes auf? | Neues wird sofort vergessen | Man kann nicht mehr laufen | Man sieht doppelt
-w Alte Erinnerungen bleiben länger erhalten.
-t Die Krankheit beginnt oft in Hirnteilen für das Kurzzeitgedächtnis, wie dem Hippocampus. Man stellt dieselbe Frage mehrmals.¶Später leiden Sprache, Orientierung und Alltag.
+w Das Kurzzeitgedächtnis leidet zuerst, alte Erinnerungen bleiben länger.
+t Beginn:: Die Krankheit beginnt oft in Hirnteilen für das Kurzzeitgedächtnis, wie dem Hippocampus. Man stellt dieselbe Frage mehrmals.¶Verlauf:: Später leiden Sprache, Orientierung und Alltag.¶Später kommen dazu:: Rückzug, Teilnahmslosigkeit, Unruhe, Wahn und Weglaufen.¶Botenstoff:: Es sterben vor allem Zellen, die Acetylcholin herstellen. Darum gibt man Hemmstoffe der Cholinesterase: Donepezil, Rivastigmin oder Galantamin. Dazu kommt später Memantin.¶Vorsicht:: Medikamente, die Acetylcholin blockieren, machen das Denken schlechter.
 d { s: ['Hippocampus', 'Neues fehlt', 'Alltag fehlt'], h: 1 }
 s 499922
 ! 499922 hippocamp|temporal ;; 499922 short-term|recent|episodic ;; 499922 language|orient
 ? 2 | Welche zwei Eiweiße lagern sich bei Alzheimer im Gehirn ab? | Amyloid und Tau | Aktin und Myosin | Albumin und Globulin
-w Amyloid außen als Plaques, Tau innen als Bündel.
-t Amyloid-Beta klumpt zwischen den Nervenzellen. Tau bildet verdrehte Fäden in den Zellen.¶Beide sieht man heute im Nervenwasser oder in der PET.
+w Amyloid liegt außen als Plaques, Tau innen als verdrehte Bündel.
+t Die zwei Eiweiße:: Amyloid-Beta klumpt zwischen den Nervenzellen. Tau bildet verdrehte Fäden in den Zellen.¶Nachweis:: Beide sieht man heute im Nervenwasser oder in der PET.¶Im Nervenwasser:: Amyloid-Beta 42 ist niedrig, weil es im Gehirn hängen bleibt. Tau ist im Verhältnis dazu hoch.¶Zeitlich:: Die Ablagerungen beginnen Jahre vor den ersten Beschwerden.¶Folgen:: Verbindungen zwischen Nervenzellen gehen verloren, vor allem dort, wo Acetylcholin gebildet wird.¶Merke:: Amyloid außen, Tau innen.
 d { z: [['Amyloid', 'zwischen Zellen', 1], ['Tau', 'in Zellen']] }
 s 499922
 ! 499922 accumulation of A ;; 499922 tangles ;; 499922 (CSF|cerebrospinal)&(PET|tau)
 ? 2 | Demenz: Welche behandelbaren Ursachen sucht man im Blut? | B12-Mangel und Schilddrüse | Hoher Harnsäurewert | Blutgruppe und Rhesusfaktor
-w Beides gehört zu jeder ersten Untersuchung.
-t Dazu kommen Folsäure, Blutbild und Leberwerte. Ein Bild vom Kopf zeigt Tumor, Blutung oder zu viel Hirnwasser.¶Was man behandeln kann, darf man nicht übersehen.
+w Beide Mängel lassen sich behandeln und stören das Denken.
+t Basisprogramm:: Dazu kommen Folsäure, Blutbild und Leberwerte. Ein Bild vom Kopf zeigt Tumor, Blutung oder zu viel Hirnwasser.¶Wozu:: Was man behandeln kann, darf man nicht übersehen.¶Weitere Tests:: Je nach Verdacht auch Syphilis und HIV, seltener Nervenwasser oder Kupferwerte.¶Bild vom Kopf:: Es zeigt Gefäßschäden und wo das Gehirn geschrumpft ist.¶Auch daran denken:: Eine Depression kann wie eine Demenz aussehen. Das heißt Pseudodemenz und bessert sich mit der Behandlung.
 d { p: ['Vitamin B12', 'TSH', 'Bild vom Kopf'], h: 0 }
 s 557444 499922
 ! 557444 Vitamin B12, folic acid ;; 557444 MRI
 ? 3 | Demenz, sieht Tiere, die nicht da sind, läuft wie bei Parkinson? | Lewy-Körper-Demenz | Alzheimer-Krankheit | Alkoholentzug
-w Die Klarheit schwankt von Tag zu Tag.
-t In den Nervenzellen klumpt Alpha-Synuclein. Viele Betroffene schlagen im Traum um sich.¶Vorsicht mit Neuroleptika: Sie können die Beweglichkeit stark verschlechtern.
+w Parkinson-Zeichen, Trugbilder und schwankende Wachheit gehören zusammen.
+t Was passiert:: In den Nervenzellen klumpt Alpha-Synuclein. Viele Betroffene schlagen im Traum um sich.¶Achtung:: Vorsicht mit Neuroleptika: Sie können die Beweglichkeit stark verschlechtern.¶Klinik:: Aufmerksamkeit und Planen leiden früh, das Gedächtnis oft erst später. Dazu kommen Stürze und Ohnmachten.¶Therapie:: Hemmstoffe der Cholinesterase wie Rivastigmin sind die Basis.¶Ein-Jahr-Regel:: Kommt die Demenz vor oder im ersten Jahr der Bewegungsstörung, ist es Lewy-Körper-Demenz. Kommt sie später, ist es Demenz bei Parkinson.
 d { p: ['Bilder sehen', 'Schwankungen', 'Parkinson-Zeichen'], h: 0 }
 s 482441
 ! 482441 visual hallucinations ;; 482441 alpha-synuclein ;; 482441 REM ;; 482441 (neuroleptic|antipsychotic) ;; 482441 fluctuat
 ? 3 | Klebender Gang, Urin läuft weg, vergesslich. Was ist behandelbar? | Normaldruckhydrozephalus | Alzheimer-Krankheit | Creutzfeldt-Jakob
-w Man leitet Hirnwasser ab.
-t Die Hirnkammern sind zu weit. Oft fällt zuerst der Gang auf: breit, kleine Schritte, die Füße kleben am Boden.¶Bessert sich das Gehen, nachdem man Nervenwasser abgelassen hat, spricht das für einen Shunt.
+w Zu viel Hirnwasser macht das, und man kann es ableiten.
+t Klinik:: Die Hirnkammern sind zu weit. Oft fällt zuerst der Gang auf: breit, kleine Schritte, die Füße kleben am Boden.¶Test:: Bessert sich das Gehen, nachdem man Nervenwasser abgelassen hat, spricht das für einen Shunt.¶Hakim-Trias:: Gangstörung, Denkstörung und Harninkontinenz.¶Druck:: Beim Einstich ist der Druck meist normal, daher der Name.¶Im Bild:: Die Kammern sind weit, die Furchen oben am Scheitel eng.¶Shunt:: Ein Schlauch leitet das Hirnwasser ab. Am besten bessert sich das Gehen, Zittern der Hände kaum.
 d { p: ['Gang', 'Blase', 'Gedächtnis'], h: 0, t: 'Hakim-Trias' }
 s 542247
 ! 542247 (hakim|triad) ;; 542247 magnetic|broad|wide-based ;; 542247 tap test ;; 542247 ventriculoperitoneal|shunt&improv
 ? 3 | Mit 57 immer taktloser und enthemmt, Gedächtnis noch gut? | Frontotemporale Demenz | Alzheimer-Krankheit | Lewy-Körper-Demenz
-w Stirn- und Schläfenlappen schrumpfen.
-t Hier ändern sich zuerst Verhalten oder Sprache. Gedächtnis und Rechnen bleiben am Anfang oft erhalten.¶Es ist eine häufige Demenz bei Menschen unter 65.
+w Stirn- und Schläfenlappen schrumpfen, das Gedächtnis hält länger.
+t Beginn:: Hier ändern sich zuerst Verhalten oder Sprache. Gedächtnis und Rechnen bleiben am Anfang oft erhalten.¶Häufigkeit:: Es ist eine häufige Demenz bei Menschen unter 65.¶Klinik:: Unpassende Bemerkungen, kein Antrieb, kein Mitgefühl, ständige Wiederholungen. Die Betroffenen selbst merken es oft nicht.¶Zweite Form:: Hier fällt zuerst die Sprache auf.¶Verwechslung:: Anfangs hält man es leicht für eine psychiatrische Krankheit.¶Merke:: Alzheimer vergisst, frontotemporal benimmt sich daneben.
 d { s: ['Stirnlappen', 'Verhalten', 'später Gedächtnis'], h: 1 }
 s 557444 559286
 ! 557444 atrophy in the frontal ;; 557444 younger than 65 ;; 559286 social conduct ;; 559286 relatively spared
 ? 4 | Unwillkürliches Tanzen der Arme, Vater auch krank. Welche Genveränderung? | CAG-Wiederholung | Fehlendes Chromosom | Defektes JAK2
-w Das heißt Huntington-Krankheit.
-t Im Huntingtin-Gen steht CAG zu oft hintereinander. Je länger die Kette, desto früher beginnt die Krankheit. Jedes Kind erbt sie mit 50 % Wahrscheinlichkeit.¶Der Nucleus caudatus schrumpft.
+w Das ist Huntington, ein vererbter Untergang von Nervenzellen.
+t Genetik:: Im Huntingtin-Gen steht CAG zu oft hintereinander. Je länger die Kette, desto früher beginnt die Krankheit. Jedes Kind erbt sie mit 50 % Wahrscheinlichkeit.¶Gehirn:: Der Nucleus caudatus schrumpft.¶Zahlen:: Ab 40 Wiederholungen bricht die Krankheit fast sicher aus. Man lebt danach im Mittel noch 15 bis 18 Jahre.¶Antizipation:: Von Generation zu Generation beginnt sie oft früher, vor allem bei Vererbung über den Vater.¶Klinik:: Reizbar und impulsiv wird man oft schon früh. Später werden die Bewegungen langsam und steif.¶Ernst nehmen:: Das Risiko für Suizid ist erhöht.
 d { b: [['gesund', 25, 'unter 27'], ['krank', 40, 'ab 40']], t: 'CAG-Kopien' }
 s 559166
 ! 559166 longer the CAG ;; 559166 (50%|autosomal dominant) ;; 559166 caudate ;; 559166 40
 ? 4 | Demenz binnen Monaten, Muskeln zucken. Woran denkst du? | Creutzfeldt-Jakob-Krankheit | Vaskuläre Demenz | Restless-Legs-Syndrom
-w Falsch gefaltete Prionen zerstören das Gehirn.
-t Ein Prion bringt gesunde Eiweiße dazu, sich ebenfalls falsch zu falten. Im MRT leuchten Rinde und Basalganglien.¶Es gibt keine Heilung.
+w Falsch gefaltete Prionen zerstören das Gehirn in wenigen Monaten.
+t Mechanismus:: Ein Prion bringt gesunde Eiweiße dazu, sich ebenfalls falsch zu falten. Im MRT leuchten Rinde und Basalganglien.¶Prognose:: Es gibt keine Heilung.¶Formen:: Etwa 85 % entstehen ohne erkennbaren Auslöser. Selten ist es vererbt oder durch einen Eingriff übertragen.¶Diagnose:: MRT, Hirnströme (EEG) mit regelmäßigen scharfen Wellen und das Eiweiß 14-3-3 im Nervenwasser.¶Zahlen:: Etwa 90 % sterben innerhalb eines Jahres.
 d { s: ['Prion', 'Kettenreaktion', 'Hirn löchrig'], h: 1 }
 s 507860
 ! 507860 myoclonus ;; 507860 fatal ;; 507860 misfold|conformation ;; 507860 MRI&(cortical|ribbon|basal|caudate)
 ? 5 | Neue Alzheimer-Antikörper: Was kontrolliert man im MRT? | Schwellung und kleine Blutungen | Ob der Hippocampus wächst | Ob Tau verschwindet
-w Diese Nebenwirkungen heißen ARIA.
-t Die Antikörper räumen Amyloid weg und bremsen die Krankheit etwas. Dabei können Gefäße undicht werden.¶Menschen mit zwei Kopien von APOE4 haben ein höheres Risiko dafür.
+w Sie können Gefäße undicht machen. Das heißt ARIA.
+t Wirkung:: Die Antikörper räumen Amyloid weg und bremsen die Krankheit etwas. Dabei können Gefäße undicht werden.¶Risiko:: Menschen mit zwei Kopien von APOE4 haben ein höheres Risiko dafür.¶Zwei Formen:: ARIA-E heißt Schwellung oder Flüssigkeit. ARIA-H heißt kleine Blutungen.¶Vorher testen:: Man bestimmt das APOE-Gen, bevor man beginnt.¶Für wen:: Lecanemab und Donanemab sind für den frühen Beginn gedacht, wenn Amyloid nachgewiesen ist.¶Merke:: Nur früh, nur mit Amyloid, immer mit MRT-Kontrollen.
 d { s: ['Antikörper', 'Amyloid weg', 'MRT-Kontrolle'], h: 2 }
 s 499922
 ! 499922 Amyloid-related imaging ;; 499922 (edema|hemorrhag) ;; 499922 (homozyg|ε4|e4|APOE)
 F Ein Gen, zwei Seiten | Die Variante APOE4 erhöht das Risiko für Alzheimer, die Variante APOE2 senkt es.
-t Das Gen baut ein Eiweiß, das Fette transportiert. Es ist der wichtigste erbliche Risikofaktor bei der späten Form.¶Es ist ein Risiko, kein Schicksal: Viele mit APOE4 erkranken nie.
+t Was es macht:: Das Gen baut ein Eiweiß, das Fette transportiert. Es ist der wichtigste erbliche Risikofaktor bei der späten Form.¶Einordnen:: Es ist ein Risiko, kein Schicksal: Viele mit APOE4 erkranken nie.¶Andere Gene:: Selten ist die Krankheit direkt vererbt und beginnt dann meist vor 65.¶Down-Syndrom:: Mit 40 haben fast alle Betroffenen die typischen Ablagerungen im Gehirn.¶Merke:: APOE 4 ist schlecht, APOE 2 schützt.
 s 499922
 ! 499922 allele carries the highest ;; 499922 most important genetic risk
 ## nervmuskel | Nerv & Muskel
 ? 1 | Abends hängen die Lider, morgens ist alles gut. Woran denkst du? | Myasthenia gravis | Schlaganfall | Bindehautentzündung
-w Die Muskeln ermüden bei Belastung.
-t Antikörper besetzen die Empfänger für Acetylcholin am Muskel. Das Signal kommt schwächer an, je öfter man ihn benutzt.¶Oft beginnt es an den Augen mit hängenden Lidern oder Doppelbildern.
+w Bei Myasthenie ermüden Muskeln durch Belastung und erholen sich in Ruhe.
+t Mechanismus:: Antikörper besetzen die Empfänger für Acetylcholin am Muskel. Das Signal kommt schwächer an, je öfter man ihn benutzt.¶Klinik:: Oft beginnt es an den Augen mit hängenden Lidern oder Doppelbildern.¶Weitere Zeichen:: Husten beim Schlucken, leise Stimme, Mühe beim Treppensteigen.¶Einfacher Test:: Ein Kühlbeutel auf dem Lid bessert das Hängen für kurze Zeit.¶Diagnose:: Antikörper im Blut und wiederholte Reizung des Nervs.¶Therapie:: Pyridostigmin hält Acetylcholin länger im Spalt. Reicht das nicht, dämpft man das Immunsystem.
 d { s: ['Antikörper', 'Rezeptor blockiert', 'Muskel ermüdet'], h: 1 }
 s 559331
 ! 559331 ptosis ;; 559331 acetylcholine receptor ;; 559331 fatig
 ? 1 | ALS: Was geht dabei kaputt? | Nervenzellen für Bewegung | Nervenzellen für Schmerz | Das Hören
-w Man wird schwächer, spürt aber normal.
-t ALS heißt amyotrophe Lateralsklerose. Die Zellen, die Muskeln steuern, sterben im Gehirn und im Rückenmark. Muskeln schwinden und zucken.¶Fühlen bleibt meist erhalten.
+w Motorische Nervenzellen sterben, das Fühlen bleibt meist normal.
+t Was passiert:: ALS heißt amyotrophe Lateralsklerose. Die Zellen, die Muskeln steuern, sterben im Gehirn und im Rückenmark. Muskeln schwinden und zucken.¶Was bleibt:: Fühlen bleibt meist erhalten.¶Beginn:: Oft wird zuerst eine Hand schwach. Manchmal beginnt es mit Sprechen und Schlucken.¶Denken:: 30 bis 50 % bekommen auch leichte Denkstörungen, manche eine frontotemporale Demenz.¶Gefahr:: Zwerchfell und Rippenmuskeln werden schwach. Daran versagt am Ende die Atmung.¶Hilfe:: Riluzol, Beatmung über Maske, Physio und Logopädie.
 d { s: ['Motoneuron stirbt', 'Muskel schwindet'], h: 0 }
 s 556151
 ! 556151 motor neuron ;; 556151 fasciculation ;; 556151 sensory&(normal|spared|preserv|absen)
 ? 2 | Erst Durchfall, dann Lähmung von den Beinen aufwärts. Was ist es? | Guillain-Barré-Syndrom | Multiple Sklerose | Bandscheibenvorfall
-w Die Reflexe sind schwach oder weg.
-t Nach einem Infekt, oft mit Campylobacter, greift das Immunsystem die Nervenhüllen an. Die Schwäche steigt in Tagen bis Wochen.¶Gefährlich wird es, wenn Atmung oder Herzrhythmus betroffen sind.
+w Nach einem Infekt greift das Immunsystem die Nerven an.
+t Mechanismus:: Nach einem Infekt, oft mit Campylobacter, greift das Immunsystem die Nervenhüllen an. Die Schwäche steigt in Tagen bis Wochen.¶Gefahr:: Gefährlich wird es, wenn Atmung oder Herzrhythmus betroffen sind.¶Zeitplan:: Es beginnt etwa zehn Tage nach dem Infekt. Der Tiefpunkt kommt meist in zwei Wochen, spätestens nach vier.¶Frühe Zeichen:: Kribbeln an Händen und Füßen und Rückenschmerzen. Die Reflexe fehlen.¶Diagnose:: Nervenwasser und Messung der Nervenleitung.¶Therapie:: Immunglobuline oder Plasmaaustausch.¶Merke:: Von unten nach oben, ohne Reflexe.
 d { s: ['Infekt', 'Nervenhülle angegriffen', 'Lähmung steigt'], h: 1 }
 s 532254
 ! 532254 campylobacter ;; 532254 ascending ;; 532254 reflexes|areflexia ;; 532254 respiratory failure|ventilation
 ? 2 | Myasthenia gravis: Welches Organ schaut man im CT an? | Den Thymus | Die Milz | Die Schilddrüse
-w Dort kann ein Tumor sitzen, das Thymom.
-t Im Thymus lernen Abwehrzellen, was eigen ist. Bei Myasthenie ist er oft vergrößert.¶Ein Thymom entfernt man. Auch ohne Tumor kann die Operation helfen.
+w Der Thymus liefert oft die Antikörper, manchmal sitzt dort ein Tumor.
+t Warum:: Im Thymus lernen Abwehrzellen, was eigen ist. Bei Myasthenie ist er oft vergrößert.¶Was man tut:: Ein Thymom entfernt man. Auch ohne Tumor kann die Operation helfen.¶Zahlen:: Etwa 10 % der Menschen mit Myasthenie haben ein Thymom.¶Woran man denkt:: Wer spät erkrankt, viele Antikörper gegen den Rezeptor oder ein Thymom hat, bekommt eher Schwäche am ganzen Körper.¶Merke:: Diagnose Myasthenie heißt immer: Brustkorb ansehen.
 d { s: ['Thymus', 'Antikörper', 'Operation hilft'], h: 0 }
 s 559331
 ! 559331 thymoma ;; 559331 thymectomy ;; 559331 hyperplasia
 ? 3 | Guillain-Barré-Syndrom: Was hilft NICHT? | Kortison | Immunglobuline | Plasmaaustausch
-w Die beiden anderen wirken gleich gut.
-t Immunglobuline gibt man über mehrere Tage in die Vene. Beim Plasmaaustausch filtert man die Antikörper heraus.¶Dazu überwacht man Atmung, Puls und Blutdruck.
+w Kortison bringt hier nichts und kann den Verlauf verschlechtern.
+t Was hilft:: Immunglobuline gibt man über mehrere Tage in die Vene. Beim Plasmaaustausch filtert man die Antikörper heraus.¶Überwachen:: Dazu überwacht man Atmung, Puls und Blutdruck.¶Welche Wahl:: Immunglobuline sind einfacher zu geben und werden besser vertragen.¶Wann beatmen:: Gefährdet ist, wer schnell schwächer wird, schlecht schluckt oder den Kopf nicht heben kann.¶Merke:: Viele Autoimmunkrankheiten bessern sich mit Kortison. Diese nicht.
 d { p: ['Immunglobuline', 'Plasmaaustausch', 'kein Kortison'], h: 2 }
 s 532254
 ! 532254 equally effective ;; 532254 steroid ;; 532254 continually monitored
 ? 3 | Nervenwasser bei Guillain-Barré: Was ist typisch? | Viel Eiweiß, normale Zellzahl | Viele Zellen, wenig Zucker | Viel Blut
-w Das heißt zytoalbuminäre Dissoziation.
-t Bei einer Hirnhautentzündung wären viele Zellen da. Hier steigt nur das Eiweiß.¶In der ersten Woche kann es noch normal sein.
+w Viel Eiweiß bei normaler Zellzahl heißt zytoalbuminäre Dissoziation.
+t Vergleich:: Bei einer Hirnhautentzündung wären viele Zellen da. Hier steigt nur das Eiweiß.¶Falle:: In der ersten Woche kann es noch normal sein.¶Warum Eiweiß:: Die Nervenwurzeln sind entzündet und werden undicht. Zellen kommen dabei kaum durch.¶Zahlen:: In der ersten Woche ist das Eiweiß bei etwa der Hälfte normal, nach zwei Wochen ist es bei 70 bis 90 % erhöht.¶Weiterer Test:: Die Nervenleitung ist verlangsamt oder blockiert, am Anfang manchmal noch normal.
 d { b: [['Eiweiß', 90, 'hoch'], ['Zellen', 10, 'normal']] }
 s 532254
 ! 532254 albuminocytolog|cytoalbumin ;; 532254 first week|early&(normal|protein)
 ? 3 | Gelähmte Muskeln zucken, und die Reflexe sind lebhaft. Woran denken? | ALS | Guillain-Barré-Syndrom | Myasthenia gravis
-w Erstes und zweites Motoneuron sind krank.
-t Zucken und Muskelschwund zeigen das zweite Motoneuron. Lebhafte Reflexe und Spastik zeigen das erste.¶Beides zusammen, ohne Gefühlsstörung, ist typisch für ALS.
+w Erstes und zweites Motoneuron sind zugleich krank, typisch für ALS.
+t Zwei Neurone:: Zucken und Muskelschwund zeigen das zweite Motoneuron. Lebhafte Reflexe und Spastik zeigen das erste.¶Typisch:: Beides zusammen, ohne Gefühlsstörung, ist typisch für ALS.¶Zum Lernen:: Erstes Motoneuron: steif, lebhafte Reflexe, Babinski. Zweites Motoneuron: schlaff, dünn, zuckend.¶Verlauf:: Etwa 30 % leben noch nach fünf Jahren, etwa 10 % nach zehn.¶Therapie:: Riluzol bremst das Glutamat. Bei Spastik helfen Tabletten oder Botulinumtoxin.
 d { z: [['1. Motoneuron', 'Reflexe lebhaft'], ['2. Motoneuron', 'Zucken, Schwund', 1]] }
-s 556151
+s 556151 537305
 ! 556151 (upper and lower|UMN|upper motor)&(lower|LMN) ;; 556151 hyperreflex|spastic
 ? 4 | Myasthenie, jetzt schwaches Schlucken und Atemnot. Was droht? | Myasthene Krise | Panikattacke | Asthmaanfall
-w Die Atemmuskeln können versagen.
-t Auslöser sind oft Infekte oder bestimmte Medikamente. Die Person gehört auf die Intensivstation.¶Dort hilft man mit Beatmung und mit Plasmaaustausch oder Immunglobulinen.
+w Bei einer myasthenen Krise können die Atemmuskeln versagen.
+t Auslöser:: Auslöser sind oft Infekte oder bestimmte Medikamente. Die Person gehört auf die Intensivstation.¶Therapie:: Dort hilft man mit Beatmung und mit Plasmaaustausch oder Immunglobulinen.¶Welche Medikamente:: Aminoglykoside, Fluorchinolone, Betablocker und Muskelrelaxanzien.¶Weitere Auslöser:: Operation, Hitze, Stress, Schwangerschaft.¶Woran erkennen:: Heisere Stimme, Verschlucken, immer schwächere Atmung.¶Merke:: Bei Myasthenie jedes neue Medikament vorher prüfen.
 d { s: ['Infekt', 'Atemmuskel schwach', 'Intensivstation'], h: 1 }
 s 559331
 ! 559331 crisis ;; 559331 (plasma|immunoglobulin) ;; 559331 infection|medications
 ? 4 | Schwäche bessert sich nach kurzem Anspannen. Was steckt oft dahinter? | Kleinzelliger Lungenkrebs | Schilddrüsenkrebs | Magengeschwür
-w Das heißt Lambert-Eaton-Syndrom.
-t Antikörper gegen den Tumor treffen auch die Kalziumkanäle der Nervenenden. Es kommt weniger Acetylcholin heraus.¶Bei Wiederholung sammelt sich Kalzium an, und die Kraft wird kurz besser.
+w Beim Lambert-Eaton-Syndrom steckt oft ein Lungentumor dahinter.
+t Mechanismus:: Antikörper gegen den Tumor treffen auch die Kalziumkanäle der Nervenenden. Es kommt weniger Acetylcholin heraus.¶Warum kurz besser:: Bei Wiederholung sammelt sich Kalzium an, und die Kraft wird kurz besser.¶Klinik:: Schwach sind vor allem Oberschenkel und Hüften. Dazu kommen Verstopfung und träge Pupillen. Die Reflexe sind schwach.¶Tumorsuche:: Findet man zuerst nichts, sucht man mindestens zwei Jahre lang alle drei bis sechs Monate weiter.¶Therapie:: Amifampridin verlängert den Reiz am Nervenende.¶Merke:: Myasthenie wird durch Üben schwächer, Lambert-Eaton kurz stärker.
 d { z: [['Myasthenie', 'wird schwächer'], ['Lambert-Eaton', 'wird besser', 1]] }
 s 507891
 ! 507891 small.cell ;; 507891 target voltage-gated ;; 507891 (exercise|facilitation|repetitive)
 ? 5 | Guillain-Barré-Variante: Doppelbilder, Ataxie, keine Reflexe. Name? | Miller-Fisher-Syndrom | Horner-Syndrom | Wallenberg-Syndrom
-w Der Antikörper heißt Anti-GQ1b.
-t Hier trifft es zuerst die Augenmuskeln, nicht die Beine. Dazu kommen ein unsicherer Gang und fehlende Reflexe.¶Den Antikörper findet man bei bis zu 90 % der Betroffenen.
+w Augen, Gleichgewicht und Reflexe fallen aus, die Kraft bleibt oft.
+t Klinik:: Hier trifft es zuerst die Augenmuskeln, nicht die Beine. Dazu kommen ein unsicherer Gang und fehlende Reflexe.¶Antikörper:: Den Antikörper findet man bei bis zu 90 % der Betroffenen.¶Warum die Augen:: Das Ziel GQ1b sitzt besonders dicht an den Augenmuskeln und Muskelspindeln.¶Verwandt:: Kommt eine Bewusstseinsstörung dazu, heißt es Bickerstaff-Enzephalitis.¶Merke:: Drei Dinge: Augenlähmung, Ataxie, keine Reflexe.
 d { p: ['Augenmuskeln', 'Ataxie', 'keine Reflexe'], h: 0 }
 s 532254
 ! 532254 miller.fisher ;; 532254 GQ1b
 F Große Unterschiede | Bei ALS überleben die meisten 3 bis 5 Jahre. Etwa jeder Zehnte lebt länger als zehn Jahre.
-t Am Anfang kann niemand sicher sagen, wie schnell es geht.¶Riluzol und eine Beatmung über Maske verlängern das Leben etwas.
+t Verlauf:: Am Anfang kann niemand sicher sagen, wie schnell es geht.¶Therapie:: Riluzol und eine Beatmung über Maske verlängern das Leben etwas.¶Zahlen:: Nach fünf Jahren leben noch etwa 30 %, nach zehn Jahren etwa 10 %.¶Riluzol:: Nach einem Jahr lebten damit in einer Studie 74 % statt 58 %.¶Was zählt:: Früh über Ernährungssonde, Beatmung und eigene Wünsche sprechen.
 s 556151
 ! 556151 3 to 5 years ;; 556151 10% ten ;; 556151 riluzole ;; 556151 NIV
 ## hirnblutung | Blutung & Hirndruck
 ? 1 | Schlagartig der schlimmste Kopfschmerz des Lebens. Was befürchtest du? | Blutung unter der Hirnhaut | Verspannten Nacken | Zu wenig Kaffee
-w Das heißt Subarachnoidalblutung.
-t Meist ist eine ausgesackte Hirnarterie gerissen, ein Aneurysma. Dazu kommen Erbrechen, steifer Nacken oder Bewusstlosigkeit.¶Das ist ein Fall für die 112.
+w Plötzlicher Vernichtungskopfschmerz: an eine Subarachnoidalblutung denken.
+t Ursache:: Meist ist eine ausgesackte Hirnarterie gerissen, ein Aneurysma. Dazu kommen Erbrechen, steifer Nacken oder Bewusstlosigkeit.¶Handeln:: Das ist ein Fall für die 112.¶Risiko:: Rauchen, Bluthochdruck, viel Alkohol und Fälle in der Familie.¶Nacken:: Steif wird er oft erst nach etwa sechs Stunden.¶Warnblutung:: Manchmal blutet es schon vorher ein wenig, mit plötzlichem Kopfschmerz.¶Therapie:: Blutdruck senken und das Aneurysma mit Clip oder Spirale verschließen.
 d { s: ['Aneurysma', 'reißt', 'Donnerschlag'], h: 2 }
 s 518975
 ! 518975 worst|thunderclap ;; 518975 85% ;; 518975 neck stiffness|nuchal|meningism
 ? 1 | Verdacht auf Hirnblutung: Welche Untersuchung ist am schnellsten? | CT ohne Kontrastmittel | MRT mit Kontrastmittel | Röntgen vom Schädel
-w Frisches Blut leuchtet darin hell.
-t Ein CT dauert nur Minuten. Es zeigt auch, ob Blut das Gehirn verdrängt.¶Danach sucht man mit Kontrastmittel nach der Ursache.
+w Es dauert nur Minuten, und frisches Blut leuchtet hell.
+t Vorteile:: Ein CT dauert nur Minuten. Es zeigt auch, ob Blut das Gehirn verdrängt.¶Danach:: Danach sucht man mit Kontrastmittel nach der Ursache.¶Ursachen:: Bluthochdruck schädigt kleine Arterien tief im Gehirn. Im Alter lagert sich auch Amyloid in Gefäßen ab. Dazu kommen Blutverdünner.¶Therapie:: Blutdruck auf etwa 140 senken, Gerinnung wiederherstellen, manchmal operieren.¶Zahlen:: 15 bis 30 % aller Schlaganfälle sind Blutungen. Daran sterben 30 bis 40 %.
 d { s: ['CT', 'Blut ist hell', 'Ursache suchen'], h: 1 }
 s 441958 518982
 ! 441958 noncontrast ;; 518982 hyperdense ;; 441958 CT angiography|CTA
 ? 2 | Schlag auf die Schläfe, kurz wach und klar, dann bewusstlos? | Epidurales Hämatom | Subdurales Hämatom | Migräne mit Aura
-w Meist blutet die mittlere Hirnhautarterie.
-t Das Blut sammelt sich zwischen Knochen und harter Hirnhaut. Im CT sieht es aus wie eine Linse.¶Das freie Intervall täuscht. Wächst die Blutung, muss man schnell operieren.
+w Eine Arterie blutet, meist nach einem Bruch an der Schläfe.
+t Wo:: Das Blut sammelt sich zwischen Knochen und harter Hirnhaut. Im CT sieht es aus wie eine Linse.¶Falle:: Das freie Intervall täuscht. Wächst die Blutung, muss man schnell operieren.¶Im CT:: Die Linse endet an den Schädelnähten, weil die Hirnhaut dort festhängt.¶Zahlen:: Bei etwa 75 % ist auch der Schädel gebrochen.¶Nicht verlassen:: Das wache Intervall fehlt oft. Manche sind von Anfang an bewusstlos, andere nie.¶Merke:: Epidural ist Arterie und Linse, subdural ist Vene und Sichel.
 d { s: ['Schlag', 'kurz klar', 'bewusstlos'], h: 1 }
 s 518982
 ! 518982 lucid ;; 518982 lentiform ;; 518982 middle meningeal ;; 518982 surg
 ? 2 | Oma stürzte vor Wochen, wird jetzt immer verwirrter. Verdacht? | Chronisches Subduralhämatom | Epidurales Hämatom | Hirnhautentzündung
-w Gerissene Brückenvenen bluten langsam nach.
-t Im Alter schrumpft das Gehirn, und die Venen zur Hirnhaut sind gespannt. Ein kleiner Stoß reicht. Im CT sieht man eine Sichel.¶Blutverdünner erhöhen das Risiko. Oft hilft ein kleines Bohrloch.
+w Gerissene Brückenvenen bluten langsam, Wochen nach einem kleinen Sturz.
+t Mechanismus:: Im Alter schrumpft das Gehirn, und die Venen zur Hirnhaut sind gespannt. Ein kleiner Stoß reicht. Im CT sieht man eine Sichel.¶Therapie:: Blutverdünner erhöhen das Risiko. Oft hilft ein kleines Bohrloch.¶Klinik:: Kopfschmerz, Verwirrung, unsicherer Gang, manchmal Schwäche einer Seite.¶Farbe im CT:: Frisches Blut ist hell, altes dunkler. Chronisch heißt es ab etwa drei Wochen.¶Im Bild:: Die Sichel läuft über die Schädelnähte hinweg.¶Merke:: Neue Verwirrung nach Sturz: CT, auch wenn er lange her ist.
 d { z: [['epidural', 'Linse'], ['subdural', 'Sichel', 1]] }
 s 532970
 ! 532970 bridging ;; 532970 crescent ;; 532970 older adults ;; 532970 burr ;; 532970 anticoag|antithromb
 ? 3 | Blutdruck hoch, Puls langsam, Atmung unregelmäßig. Was droht? | Hirnstamm wird eingeklemmt | Schock durch Unterzucker | Hitzschlag
-w Das heißt Cushing-Trias.
-t Steigt der Druck im Kopf, kommt weniger Blut ins Gehirn. Der Körper hebt den Blutdruck, und der Puls wird langsam.¶Man lagert den Kopf hoch, gibt Mannitol und sucht sofort die Ursache.
+w Das ist die Cushing-Trias: Der Hirnstamm steht unter Druck.
+t Mechanismus:: Steigt der Druck im Kopf, kommt weniger Blut ins Gehirn. Der Körper hebt den Blutdruck, und der Puls wird langsam.¶Sofort:: Man lagert den Kopf hoch, gibt Mannitol und sucht sofort die Ursache.¶Formel:: Hirndurchblutungsdruck ist Blutdruck im Mittel minus Hirndruck.¶Warum es kippt:: Der Schädel gibt nicht nach. Wird eines größer, müssen Blut oder Hirnwasser weichen. Ist der Platz weg, steigt der Druck steil.¶Lagerung:: Kopf etwa 30 Grad hoch, damit das Blut aus den Venen abfließt.¶Merke:: Druck hoch, Puls runter, Atmung wirr.
 d { p: ['Blutdruck ↑', 'Puls ↓', 'Atmung gestört'], h: 0, t: 'Cushing-Trias' }
 s 482119
 ! 482119 cushing ;; 482119 mannitol ;; 482119 head&(elevat|30)
 ? 3 | Kopfschmerz beim Aufwachen, Erbrechen, unscharfe Sehnervpapille? | Hoher Hirndruck | Niedriger Blutdruck | Grüner Star
-w Die geschwollene Papille heißt Stauungspapille.
-t Im Liegen steigt der Druck im Kopf. Darum ist es morgens oft am schlimmsten.¶Vor einer Lumbalpunktion macht man dann erst ein Bild. Sonst kann das Gehirn eingeklemmt werden.
+w Hoher Hirndruck lässt den Sehnerv am Augenhintergrund anschwellen.
+t Warum morgens:: Im Liegen steigt der Druck im Kopf. Darum ist es morgens oft am schlimmsten.¶Vorsicht:: Vor einer Lumbalpunktion macht man dann erst ein Bild. Sonst kann das Gehirn eingeklemmt werden.¶Ursachen:: Tumor, Blutung, gestauter Abfluss von Hirnwasser, Thrombose der Hirnvenen.¶Weitere Zeichen:: Schmerz beim Pressen, Doppelbilder, Krampfanfälle, verändertes Wesen.¶Normalwert:: Im Liegen etwa 7 bis 15 mmHg.¶Warum die Papille:: Hirnwasser umspült auch den Sehnerv und gibt den Druck weiter.
 d { p: ['morgens', 'Erbrechen', 'Stauungspapille'], h: 2 }
 s 482119 554510 557553
 ! 482119 papilledema ;; 554510 worse in the morning ;; 557553 should be obtained before
 ? 3 | Nimmt die Pille, seit Tagen Kopfschmerz, jetzt ein Krampfanfall? | Sinusvenenthrombose | Migräne | Trigeminusneuralgie
-w Ein Gerinnsel verstopft die Abflussvenen im Kopf.
-t Das Blut staut sich, der Druck steigt, und manchmal blutet es sogar. Ein CT oder MRT mit Venendarstellung zeigt es.¶Man gibt trotzdem Heparin, auch wenn es ins Gehirn geblutet hat.
+w Ein Gerinnsel verstopft die Venen, die das Gehirn entwässern.
+t Diagnose:: Das Blut staut sich, der Druck steigt, und manchmal blutet es sogar. Ein CT oder MRT mit Venendarstellung zeigt es.¶Therapie:: Man gibt trotzdem Heparin, auch wenn es ins Gehirn geblutet hat.¶Risiko:: Pille, Schwangerschaft, Wochenbett und angeborene Gerinnungsstörungen. Frauen trifft es etwa dreimal so oft.¶Klinik:: Kopfschmerz bei 80 bis 90 %, Krampfanfälle bei 20 bis 40 %. Der Schmerz baut sich oft über Tage auf.¶Danach:: Tabletten zur Blutverdünnung über Monate.¶Merke:: Blutung im Kopf und trotzdem Heparin: Hier ist es richtig.
 d { s: ['Vene zu', 'Stau', 'Anfall'], h: 0 }
 s 459315
 ! 459315 oral contraceptive ;; 459315 heparin&including ;; 459315 seizure ;; 459315 venography
 ? 4 | Donnerschlag-Kopfschmerz, CT normal. Was kommt jetzt? | Lumbalpunktion | Entlassung | Betablocker
-w Altes Blut färbt das Nervenwasser gelb.
-t Das heißt Xanthochromie. Es dauert etwa 12 Stunden, bis sie sicher da ist. Je später das CT, desto eher übersieht es eine kleine Blutung.¶Alternativ sucht man das Aneurysma mit einer CT-Angiografie.
+w Die Punktion findet Blut, das im CT nicht zu sehen ist.
+t Xanthochromie:: Das heißt Xanthochromie. Es dauert etwa 12 Stunden, bis sie sicher da ist. Je später das CT, desto eher übersieht es eine kleine Blutung.¶Alternative:: Alternativ sucht man das Aneurysma mit einer CT-Angiografie.¶Warum gelb:: Rote Blutkörperchen zerfallen, aus Hämoglobin wird Bilirubin.¶Zahlen:: Bei etwa 3 % mit normalem CT fand man in Studien doch noch Blut.¶Innerhalb von sechs Stunden:: Dann ist das CT am sichersten. Danach lässt es nach.
 d { s: ['CT normal', 'Punktion', 'gelb = Blutung'], h: 1 }
 s 518975
 ! 518975 xanthochrom ;; 518975 lumbar puncture ;; 518975 (sensitiv|normal)&CT
 ? 4 | Tage nach geplatztem Aneurysma: neue Lähmung. Was steckt dahinter? | Krampf der Hirngefäße | Neuer Hirntumor | Muskelkater
-w Nimodipin soll davor schützen.
-t Das Blut um die Arterien reizt sie. Sie ziehen sich zusammen, meist nach Tag 3 und am stärksten um Tag 5 bis 7, und das Gehirn bekommt zu wenig Blut.¶Darum überwacht man die Menschen lange auf der Intensivstation.
+w Verkrampfte Hirngefäße. Nimodipin soll vor den Folgen schützen.
+t Mechanismus:: Das Blut um die Arterien reizt sie. Sie ziehen sich zusammen, meist nach Tag 3 und am stärksten um Tag 5 bis 7, und das Gehirn bekommt zu wenig Blut.¶Überwachen:: Darum überwacht man die Menschen lange auf der Intensivstation.¶Nimodipin:: Man gibt es bis etwa Tag 21. Es verbessert die Erholung.¶Weitere Folgen:: Nachblutung, gestautes Hirnwasser und Krampfanfälle.¶Merke:: Erst die Blutung, dann der Krampf, der einen Schlaganfall machen kann.
 d { l: [['Tag 0', 'Blutung'], ['Tag 5–7', 'Vasospasmus', 1]] }
-s 518975
+s 518975 441958
 ! 518975 peaks on the fifth ;; 518975 nimodipine
 ? 5 | Glioblastom operiert. Welches Medikament kommt zur Bestrahlung dazu? | Temozolomid | Methotrexat | Imatinib
-w Das heißt Stupp-Schema.
-t Das Glioblastom ist der häufigste bösartige Hirntumor bei Erwachsenen. Er wächst in gesundes Gewebe hinein, darum bleibt immer etwas zurück.¶Trotz Behandlung überlebt man im Mittel nur etwa 15 Monate.
+w Bestrahlung plus Temozolomid nach der Operation ist Standard.
+t Was es ist:: Das Glioblastom ist der häufigste bösartige Hirntumor bei Erwachsenen. Er wächst in gesundes Gewebe hinein, darum bleibt immer etwas zurück.¶Prognose:: Trotz Behandlung überlebt man im Mittel nur etwa 15 Monate.¶Beschwerden:: Kopfschmerz, erster Krampfanfall, verändertes Wesen, Schwäche oder Sprachstörung.¶Im MRT:: Ein leuchtender Ring, in der Mitte abgestorbenes Gewebe, außen Schwellung.¶Im Labor:: Man bestimmt am Tumor IDH und MGMT. Das Glioblastom hat meist normales IDH.
 d { l: [['zuerst', 'Operation'], ['dann', 'Strahlen + Temozolomid', 1]] }
 s 558954
 ! 558954 stupp ;; 558954 most common primary ;; 558954 15 months ;; 558954 infiltrat
 F 85 von 100 | So oft steckt hinter einer Subarachnoidalblutung ohne Unfall ein gerissenes Aneurysma.
-t Die Aussackungen sitzen meist am Circulus Willisii, dem Gefäßring unter dem Gehirn.¶Man verschließt sie mit einem Clip von außen oder mit feinen Spiralen von innen.
+t Wo:: Die Aussackungen sitzen meist am Circulus Willisii, dem Gefäßring unter dem Gehirn.¶Therapie:: Man verschließt sie mit einem Clip von außen oder mit feinen Spiralen von innen.¶Die anderen 15 %:: Zum Beispiel Gefäßmissbildungen, Einrisse von Hirnarterien, Kokain und Gerinnungsstörungen.¶Clip oder Spirale:: Für den Clip öffnet man den Schädel. Die Spirale kommt über einen Katheter, dafür muss man länger kontrollieren.¶Prognose:: Fast die Hälfte stirbt innerhalb von 30 Tagen. Darum zählt jede Stunde.
 s 518975
 ! 518975 85% ;; 518975 circle of willis ;; 518975 clipping|coiling
 ## kopfnerven | Kopfschmerz spezial
 ? 1 | Dumpfer Druck wie ein Band um den Kopf. Welcher Kopfschmerz? | Spannungskopfschmerz | Clusterkopfschmerz | Migräne
-w Er ist der häufigste Kopfschmerz überhaupt.
-t Er drückt auf beiden Seiten, ist leicht bis mittel und wird beim Treppensteigen nicht schlimmer.¶Übelkeit gehört nicht dazu. Das spricht eher für Migräne.
+w Er drückt beidseits, ist häufig und meist harmlos.
+t Klinik:: Er drückt auf beiden Seiten, ist leicht bis mittel und wird beim Treppensteigen nicht schlimmer.¶Abgrenzen:: Übelkeit gehört nicht dazu. Das spricht eher für Migräne.¶Therapie:: Ibuprofen 400 mg oder Paracetamol 1.000 mg.¶Vorbeugen:: Bei sehr häufigen Schmerzen Entspannung, Bewegung und Amitriptylin.¶Falle:: Wer zu oft Schmerzmittel nimmt, bekommt davon Kopfschmerzen.¶Zahlen:: 46 bis 78 % aller Menschen haben ihn irgendwann im Leben.
 d { z: [['Spannung', 'beidseitig, drückt', 1], ['Migräne', 'pocht, Übelkeit']] }
 s 562274
 ! 562274 bilateral ;; 562274 (most common|prevalent) ;; 562274 nausea ;; 562274 (band|pressing|tighten)
 ? 1 | Blitzartige Schmerzen im Gesicht beim Zähneputzen. Was ist das? | Trigeminusneuralgie | Karies | Mandelentzündung
-w Schon leichte Berührung löst sie aus.
-t Der Schmerz dauert nur Sekunden bis zwei Minuten, kommt aber oft wieder. Meist trifft es Wange oder Kiefer auf einer Seite.¶Auslöser sind Kauen, Sprechen, Rasieren oder Wind.
+w Schon leichte Berührung löst die blitzartigen Schmerzen aus.
+t Klinik:: Der Schmerz dauert nur Sekunden bis zwei Minuten, kommt aber oft wieder. Meist trifft es Wange oder Kiefer auf einer Seite.¶Auslöser:: Auslöser sind Kauen, Sprechen, Rasieren oder Wind.¶Ursache:: Meist drückt eine Arterie auf den Nerv, kurz bevor er in die Brücke eintritt.¶Therapie:: Carbamazepin oder Oxcarbazepin. Reicht das nicht, polstert man in einer Operation den Nerv von der Arterie ab.¶Aufpassen:: Bei jungen Menschen denkt man auch an Multiple Sklerose.
 d { p: ['Kauen', 'Zähneputzen', 'Wind'], h: 1, t: 'Auslöser' }
 s 554486
 ! 554486 (brushing|chewing|shaving) ;; 554486 2 minutes|seconds ;; 554486 unilateral
 ? 2 | Nachts Schmerz um ein Auge, es tränt, man läuft umher. Was ist es? | Clusterkopfschmerz | Migräne | Spannungskopfschmerz
-w Bei Migräne liegt man lieber still im Dunkeln.
-t Die Anfälle dauern 15 Minuten bis drei Stunden und kommen oft zur selben Uhrzeit. Auge und Nase laufen auf derselben Seite.¶Wochen mit Anfällen wechseln mit Monaten Ruhe.
+w Die Unruhe ist typisch. Bei Migräne liegt man lieber still.
+t Klinik:: Die Anfälle dauern 15 Minuten bis drei Stunden und kommen oft zur selben Uhrzeit. Auge und Nase laufen auf derselben Seite.¶Rhythmus:: Wochen mit Anfällen wechseln mit Monaten Ruhe.¶Im Anfall:: Reiner Sauerstoff über eine Maske hilft mindestens 66 %. Dazu gibt es Triptane als Spritze oder Nasenspray.¶Vorbeugen:: Verapamil.¶Am Auge:: Es tränt und wird rot, die Nase ist verstopft, alles auf der Schmerzseite.
 d { b: [['ein Anfall', 60, '15–180 min']] }
 s 544241
 ! 544241 15 (to|and|minutes) ;; 544241 (lacrimation|tearing) ;; 544241 (restless|agitat|pace|pacing) ;; 544241 (remission|circadian)
 ? 2 | Clusteranfall: Was hilft über eine Maske? | Reiner Sauerstoff | Lachgas | Kortisonnebel
-w Oder Sumatriptan als Spritze.
-t Man atmet 100 % Sauerstoff mit hohem Fluss, etwa 15 Minuten lang. Tabletten wirken zu langsam.¶Zur Vorbeugung nimmt man Verapamil.
+w Oder Sumatriptan als Spritze, denn Tabletten wirken zu langsam.
+t Im Anfall:: Man atmet 100 % Sauerstoff mit hohem Fluss, etwa 15 Minuten lang. Tabletten wirken zu langsam.¶Vorbeugen:: Zur Vorbeugung nimmt man Verapamil.¶Zahlen:: Sauerstoff hilft mindestens 66 % der Betroffenen und hat keine Nebenwirkungen.¶Verapamil:: Es kann den Herzschlag verlangsamen und die Überleitung stören. Darum macht man EKGs.¶Meiden:: Alkohol kann in der Anfallszeit einen Anfall auslösen.¶Warum immer zur selben Zeit:: Der Hypothalamus, die innere Uhr, spielt mit.
 d { s: ['Anfall', 'O₂ 100 %', 'oft weg'], h: 1 }
 s 544241
 ! 544241 oxygen ;; 544241 sumatriptan ;; 544241 verapamil
 ? 3 | Trigeminusneuralgie: Welches Mittel nimmt man zuerst? | Carbamazepin | Ibuprofen | Morphin
-w Normale Schmerzmittel helfen kaum.
-t Es beruhigt überaktive Natriumkanäle im Nerv. Das Natrium im Blut kann dabei sinken, darum kontrolliert man es.¶Oft drückt eine kleine Arterie auf den Nerv. Hilft kein Mittel, kann man sie operativ wegpolstern.
+w Es beruhigt überaktive Nerven. Übliche Schmerzmittel helfen kaum.
+t Mechanismus:: Es beruhigt überaktive Natriumkanäle im Nerv. Das Natrium im Blut kann dabei sinken, darum kontrolliert man es.¶Ursache und OP:: Oft drückt eine kleine Arterie auf den Nerv. Hilft kein Mittel, kann man sie operativ wegpolstern.¶Nebenwirkungen:: Müdigkeit, Schwindel, Doppelbilder, Übelkeit.¶Alternative:: Oxcarbazepin wirkt ähnlich.¶Vorher testen:: Bei Menschen mit asiatischer Herkunft prüft man das Merkmal HLA-B*15:02. Es erhöht das Risiko für schwere Hautreaktionen.¶Merke:: Nervenschmerz braucht Nervenmittel.
 d { s: ['Arterie drückt', 'Nerv feuert', 'Carbamazepin bremst'], h: 2 }
 s 554486
 ! 554486 carbamazepine ;; 554486 microvascular decompression ;; 554486 (compress)&(artery|vessel|vascular)
 ? 3 | Junge Frau, Übergewicht, Kopfschmerz, Stauungspapille, MRT normal? | Idiopathischer Hirndruck | Hirntumor | Clusterkopfschmerz
-w Unbehandelt kann man blind werden.
-t Der Druck des Hirnwassers ist zu hoch, ohne Tumor oder Thrombose. Man misst ihn bei der Lumbalpunktion.¶Abnehmen hilft am meisten, dazu Acetazolamid.
+w Der Hirndruck ist ohne Tumor erhöht und bedroht das Sehen.
+t Diagnose:: Der Druck des Hirnwassers ist zu hoch, ohne Tumor oder Thrombose. Man misst ihn bei der Lumbalpunktion.¶Therapie:: Abnehmen hilft am meisten, dazu Acetazolamid.¶Klinik:: Kopfschmerz, Rauschen im Ohr im Takt des Pulses, kurze Verdunkelungen beim Sehen, Doppelbilder.¶Zahlen:: Der Druck liegt bei Erwachsenen über 25 cm Wassersäule.¶Auslöser:: Vitamin A, Retinoide und Tetrazykline können dasselbe Bild machen.¶Wenn das Sehen schwindet:: Shunt, Stent in der Hirnvene oder Schlitzen der Sehnervenhülle.
 d { s: ['Druck hoch', 'Sehnerv leidet', 'Acetazolamid'], h: 1 }
 s 536924
 ! 536924 weight loss ;; 536924 acetazolamide ;; 536924 (vision|visual) loss ;; 536924 opening pressure
 ? 3 | Fast jeden Tag Schmerztabletten, fast jeden Tag Kopfweh. Ursache? | Die Tabletten selbst | Zu wenig Tabletten | Schwache Augen
-w Triptane und Opioide schaffen das ab 10 Tagen im Monat.
-t Einfache Schmerzmittel wie Ibuprofen machen es ab etwa 15 Tagen im Monat. Das heißt Kopfschmerz durch Medikamentenübergebrauch.¶Man setzt sie ab. Danach wird es oft erst schlimmer, dann besser.
+w Zu viele Schmerzmittel machen selbst Kopfschmerzen.
+t Grenzen:: Einfache Schmerzmittel wie Ibuprofen machen es ab etwa 15 Tagen im Monat. Das heißt Kopfschmerz durch Medikamentenübergebrauch.¶Therapie:: Man setzt sie ab. Danach wird es oft erst schlimmer, dann besser.¶Wer betroffen ist:: Fast immer Menschen, die schon Migräne oder Spannungskopfschmerz haben. Aus gelegentlichen Schmerzen werden tägliche.¶Zusätzlich:: Ein vorbeugendes Mittel macht das Absetzen leichter.¶Merke:: Triptane höchstens an neun Tagen im Monat, einfache Mittel höchstens an 14.
 d { b: [['Triptan', 33, '≥ 10 Tage'], ['Ibuprofen', 50, '≥ 15 Tage']] }
 s 538150
 ! 538150 (10|15) (or more )?days ;; 538150 (withdraw|discontinu) ;; 538150 triptan
 ? 4 | Enge Pupille, hängendes Lid, kein Schwitzen auf einer Seite? | Horner-Syndrom | Okulomotoriusparese | Bell-Parese
-w Der Sympathikus zum Auge ist unterbrochen.
-t Er läuft einen langen Weg: Gehirn, Rückenmark, Lungenspitze, Halsschlagader, Auge. Überall kann etwas drücken.¶Mit neuem Halsschmerz denkt man an einen Riss der Halsschlagader, bei Rauchern an einen Tumor der Lungenspitze.
+w Lid, Pupille und Schweiß: Der Sympathikus zum Auge ist gestört.
+t Die Bahn:: Er läuft einen langen Weg: Gehirn, Rückenmark, Lungenspitze, Halsschlagader, Auge. Überall kann etwas drücken.¶Woran denken:: Mit neuem Halsschmerz denkt man an einen Riss der Halsschlagader, bei Rauchern an einen Tumor der Lungenspitze.¶Drei Stationen:: Erstes Neuron vom Hypothalamus bis C8 bis Th2, zweites über die Lungenspitze zum Halsganglion, drittes entlang der Halsschlagader zum Auge.¶Nur leicht hängend:: Das Lid hängt wenig, weil nur der kleine Müller-Muskel ausfällt.¶Angeboren:: Dann haben die Augen manchmal verschiedene Farben.¶Merke:: Horner mit Schmerzen: Gefäße am Hals ansehen.
 d { p: ['Miosis', 'Ptosis', 'kein Schwitzen'], h: 0 }
 s 500000
 ! 500000 miosis ;; 500000 carotid&dissection ;; 500000 (pancoast|apex|apical|superior sulcus) ;; 500000 anhidrosis
 ? 4 | Trigeminusneuralgie mit 28 auf beiden Seiten. Woran denkst du? | Multiple Sklerose | Zahnwurzelentzündung | Heuschnupfen
-w Eine Entzündung kann den Nerv im Hirnstamm treffen.
-t Die klassische Form trifft meist Menschen über 50 und nur eine Seite. Bei Jungen sucht man deshalb im MRT nach einer Ursache.¶Unter 40, beidseitig oder taube Haut: Das sind die Hinweise auf eine zweite Krankheit.
+w Jung und beidseitig passt zu einer Entzündung im Hirnstamm.
+t Klassisch:: Die klassische Form trifft meist Menschen über 50 und nur eine Seite. Bei Jungen sucht man deshalb im MRT nach einer Ursache.¶Warnzeichen:: Unter 40, beidseitig oder taube Haut: Das sind die Hinweise auf eine zweite Krankheit.¶Zahlen:: Bei 2 bis 4 % der Betroffenen steckt Multiple Sklerose dahinter.¶Mechanismus:: Der Kern des Nervs verliert seine Hülle. Dann springen Reize über.¶Nachfragen:: Gab es Schwäche, Kribbeln, Sehstörungen, Schwindel oder unsicheren Gang?¶Therapie:: Auch hier beginnt man mit Carbamazepin oder Oxcarbazepin.
 d { z: [['klassisch', 'über 50, eine Seite'], ['MS', 'jung, oft beide', 1]] }
 s 554486
 ! 554486 multiple sclerosis ;; 554486 bilateral ;; 554486 (50|older)
 ? 5 | Halbseitiger Dauerkopfschmerz mit tränendem Auge. Was wirkt immer? | Indometacin | Sauerstoff | Verapamil
-w Das heißt Hemicrania continua.
-t Sie sieht aus wie ein Cluster ohne Pause. Wirkt Indometacin nicht, ist es die falsche Diagnose.¶Es kann Magen, Blutdruck und Nieren schaden, darum nimmt man so wenig wie möglich.
+w Diese Hemicrania continua spricht vollständig auf Indometacin an.
+t Diagnose:: Sie sieht aus wie ein Cluster ohne Pause. Wirkt Indometacin nicht, ist es die falsche Diagnose.¶Vorsicht:: Es kann Magen, Blutdruck und Nieren schaden, darum nimmt man so wenig wie möglich.¶Kriterien:: Einseitiger Dauerschmerz über mehr als drei Monate, tränendes Auge oder Unruhe in den Spitzen und volle Wirkung von Indometacin.¶Unterschied zum Cluster:: Cluster kommt in Anfällen mit freien Stunden. Hier hört der Schmerz nie ganz auf.¶Merke:: Nur eine Seite, immer da: Indometacin versuchen.
 d { s: ['Dauerschmerz', 'Indometacin', 'weg'], h: 1 }
 s 557568
 ! 557568 indomethacin ;; 557568 (lacrimation|autonomic) ;; 557568 (continuous|persistent)
 F Das Gehirn spürt nichts | Es hat selbst keine Schmerzfühler. Kopfschmerz kommt aus Gefäßen, Hirnhaut, Muskeln und Nerven drumherum.
-t Werden diese Teile gedehnt, gedrückt oder gereizt, tut es weh.¶Darum tut bei einer Blutung die gereizte Hirnhaut weh und nicht das Gehirn selbst.
+t Was weh tut:: Werden diese Teile gedehnt, gedrückt oder gereizt, tut es weh.¶Beispiel:: Darum tut bei einer Blutung die gereizte Hirnhaut weh und nicht das Gehirn selbst.¶Primär:: Der Kopfschmerz ist selbst die Krankheit: Migräne, Spannung, Cluster.¶Sekundär:: Etwas anderes steckt dahinter: Blutung, Entzündung, Tumor, Hirnvenenthrombose.¶Warnzeichen:: Plötzlich und heftig, Fieber, Ausfälle, Krebs oder Immunschwäche, geschwollene Papille.
 s 554510
 ! 554510 lacks nociceptors ;; 554510 within these structures
 ## schwindel | Schwindel
 ? 1 | Umdrehen im Bett, alles dreht sich unter einer Minute. Was ist es? | Gutartiger Lagerungsschwindel | Schlaganfall im Hirnstamm | Niedriger Zucker
-w Kleine Kristalle sind im Innenohr verrutscht.
-t Sie rollen durch einen Bogengang und melden Bewegung, obwohl man still liegt. Geht es länger, denkt man an etwas anderes.¶Es ist die häufigste Ursache für Drehschwindel aus dem Ohr.
+w Kristalle sind im Innenohr verrutscht und melden falsche Bewegung.
+t Mechanismus:: Sie rollen durch einen Bogengang und melden Bewegung, obwohl man still liegt. Geht es länger, denkt man an etwas anderes.¶Häufigkeit:: Es ist die häufigste Ursache für Drehschwindel aus dem Ohr.¶Welcher Bogen:: Meist ist es der hintere, seltener der seitliche.¶Auslöser:: Oft keiner, manchmal ein Stoß gegen den Kopf. Am häufigsten beginnt es zwischen 40 und 70.¶Test:: Beim schnellen Hinlegen mit gedrehtem Kopf zucken und drehen sich die Augen.¶Merke:: Sekunden: Lagerung. Stunden: Menière. Tage: Neuritis.
 d { s: ['Kristall rutscht', 'Bogengang', 'Schwindel'], h: 0 }
 s 470308
 ! 470308 otoconia ;; 470308 most common vestibular ;; 470308 30 to 60 seconds
 ? 1 | Wo sitzt das Gleichgewichtsorgan? | Im Innenohr | Im Mittelohr | Im Stirnhirn
-w Drei Bogengänge und zwei Säckchen.
-t Die Bogengänge spüren Drehungen, die Säckchen spüren Beschleunigung und Schwerkraft.¶Das Gehirn vergleicht diese Signale mit den Augen und den Muskeln.
+w Drei Bogengänge und zwei Säckchen melden dem Gehirn jede Bewegung.
+t Aufgaben:: Die Bogengänge spüren Drehungen, die Säckchen spüren Beschleunigung und Schwerkraft.¶Zusammenspiel:: Das Gehirn vergleicht diese Signale mit den Augen und den Muskeln.¶Utriculus und Sacculus:: Der Utriculus misst waagerechte, der Sacculus senkrechte Bewegung.¶So wird gemessen:: Flüssigkeit biegt feine Härchen. In eine Richtung feuert die Zelle mehr, in die andere weniger.¶Klinik:: Rutschen Kristalle in einen Bogengang, dreht sich alles beim Umdrehen.
 d { p: ['3 Bogengänge', 'Utriculus', 'Sacculus'], h: 0 }
 s 532978
 ! 532978 semicircular ;; 532978 (utricle|saccule) ;; 532978 (linear|gravity)
 ? 2 | Lagerungsschwindel: Was hilft am schnellsten? | Drehmanöver nach Epley | Antibiotikum | Vier Wochen Bettruhe
-w So rollen die Kristalle wieder heraus.
-t Man dreht Kopf und Körper in festen Schritten. Oft reicht ein Mal.¶Vorher prüft man mit dem Dix-Hallpike-Manöver, welche Seite es ist. Dabei zucken die Augen kurz.
+w Das Manöver rollt die Kristalle aus dem Bogengang heraus.
+t Behandeln:: Man dreht Kopf und Körper in festen Schritten. Oft reicht ein Mal.¶Prüfen:: Vorher prüft man mit dem Dix-Hallpike-Manöver, welche Seite es ist. Dabei zucken die Augen kurz.¶So geht es:: Kopf 45 Grad zur kranken Seite drehen, schnell hinlegen, warten. Dann Kopf und Körper in Schritten zur anderen Seite, warten, aufsetzen.¶Alternative:: Das Manöver nach Sémont wirkt gleich gut.¶Medikamente:: Sie heilen den Lagerungsschwindel nicht, sie dämpfen nur.
 d { s: ['Dix-Hallpike', 'Epley', 'weg'], h: 1 }
 s 470308
 ! 470308 epley ;; 470308 dix.hallpike ;; 470308 nystagmus
 ? 2 | Schwindelanfall für Stunden, Ohrgeräusch, schlechter hören. Was ist es? | Morbus Menière | Lagerungsschwindel | Migräne
-w Im Innenohr staut sich Flüssigkeit.
-t Die Anfälle dauern 20 Minuten bis Stunden. Man hat Druck im Ohr und hört vor allem tiefe Töne schlechter.¶Über Jahre kann das Hören dauerhaft nachlassen.
+w Das ist Menière: Im Innenohr staut sich Flüssigkeit.
+t Klinik:: Die Anfälle dauern 20 Minuten bis Stunden. Man hat Druck im Ohr und hört vor allem tiefe Töne schlechter.¶Verlauf:: Über Jahre kann das Hören dauerhaft nachlassen.¶Vier Zeichen:: Schwindel, Hörverlust, Ohrgeräusch, Druck im Ohr.¶Auslöser:: Viel Salz, Koffein, Alkohol, Stress und Müdigkeit.¶Therapie:: Auslöser meiden, bei häufigen Anfällen Spritzen ins Mittelohr. Gentamicin wirkt stärker gegen den Schwindel, Kortison schont das Hören.¶Nicht verwechseln:: Unter 20 Minuten und nur beim Umdrehen ist es Lagerungsschwindel.
 d { p: ['Schwindel', 'Tinnitus', 'Hörverlust'], h: 2 }
 s 536955
 ! 536955 20 minutes ;; 536955 mid-frequency ;; 536955 (endolymph) ;; 536955 (fullness|tinnitus)
 ? 3 | Tagelang Dauerschwindel nach Infekt, Hören normal. Was ist es? | Neuritis vestibularis | Morbus Menière | Lagerungsschwindel
-w Der Gleichgewichtsnerv ist ausgefallen.
-t Die Augen schlagen in eine Richtung. Man kippt zur kranken Seite und erbricht.¶Früh wieder zu üben hilft dem Gehirn, sich umzustellen. Mittel gegen Schwindel nimmt man nur wenige Tage.
+w Der Gleichgewichtsnerv einer Seite fällt aus, das Hören bleibt.
+t Klinik:: Die Augen schlagen in eine Richtung. Man kippt zur kranken Seite und erbricht.¶Therapie:: Früh wieder zu üben hilft dem Gehirn, sich umzustellen. Mittel gegen Schwindel nimmt man nur wenige Tage.¶Verlauf:: Die ersten Tage sind am schlimmsten. Unsicherheit bei Bewegung kann Wochen oder Monate bleiben.¶Kortison:: Ob es hilft, ist nicht sicher.¶Übungen:: Den Kopf drehen und dabei ein Ziel ansehen, Stehen und Gehen trainieren.¶Nicht verwechseln:: Hört man schlechter, ist auch die Hörschnecke betroffen: Labyrinthitis.
 d { s: ['Nerv fällt aus', 'Tage Schwindel', 'Gehirn lernt um'], h: 1 }
 s 549866
 ! 549866 (days) ;; 549866 (vestibular rehabilitation|exercises) ;; 549866 (viral|infection) ;; 549866 hearing
 ? 3 | Plötzlich Schwindel, kann nicht allein sitzen, Doppelbilder. Was tun? | Sofort in die Stroke Unit | Epley-Manöver machen | Morgen zum HNO-Arzt
-w Es kann ein Schlaganfall im Kleinhirn sein.
-t Beim Ohrschwindel ist man unsicher, kann aber meist noch stehen. Doppelbilder, lallende Sprache oder ungeschickte Hände kommen vom Gehirn.¶Ein CT kann am Anfang normal sein.
+w Hier droht ein Schlaganfall im Kleinhirn oder Hirnstamm.
+t Unterscheiden:: Beim Ohrschwindel ist man unsicher, kann aber meist noch stehen. Doppelbilder, lallende Sprache oder ungeschickte Hände kommen vom Gehirn.¶Falle:: Ein CT kann am Anfang normal sein.¶Auch das MRT:: In den ersten 48 Stunden kann es den Schlaganfall noch übersehen.¶HINTS:: Drei Augentests am Bett helfen dann weiter: Kopfimpuls, Augenzucken, Schielen.¶Risiko:: Hohes Alter und Gefäßrisiken wie Bluthochdruck oder Diabetes.¶Merke:: Schwindel plus ein weiteres Zeichen vom Gehirn ist ein Notfall.
 d { p: ['Doppelbilder', 'Lallen', 'kann nicht sitzen'], h: 2, t: 'Alarmzeichen' }
 s 441861
 ! 441861 (diplopia|dysarthria) ;; 441861 (stroke|infarct) ;; 441861 (CT) ;; 441861 (gait|walk|stand|truncal)
 ? 4 | Dauerschwindel: Kopfimpulstest ist normal. Was heißt das? | Eher ein Schlaganfall | Eher ein Ohrproblem | Alles gesund
-w Beim kranken Ohr springt das Auge nach.
-t Man dreht den Kopf ruckartig, und die Person schaut auf deine Nase. Ist der Nerv ausgefallen, rutscht das Auge mit und muss zurückspringen.¶Der Test gehört zu HINTS, dazu kommen Augenzucken und Schielen.
+w Der Nerv im Ohr arbeitet also. Dann kommt es eher vom Gehirn.
+t Der Test:: Man dreht den Kopf ruckartig, und die Person schaut auf deine Nase. Ist der Nerv ausgefallen, rutscht das Auge mit und muss zurückspringen.¶HINTS:: Der Test gehört zu HINTS, dazu kommen Augenzucken und Schielen.¶Gefährlich ist:: Kopfimpuls normal, Augenzucken wechselt die Richtung oder ein Auge steht höher als das andere. Eines davon reicht.¶Nur bei Dauerschwindel:: Bei kurzen Anfällen sagt der Test nichts aus.¶Merke:: Ein krankhafter Kopfimpuls ist hier die gute Nachricht.
 d { z: [['auffällig', 'Ohr'], ['normal', 'Gehirn', 1]] }
 s 441861 549866
 ! 441861 (head impulse|HINTS) ;; 549866 (head impulse)&(central|normal|stroke) ;; 549866 skew
 ? 5 | Hörverlust und Gangunsicherheit auf einer Seite, langsam. Welcher Tumor? | Vestibularisschwannom | Hypophysenadenom | Glioblastom
-w Es wächst aus der Hülle des achten Hirnnervs.
-t Es ist gutartig, kann aber auf Hirnstamm und Gesichtsnerv drücken. Das MRT zeigt es im Kleinhirnbrückenwinkel.¶Tumoren auf beiden Seiten sprechen für Neurofibromatose Typ 2.
+w Es wächst langsam aus der Hülle des achten Hirnnervs.
+t Was es ist:: Es ist gutartig, kann aber auf Hirnstamm und Gesichtsnerv drücken. Das MRT zeigt es im Kleinhirnbrückenwinkel.¶Beidseitig:: Tumoren auf beiden Seiten sprechen für Neurofibromatose Typ 2.¶Klinik:: Schlechter hören ist meist das erste Zeichen, dazu Ohrgeräusch. Auch Schwindel, Kopfschmerz und ein taubes Gesicht kommen vor.¶Therapie:: Kleine Tumoren beobachtet man, größere operiert oder bestrahlt man gezielt.¶Zahlen:: Schwannome machen etwa 8 % der Tumoren im Kopf aus.¶Merke:: Einseitig schlechter hören: MRT.
 d { s: ['8. Hirnnerv', 'Schwannom', 'schlecht hören'], h: 1 }
 s 470177
 ! 470177 (cerebellopontine) ;; 470177 (neurofibromatosis) ;; 470177 (unilateral|asymmetric) ;; 470177 schwann
 F Nach dem Karussell | Die Flüssigkeit im Innenohr schwappt nach. Darum dreht sich die Welt, obwohl du schon stehst.
-t Sie ist träge: Am Anfang bleibt sie zurück, am Ende läuft sie weiter. Dabei biegt sie feine Härchen, und die melden Bewegung.¶Erst wenn sie zur Ruhe kommt, hört der Schwindel auf.
-s 532978
+t Mechanismus:: Sie ist träge: Am Anfang bleibt sie zurück, am Ende läuft sie weiter. Dabei biegt sie feine Härchen, und die melden Bewegung.¶Ende:: Erst wenn sie zur Ruhe kommt, hört der Schwindel auf.¶Wie es ankommt:: Biegen sich die Härchen, strömt Kalium in die Zelle. Sie schüttet Glutamat aus, und der Nerv meldet Drehung.¶Augen:: Bogengänge und Augenmuskeln sind verschaltet. So bleibt das Bild ruhig, wenn sich der Kopf dreht.¶Ähnlich beim Lagerungsschwindel:: Dort schieben lose Kristalle die Flüssigkeit an.
+s 532978 441861
 ! 532978 endolymph&(rotat|inertia|move)
 ## hirnregion | Hirnregionen
 ? 1 | Welche Gehirnhälfte steuert die rechte Hand? | Die linke | Die rechte | Beide gleich stark
-w Die Bahnen kreuzen im verlängerten Mark.
-t Der Befehl startet in der Hirnrinde, läuft durch die innere Kapsel und wechselt im Hirnstamm die Seite.¶Darum macht ein Schlaganfall links eine Schwäche rechts.
+w Die Bahnen für Bewegung kreuzen im verlängerten Mark.
+t Der Weg:: Der Befehl startet in der Hirnrinde, läuft durch die innere Kapsel und wechselt im Hirnstamm die Seite.¶Klinik:: Darum macht ein Schlaganfall links eine Schwäche rechts.¶Wo es beginnt:: Im Gyrus praecentralis, direkt vor der Zentralfurche.¶Enge Stelle:: In der inneren Kapsel liegen alle Fasern dicht zusammen. Ein kleiner Schaden kann dort die ganze Seite lähmen.¶Im Hirnstamm:: Dann ist oft das Gesicht auf der einen und der Körper auf der anderen Seite betroffen.¶Merke:: Großhirn kreuzt, Kleinhirn nicht.
 d { s: ['linke Hirnrinde', 'Kreuzung', 'rechte Hand'], h: 1 }
 s 535423 537305
 ! 535423 (decussat|cross) ;; 535423 internal capsule ;; 535423 contralateral
 ? 1 | Was macht das Kleinhirn vor allem? | Es stimmt Bewegungen ab | Es speichert Namen | Es steuert den Hunger
-w Ohne es wird der Gang breit und wackelig.
-t Es vergleicht, was du tun willst, mit dem, was der Körper gerade tut, und korrigiert.¶Ist es krank, zielt man daneben und schwankt. Das heißt Ataxie.
+w Ohne diese Feinabstimmung wird der Gang breit und wackelig.
+t Aufgabe:: Es vergleicht, was du tun willst, mit dem, was der Körper gerade tut, und korrigiert.¶Ausfall:: Ist es krank, zielt man daneben und schwankt. Das heißt Ataxie.¶Mitte und Seiten:: Der Wurm in der Mitte hält den Rumpf gerade. Die Halbkugeln steuern Arme und Beine.¶Weitere Zeichen:: Abgehackte Sprache, zuckende Augen, Zittern kurz vor dem Ziel.¶Ursachen:: Schlaganfall, Tumor, Multiple Sklerose, Alkohol, Phenytoin, Lithium.
 d { s: ['Plan', 'Vergleich', 'Korrektur'], h: 1 }
 s 562317 538167
 ! 562317 coordinat ;; 562317 ataxia ;; 562317 (gait|wide)
 ? 2 | Versteht alles, bringt aber nur einzelne Worte heraus. Welche Aphasie? | Broca-Aphasie | Wernicke-Aphasie | Leitungsaphasie
-w Das Sprachzentrum im Stirnlappen ist gestört.
-t Die Person spricht mühsam und im Telegrammstil. Verstehen kann sie dagegen gut.¶Das Broca-Areal liegt bei den meisten Menschen links.
+w Bei der Broca-Aphasie ist das Sprechen gestört, das Verstehen kaum.
+t Klinik:: Die Person spricht mühsam und im Telegrammstil. Verstehen kann sie dagegen gut.¶Ort:: Das Broca-Areal liegt bei den meisten Menschen links.¶Ursache:: Meist ein Schlaganfall in der mittleren Hirnarterie. Oft sind auch Gesicht und Arm rechts schwach.¶Seite:: Bei fast allen Rechtshändern und etwa 60 % der Linkshänder sitzt die Sprache links.¶Nicht verwechseln:: Bei Dysarthrie ist nur die Aussprache verwaschen, die Sprache selbst stimmt.¶Therapie:: Logopädie.
 d { z: [['Broca', 'versteht, spricht kaum', 1], ['Wernicke', 'spricht, versteht kaum']] }
 s 436010 559315
 ! 436010 (nonfluent|non-fluent|telegraph) ;; 436010 comprehension ;; 436010 (frontal|inferior)
 ? 2 | Redet flüssig, aber es ergibt keinen Sinn. Welches Areal ist kaputt? | Wernicke-Areal | Broca-Areal | Sehrinde
-w Es liegt im Schläfenlappen, meist links.
-t Betroffene verstehen andere schlecht und merken ihren Fehler oft nicht. Worte sind verdreht oder erfunden.¶Man kann es mit Verwirrtheit verwechseln.
+w Beim Wernicke-Areal leidet das Verstehen, die Rede bleibt flüssig.
+t Klinik:: Betroffene verstehen andere schlecht und merken ihren Fehler oft nicht. Worte sind verdreht oder erfunden.¶Falle:: Man kann es mit Verwirrtheit verwechseln.¶Ort:: Hinten oben im Schläfenlappen, Areal 22 nach Brodmann.¶Ursache:: Meist ein Schlaganfall in einem unteren Ast der mittleren Hirnarterie.¶Auch gestört:: Nachsprechen, Lesen und Schreiben.¶Merke:: Broca bricht ab, Wernicke redet Wirrwarr.
 d { s: ['Schläfenlappen', 'Verstehen gestört', 'Wortsalat'], h: 1 }
 s 441951 559315
 ! 441951 (fluent) ;; 441951 (temporal) ;; 441951 (unaware|aware) ;; 441951 (neologism|paraphasi)
 ? 2 | Beide äußeren Gesichtsfelder fehlen. Wo sitzt das Problem? | An der Sehnervenkreuzung | Im linken Sehnerv | In der Sehrinde
-w Oft drückt ein Tumor der Hypophyse.
-t In der Kreuzung liegen die Fasern der nasalen Netzhaut. Sie sehen die Außenseite. Fallen sie aus, sieht man wie mit Scheuklappen.¶Das heißt bitemporale Hemianopsie.
+w Dort drückt oft ein Tumor der Hypophyse von unten.
+t Mechanismus:: In der Kreuzung liegen die Fasern der nasalen Netzhaut. Sie sehen die Außenseite. Fallen sie aus, sieht man wie mit Scheuklappen.¶Name:: Das heißt bitemporale Hemianopsie.¶Weitere Ursachen:: Kraniopharyngeom, Meningeom, Aneurysma.¶Wo sitzt es:: Ein Auge blind: vor der Kreuzung. Außen beidseits: in der Kreuzung. Gleiche Seite auf beiden Augen: dahinter.¶Merke:: Scheuklappen heißt Chiasma.
 d { s: ['Tumor', 'Chiasma', 'Scheuklappen'], h: 1 }
 s 553189
 ! 553189 bitemporal ;; 553189 pituitary ;; 553189 nasal&(cross|decuss)
 ? 3 | Schlaganfall: Arm und Gesicht gelähmt, Sprache weg. Welche Arterie? | Mittlere Hirnarterie links | Vordere Hirnarterie rechts | Hintere Hirnarterie links
-w Links sitzt bei den meisten auch die Sprache.
-t Die mittlere Hirnarterie ist ein großer Ast der inneren Halsschlagader. Sie versorgt viel Rinde. Die Augen schauen oft zur kranken Seite.¶Rechts fehlt oft nicht die Sprache, sondern die Aufmerksamkeit für die linke Seite.
+w Sie versorgt Arm, Gesicht und links meist auch die Sprache.
+t Gebiet:: Die mittlere Hirnarterie ist ein großer Ast der inneren Halsschlagader. Sie versorgt viel Rinde. Die Augen schauen oft zur kranken Seite.¶Seite:: Rechts fehlt oft nicht die Sprache, sondern die Aufmerksamkeit für die linke Seite.¶Ursachen:: Gerinnsel aus dem Herzen oder Plaques in den Gefäßen.¶Vordere Hirnarterie:: Dann ist vor allem das Bein betroffen.¶Hintere Hirnarterie:: Dann fehlt eine Hälfte des Gesichtsfelds.¶Sofort:: CT mit Gefäßbild, Lyse und bei großem Gefäß Katheter. Jede Minute zählt.
 d { p: ['Gesicht', 'Arm', 'Sprache'], h: 2, t: 'mittlere Hirnarterie' }
-s 556132
+s 556132 537333
 ! 556132 aphasia, neglect ;; 556132 nondominant hemisphere
 ? 3 | Isst nur die rechte Hälfte des Tellers leer. Was ist das? | Neglect nach Schlaganfall rechts | Blindheit auf dem linken Auge | Beginnende Demenz
-w Das Gehirn beachtet die linke Seite nicht.
-t Die Augen sehen, aber die Aufmerksamkeit fehlt. Man rasiert nur eine Gesichtshälfte oder stößt links an Türen.¶Meist sitzt der Schaden im rechten Scheitellappen.
+w Bei Neglect beachtet das Gehirn die linke Seite nicht.
+t Klinik:: Die Augen sehen, aber die Aufmerksamkeit fehlt. Man rasiert nur eine Gesichtshälfte oder stößt links an Türen.¶Ort:: Meist sitzt der Schaden im rechten Scheitellappen.¶Testen:: Eine Linie halbieren oder eine Uhr malen lassen. Alles rutscht nach rechts.¶Folgen:: Mehr Stürze und eine langsamere Reha. Manche benutzen den linken Arm nicht, obwohl er Kraft hat.¶Nicht verwechseln:: Bei halbseitiger Blindheit fehlt das Sehen. Bei Neglect fehlt die Aufmerksamkeit.
 d { s: ['rechter Scheitellappen', 'links unbeachtet'], h: 0 }
 s 562184 556132
 ! 562184 parietal ;; 562184 (shav|food|plate|dress) ;; 556132 nondominant&neglect
 ? 3 | Finger-Nase-Versuch zittert und verfehlt links. Welche Seite ist krank? | Kleinhirn links | Kleinhirn rechts | Hirnrinde links
-w Das Kleinhirn wirkt auf dieselbe Seite.
-t Beim Großhirn ist es umgekehrt: Dort trifft es die Gegenseite.¶Schwankt nur der Rumpf, sitzt der Schaden eher in der Mitte, im Wurm. Das macht oft Alkohol.
+w Das Kleinhirn steuert dieselbe Seite, anders als das Großhirn.
+t Seiten:: Beim Großhirn ist es umgekehrt: Dort trifft es die Gegenseite.¶Mitte:: Schwankt nur der Rumpf, sitzt der Schaden eher in der Mitte, im Wurm. Das macht oft Alkohol.¶Typische Zeichen:: Zittern nimmt kurz vor dem Ziel zu, man zeigt daneben, schnelles Drehen der Hände klappt nicht.¶Beim Gehen:: Man fällt eher zur kranken Seite.¶Merke:: Halbkugel heißt Arm und Bein, Wurm heißt Rumpf.
 d { z: [['Halbkugel', 'Arm und Bein', 1], ['Wurm', 'Rumpf, Gang']] }
-s 562317 538167
+s 562317 538167 470174
 ! 538167 unilateral to the hemisphere ;; 562317 vermis ;; 562317 intention tremor ;; 562317 alcohol
 ? 4 | Heiser, Gesicht rechts und Körper links ohne Schmerzgefühl. Name? | Wallenberg-Syndrom | Brown-Séquard-Syndrom | Horner-Syndrom
-w Der seitliche Teil des Hirnstamms ist betroffen.
-t Meist ist die Wirbelarterie oder ihre Kleinhirnarterie zu. Dazu kommen Schluckstörung, Schwindel und Horner-Syndrom.¶Kraft in Armen und Beinen bleibt normal.
+w Beim Wallenberg-Syndrom fehlt Blut im seitlichen Hirnstamm.
+t Ursache:: Meist ist die Wirbelarterie oder ihre Kleinhirnarterie zu. Dazu kommen Schluckstörung, Schwindel und Horner-Syndrom.¶Was bleibt:: Kraft in Armen und Beinen bleibt normal.¶Auf der kranken Seite:: Gesicht ohne Schmerzgefühl, Horner-Syndrom, Ataxie, fehlender Würgereflex.¶Auf der anderen Seite:: Körper ohne Schmerz- und Temperaturgefühl.¶Bei Jüngeren:: An einen Riss der Wirbelarterie denken, etwa nach einem Ruck am Hals.¶Vorsicht:: Beim Essen verschluckt man sich leicht.
 d { p: ['Heiserkeit', 'gekreuztes Gefühl', 'Schwindel'], h: 1 }
 s 470174
 ! 470174 (hoarse|dysphagia) ;; 470174 horner ;; 470174 (vertebral artery) ;; 470174 (weakness|motor|pyramid)
 ? 4 | Halbblind nach links auf beiden Augen, scharfes Sehen bleibt. Wo? | Sehrinde rechts | Sehnerv links | Chiasma
-w Hinter der Kreuzung fehlt dieselbe Hälfte auf beiden Augen.
-t Das heißt homonyme Hemianopsie. Bei einem Verschluss der hinteren Hirnarterie bleibt die Mitte oft frei, weil der Fleck des schärfsten Sehens ein sehr großes Areal hat.¶Lesen fällt meist schwer.
+w Hinter der Kreuzung fehlt auf beiden Augen dieselbe Hälfte.
+t Name:: Das heißt homonyme Hemianopsie. Bei einem Verschluss der hinteren Hirnarterie bleibt die Mitte oft frei, weil der Fleck des schärfsten Sehens ein sehr großes Areal hat.¶Alltag:: Lesen fällt meist schwer.¶Je weiter hinten:: Desto gleicher sind die Ausfälle auf beiden Augen.¶Warum die Mitte bleibt:: Der hintere Pol bekommt Blut aus zwei Quellen und nimmt viel Platz ein.¶Ursachen:: Schlaganfall der hinteren Hirnarterie, Tumor, Unfall.¶Merke:: Links blind heißt rechts krank.
 d { z: [['vor Chiasma', 'ein Auge'], ['dahinter', 'beide, gleiche Seite', 1]] }
 s 558929
 ! 558929 occipital lobe lesions ;; 558929 macular ;; 558929 (PCA)
 ? 5 | Rechtes Auge kommt beim Blick nach links nicht mit, linkes zittert. Wo? | Bahn im Hirnstamm (MLF) | Augenmuskel rechts | Sehnerv links
-w Das heißt internukleäre Ophthalmoplegie.
-t Das Längsbündel MLF verbindet die Kerne für beide Augen. Ist es unterbrochen, kommt ein Auge nicht nach innen.¶Bei Jungen denkt man an Multiple Sklerose, bei Älteren an einen Schlaganfall.
+w Das ist die internukleäre Ophthalmoplegie, oft bei Multipler Sklerose.
+t Mechanismus:: Das Längsbündel MLF verbindet die Kerne für beide Augen. Ist es unterbrochen, kommt ein Auge nicht nach innen.¶Ursache:: Bei Jungen denkt man an Multiple Sklerose, bei Älteren an einen Schlaganfall.¶Welche Seite:: Die Bahn ist auf der Seite krank, auf der das Auge nicht nach innen geht.¶Das andere Auge:: Es blickt nach außen und zuckt dabei.¶Zahlen:: Je ein Drittel kommt von Multipler Sklerose, meist beidseitig, und von Schlaganfällen, meist einseitig.
 d { s: ['Blick nach links', 'MLF kaputt', 'rechtes Auge bleibt'], h: 1 }
 s 441970
 ! 441970 impaired adduction ;; 441970 multiple sclerosis ;; 441970 (stroke|infarct|vascular)
 F Großer Fleck für kleine Mitte | Das schärfste Sehen nutzt nur einen winzigen Netzhautfleck, aber einen großen Teil der Sehrinde.
-t Deshalb bewegst du ständig die Augen: Nur in der Mitte siehst du wirklich scharf.¶Fällt ein Teil der Sehrinde aus, bleibt die Mitte manchmal erhalten.
+t Im Alltag:: Deshalb bewegst du ständig die Augen: Nur in der Mitte siehst du wirklich scharf.¶Klinik:: Fällt ein Teil der Sehrinde aus, bleibt die Mitte manchmal erhalten.¶Zahlen:: Etwa die Hälfte der Sehrinde bearbeitet nur die mittleren 10 bis 30 Grad.¶Wo:: Die Mitte liegt ganz hinten am Pol des Hinterhauptlappens. Der Rand liegt weiter vorn.¶Blutversorgung:: Der Pol hat Verbindungen zu weiteren Gefäßen. Auch das schützt die Mitte.
 s 558929
 ! 558929 disproportionately large
 ## rueckenmark | Rückenmark & Rücken
 ? 1 | Rückenschmerz seit drei Tagen, sonst alles gut. Was hilft? | Aktiv bleiben | Zwei Wochen Bettruhe | Sofort ein MRT
-w Die meisten werden in Wochen von allein gesund.
-t Ohne Warnzeichen braucht man kein Bild. Wärme, Bewegung und kurz ein Schmerzmittel reichen.¶Warnzeichen sind Lähmung, Taubheit im Schritt, Fieber, Krebs, Unfall oder Osteoporose.
+w Die meisten werden in Wochen gesund, Bettruhe schadet eher.
+t Therapie:: Ohne Warnzeichen braucht man kein Bild. Wärme, Bewegung und kurz ein Schmerzmittel reichen.¶Warnzeichen:: Warnzeichen sind Lähmung, Taubheit im Schritt, Fieber, Krebs, Unfall oder Osteoporose.¶Warum kein frühes Bild:: Es findet oft harmlose Dinge und führt zu Eingriffen, die wenig bringen.¶Risiko:: Schwere Belastung, wenig Bewegung, Übergewicht, Rauchen.¶Wenn es bleibt:: Physiotherapie und Übungen.¶Merke:: Bewegen ja, röntgen nur bei Warnzeichen.
 d { p: ['Bewegung', 'Wärme', 'kurz Schmerzmittel'], h: 0 }
 s 538173
 ! 538173 (bed rest|remain active|stay active) ;; 538173 imaging ;; 538173 (cancer|malignan) ;; 538173 (weeks)
 ? 1 | Wo rutscht die Bandscheibe am häufigsten heraus? | Unten an der Lendenwirbelsäule | Oben am Hals | In der Mitte der Brust
-w Fast immer bei L4/L5 oder L5/S1.
-t Der weiche Kern drückt durch den Faserring und reizt eine Nervenwurzel. Der Schmerz schießt ins Bein.¶Husten, Niesen oder das gestreckte Bein machen ihn schlimmer.
+w Fast immer trifft es L4/L5 oder L5/S1.
+t Mechanismus:: Der weiche Kern drückt durch den Faserring und reizt eine Nervenwurzel. Der Schmerz schießt ins Bein.¶Klinik:: Husten, Niesen oder das gestreckte Bein machen ihn schlimmer.¶Zahlen:: Rund 95 % der Vorfälle an der Lendenwirbelsäule liegen dort. Etwa 80 % aller Menschen haben einmal im Leben Kreuzschmerzen.¶Warum es passiert:: Der Kern verliert mit den Jahren Wasser, der Ring wird rissig.¶Therapie:: Meist ohne Operation. Auf lange Sicht sind beide Wege ähnlich gut.¶Operieren:: Bei Blasenstörung sofort, bei zunehmender Lähmung rasch.
 d { b: [['L4/5 und L5/S1', 95, '95 %']] }
 s 560878
 ! 560878 95% ;; 560878 (nucleus pulposus) ;; 560878 radicul
 ? 2 | Taub im Schritt, Urin läuft nicht, beide Beine schwach. Was tun? | Sofort MRT und OP | Wärmflasche | Termin in vier Wochen
-w Das heißt Cauda-equina-Syndrom.
-t Eine große Bandscheibe drückt auf das Nervenbündel am Ende des Rückenmarks. Blase und Darm können dauerhaft ausfallen.¶Jede Stunde zählt.
+w Das Cauda-equina-Syndrom ist ein Notfall für die Neurochirurgie.
+t Mechanismus:: Eine große Bandscheibe drückt auf das Nervenbündel am Ende des Rückenmarks. Blase und Darm können dauerhaft ausfallen.¶Warum sofort:: Jede Stunde zählt.¶Klinik:: Taubheit wie von einem Reitsattel, Harnverhalt, Schmerzen in den Beinen, Störung von Darm und Sexualität.¶Zahlen:: In etwa 45 % ist eine Bandscheibe schuld. Eine Operation in den ersten 48 Stunden bringt bessere Ergebnisse.¶Auch möglich:: Tumor, Blutung, Abszess.¶Merke:: Kreuzschmerz: immer nach Blase und Gefühl im Schritt fragen.
 d { s: ['Bündel gedrückt', 'Reithosen-Taubheit', 'OP'], h: 1 }
 s 537200 560878
 ! 537200 (saddle) ;; 537200 (urinary|bladder) ;; 537200 (emergen) ;; 537200 (surg|decompress)
 ? 2 | Achillessehnenreflex fehlt, Zehenstand schwach. Welche Wurzel? | S1 | L4 | L2
-w Der Kniereflex gehört zu L4.
-t Jede Wurzel hat ihre Aufgabe. So findet man ohne Bild heraus, wo es drückt.¶L5 hat keinen einfachen Reflex. Dort achtet man auf den schwachen Fußheber.
+w Die Wurzel S1 macht den Achillesreflex, L4 den Kniereflex.
+t Idee:: Jede Wurzel hat ihre Aufgabe. So findet man ohne Bild heraus, wo es drückt.¶L5:: L5 hat keinen einfachen Reflex. Dort achtet man auf den schwachen Fußheber.¶L4:: Schmerz vorn am Oberschenkel, schwache Kniestreckung, Kniereflex schwach.¶L5:: Schmerz außen am Bein zum Fußrücken, Großzehe und Fuß heben schwach.¶S1:: Schmerz hinten am Bein bis zur Fußsohle und Außenkante, Zehenstand schwach.¶Merke:: L5 Hackengang, S1 Zehengang.
 d { p: ['L4: Kniereflex', 'L5: Fußheber', 'S1: Achillessehne'], h: 2 }
-s 560878
+s 560878 507908
 ! 560878 patellar ;; 560878 S1&achilles ;; 560878 tibialis anterior
 ? 2 | Lebhafte Reflexe und positiver Babinski. Welches Motoneuron? | Das erste | Das zweite | Keins von beiden
-w Das zweite macht schlaffe Muskeln und Zucken.
-t Das erste Motoneuron läuft vom Gehirn ins Rückenmark und bremst die Reflexe. Fällt es aus, werden Muskeln steif und Reflexe stark.¶Babinski heißt: Streicht man über die Fußsohle, geht die Großzehe hoch.
+w Das erste bremst die Reflexe. Das zweite macht schlaffe Muskeln.
+t Mechanismus:: Das erste Motoneuron läuft vom Gehirn ins Rückenmark und bremst die Reflexe. Fällt es aus, werden Muskeln steif und Reflexe stark.¶Babinski:: Babinski heißt: Streicht man über die Fußsohle, geht die Großzehe hoch.¶Erstes Motoneuron:: Schlaganfall, Multiple Sklerose, Verletzung des Rückenmarks.¶Zweites Motoneuron:: Kinderlähmung, spinale Muskelatrophie, verletzter Nerv. Muskeln werden dünn und zucken.¶Beide:: ALS.¶Merke:: Oben kaputt: alles hoch. Unten kaputt: alles runter.
 d { z: [['1. Motoneuron', 'steif, Babinski', 1], ['2. Motoneuron', 'schlaff, zuckt']] }
-s 537305 539814
+s 537305 539814 556151
 ! 537305 spasticity, clonus ;; 539814 flaccid ;; 537305 babinski
 ? 3 | Krebs bekannt, neuer Rückenschmerz, Beine werden schwach. Was sofort? | Dexamethason und MRT | Massage | Kniereflex abwarten
-w Eine Metastase drückt wohl aufs Rückenmark.
-t Kortison lässt die Schwellung abklingen. Danach folgen Operation oder Bestrahlung.¶Wer schon mehr als zwei Tage nicht gehen kann, erholt sich schlechter. Darum zählt jede Stunde.
+w Eine Metastase drückt aufs Rückenmark. Kortison mindert die Schwellung.
+t Therapie:: Kortison lässt die Schwellung abklingen. Danach folgen Operation oder Bestrahlung.¶Prognose:: Wer schon mehr als zwei Tage nicht gehen kann, erholt sich schlechter. Darum zählt jede Stunde.¶Häufige Tumoren:: Lunge, Prostata und Multiples Myelom.¶Frühzeichen:: 80 bis 95 % haben zuerst oder zugleich Rückenschmerzen.¶Bild:: MRT der ganzen Wirbelsäule. Röntgen reicht nicht.¶Bestrahlen oder operieren:: Ist die Wirbelsäule stabil und der Tumor empfindlich, reicht Bestrahlung.
 d { s: ['Metastase', 'Dexamethason', 'OP oder Strahlen'], h: 1 }
 s 557604
 ! 557604 metastatic ;; 557604 (dexamethasone|steroid) ;; 557604 (radiation|radiotherapy) ;; 557604 (ambulat|walk)
 ? 3 | Messerstich in den Rücken: Bein links gelähmt, rechts ohne Schmerz? | Brown-Séquard-Syndrom | Cauda-equina-Syndrom | Guillain-Barré-Syndrom
-w Das halbe Rückenmark ist durchtrennt.
-t Die Bahn für Schmerz und Temperatur kreuzt sofort im Rückenmark. Kraft und Berührung kreuzen erst oben.¶Darum fällt links Kraft und Lagegefühl aus, rechts Schmerz und Temperatur.
+w Beim Brown-Séquard-Syndrom ist nur das halbe Rückenmark verletzt.
+t Mechanismus:: Die Bahn für Schmerz und Temperatur kreuzt sofort im Rückenmark. Kraft und Berührung kreuzen erst oben.¶Muster:: Darum fällt links Kraft und Lagegefühl aus, rechts Schmerz und Temperatur.¶Auf der Seite der Verletzung:: Lähmung, kein Lagegefühl, kein Vibrationsgefühl.¶Auf der anderen Seite:: Kein Schmerz- und Temperaturgefühl.¶Ursachen:: Meist Verletzungen, selten Tumor oder Bandscheibe.¶Merke:: Schmerz kreuzt sofort, Kraft und Berührung oben.
 d { z: [['gleiche Seite', 'Kraft, Lage', 1], ['andere Seite', 'Schmerz, Temperatur']] }
 s 538135
 ! 538135 ipsilateral hemiplegia ;; 538135 contralateral ;; 538135 (stab|penetrat)
 ? 3 | Unsicherer Gang im Dunkeln, Füße kribbeln, B12 niedrig. Was ist krank? | Die Hinterstränge | Das Kleinhirn | Die Hirnrinde
-w Das heißt funikuläre Myelose.
-t Die Hinterstränge melden Lage und Vibration. Im Hellen gleichen die Augen das aus.¶Lachgas kann B12 unwirksam machen und dasselbe auslösen.
+w Bei Vitamin-B12-Mangel verlieren die Hinterstränge ihre Hülle.
+t Mechanismus:: Die Hinterstränge melden Lage und Vibration. Im Hellen gleichen die Augen das aus.¶Auslöser:: Lachgas kann B12 unwirksam machen und dasselbe auslösen.¶Klinik:: Erst Kribbeln, dann unsicherer Gang, später steife und schwache Beine. Mit geschlossenen Augen schwankt man (Romberg-Test).¶Wer gefährdet ist:: Menschen mit veganer Ernährung ohne Ergänzung, nach Magenoperation oder mit gestörter Aufnahme.¶Labor:: Methylmalonsäure und Homocystein sind hoch.¶Therapie:: Vitamin B12 früh geben, sonst bleibt etwas zurück.
 d { s: ['B12 fehlt', 'Hinterstrang', 'Gang unsicher'], h: 1 }
 s 559316
 ! 559316 dorsal column ;; 559316 nitrous ;; 559316 (romberg|proprioception) ;; 559316 vibrat
 ? 4 | Beide Hände spüren keine Hitze, Berührung schon. Woran denkst du? | Syringomyelie | Karpaltunnelsyndrom | Multiple Sklerose
-w Ein Hohlraum wächst in der Mitte des Marks.
-t Dort kreuzen die Schmerz- und Temperaturfasern. Sie fallen zuerst aus, wie unter einem Umhang über Schultern und Armen.¶Oft steckt eine Chiari-Fehlbildung dahinter.
+w Ein Hohlraum in der Mitte des Rückenmarks stört Schmerzbahnen.
+t Mechanismus:: Dort kreuzen die Schmerz- und Temperaturfasern. Sie fallen zuerst aus, wie unter einem Umhang über Schultern und Armen.¶Ursache:: Oft steckt eine Chiari-Fehlbildung dahinter.¶Folgen:: Man verletzt oder verbrennt sich, ohne es zu merken. Später werden die Handmuskeln dünn und die Beine steif.¶Diagnose:: MRT. Oft findet man den Hohlraum zufällig.¶Therapie:: Bei Chiari-Fehlbildung schafft man operativ Platz am Hinterkopf.¶Merke:: Schmerz weg, Berührung da: dissoziierte Störung.
 d { s: ['Hohlraum', 'Kreuzung kaputt', 'keine Hitze spüren'], h: 1 }
 s 537110
 ! 537110 (cape) ;; 537110 (pain and temperature) ;; 537110 Chiari ;; 537110 (light touch|proprioception|preserv)
 ? 5 | Gelähmt, kein Schmerzgefühl, aber Lagegefühl normal. Welche Arterie? | Vordere Spinalarterie | Hintere Spinalarterie | Halsschlagader
-w Die Hinterstränge werden extra versorgt.
-t Die vordere Arterie versorgt die vorderen zwei Drittel des Rückenmarks. Es passiert am häufigsten bei Operationen an der Aorta.¶Schmerz und Temperatur fallen aus, Berührung und Lagegefühl bleiben.
+w Sie versorgt vorn. Die Hinterstränge haben eigene Arterien.
+t Gebiet:: Die vordere Arterie versorgt die vorderen zwei Drittel des Rückenmarks. Es passiert am häufigsten bei Operationen an der Aorta.¶Muster:: Schmerz und Temperatur fallen aus, Berührung und Lagegefühl bleiben.¶Adamkiewicz-Arterie:: Der wichtigste Zufluss kommt meist links zwischen Th9 und Th12 aus der Aorta. Darum ist er bei Eingriffen dort gefährdet.¶Auch betroffen:: Blase, Darm und Blutdruck.¶Vor einer Lyse:: Erst einen Riss der Aorta ausschließen.¶Diagnose:: MRT.
 d { b: [['vordere Arterie', 67, '2/3 vom Mark']] }
 s 560731
 ! 560731 (two-thirds|2/3|two thirds) ;; 560731 aort ;; 560731 (dorsal column|proprioception)
 F Kürzer als gedacht | Das Rückenmark endet meist schon bei L1. Darunter hängen nur noch Nervenwurzeln, die Cauda equina.
-t Cauda equina heißt Pferdeschweif, und so sieht sie auch aus.¶Darum sticht man bei der Lumbalpunktion weiter unten ein.
+t Name:: Cauda equina heißt Pferdeschweif, und so sieht sie auch aus.¶Klinik:: Darum sticht man bei der Lumbalpunktion weiter unten ein.¶Wo man sticht:: Zwischen L3 und L4 oder L4 und L5.¶Orientierung:: Die Linie zwischen den Beckenkämmen liegt etwa auf Höhe L4.¶Nicht verwechseln:: Druck auf den Kegel am Ende heißt Conus-Syndrom, Druck auf die Wurzeln darunter Cauda-Syndrom.
 s 557553 537200
 ! 557553 (L1|L2) ;; 557553 L3
 ## nervenschaden | Nervenschäden
 ? 1 | Nachts schlafen Daumen und Zeigefinger ein. Welcher Nerv? | Medianus | Ulnaris | Radialis
-w Er ist im Karpaltunnel eingeklemmt.
-t Der Tunnel am Handgelenk ist eng. Schwillt darin etwas an, leidet der Medianus. Viele schütteln nachts die Hand aus.¶Oft hilft schon eine Schiene in der Nacht.
+w Im Karpaltunnel wird der Medianus gedrückt, vor allem nachts.
+t Klinik:: Der Tunnel am Handgelenk ist eng. Schwillt darin etwas an, leidet der Medianus. Viele schütteln nachts die Hand aus.¶Therapie:: Oft hilft schon eine Schiene in der Nacht.¶Risiko:: Übergewicht, Diabetes, Schwangerschaft, Rheuma, Unterfunktion der Schilddrüse.¶Phalen-Test:: Das Handgelenk eine Minute stark beugen. Kribbelt es, spricht das dafür.¶Wenn es bleibt:: Kortison in den Tunnel spritzen oder das Band spalten.¶Merke:: Daumen bis halber Ringfinger.
 d { s: ['enger Tunnel', 'Medianus', 'Kribbeln'], h: 1 }
 s 448179
 ! 448179 (night|nocturnal) ;; 448179 splint ;; 448179 (thumb|index) ;; 448179 (shak|flick)
 ? 1 | Diabetes seit Jahren: Wo beginnt der Nervenschaden? | An den Füßen | An den Schultern | Im Gesicht
-w Die längsten Nerven leiden zuerst.
-t Es kribbelt, brennt oder wird taub wie unter Socken. Später sind auch die Hände betroffen.¶Darum schaut man die Füße täglich an: Kleine Wunden spürt man nicht.
+w Die längsten Nerven leiden zuerst, also die zu den Füßen.
+t Klinik:: Es kribbelt, brennt oder wird taub wie unter Socken. Später sind auch die Hände betroffen.¶Vorsorge:: Darum schaut man die Füße täglich an: Kleine Wunden spürt man nicht.¶Mechanismus:: Hoher Zucker schädigt Nerven und ihre kleinen Gefäße.¶Untersuchung:: Ein dünner Kunststofffaden (Monofilament), Stimmgabel und Temperatur.¶Auch innere Nerven:: Magen, Blase, Herz und Blutdruck können betroffen sein.¶Merke:: Verteilung wie Socken und Handschuhe.
 d { s: ['Füße', 'Beine', 'Hände'], h: 0 }
 s 442009
 ! 442009 (stocking) ;; 442009 (insensate) ;; 442009 (length|longest|distal)
 ? 2 | Mund hängt, Stirn lässt sich auch nicht runzeln. Schlaganfall? | Eher Nerv: Bell-Parese | Eher Gehirn: Schlaganfall | Keins von beiden
-w Beim Schlaganfall klappt das Stirnrunzeln meist noch.
-t Die Stirn wird von beiden Hirnhälften versorgt. Ist aber der Gesichtsnerv selbst kaputt, fällt die ganze Hälfte aus.¶Man gibt früh Kortison und schützt das Auge vor dem Austrocknen.
+w Beim Schlaganfall im Großhirn klappt das Stirnrunzeln meist noch.
+t Mechanismus:: Die Stirn wird von beiden Hirnhälften versorgt. Ist aber der Gesichtsnerv selbst kaputt, fällt die ganze Hälfte aus.¶Therapie:: Man gibt früh Kortison und schützt das Auge vor dem Austrocknen.¶Ursache:: Wahrscheinlich steckt meist ein Herpesvirus dahinter.¶Ausnahme:: Ein Schlaganfall im Hirnstamm kann auch die Stirn lähmen. Dann kommen Schwindel oder andere Ausfälle dazu.¶Abgrenzen:: Bläschen am Ohr sprechen für Gürtelrose, ein Zeckenstich für Borreliose.¶Prognose:: 70 bis 80 % heilen von allein, mit Therapie über 95 %.
 d { z: [['Nerv', 'Stirn gelähmt', 1], ['Gehirn', 'Stirn geht']] }
 s 482290
 ! 482290 forehead ;; 482290 (corticosteroid|prednis) ;; 482290 (lubric|artificial tears)
 ? 2 | Oberarmbruch, danach hängt die Hand herunter. Welcher Nerv? | Radialis | Ulnaris | Medianus
-w Das heißt Fallhand.
-t Der Radialis windet sich direkt um den Oberarmknochen. Er streckt Hand und Finger.¶Auf seinem langen Weg kann ihn auch Druck an anderer Stelle schädigen.
+w Fallhand: Der Nerv liegt direkt am gebrochenen Knochen.
+t Verlauf des Nervs:: Der Radialis windet sich direkt um den Oberarmknochen. Er streckt Hand und Finger.¶Andere Orte:: Auf seinem langen Weg kann ihn auch Druck an anderer Stelle schädigen.¶Was noch geht:: Den Ellenbogen strecken klappt meist, denn der Ast zum Trizeps geht weiter oben ab.¶Gefühl:: Taub ist die Haut hinter dem Daumen.¶Therapie:: Schiene in Streckstellung und Übungen. Ein gequetschter Nerv erholt sich oft.
 d { s: ['Oberarmschaft', 'Radialis', 'Fallhand'], h: 1 }
 s 534840
 ! 534840 radial groove of the humerus ;; 534840 Wrist drop
 ? 2 | Wadenbeinköpfchen gedrückt, der Fuß schleift. Welcher Nerv? | Peroneus (Fibularis) | Tibialis | Femoralis
-w Er liegt dort direkt unter der Haut.
-t Er hebt den Fuß. Fehlt er, muss man das Knie beim Gehen hoch heben. Das heißt Steppergang.¶Auslöser sind Gips, langes Übereinanderschlagen der Beine oder Verletzungen am Knie.
+w Der Nerv liegt dort direkt unter der Haut am Knochen.
+t Klinik:: Er hebt den Fuß. Fehlt er, muss man das Knie beim Gehen hoch heben. Das heißt Steppergang.¶Auslöser:: Auslöser sind Gips, langes Übereinanderschlagen der Beine oder Verletzungen am Knie.¶Gefühl:: Taub sind Fußrücken und die Außenseite des Unterschenkels.¶Abgrenzen:: Auch die Wurzel L5 macht einen Fallfuß. Dann ist zusätzlich die Hüfte schwach.¶Therapie:: Druck wegnehmen, Fußheberschiene, Physiotherapie.
 d { s: ['Druck am Köpfchen', 'Fußheber schwach', 'Steppergang'], h: 2 }
-s 532968 549859
+s 532968 549859 507908
 ! 532968 foot drop ;; 549859 (steppage|high-stepping) ;; 549859 (cross|cast)
 ? 3 | Ring- und Kleinfinger krallen. Wo ist der Ulnaris meist eingeklemmt? | Am Ellenbogen | In der Achsel | An der Schulter
-w Genau dort sitzt der Musikantenknochen.
-t Der Nerv läuft hinter dem Knochenvorsprung im Sulcus. Langes Aufstützen oder Beugen drückt ihn.¶Er steuert die kleinen Handmuskeln. Darum wird auch das Spreizen der Finger schwach.
+w Am Ellenbogen liegt der Nerv ungeschützt hinter dem Knochen.
+t Auslöser:: Der Nerv läuft hinter dem Knochenvorsprung im Sulcus. Langes Aufstützen oder Beugen drückt ihn.¶Folge:: Er steuert die kleinen Handmuskeln. Darum wird auch das Spreizen der Finger schwach.¶Name:: Kubitaltunnelsyndrom.¶Gefühl:: Taub sind Kleinfinger und halber Ringfinger.¶Test:: Beim Halten eines Papiers knickt der Daumen ein (Froment-Zeichen).¶Therapie:: Druck meiden, bei Schwäche operativ Platz schaffen.¶Nicht verwechseln:: Am Handgelenk kann der Nerv in der Guyon-Loge klemmen.
 d { s: ['Ellenbogen', 'Ulnaris', 'Krallenhand'], h: 1 }
-s 499892
+s 499892 555929
 ! 499892 most common site ;; 499892 claw ;; 499892 (interosse|intrinsic)
 ? 3 | Diabetische Nervenschmerzen: Welches Mittel hilft eher? | Pregabalin oder Amitriptylin | Ibuprofen oder Diclofenac | Penicillin
-w Gegen Nervenschmerz braucht man andere Mittel.
-t Beide dämpfen die überreizten Nerven. Man steigert langsam und prüft, was es bringt.¶Am wichtigsten bleibt ein guter Zucker.
+w Diese Mittel dämpfen überreizte Nerven, übliche Schmerzmittel kaum.
+t Vorgehen:: Beide dämpfen die überreizten Nerven. Man steigert langsam und prüft, was es bringt.¶Grundlage:: Am wichtigsten bleibt ein guter Zucker.¶Weitere Mittel:: Duloxetin und Gabapentin.¶Zuckereinstellung:: Bei Typ 1 schützt sie die Nerven deutlich, bei lang bestehendem Typ 2 nur wenig.¶Vorsorge:: Bei Typ 2 prüft man die Füße ab der Diagnose, bei Typ 1 nach fünf Jahren, dann jährlich.
 d { p: ['Pregabalin', 'Gabapentin', 'Amitriptylin', 'Venlafaxin'], h: 0 }
 s 442009
 ! 442009 amitriptyline ;; 442009 pregabalin ;; 442009 glycemic|glucose control
 ? 4 | Karpaltunnel, Daumenballen schon dünn. Was ist jetzt sinnvoll? | Operation | Noch ein Jahr Schiene | Nur Handcreme
-w Der Nerv verliert schon Fasern.
-t Man spaltet das Band über dem Tunnel. Vorher misst man oft, wie schnell der Nerv leitet.¶Verlorene Muskeln kommen nicht immer zurück. Darum wartet man nicht zu lange.
+w Der Nerv verliert schon Fasern. Darum entlastet man ihn jetzt.
+t Eingriff:: Man spaltet das Band über dem Tunnel. Vorher misst man oft, wie schnell der Nerv leitet.¶Nicht warten:: Verlorene Muskeln kommen nicht immer zurück. Darum wartet man nicht zu lange.¶Vorher möglich:: Bei leichten Beschwerden Nachtschiene oder Kortisonspritze.¶Was geöffnet wird:: Das Retinaculum flexorum, das Dach des Tunnels.¶Messung nötig:: Nicht immer. Ist das Bild klar, darf man auch ohne Nervenmessung operieren.¶Merke:: Kribbeln: Schiene. Schwund: Messer.
 d { s: ['Muskel schwindet', 'Band spalten', 'Nerv frei'], h: 1 }
 s 448179
 ! 448179 (atrophy) ;; 448179 (surgical|release) ;; 448179 (nerve conduction|electrodiagnostic)
 ? 4 | Schulter nach Geburt schlaff, Arm hängt innen gedreht. Was ist verletzt? | Oberer Plexus (C5, C6) | Unterer Plexus (C8, Th1) | Nervus medianus
-w Das heißt Erb-Lähmung.
-t Bleibt die Schulter bei der Geburt hängen, wird der Hals gezogen. Oberarm heben und Ellenbogen beugen gehen dann nicht.¶Sind nur C5 und C6 betroffen, erholen sich über 80 % von allein in Wochen.
+w Bei der Erb-Lähmung wurde der obere Plexus überdehnt.
+t Mechanismus:: Bleibt die Schulter bei der Geburt hängen, wird der Hals gezogen. Oberarm heben und Ellenbogen beugen gehen dann nicht.¶Prognose:: Sind nur C5 und C6 betroffen, erholen sich über 80 % von allein in Wochen.¶Haltung:: Arm angelegt und nach innen gedreht, Ellenbogen gestreckt, Hand gebeugt. Das heißt Kellnerhand.¶Risiko:: Großes Kind, Diabetes der Mutter, Zange oder Saugglocke.¶Zahlen:: Etwa 90 % der Plexusschäden bei Geburt sind Erb-Lähmungen.¶Unterer Plexus:: Klumpke-Lähmung mit C8 und Th1, betrifft die Hand.
 d { z: [['Erb', 'C5, C6: Schulter', 1], ['Klumpke', 'C8, Th1: Hand']] }
 s 513260
 ! 513260 waiter ;; 513260 shoulder dystocia ;; 513260 >80%
 ? 5 | Klumpfuß, Storchenbeine, der Vater auch. Welche Nervenkrankheit? | Charcot-Marie-Tooth | Guillain-Barré-Syndrom | Myasthenia gravis
-w Sie ist die häufigste vererbte Nervenkrankheit.
-t Die Nerven zu Füßen und Händen gehen über Jahre kaputt. Die Unterschenkel werden dünn, der Fuß hohl.¶Oft ist das Gen PMP22 doppelt vorhanden.
+w Es ist die häufigste vererbte Krankheit der Nerven.
+t Klinik:: Die Nerven zu Füßen und Händen gehen über Jahre kaputt. Die Unterschenkel werden dünn, der Fuß hohl.¶Genetik:: Oft ist das Gen PMP22 doppelt vorhanden.¶Vererbung:: Meist autosomal dominant, danach X-chromosomal.¶Untersuchung:: Schwache oder fehlende Reflexe, Hammerzehen, weniger Gefühl an den Füßen, Stolpern.¶Therapie:: Heilen kann man sie nicht. Physiotherapie, Schienen und manchmal eine Fußoperation helfen.¶Merke:: Erst Füße, viel später Hände.
 d { s: ['PMP22 doppelt', 'Nervenhülle krank', 'Hohlfuß'], h: 0 }
 s 562163
 ! 562163 (most common)&(inherited|hereditary) ;; 562163 PMP22 ;; 562163 pes cavus
 F Der Musikantenknochen ist kein Knochen | Es ist der Nervus ulnaris. Am Ellenbogen liegt er fast ungeschützt unter der Haut.
-t Stößt man dagegen, schießt es in Klein- und Ringfinger, denn genau diese Haut versorgt er.¶Er trägt Fasern für Gefühl und Kraft aus C8 und Th1.
+t Gefühl:: Stößt man dagegen, schießt es in Klein- und Ringfinger, denn genau diese Haut versorgt er.¶Herkunft:: Er trägt Fasern für Gefühl und Kraft aus C8 und Th1.¶Was er steuert:: Die meisten kleinen Handmuskeln und zwei Beuger am Unterarm.¶Wenn er leidet:: Klein- und Ringfinger krallen, das Spreizen wird schwach.¶Wo er klemmt:: Am häufigsten genau hier am Ellenbogen, seltener am Handgelenk.
 s 499892
 ! 499892 medial 1.5 digits ;; 499892 medial epicondyle ;; 499892 C8 and T1
 ## bewusstsein | Bewusstsein
 ? 1 | Jemand antwortet nicht. Welcher Blutwert wird sofort gemessen? | Blutzucker | Cholesterin | Eisen
-w Unterzucker ist schnell gefunden und schnell behoben.
-t Das Gehirn braucht ständig Zucker. Fehlt er, wird man verwirrt, krampft oder verliert das Bewusstsein.¶Danach sucht man weiter: Gift, Infekt, Blutung, Schlaganfall.
+w Unterzucker ist schnell gefunden und sofort behandelbar.
+t Warum:: Das Gehirn braucht ständig Zucker. Fehlt er, wird man verwirrt, krampft oder verliert das Bewusstsein.¶Weiter suchen:: Danach sucht man weiter: Gift, Infekt, Blutung, Schlaganfall.¶Pupillen verraten viel:: Stecknadelkopf spricht für Opioide. Dann hilft Naloxon. Eine weite, starre Pupille spricht für Einklemmung.¶Vitamin B1:: Bei Mangelernährung oder Alkohol gibt man es zusammen mit dem Zucker.¶Merke:: Atemwege, Kreislauf, Zucker, dann alles andere.
 d { s: ['Zucker messen', 'Glukose geben', 'wach'], h: 0 }
 s 430722
 ! 430722 glucose ;; 430722 (hypoglycemia) ;; 430722 (stroke|hemorrhage|intoxic)
 ? 1 | Delir: Was ist typisch? | Es kommt plötzlich und schwankt | Es wächst über Jahre | Es trifft nur Kinder
-w Eine Demenz entwickelt sich langsam.
-t Beim Delir kann man sich nicht konzentrieren. Mal ist man unruhig, mal still und abwesend.¶Dahinter steckt fast immer etwas Körperliches, zum Beispiel ein Infekt oder ein Medikament.
+w Es kommt in Stunden bis Tagen. Demenz wächst langsam.
+t Klinik:: Beim Delir kann man sich nicht konzentrieren. Mal ist man unruhig, mal still und abwesend.¶Ursache:: Dahinter steckt fast immer etwas Körperliches, zum Beispiel ein Infekt oder ein Medikament.¶Leise Form:: Wer still und schläfrig ist, wird leicht übersehen.¶Risiko:: Hohes Alter und Demenz. Dann reichen Verstopfung, Durst, Schlafmangel oder eine volle Blase, die sich nicht leert.¶Schnelltests:: CAM und 4AT.¶Folgen:: Längerer Aufenthalt, mehr Pflegebedarf, höhere Sterblichkeit.
 d { z: [['Delir', 'Stunden, schwankt', 1], ['Demenz', 'Jahre, stetig']] }
 s 470399
 ! 470399 fluctuating course ;; 470399 Inattention ;; 470399 infections ;; 470399 dementia
 ? 2 | Glasgow Coma Scale: Bis zu welchem Wert gilt es als schwer? | Bis 8 | Bis 12 | Bis 14
-w Dann muss man oft die Atemwege sichern.
-t Man bewertet drei Dinge: Augen öffnen bis 4, sprechen bis 5, bewegen bis 6 Punkte. Der beste Wert ist 15, der niedrigste 3.¶Man prüft es immer wieder, denn wichtig ist, ob der Wert fällt.
+w Bis 8 Punkte gilt als schwer, dann sind die Atemwege gefährdet.
+t Punkte:: Man bewertet drei Dinge: Augen öffnen bis 4, sprechen bis 5, bewegen bis 6 Punkte. Der beste Wert ist 15, der niedrigste 3.¶Verlauf:: Man prüft es immer wieder, denn wichtig ist, ob der Wert fällt.¶Einteilung:: 13 bis 15 leicht, 9 bis 12 mittel, 3 bis 8 schwer.¶So schreibt man es:: Zum Beispiel E3 V4 M3 für zehn Punkte. Einzelwerte sagen mehr als die Summe.¶Grenzen:: Alkohol, Beatmung oder Sprachstörung machen den Wert ungenau.
 d { p: ['Augen 4', 'Sprache 5', 'Bewegung 6'], h: 2, t: 'höchstens 15 Punkte' }
 s 513298
 ! 513298 ranges from 3 to 15 ;; 513298 3 to 8
 ? 2 | Trinkt viel Alkohol, verwirrt, Augen zucken, Gang wackelt. Was fehlt? | Vitamin B1 | Vitamin C | Vitamin K
-w Das heißt Wernicke-Enzephalopathie.
-t Ohne Thiamin können Nervenzellen Zucker nicht verwerten. Selten sind alle drei Zeichen da, also behandelt man schon beim Verdacht.¶Man gibt Thiamin in die Vene.
+w Vitamin-B1-Mangel macht die Wernicke-Enzephalopathie.
+t Mechanismus:: Ohne Thiamin können Nervenzellen Zucker nicht verwerten. Selten sind alle drei Zeichen da, also behandelt man schon beim Verdacht.¶Therapie:: Man gibt Thiamin in die Vene.¶Trias:: Verwirrtheit, Störung der Augenbewegung, Gangataxie. Nur etwa 16 % haben alle drei.¶Nicht nur Alkohol:: Auch langes Erbrechen, Magenoperationen und Mangelernährung.¶Speicher:: Er ist schon nach etwa zwei Wochen leer.¶Merke:: Erst oder zugleich Thiamin, dann Zucker.
 d { p: ['verwirrt', 'Augen', 'Gang'], h: 1, t: 'Wernicke-Trias' }
 s 470344
 ! 470344 classic triad ;; 470344 thiamine ;; 470344 (intravenous|IV)
 ? 3 | Delir im Krankenhaus: Was hilft zuerst? | Ursache suchen und Orientierung geben | Hohe Dosis Benzodiazepin | Fixieren und das Licht ausmachen
-w Medikamente sind nur der zweite Schritt.
-t Brille, Hörgerät, Uhr, Tageslicht, vertraute Menschen und Schlaf in der Nacht wirken gut. Man streicht unnötige Medikamente.¶Benzodiazepine braucht man vor allem beim Alkoholentzug.
+w Medikamente sind erst der zweite Schritt.
+t Was hilft:: Brille, Hörgerät, Uhr, Tageslicht, vertraute Menschen und Schlaf in der Nacht wirken gut. Man streicht unnötige Medikamente.¶Ausnahme:: Benzodiazepine braucht man vor allem beim Alkoholentzug.¶Ursachen suchen:: Infekt, Schmerzen, Harnverhalt, Verstopfung, zu wenig Sauerstoff, neue Medikamente.¶Streichen:: Vor allem Mittel, die Acetylcholin blockieren.¶Tagesablauf:: Früh aufstehen, viel bewegen, genug trinken.¶Merke:: Ein Delir ist ein Symptom. Behandelt wird der Grund.
 d { p: ['Brille', 'Uhr', 'Schlaf', 'Familie'], h: 3 }
 s 470399
 ! 470399 benzodiazepines for alcohol ;; 470399 (eyeglasses|glasses|hearing aid) ;; 470399 (sleep) ;; 470399 (reorient|orientation|family)
 ? 3 | Wernicke nicht behandelt: Was bleibt oft zurück? | Neues bleibt nicht hängen | Taubheit auf beiden Ohren | Farben werden grau
-w Das heißt Korsakow-Syndrom.
-t Lücken im Gedächtnis füllt das Gehirn mit erfundenen Geschichten. Das ist kein Lügen und heißt Konfabulieren.¶Betroffen sind kleine Kerne tief im Gehirn, die Mamillarkörper.
+w Beim Korsakow-Syndrom bleiben schwere Gedächtnislücken zurück.
+t Konfabulieren:: Lücken im Gedächtnis füllt das Gehirn mit erfundenen Geschichten. Das ist kein Lügen und heißt Konfabulieren.¶Ort:: Betroffen sind kleine Kerne tief im Gehirn, die Mamillarkörper.¶Was fehlt:: Neues merken klappt nicht mehr. Auch ein Teil der alten Erinnerungen ist weg.¶Auch betroffen:: Thalamus und die graue Substanz um den Aquädukt.¶Vorbeugen:: Schon beim Verdacht auf Wernicke Thiamin geben, nicht auf Laborwerte warten.
 d { s: ['B1 fehlt', 'Mamillarkörper', 'Gedächtnislücke'], h: 1 }
 s 470344
 ! 470344 confabulation ;; 470344 mam+illary ;; 470344 (anterograde|memory)
 ? 3 | Kopf gestoßen, kurz benommen, CT nicht nötig. Wann wieder Sport? | Schrittweise, wenn beschwerdefrei | Am selben Abend | Nie wieder
-w Ein zweiter Stoß zu früh ist gefährlich.
-t Ein bis zwei Tage schont man sich, danach steigert man langsam. Strenge Ruhe über Wochen hilft nicht.¶Werden die Beschwerden dabei stärker, geht man einen Schritt zurück.
+w Ein zweiter Stoß vor der Heilung ist gefährlich.
+t Vorgehen:: Ein bis zwei Tage schont man sich, danach steigert man langsam. Strenge Ruhe über Wochen hilft nicht.¶Regel:: Werden die Beschwerden dabei stärker, geht man einen Schritt zurück.¶Klinik:: Kopfschmerz, Schwindel, Übelkeit, langsames Denken. Mehr als 90 % waren nie bewusstlos.¶Second Impact:: Selten schwillt das Gehirn nach einem zweiten Stoß rasch an. Das kann tödlich sein.¶Zurück in die Klinik:: Bei stärkerem Kopfschmerz, Erbrechen, Schläfrigkeit oder Krampfanfall.¶Prognose:: Die meisten werden ganz gesund.
 d { l: [['Tag 1–2', 'schonen'], ['dann', 'langsam steigern', 1], ['zuletzt', 'Sport']] }
 s 537017
 ! 537017 no longer a role ;; 537017 second-impact ;; 537017 stepwise
 ? 4 | Hirntod: Was müssen die Ärzte nachweisen? | Koma, keine Hirnstammreflexe, kein Atem | Nur eine Nulllinie im EKG | Drei Tage Bewusstlosigkeit
-w Vorher schließt man Gifte und Kälte aus.
-t Man prüft Pupillen, Lidschluss, Würgen und Husten. Beim Apnoetest schaut man, ob ein hoher CO₂-Wert die Atmung antreibt.¶Der Körper muss dabei warm sein, über 36 Grad.
+w Vorher müssen Gifte, Unterkühlung und Stoffwechsel ausgeschlossen sein.
+t Prüfung:: Man prüft Pupillen, Lidschluss, Würgen und Husten. Beim Apnoetest schaut man, ob ein hoher CO₂-Wert die Atmung antreibt.¶Voraussetzung:: Der Körper muss dabei warm sein, über 36 Grad.¶Falle:: Reflexe aus dem Rückenmark können bleiben. Beine oder Finger können zucken, obwohl das Gehirn tot ist.¶Zusatztests:: EEG oder Messung der Hirndurchblutung, wenn die Prüfung nicht reicht.¶Mechanismus:: Schwillt das Gehirn, übersteigt der Hirndruck den Blutdruck. Es kommt kein Blut mehr an.
 d { p: ['Koma', 'keine Reflexe', 'kein Atem'], h: 2 }
 s 545144
 ! 545144 coma, brainstem areflexia ;; 545144 greater than 36 ;; 545144 Confounding conditions ;; 545144 apnea test is used
 ? 4 | Wach, versteht alles, kann aber nur die Augen bewegen. Was ist das? | Locked-in-Syndrom | Wachkoma | Hirntod
-w Die Brücke im Hirnstamm ist betroffen.
-t Meist ist die Basilararterie verschlossen. Alle Bahnen zu Gesicht, Armen und Beinen sind unterbrochen, das Bewusstsein ist klar.¶Man verständigt sich über Blinzeln.
+w Die Brücke im Hirnstamm ist betroffen, das Bewusstsein ist klar.
+t Mechanismus:: Meist ist die Basilararterie verschlossen. Alle Bahnen zu Gesicht, Armen und Beinen sind unterbrochen, das Bewusstsein ist klar.¶Verständigung:: Man verständigt sich über Blinzeln.¶Was bleibt:: Hören, Verstehen, Blinzeln und der Blick nach oben und unten.¶Weitere Ursachen:: Blutung, Unfall, Tumor, Infektion und Verlust der Nervenhüllen.¶Achtung:: Betroffene hören und verstehen alles. Also mit ihnen sprechen, nicht über sie.
 d { s: ['Basilaris zu', 'Brücke kaputt', 'nur Augen'], h: 1 }
 s 559026
 ! 559026 (pons|pontine) ;; 559026 basilar ;; 559026 (vertical|blink) ;; 559026 (conscious|aware)
 ? 5 | Natrium 105 zu schnell angehoben. Was droht dem Gehirn? | Osmotische Demyelinisierung | Subduralhämatom | Hydrozephalus
-w Man hebt es um höchstens etwa 10 pro Tag.
-t Die Hirnzellen haben sich an das niedrige Natrium gewöhnt. Steigt es zu schnell, verlieren sie Wasser, und die Nervenhüllen gehen kaputt, oft in der Brücke.¶Tage später kommen Lähmung und Schluckstörung.
+w Dabei gehen Nervenhüllen kaputt, oft in der Brücke.
+t Mechanismus:: Die Hirnzellen haben sich an das niedrige Natrium gewöhnt. Steigt es zu schnell, verlieren sie Wasser, und die Nervenhüllen gehen kaputt, oft in der Brücke.¶Verlauf:: Tage später kommen Lähmung und Schluckstörung.¶Warum erst nach zwei Tagen:: So lange braucht das Gehirn, um sich an wenig Natrium anzupassen.¶Akut anders:: Bei Krampfanfall oder Koma gibt man sofort kleine Mengen starke Kochsalzlösung. Danach bremst man.¶Grenze:: Höchstens etwa 10 mmol/l am ersten Tag.
 d { b: [['pro Tag', 50, 'höchstens 10 mmol/l']] }
 s 470386
 ! 470386 osmotic demyelination ;; 470386 European Clinical Practice
 F Ein Punkt für nichts | Der niedrigste Wert der Glasgow Coma Scale ist 3, nicht 0. Jeder Bereich zählt mindestens einen Punkt.
-t Augen, Sprache und Bewegung geben je mindestens einen Punkt, auch wenn gar nichts kommt.¶Zwischen 3 und 8 Punkten gilt die Verletzung als schwer.
+t Aufbau:: Augen, Sprache und Bewegung geben je mindestens einen Punkt, auch wenn gar nichts kommt.¶Einteilung:: Zwischen 3 und 8 Punkten gilt die Verletzung als schwer.¶Augen 1 bis 4:: Gar nicht, auf Schmerz, auf Ansprache, von selbst.¶Sprache 1 bis 5:: Nichts, Laute, einzelne Worte, verwirrt, orientiert.¶Bewegung 1 bis 6:: Nichts, Strecken, Beugen, Wegziehen, gezielte Abwehr, auf Aufforderung.
 s 513298
 ! 513298 3 being the lowest ;; 513298 3 to 8
 ## zittern | Zittern & Schlaf
 ? 1 | Hände zittern beim Kaffeetrinken, in Ruhe nicht. Woran denkst du? | Essentieller Tremor | Parkinson-Krankheit | Schlaganfall
-w Bei Parkinson zittert die Hand eher in Ruhe.
-t Der essentielle Tremor ist sehr häufig und liegt oft in der Familie. Er zeigt sich beim Halten und Greifen, auf beiden Seiten.¶Er macht das Leben mühsam, aber nicht kürzer.
+w Dieses Zittern kommt beim Halten, das bei Parkinson in Ruhe.
+t Klinik:: Der essentielle Tremor ist sehr häufig und liegt oft in der Familie. Er zeigt sich beim Halten und Greifen, auf beiden Seiten.¶Verlauf:: Er macht das Leben mühsam, aber nicht kürzer.¶Familie:: 50 bis 70 % haben Verwandte mit Zittern.¶Auch möglich:: Zittern von Kopf und Stimme.¶Therapie:: Propranolol oder Primidon, wenn es stört.¶Merke:: Kaffeetasse: essentiell. Hand im Schoß: Parkinson.
 d { z: [['essentiell', 'beim Greifen', 1], ['Parkinson', 'in Ruhe']] }
 s 499986
 ! 499986 action tremor ;; 499986 (family|autosomal|genetic) ;; 499986 rest tremor|parkinson ;; 499986 bilateral
 ? 1 | Abends kribbeln die Beine, Bewegen hilft. Was ist das? | Restless Legs | Wadenkrampf | Krampfadern
-w Es stört vor allem das Einschlafen.
-t Der Drang, die Beine zu bewegen, kommt in Ruhe und wird nachts stärker. Aufstehen und Laufen bessert es sofort.¶Oft fehlt Eisen. Auch Schwangerschaft und schwache Nieren machen es wahrscheinlicher.
+w Der Bewegungsdrang kommt in Ruhe und stört das Einschlafen.
+t Klinik:: Der Drang, die Beine zu bewegen, kommt in Ruhe und wird nachts stärker. Aufstehen und Laufen bessert es sofort.¶Risiko:: Oft fehlt Eisen. Auch Schwangerschaft und schwache Nieren machen es wahrscheinlicher.¶Auslöser meiden:: Koffein, Alkohol, viele Antidepressiva, Neuroleptika und müde machende Mittel gegen Allergie.¶Zahlen:: 25 bis 50 % der Menschen mit schwerer Nierenschwäche haben es.¶Therapie:: Eisen auffüllen, wenn es niedrig ist. Sonst Gabapentin oder Pregabalin.¶Merke:: Ruhe schlecht, Laufen gut.
 d { p: ['in Ruhe', 'abends', 'Bewegen hilft'], h: 2 }
 s 430878
 ! 430878 worsened symptoms at night ;; 430878 pregnan ;; 430878 (renal|kidney|uremi) ;; 430878 (urge)
 ? 2 | Restless Legs: Welchen Blutwert misst man immer? | Ferritin | Kalium | Troponin
-w Ist es niedrig, gibt man Eisen.
-t Man behandelt hier schon ab Werten unter 50, die sonst oft noch als normal gelten.¶Vitamin C hilft dem Darm, das Eisen aufzunehmen.
+w Ist der Eisenspeicher niedrig, gibt man Eisen.
+t Grenze:: Man behandelt hier schon ab Werten unter 50, die sonst oft noch als normal gelten.¶Tipp:: Vitamin C hilft dem Darm, das Eisen aufzunehmen.¶Warum Eisen:: Das Gehirn braucht es für Dopamin. Bei Restless Legs fehlt Eisen in bestimmten Hirngebieten.¶Einnahme:: Auf leeren Magen und danach eine Stunde nichts essen.¶Auch prüfen:: Transferrinsättigung und Nierenwerte.
 d { s: ['Ferritin niedrig', 'Eisen geben', 'Beine ruhig'], h: 1 }
 s 430878
 ! 430878 ferritin of less than ;; 430878 Iron studies should
 ? 2 | Lacht und sackt dabei plötzlich zusammen, bleibt wach. Was ist es? | Kataplexie bei Narkolepsie | Epileptischer Anfall | Ohnmacht vor Freude
-w Starke Gefühle schalten kurz die Muskeln ab.
-t Narkolepsie heißt: Man schläft tagsüber unwiderstehlich ein. Bei vielen fehlt der Wachmacher Hypocretin im Gehirn.¶Beim Einschlafen sieht man manchmal Traumbilder oder kann sich kurz nicht bewegen.
+w Starke Gefühle schalten die Muskeln ab, das Bewusstsein bleibt.
+t Narkolepsie:: Narkolepsie heißt: Man schläft tagsüber unwiderstehlich ein. Bei vielen fehlt der Wachmacher Hypocretin im Gehirn.¶Weitere Zeichen:: Beim Einschlafen sieht man manchmal Traumbilder oder kann sich kurz nicht bewegen.¶Auslöser:: Lachen, Aufregung, Ärger, Trauer.¶Diagnose:: Eine Nacht im Schlaflabor, am nächsten Tag mehrere Nickerchen mit Messung. Der Traumschlaf kommt viel zu früh.¶Gen:: HLA DQB1*06:02 haben etwa 95 % mit Typ 1, aber auch 20 % der Gesunden.¶Merke:: Kataplexie: umfallen, aber wach.
 d { s: ['Lachen', 'Muskeln schlaff', 'aber wach'], h: 1 }
 s 459236
 ! 459236 intense emotion ;; 459236 little hypocretin ;; 459236 (sleep paralysis) ;; 459236 (hallucination)
 ? 3 | Essentieller Tremor stört im Alltag. Welches Mittel nimmt man? | Propranolol | Levodopa | Haloperidol
-w Oder Primidon.
-t Ein kleines Glas Alkohol bessert das Zittern bei vielen kurz. Als Behandlung taugt es nicht, denn danach wird es stärker.¶Hilft nichts, kann man eine Elektrode tief im Gehirn einsetzen.
+w Propranolol dämpft das Zittern, die Alternative ist Primidon.
+t Alkohol:: Ein kleines Glas Alkohol bessert das Zittern bei vielen kurz. Als Behandlung taugt es nicht, denn danach wird es stärker.¶Hirnstimulation:: Hilft nichts, kann man eine Elektrode tief im Gehirn einsetzen.¶Zahlen:: Propranolol hilft 50 bis 70 % und halbiert das Zittern etwa. Man kann beide Mittel kombinieren.¶Nicht für alle:: Bei Asthma ist Propranolol riskant, und es macht den Puls langsam.¶Weitere Wege:: Botulinumtoxin, Ultraschall durch den Schädel.¶Merke:: Behandelt wird nur, wenn es stört.
 d { p: ['Propranolol', 'Primidon'], h: 0 }
-s 499986
+s 499986 482272
 ! 499986 primidone ;; 499986 60% to 70% ;; 499986 surgical gold standard
 ? 3 | Schnarcht laut, Atempausen, tagsüber müde. Welcher Test? | Schlafuntersuchung | Lungenröntgen | Hörtest
-w Verdacht: obstruktive Schlafapnoe.
-t Im Schlaf fällt der Rachen zusammen. Der Sauerstoff sinkt, man wacht kurz auf, ohne es zu merken.¶Eine Maske mit leichtem Überdruck hält den Weg offen. Abnehmen hilft auch.
+w Verdacht auf obstruktive Schlafapnoe, gemessen im Schlaf.
+t Mechanismus:: Im Schlaf fällt der Rachen zusammen. Der Sauerstoff sinkt, man wacht kurz auf, ohne es zu merken.¶Therapie:: Eine Maske mit leichtem Überdruck hält den Weg offen. Abnehmen hilft auch.¶Risiko:: Übergewicht, dicker Hals, Alter, enger Rachen.¶Folgen:: Schwer einstellbarer Bluthochdruck, Vorhofflimmern, Schlaganfall und Unfälle am Steuer.¶Messwert:: Der Index AHI zählt Atempausen und flache Atemzüge pro Stunde.¶Alternative:: Eine Schiene, die den Unterkiefer vorschiebt.
 d { s: ['Rachen zu', 'O₂ sinkt', 'kurz wach'], h: 0 }
 s 459252
 ! 459252 (polysomnography|sleep study) ;; 459252 CPAP|positive airway ;; 459252 weight ;; 459252 (collapse)
 ? 4 | Schlägt im Traum um sich, seit Jahren. Welche Krankheit kommt oft? | Parkinson oder Lewy-Demenz | Epilepsie oder Migräne | Multiple Sklerose
-w Das heißt REM-Schlaf-Verhaltensstörung.
-t Normal sind die Muskeln im Traumschlaf gelähmt. Klappt das nicht, lebt man den Traum aus. Das kann viele Jahre vor dem Zittern beginnen.¶Wichtig ist ein sicheres Schlafzimmer.
+w Bei dieser REM-Schlaf-Störung fehlt die Lähmung im Traum.
+t Mechanismus:: Normal sind die Muskeln im Traumschlaf gelähmt. Klappt das nicht, lebt man den Traum aus. Das kann viele Jahre vor dem Zittern beginnen.¶Sicherheit:: Wichtig ist ein sicheres Schlafzimmer.¶Zahlen:: In einer Untersuchung hatte etwa die Hälfte nach zwölf Jahren eine Krankheit des Nervensystems.¶Gemeinsamer Nenner:: Bei Parkinson, Lewy-Demenz und Multisystematrophie klumpt Alpha-Synuclein.¶Therapie:: Melatonin, sonst niedrig dosiertes Clonazepam.
 d { l: [['Jahre vorher', 'Träume ausleben', 1], ['später', 'Parkinson']] }
 s 534239 482441
 ! 534239 (synuclein|parkinson) ;; 534239 (atonia) ;; 534239 (years) ;; 534239 (safe)
 ? 5 | Mann, 25, Tremor, Leberwerte hoch, brauner Ring um die Iris. Test? | Coeruloplasmin | Ferritin | TSH
-w Das heißt Morbus Wilson, eine Kupferkrankheit.
-t Die Leber gibt Kupfer nicht in die Galle ab. Es lagert sich in Leber, Gehirn und Hornhaut ab. Coeruloplasmin ist meist niedrig.¶Mittel wie Penicillamin binden das Kupfer.
+w Das ist Morbus Wilson: Kupfer sammelt sich im Körper.
+t Mechanismus:: Die Leber gibt Kupfer nicht in die Galle ab. Es lagert sich in Leber, Gehirn und Hornhaut ab. Coeruloplasmin ist meist niedrig.¶Therapie:: Mittel wie Penicillamin binden das Kupfer.¶Genetik:: Autosomal rezessiv, das Gen heißt ATP7B.¶Klinik:: Leberentzündung bis Leberversagen, Zittern, verwaschene Sprache, verändertes Wesen. Der braune Ring heißt Kayser-Fleischer-Ring.¶Weitere Tests:: Kupfer im Urin, Spaltlampe, manchmal eine Leberprobe.¶Auch möglich:: Zink bremst die Aufnahme von Kupfer. Bei Leberversagen transplantiert man.
 d { s: ['Kupfer bleibt', 'Leber und Gehirn', 'Kayser-Fleischer-Ring'], h: 0 }
 s 441990
 ! 441990 ceruloplasmin ;; 441990 kayser ;; 441990 penicillamine ;; 441990 (bile|biliary)
 F Gelähmt im Traum | Im Traumschlaf schaltet der Hirnstamm deine Muskeln ab. Sonst würdest du die Träume mitspielen.
-t Nur Augen und Atmung laufen weiter.¶Wacht man auf, bevor die Muskeln wieder an sind, kann man sich kurz nicht bewegen. Das heißt Schlafparalyse.
+t Was weiterläuft:: Nur Augen und Atmung laufen weiter.¶Schlafparalyse:: Wacht man auf, bevor die Muskeln wieder an sind, kann man sich kurz nicht bewegen. Das heißt Schlafparalyse.¶Wer bremst:: Nervenzellen in Brücke und verlängertem Mark schalten die Motoneurone ab.¶Wenn die Bremse fehlt:: Man tritt und schlägt im Traum. Das heißt REM-Schlaf-Verhaltensstörung.¶Umgekehrt:: Bei Narkolepsie kommt die Lähmung am Tag, wenn man lacht.
 s 534239 459236
 ! 534239 active inhibition ;; 459236 sleep paralysis
