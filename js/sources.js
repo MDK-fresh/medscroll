@@ -110,6 +110,10 @@ export const SOURCES = {
   uUti: { k: 'IDSA 2011', t: 'IDSA-Empfehlung, zitiert in BMC Proceedings 2025', u: PMC + 'PMC12224355' },
   bMeta: { k: 'BfArM Rote-Hand-Brief 2024', t: 'BfArM: Rote-Hand-Brief zu metamizolhaltigen Arzneimitteln (Agranulozytose), 09.12.2024', u: 'https://www.bfarm.de/SharedDocs/Risikoinformationen/Pharmakovigilanz/DE/RHB/2024/rhb-metamizol.html' },
   bDeno: { k: 'Übersicht 2021', t: 'Denosumab Discontinuation and the Rebound Phenomenon: A Narrative Review, 2021', u: PMC + 'PMC7796169' },
+  bDpd: { k: 'BfArM 2020', t: 'Rote-Hand-Brief zu 5-FU, Capecitabin und Tegafur: Tests auf DPD-Mangel, 06/2020', u: 'https://www.bfarm.de/SharedDocs/Risikoinformationen/Pharmakovigilanz/DE/RHB/2020/rhb-fluorouracil.html' },
+  bTnf: { k: 'Studie 2018', t: 'TNF-α blockade impairs in vitro tuberculous granuloma formation, 2018', u: PMC + 'PMC5854376' },
+  bToc: { k: 'Studie 2026', t: 'Osteoarticular infection reporting with tocilizumab in inflammatory arthritis, 2026', u: PMC + 'PMC13833640' },
+  bHoc: { k: 'Übersicht 2026', t: 'Intravenous Hydroxocobalamin for Cyanide Poisoning From Smoke Inhalation, 2026', u: PMC + 'PMC12961199' },
   bLipo: { k: 'Studie 2020', t: 'Insulin-Induced Skin Lipohypertrophy in Type 2 Diabetes, 2020', u: PMC + 'PMC7435140' },
   bNdi: { k: 'Übersicht 2024', t: 'Übersichtsarbeit zum Diabetes insipidus, 2024', u: PMC + 'PMC11750692' },
 };

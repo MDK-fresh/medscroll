@@ -1,0 +1,381 @@
+@ pharma
+## immunsuppressiva | Immunsystem bremsen
+? 1 | Methotrexat bei Rheuma: Wie oft nimmt man es? | Einmal pro Woche | Jeden Tag | Alle acht Stunden
+w Täglich genommen kann es tödlich sein.
+t Methotrexat, kurz MTX, dämpft bei Rheuma und Schuppenflechte das Immunsystem. Die Dosis ist klein, und sie gilt für die ganze Woche.¶Verwechselt jemand Woche und Tag, wird das Knochenmark geschädigt, und in den Schleimhäuten entstehen Geschwüre. Darum legt man einen festen Wochentag fest und schreibt ihn auf das Rezept.
+d { l: [['Montag', 'MTX', 1], ['Rest der Woche', 'kein MTX']] }
+s 556114
+! 556114 once weekly ;; 556114 marrow ;; 556114 mucosal ulceration ;; 556114 daily&(fatal|error|mistak)
+? 1 | Nach einer Nierentransplantation: Wozu dient Tacrolimus? | Abstoßung verhindern | Blutdruck senken | Urin ansäuern
+w Es bremst die T-Zellen.
+t T-Zellen erkennen das neue Organ als fremd und greifen es an. Tacrolimus hält sie ruhig. Man nimmt es in der Regel, solange das Organ arbeitet.¶Weil die Abwehr schwächer ist, sind Infekte häufiger und verlaufen schwerer.
+d { s: ['T-Zelle', 'Tacrolimus bremst', 'Organ bleibt'], h: 1 }
+s 544318
+! 544318 T-cell activation ;; 544318 rejection ;; 544318 infection
+? 2 | Methotrexat: Welches Vitamin wird blockiert? | Folsäure | Vitamin C | Vitamin K
+w Ohne Folsäure stockt der Bau neuer DNA.
+t MTX hemmt das Enzym Dihydrofolatreduktase, das Folsäure in ihre aktive Form bringt. Zellen, die sich schnell teilen, trifft das zuerst: Abwehrzellen, Knochenmark, Schleimhaut.¶Darum gibt man bei Rheuma etwas Folsäure dazu.
+d { s: ['Folsäure', 'MTX blockiert', 'keine neue DNA'], h: 1 }
+s 556114 553114
+! 553114 dihydrofolate reductase ;; 556114 folic acid
+? 2 | Ciclosporin: Welches Enzym in der T‑Zelle hemmt es? | Calcineurin | Cyclooxygenase | Xanthinoxidase
+w Dann fehlt der Weckruf Interleukin-2.
+t Wird eine T-Zelle aktiviert, sorgt Calcineurin dafür, dass sie Interleukin-2 bildet. Damit ruft sie weitere T-Zellen auf den Plan. Ciclosporin und Tacrolimus blockieren diesen Schritt.¶Beide können die Niere schädigen und den Blutdruck erhöhen. Darum misst man regelmäßig den Spiegel.
+d { s: ['T-Zelle aktiv', 'Calcineurin', 'Interleukin-2'], h: 1 }
+s 482450 544318
+! 482450 calcineurin inhibitor ;; 482450 IL-2 ;; 544318 nephrotoxicity, and hyper ;; 482450 monitor cyclosporine levels
+? 2 | Hydroxychloroquin über Jahre: Welches Organ kontrolliert man? | Die Augen | Die Ohren | Die Milz
+w Es kann die Netzhaut schädigen.
+t Man nutzt es bei Lupus und Rheuma. Der Schaden an der Netzhaut beginnt leise. Erst später fällt auf, dass Teile des Bildes fehlen. Zurückbilden kann er sich meist nicht.¶Das Risiko steigt mit Dosis und Dauer. Deshalb gehen Betroffene regelmäßig zur Augenärztin oder zum Augenarzt.
+d { l: [['Start', 'Augen prüfen'], ['Jahre', 'regelmäßig', 1]] }
+s 537086
+! 537086 retinopathy|retinal toxicity ;; 537086 irrevers|permanent ;; 537086 lupus ;; 537086 screening&year
+? 3 | Vor Azathioprin: Welches Enzym prüft man? | TPMT | CYP2D6 | G6PD
+w Fehlt es, bricht das Knochenmark ein.
+t Azathioprin wird zu einem falschen DNA-Baustein. TPMT baut ihn ab. Manche Menschen haben von Geburt an wenig davon. Bei ihnen sammelt sich der Wirkstoff, und die Blutzellen fallen ab.¶Auch Allopurinol ist gefährlich, weil es einen zweiten Abbauweg sperrt.
+d { s: ['TPMT fehlt', 'Wirkstoff staut sich', 'Blutzellen fallen'], h: 0 }
+s 542190
+! 542190 TPMT ;; 542190 myelosupp ;; 542190 allopurinol
+? 3 | MTX und jetzt trockener Husten mit Atemnot. Woran denken? | Lungenentzündung durch MTX | Heuschnupfen | Sodbrennen
+w Man setzt es sofort ab und klärt es ab.
+t MTX kann das Lungengewebe selbst entzünden. Das heißt Pneumonitis und kann jederzeit auftreten, auch bei kleiner Dosis. Ein Infekt muss ausgeschlossen werden.¶Regelmäßig prüft man außerdem Blutbild, Leber und Niere. Alkohol sollte man wegen der Leber meiden.
+d { p: ['Husten', 'Atemnot', 'Fieber'], h: 1 }
+s 556114
+! 556114 pneumonitis|lung ;; 556114 cough|dyspnea ;; 556114 avoid alcohol
+? 3 | Ciclosporin: Was sieht man manchmal im Mund? | Wucherndes Zahnfleisch | Schwarze Zunge | Weiße Zähne
+w Auch die Körperhaare können stärker wachsen.
+t Ciclosporin kann das Zahnfleisch wachsen lassen. Dasselbe kennt man vom Epilepsiemittel Phenytoin und von Kalziumblockern.¶ Weitere Folgen sind Nierenschäden, hoher Blutdruck und zu viel Kalium im Blut.
+d { p: ['Zahnfleisch', 'Haare', 'Niere'], h: 0 }
+s 538518 482450
+! 538518 cyclosporin ;; 538518 key offending ;; 482450 hypertrichosis ;; 482450 hyperkalemia
+? 4 | MTX-Überdosis: Was rettet die Zellen? | Folinsäure | Vitamin B12 | Acetylcystein
+w Sie umgeht das blockierte Enzym.
+t Folsäure selbst hilft hier kaum, denn das Enzym, das sie aktiviert, ist blockiert. Folinsäure, auch Leucovorin genannt, ist schon aktiviert. Die Zellen können wieder DNA bauen.¶Bei hoch dosierter Chemotherapie mit MTX gibt man sie geplant nach etwa 24 Stunden. Zu spät gegeben, bleibt der Schaden.
+d { s: ['MTX blockiert', 'Folinsäure', 'DNA geht wieder'], h: 1 }
+s 553114 556114
+! 553114 24 hours after ;; 553114 irreversible ;; 556114 leucovorin
+? 4 | Welches Antibiotikum ist mit MTX besonders gefährlich? | Cotrimoxazol | Fosfomycin | Clindamycin
+w Beide greifen die Folsäure an.
+t Trimethoprim, ein Teil von Cotrimoxazol, hemmt dasselbe Enzym wie MTX. Zusammen wird MTX giftiger, vor allem für das Knochenmark.¶Auch NSAR wie Ibuprofen, Penicillin und Säureblocker können das Risiko erhöhen.
+d { s: ['MTX + Trimethoprim', 'keine Folsäure', 'Knochenmark'], h: 0 }
+s 556114 513232
+! 556114 TMP ;; 513232 methotrex
+? 5 | Leflunomid muss schnell raus. Was gibt man? | Colestyramin | Acetylcystein | Furosemid
+w Sonst bleibt es wochenlang im Körper.
+t Leflunomid hemmt den Bau von Pyrimidinen, also DNA-Bausteinen. Sein aktiver Stoff hat eine Halbwertszeit von etwa zwei Wochen.¶Er wandert immer wieder über die Galle in den Darm und zurück. Colestyramin bindet ihn dort. Das braucht man bei Leberschäden oder vor einer Schwangerschaft, denn Leflunomid schadet dem Kind.
+d { s: ['Leber, Galle', 'Colestyramin bindet', 'Stuhl'], h: 1 }
+s 557799
+! 557799 two-week ;; 557799 cholestyramine ;; 557799 teratogenic ;; 557799 pyrimidine
+F Ein Tag in der Woche | Methotrexat ist eines der wenigen Mittel, die man nur einmal pro Woche nimmt. Verwechslungen sind lebensgefährlich.
+t Wer im Krankenhaus oder in der Pflege Tabletten richtet, muss das wissen. Sagt jemand „ich nehme täglich MTX“, fragt man sofort nach.¶Tägliche Einnahme aus Versehen hat schon Menschen getötet. Wunde Schleimhäute können ein Warnzeichen sein.
+s 556114
+! 556114 once weekly ;; 556114 ulcer
+## biologika | Antikörper als Medikament
+? 1 | Medikamente mit „-mab“ am Ende: Was sind das? | Antikörper | Antibiotika | Impfstoffe
+w Sie greifen gezielt ein einziges Ziel an.
+t „mab“ steht für monoclonal antibody, also monoklonaler Antikörper. Alle Moleküle sind gleich gebaut und binden dieselbe Stelle.¶Als Tablette würden sie verdaut. Darum spritzt man sie oder gibt sie als Infusion. Beispiele sind Infliximab, Rituximab und Trastuzumab.
+d { p: ['Infliximab', 'Rituximab', 'Trastuzumab'], h: 0 }
+s 500021 564374
+! 500021 monoclonal antibody ;; 564374 monoclonal ;; 532246 monoclonal
+? 1 | Vor Infliximab: Welche schlafende Infektion sucht man? | Tuberkulose | Borreliose | Masern
+w Sie kann unter dem Mittel ausbrechen.
+t Infliximab fängt TNF-alpha ab, einen wichtigen Alarmstoff der Abwehr. Bei Tuberkulose schließt der Körper die Bakterien in Knötchen ein, den Granulomen. TNF hilft, sie zu bilden und zu erhalten.¶Man macht deshalb vorher einen Test und schaut auch nach Hepatitis B.
+d { s: ['TNF fehlt', 'Granulom zerfällt', 'Tuberkulose'], h: 1 }
+s 482425 bTnf
+! 482425 latent tuberculosis ;; 482425 hepatitis B
+? 2 | Adalimumab bei Rheuma: Welchen Botenstoff fängt es ab? | TNF-alpha | Interleukin-2 | Histamin
+w Er treibt Entzündungen an.
+t TNF-alpha lockt Abwehrzellen an und hält die Entzündung in Gang. TNF-Hemmer helfen bei Rheuma, Morbus Crohn, Colitis ulcerosa und Schuppenflechte.¶Adalimumab spritzt man meist alle zwei Wochen selbst unter die Haut.
+d { s: ['TNF-alpha', 'Adalimumab bindet', 'Entzündung sinkt'], h: 1 }
+s 557889 482425
+! 557889 every other week ;; 482425 crohn ;; 482425 psoria ;; 557889 TNF
+? 2 | Rituximab: Welche Zellen verschwinden? | B-Zellen | T-Zellen | Blutplättchen
+w Es bindet an CD20 auf ihrer Oberfläche.
+t CD20 sitzt auf den meisten B-Zellen, aber nicht auf Plasmazellen und nicht auf Stammzellen. Darum können neue B-Zellen nachwachsen.¶Man nutzt es bei B-Zell-Lymphomen und bei Autoimmunkrankheiten wie Rheuma. Bei der ersten Infusion sind Fieber und Schüttelfrost häufig.
+d { s: ['CD20', 'Rituximab', 'B-Zelle stirbt'], h: 0 }
+s 564374
+! 564374 CD20&(plasma|stem|pre-B|surface|express) ;; 564374 infusion reactions ;; 564374 rheumatoid
+? 3 | Vor Rituximab: Welche Virusinfektion kann aufflammen? | Hepatitis B | Hepatitis A | Röteln
+w Darum testet man vor der ersten Gabe.
+t Nach einer Hepatitis B bleiben Reste des Virus in der Leber. Die Abwehr hält sie in Schach. Fehlen B-Zellen, kann das Virus wieder loslegen.¶Findet der Test Spuren des Virus, bekommt man vorbeugend ein Mittel dagegen, zum Beispiel Entecavir.
+d { s: ['B-Zellen weg', 'Virus erwacht', 'Leber'], h: 1 }
+s 564374
+! 564374 hepatitis B ;; 564374 reactivation ;; 564374 entecavir
+? 3 | TNF-Hemmer: Bei welcher Herzkrankheit gibt man sie nicht? | Schwere Herzschwäche | Ausgeheilte Myokarditis | Kleiner Klappenfehler
+w Sie können sie verschlechtern.
+t In Studien ging es Menschen mit fortgeschrittener Herzschwäche unter TNF-Hemmern nicht besser, sondern teils schlechter. Bei NYHA III und IV sind sie deshalb verboten.¶Vorsicht gilt auch bei Krankheiten, bei denen Nerven ihre Hülle verlieren, zum Beispiel Multipler Sklerose.
+d { p: ['NYHA III', 'NYHA IV'], h: 1, t: 'keine TNF-Hemmer' }
+s 482425
+! 482425 NYHA ;; 482425 demyelinating
+? 3 | Pembrolizumab gegen Krebs: Was macht es mit T-Zellen? | Löst ihre Bremse | Zerstört sie | Vermehrt B-Zellen
+w Krebszellen treten sonst auf diese Bremse.
+t T-Zellen haben einen Bremsknopf namens PD-1. Er verhindert, dass sie übertreiben. Manche Tumoren drücken ihn und bleiben unerkannt. Pembrolizumab verdeckt PD-1.¶Solche Mittel heißen Checkpoint-Hemmer. Auch Nivolumab gehört dazu.
+d { s: ['Tumor', 'PD-1 verdeckt', 'T-Zelle greift an'], h: 1 }
+s 546616 594266
+! 594266 blocking PD-1 ;; 594266 nivolumab and pembro ;; 546616 PD-1
+? 4 | Checkpoint-Hemmer, dann schwerer Durchfall. Woran denken? | An eine Darmentzündung | An zu viel Kaffee | An Laktoseintoleranz
+w Das Immunsystem greift den eigenen Körper an.
+t Ohne Bremse können T-Zellen fast jedes Organ treffen: Haut, Darm, Schilddrüse, Leber, Lunge. Das kann auch erst nach Monaten passieren.¶Schwere Fälle behandelt man mit Kortison und pausiert das Mittel. Ein Infekt muss trotzdem ausgeschlossen werden.
+d { p: ['Darm', 'Haut', 'Schilddrüse', 'Lunge'], h: 0 }
+s 567801 546616
+! 567801 colitis ;; 567801 systemic corticosteroids ;; 546616 pneumonitis ;; 546616 months
+? 4 | Tocilizumab: Warum ist ein normales CRP dann trügerisch? | Es kann trotz Infekt niedrig sein | Es steigt immer an | Es misst die Niere
+w Es blockiert Interleukin-6, den Auslöser von CRP.
+t Interleukin-6 gibt der Leber das Signal, CRP zu bilden. Tocilizumab blockiert den Rezeptor dafür. Darum kann das CRP kaum steigen, obwohl ein Infekt da ist.¶Schwere Infekte sind unter dem Mittel häufiger. Bei neuen Beschwerden verlässt man sich deshalb nicht auf das CRP allein.
+d { s: ['IL-6 blockiert', 'Leber macht wenig CRP', 'Infekt versteckt'], h: 0 }
+s bToc 570644
+! 570644 C-reactive ;; 570644 serious infections
+? 5 | Ipilimumab, starker Kopfschmerz, Natrium niedrig. Verdacht? | Entzündete Hypophyse | Migräne mit Aura | Schlaganfall
+w Dann fehlen Hormone, auch Cortisol.
+t Bei einer Hypophysitis ist die Hirnanhangsdrüse entzündet. Typisch ist sie unter Ipilimumab, das eine andere Bremse löst, nämlich CTLA-4.¶Fehlen Cortisol und Schilddrüsenhormon, ersetzt man zuerst Cortisol. Beginnt man mit L-Thyroxin, droht eine Addison-Krise.
+d { l: [['zuerst', 'Hydrocortison', 1], ['dann', 'L-Thyroxin']] }
+s 594266
+! 594266 anti–CTLA-4 ;; 594266 headache ;; 594266 must be treated before ;; 594266 hyponatremia
+F Der Name verrät das Ziel | Endet ein Mittel auf „-mab“, ist es ein Antikörper. Endet es auf „-nib“, bremst es ein Enzym in der Zelle.
+t Beispiele: Trastuzumab ist ein Antikörper gegen HER2 und wird als Infusion gegeben. Imatinib hemmt ein Enzym in Leukämiezellen und ist eine Tablette.
+s 532246 551676
+! 532246 monoclonal ;; 551676 tyrosine-kinase inhib ;; 551676 oral|tablet
+## blutmittel | Mittel fürs Blut
+? 1 | Eisentabletten: Womit nimmt man sie besser nicht? | Mit Milch oder Kaffee | Mit Orangensaft | Mit Wasser
+w Beides hält Eisen im Darm fest.
+t Eisen gelangt am besten nüchtern ins Blut, etwa 30 Minuten vor dem Essen. Kalzium aus Milch, Kaffee und Mittel gegen Magensäure stören.¶Vitamin C könnte die Aufnahme verbessern, darum empfehlen manche dazu Orangensaft.
+d { z: [['gut', 'nüchtern'], ['schlecht', 'Milch, Kaffee', 1]] }
+s 557376
+! 557376 milk ;; 557376 30 minutes ;; 557376 orange juice
+? 1 | Welches Hormon regt die Bildung roter Blutzellen an? | Erythropoetin | Insulin | Thyroxin
+w Es kommt vor allem aus der Niere.
+t Misst die Niere zu wenig Sauerstoff, bildet sie mehr Erythropoetin, kurz EPO. Im Knochenmark reifen dann mehr rote Blutzellen.¶Bei chronischer Nierenschwäche fehlt EPO, und eine Blutarmut entsteht. Dann kann man es spritzen.
+d { s: ['Niere', 'EPO', 'Knochenmark'], h: 1 }
+s 536997
+! 536997 kidney ;; 536997 bone marrow ;; 536997 chronic kidney
+? 2 | Schwarzer Stuhl unter Eisentabletten: Was ist meist der Grund? | Das Eisen selbst | Ein Darmpilz | Zu viel Galle
+w Es färbt den Stuhl grünlich bis schwarz.
+t Eisen, das nicht aufgenommen wird, färbt den Stuhl dunkel. Das ist harmlos.¶Blut aus dem Magen macht ihn ebenfalls schwarz. Wer sich schwach fühlt, Bauchweh hat oder unsicher ist, lässt das abklären. Häufig sind auch Verstopfung, Durchfall und Übelkeit.
+d { p: ['Dunkler Stuhl', 'Verstopfung', 'Durchfall'], h: 0, t: 'typisch bei Eisen' }
+s 557376
+! 557376 stool ;; 557376 constipation or diarrhea
+? 2 | Filgrastim nach Chemotherapie: Welche Zellen wachsen nach? | Neutrophile | Rote Blutzellen | Blutplättchen
+w So sinkt die Gefahr schwerer Infekte.
+t Filgrastim ist ein nachgebautes G-CSF, ein Wachstumssignal im Knochenmark. Neutrophile sind die häufigsten weißen Blutzellen und fressen Bakterien. Nach einer Chemotherapie fehlen sie oft.¶Am häufigsten klagen Behandelte über Knochenschmerzen. Meist reichen Schmerzmittel.
+d { s: ['Filgrastim', 'Knochenmark', 'Neutrophile'], h: 2 }
+s 559282
+! 559282 bone pain ;; 559282 G-CSF|colony ;; 559282 chemotherapy
+? 3 | EPO gespritzt, Hämoglobin steigt zu hoch. Was droht? | Schlaganfall und Thrombose | Blutungen | Unterzucker
+w Man peilt deshalb keinen normalen Wert an.
+t Mit vielen roten Blutzellen wird das Blut dicker. In Studien mit Nierenkranken gab es bei Zielwerten über 11 g/dl mehr Todesfälle, Herzprobleme und Schlaganfälle.¶Auch der Blutdruck steigt oft. Man gibt so wenig EPO wie möglich und prüft vorher, ob Eisen fehlt.
+d { s: ['EPO', 'Hb über 11', 'Schlaganfall'], h: 1 }
+s 536997
+! 536997 above 11 ;; 536997 thrombosis, and stroke ;; 536997 iron status
+? 3 | Eisen als Infusion: Worauf achtest du währenddessen? | Allergische Reaktion | Haarausfall | Hustenreiz durch Pollen
+w Selten kommt es zur Anaphylaxie.
+t Man wählt die Infusion, wenn Tabletten nicht vertragen werden, der Darm Eisen nicht aufnimmt oder es schnell gehen muss.¶Bei chronischer Entzündung bremst das Hormon Hepcidin die Aufnahme aus dem Darm. Auch dann helfen Tabletten wenig.
+d { s: ['Entzündung', 'Hepcidin hoch', 'Eisen bleibt im Darm'], h: 1 }
+s 557376
+! 557376 infusion reactions ;; 557376 hepcidin levels ;; 557376 malabsorption
+? 4 | Linker Oberbauch schmerzt stark unter Filgrastim. Verdacht? | Milzriss | Magengeschwür | Nierenstein
+w Die Milz kann stark anschwellen.
+t Reißt sie, blutet es in den Bauch, und das ist lebensgefährlich. Darum untersucht man Bauchschmerzen unter Filgrastim sofort, vor allem links oben.¶Knochenschmerzen sind dagegen häufig und meist harmlos.
+d { z: [['Oberbauch links', 'sofort prüfen', 1], ['Knochen', 'meist harmlos']] }
+s 559282
+! 559282 splenic rupture ;; 559282 LUQ
+? 5 | Deferoxamin nach vielen Transfusionen: Was holt es heraus? | Eisen | Kalzium | Kupfer
+w Jede Blutkonserve bringt Eisen mit.
+t Der Körper kann überschüssiges Eisen nicht aktiv loswerden. Es lagert sich in Herz, Leber und Drüsen ab. Deferoxamin bindet es, und es verlässt den Körper vor allem mit dem Urin.¶Vorsicht mit Vitamin C: Zusammen mit Deferoxamin kann es dem Herzen schaden.
+d { s: ['Eisen', 'Deferoxamin', 'raus mit Urin'], h: 1 }
+s 557654
+! 557654 kidneys ;; 557654 active iron excretion ;; 557654 vitamin C
+F EPO als Doping | EPO macht mehr rote Blutzellen, und die tragen mehr Sauerstoff. Manche nutzen das zum Doping. Das ist gefährlich.
+t Das Blut wird dicker und kann leichter verklumpen. Es drohen Thrombosen, Herzinfarkt und Schlaganfall.
+s 536997
+! 536997 athletes ;; 536997 viscosity ;; 536997 myocardial infarction
+
+## krebsmittel | Chemotherapie
+? 1 | Warum fallen bei Chemotherapie oft die Haare aus? | Haarwurzeln teilen sich schnell | Haare lösen sich in Wasser auf | Blut wird zu dünn
+w Chemotherapie trifft alle Zellen, die sich oft teilen.
+t Krebszellen teilen sich ständig. Viele Mittel stören genau das, zum Beispiel den Bau neuer DNA. Gesunde Zellen mit schneller Teilung leiden mit: Haarwurzeln, Schleimhaut und Knochenmark.¶Darum kommt es zu Haarausfall, Durchfall und Infekten. Meist erholt sich das nach der Behandlung.
+d { p: ['Haare', 'Schleimhaut', 'Knochenmark'], h: 0 }
+s 459232 549808
+! 459232 alopecia ;; 549808 mucositis|stomatitis ;; 549808 rapidly|dividing
+? 1 | Doxorubicin: Welches Organ muss man besonders überwachen? | Herz | Milz | Blase
+w Zu viel davon schwächt den Herzmuskel.
+t Der Schaden wächst mit der gesamten Menge im Leben. Darum gibt es eine Obergrenze, meist 550 mg pro Quadratmeter Körperoberfläche. Man macht vorher und zwischendurch einen Herzultraschall.¶Eine Form, die in Fetttröpfchen verpackt ist, schont das Herz eher.
+d { s: ['Doxorubicin', 'Gesamtmenge', 'Herzschwäche'], h: 1 }
+s 459232
+! 459232 maximum cumulative dose is 550 mg/m2 \( ;; 459232 echocardio ;; 459232 lower cardiotoxicity
+? 2 | Cisplatin: Wie schützt man die Niere? | Mit viel Flüssigkeit | Mit Diuretika allein | Mit wenig Trinken
+w Es schädigt sonst die Nierenkanälchen.
+t Cisplatin vernetzt DNA-Stränge, sodass sich die Zelle nicht teilen kann. In der Niere sammelt es sich an. Eine Infusion vorher und nachher spült es durch.¶Auch Magnesium gibt man zum Schutz dazu. Übelkeit ist stark und wird vorbeugend behandelt.
+d { s: ['Cisplatin', 'viel Flüssigkeit', 'Niere geschützt'], h: 1 }
+s 547695
+! 547695 hydration protocol ;; 547695 magnesium supp ;; 547695 (cross-?link|crosslink) ;; 547695 antiemet|emeto
+? 2 | Vincristin greift die Zellteilung an. Welches Bauteil trifft es? | Mikrotubuli | Mitochondrien | Ribosomen
+w Aus ihnen baut die Zelle die Teilungsspindel.
+t Bei der Teilung ziehen Mikrotubuli die Chromosomen auseinander. Vincristin verhindert, dass sie sich aufbauen. Paclitaxel macht das Gegenteil: Es hält sie so fest, dass sie sich nicht mehr abbauen.¶Beides stoppt die Teilung. Beides kann Nerven schädigen, denn auch sie brauchen Mikrotubuli.
+d { z: [['Vincristin', 'kein Aufbau', 1], ['Paclitaxel', 'kein Abbau']] }
+s 537122 536917
+! 537122 polymerization ;; 536917 microtubule stabilization ;; 536917 neuropathy ;; 537122 neuropathy
+? 2 | Vincristin: Welche Nebenwirkung zeigt sich an den Füßen? | Kribbeln und Taubheit | Pilz und Hornhaut | Blaue Zehennägel
+w Vincristin schädigt die Nerven.
+t Das heißt Polyneuropathie. Es kribbelt, Reflexe verschwinden, und das Gehen fällt schwer. Verstopfung ist ebenfalls häufig, weil auch Darmnerven leiden.¶Das Knochenmark wird dagegen weniger belastet als bei vielen anderen Mitteln.
+d { s: ['Zehen taub', 'Reflexe weg', 'Gehen schwer'], h: 0 }
+s 537122
+! 537122 paresthes|numb|foot drop|reflex ;; 537122 constipation and para ;; 537122 myelosuppress|marrow
+? 3 | Cyclophosphamid, dann blutiger Urin. Was hätte vorgebeugt? | Mesna und viel trinken | Eisen und Folsäure | Vitamin K
+w Mesna macht den Reizstoff in der Blase unschädlich.
+t Beim Abbau entsteht Acrolein. Es sammelt sich im Urin und reizt die Blase, bis sie blutet. Das heißt hämorrhagische Zystitis.¶Mesna bindet Acrolein direkt in der Blase. Viel Flüssigkeit verdünnt es. Cyclophosphamid selbst hängt kleine Reste an die DNA, es ist ein Alkylans.
+d { s: ['Acrolein', 'Mesna bindet', 'Blase geschützt'], h: 1 }
+s 556021 553087
+! 556021 detoxifies acrolein ;; 553087 hemorrhagic cystitis ;; 553087 alkylation of DNA
+? 3 | Bleomycin: Welches Organ kann vernarben? | Lunge | Leber | Schilddrüse
+w Das kann noch nach der Behandlung tödlich enden.
+t Bleomycin bricht DNA-Stränge mit Sauerstoffradikalen. Die Lunge kann es kaum abbauen. Es entsteht erst eine Entzündung, dann eine Lungenfibrose.¶Zusätzlicher Sauerstoff, schwache Nieren, hohes Alter und eine große Gesamtmenge erhöhen das Risiko.
+d { s: ['Bleomycin', 'Entzündung', 'Fibrose'], h: 2 }
+s 555895
+! 555895 pulmonary fibrosis ;; 555895 supplemental oxygen ;; 555895 reactive oxygen ;; 555895 hydrolase ;; 555895 fatal|mortality|death|prognosis
+? 3 | 5-Fluorouracil: Auf welchen Mangel testet man vorher? | DPD-Mangel | G6PD-Mangel | Laktasemangel
+w Fehlt DPD, wird das Mittel kaum abgebaut.
+t DPD ist das wichtigste Enzym beim Abbau von 5-FU. Fehlt es ganz, ist das Mittel verboten, weil es tödlich sein kann. Etwa 3 bis 9 von 100 Menschen europäischer Herkunft haben zu wenig davon. Sie starten eher mit einer kleineren Dosis.¶Das gilt auch für Capecitabin, das im Körper zu 5-FU wird. Der Test vorher wird seit 2020 empfohlen, über das Erbgut oder den Uracilspiegel im Blut.
+d { s: ['5-FU', 'DPD baut ab', 'harmlos'], h: 1 }
+s bDpd 549808
+? 4 | Kalium, Phosphat, Harnsäure hoch nach Chemotherapie. Was ist das? | Tumorlyse-Syndrom | Knochenmarkinfarkt | Morbus Addison
+w Viele Krebszellen platzen auf einmal.
+t Dabei wird frei, was in Zellen steckt: Kalium, Phosphat und Erbsubstanz, die zu Harnsäure wird. Kalzium fällt, weil Phosphat es bindet. Es drohen Nierenversagen und Rhythmusstörungen.¶Vorbeugend gibt man viel Flüssigkeit und Allopurinol. Bei hohem Risiko nimmt man Rasburicase, das Harnsäure direkt abbaut.
+d { p: ['Kalium ↑', 'Phosphat ↑', 'Harnsäure ↑', 'Kalzium ↓'], h: 0 }
+s 518985
+! 518985 phosphorus chelation ;; 518985 allopurinol ;; 518985 rasburicase ;; 518985 arrhythm
+? 4 | Hand-Fuß-Syndrom: Welches Mittel ist typisch dafür? | 5-Fluorouracil | Vincristin | Bleomycin
+w Handflächen und Fußsohlen werden rot und brennen.
+t Hände und Füße kribbeln, werden taub und brennen, auf beiden Seiten gleich.¶5-FU ist ein falscher DNA-Baustein. Er blockiert die Thymidylatsynthase, sodass der Zelle Thymin fehlt. Selten macht es Brustschmerz durch verkrampfte Herzgefäße.
+d { s: ['5-FU', 'kein Thymin', 'Zellteilung stoppt'], h: 1 }
+s 549808
+! 549808 hand-foot syndrome: ;; 549808 thymidylate synthase ;; 549808 angina|spasm
+? 4 | Irinotecan und Durchfall Tage später. Was gibt man früh? | Loperamid | Abführmittel | Nur Abwarten
+w Der späte Durchfall kann lebensgefährlich werden.
+t Irinotecan hemmt die Topoisomerase I, ein Enzym, das verdrehte DNA entspannt. Der verzögerte Durchfall kommt meist nach 7 bis 10 Tagen.¶Heikel wird es, wenn gleichzeitig Neutrophile fehlen, also die weißen Blutzellen gegen Bakterien.
+d { l: [['Tag 0', 'Infusion'], ['Tag 7–10', 'Durchfall', 1]] }
+s 554441
+! 554441 7 to 10 days ;; 554441 loperamide ;; 554441 topoisomerase I inhib
+? 5 | Vincristin: Welcher falsche Weg ist fast immer tödlich? | In den Rückenmarkskanal | In eine große Vene | Als Kurzinfusion
+w Vincristin darf nur in die Vene.
+t Manche Krebsmittel wie Methotrexat gibt man auch in den Rückenmarkskanal. Eine Verwechslung mit Vincristin endet meist tödlich.¶Darum empfiehlt die WHO, Vincristin in kleine Infusionsbeutel zu füllen statt in Spritzen.
+d { z: [['Vene', 'richtig'], ['Rückenmark', 'tödlich', 1]] }
+s 537122
+! 537122 intrathecal&fatal ;; 537122 minibag|bag|syringe
+F Rote Chemotherapie | Doxorubicin ist eine kräftig rote Lösung. Läuft sie neben die Vene, kann dort Gewebe absterben.
+t Doxorubicin schiebt sich zwischen die Bausteine der DNA und hemmt die Topoisomerase II.¶Der Schaden am Zugang wird mit der Zeit größer. Darum meldet man Brennen oder Schmerz sofort. Ein Gegenmittel heißt Dexrazoxan.
+s 459232
+! 459232 reddish ;; 560559 extravasation injuries ;; 459232 topoisomerase II ;; 459232 extravas ;; 459232 intercalat
+## krebsgezielt | Gezielte Krebsmittel
+? 1 | Imatinib machte aus welcher Krankheit eine gut behandelbare? | Chronische myeloische Leukämie | Hautkrebs | Lungenkrebs bei Rauchern
+w Es blockiert genau das Enzym, das sie antreibt.
+t Bei der chronischen myeloischen Leukämie, kurz CML, haben zwei Chromosomen Stücke getauscht. Es entsteht das Philadelphia-Chromosom und mit ihm das Enzym BCR-ABL, das Zellen ständig zur Teilung zwingt.¶Imatinib verschließt dieses Enzym. Man nimmt es jeden Tag als Tablette.
+d { s: ['BCR-ABL', 'Imatinib', 'Teilung stoppt'], h: 1 }
+s 551676
+! 551676 BCR-ABL ;; 551676 philadelphia
+? 2 | Trastuzumab gegen Brustkrebs: Was muss der Tumor haben? | Viel HER2 | Viel PSA | Viel Kalzium
+w Nur dann passt der Antikörper.
+t HER2 ist ein Empfänger für Wachstumssignale. Manche Brusttumoren haben viel zu viele davon und wachsen schnell. Trastuzumab besetzt HER2 und macht die Zelle für das Immunsystem sichtbar.¶Darum untersucht man den Tumor vorher auf HER2.
+d { s: ['HER2', 'Trastuzumab', 'kein Signal'], h: 1 }
+s 532246
+! 532246 HER2&binds ;; 532246 immune|ADCC|cytotoxicity
+? 3 | Trastuzumab: Was kontrolliert man vorher und währenddessen? | Pumpkraft des Herzens | Lungenvolumen | Sehschärfe
+w Sie kann abnehmen, erholt sich aber meist wieder.
+t Man misst im Ultraschall, wie viel Blut das Herz pro Schlag auswirft. Das heißt Ejektionsfraktion. Fällt sie ab, pausiert man Trastuzumab.¶Anders als bei Doxorubicin hängt der Schaden nicht an der Gesamtmenge und ist meist rückgängig zu machen. Beide zusammen sind riskant.
+d { z: [['Trastuzumab', 'meist umkehrbar', 1], ['Doxorubicin', 'meist bleibend']] }
+s 532246
+! 532246 echocardiography is rec ;; 532246 revers ;; 532246 anthracyclines must
+? 4 | Imatinib: Welche Nebenwirkung sieht man an den Augen? | Geschwollene Lider | Gelbe Augen | Enge Pupillen
+w Es lagert Wasser ein.
+t Wassereinlagerungen heißen Ödeme. Bei Imatinib sieht man sie um die Augen und an den Beinen. Dazu kommen Übelkeit, Muskelkrämpfe und Hautausschlag.¶Selten wird die Einlagerung schwer. Darum kontrolliert man regelmäßig darauf.
+d { p: ['Lidödem', 'Muskelkrämpfe', 'Übelkeit'], h: 0 }
+s 551676
+! 551676 Periorbital ;; 551676 Muscle cramps ;; 551676 fluid retention
+? 5 | Doxorubicin-Herzschaden vorbeugen: Welches Mittel gibt es? | Dexrazoxan | Deferoxamin | Digoxin
+w Es bindet Eisen im Herzmuskel.
+t Doxorubicin bildet mit Eisen aggressive Sauerstoffradikale. Dexrazoxan fängt das Eisen weg. Man setzt es bei hoher Gesamtmenge ein.¶Es hilft auch, wenn Doxorubicin neben die Vene gelaufen ist.
+d { s: ['Eisen', 'Dexrazoxan', 'weniger Radikale'], h: 1 }
+s 560559
+! 560559 iron ;; 560559 extravasation ;; 560559 cumulative|300
+## vergiftung | Vergiftungen
+? 1 | Kopfschmerz und Übelkeit bei der ganzen Familie im Winter. Verdacht? | Kohlenmonoxid | Erkältung | Zu viel Kaffee
+w Das Gas ist unsichtbar und riecht nicht.
+t Kohlenmonoxid, kurz CO, entsteht bei schlechter Verbrennung: defekte Heizung, Herd, Generator, Auto in der Garage oder ein Brand. Im Winter passiert es häufiger.¶Raus an die Luft, 112 rufen, Sauerstoff geben. CO-Melder können Leben retten.
+d { p: ['Heizung', 'Generator', 'Auto', 'Brand'], h: 0, t: 'CO-Quellen' }
+s 430740
+! 430740 odorless|colorless ;; 430740 headache ;; 430740 detector ;; 430740 generators, heaters ;; 430740 winter
+? 1 | Kohle gegen Gift: Bis wann hilft sie am besten? | Innerhalb einer Stunde | Nach einem Tag | Nach drei Tagen
+w Danach ist das Gift schon im Blut.
+t Aktivkohle bindet viele Stoffe im Magen und Darm, bevor sie aufgenommen werden. Die Person muss wach sein und sicher schlucken, sonst läuft Kohle in die Lunge.¶Was genau zu tun ist, sagt rund um die Uhr der Giftnotruf.
+d { l: [['0 h', 'Gift'], ['bis 1 h', 'Kohle', 1], ['später', 'wirkt kaum']] }
+s 482294
+! 482294 within 1 hour of ingestion ;; 482294 unprotected airway ;; 482294 poison (control|center)
+? 2 | Welches Gift bindet Aktivkohle NICHT? | Alkohol | Digoxin | Amitriptylin
+w Auch Eisen, Lithium, Säuren und Laugen bleiben frei.
+t Aktivkohle hält viele Gifte an ihrer Oberfläche fest, zum Beispiel ASS, Paracetamol und trizyklische Antidepressiva. Stark polare Stoffe haften kaum, also Alkohol, Metalle, Säuren und Laugen.¶Bei Digoxin gibt man manchmal mehrere Dosen, weil es über die Galle zurück in den Darm kommt.
+d { p: ['Alkohol', 'Eisen', 'Lithium', 'Säuren'], h: 0, t: 'bindet kaum' }
+s 482294
+! 482294 does not effectively adsorb ;; 482294 digoxin ;; 482294 tricyclic
+? 2 | CO-Vergiftung: Warum zeigt der Fingerclip normale Werte? | Er verwechselt CO und Sauerstoff | Er misst nur den Puls | CO bleibt in der Lunge
+w Man misst CO stattdessen im Blut.
+t Der Clip kann Hämoglobin mit CO nicht von Hämoglobin mit Sauerstoff unterscheiden. Er kann also normale Werte zeigen, obwohl dem Körper Sauerstoff fehlt.¶CO bindet etwa 220-mal stärker an Hämoglobin als Sauerstoff. Nur eine Blutprobe mit CO-Oxymetrie misst den CO-Anteil.
+d { s: ['CO am Hämoglobin', 'Clip zeigt normal', 'trotzdem Mangel'], h: 1 }
+s 430740
+! 430740 cannot distinguish ;; 430740 220 times ;; 430740 co-?oximet
+? 3 | CO-Vergiftung: Was beschleunigt den Abbau am stärksten? | Sauerstoff mit Überdruck | Frische Luft | Reichlich Wasser
+w Die Halbwertszeit sinkt auf unter eine halbe Stunde.
+t An normaler Luft dauert es 4 bis 6 Stunden, bis die Hälfte des CO weg ist. Mit reinem Sauerstoff sind es weniger als 90 Minuten, in der Druckkammer 15 bis 30 Minuten.¶Reinen Sauerstoff gibt man immer sofort. Über die Druckkammer entscheidet man bei schweren Fällen und in der Schwangerschaft.
+d { b: [['Luft', 100, '4–6 h'], ['Sauerstoff', 30, '< 90 min'], ['Druckkammer', 8, '15–30 min']] }
+s 430740
+! 430740 15 to 30 minutes ;; 430740 4 to 6 hours ;; 430740 less than 90 ;; 430740 pregnan
+? 3 | Selbstgebrannter Schnaps, dann Sehstörung. Welches Gift? | Methanol | Aceton | Ethanol
+w Es wird im Körper zu Ameisensäure.
+t Nicht Methanol selbst ist das Problem, sondern was die Leber daraus macht. Ameisensäure schädigt Netzhaut und Sehnerv und macht das Blut sauer. Das Sehen wird unscharf, und Licht blendet.¶In den ersten 12 bis 24 Stunden wirkt die Person normal oder leicht betrunken.
+d { s: ['Methanol', 'Ameisensäure', 'blind'], h: 1 }
+s 482121
+! 482121 formic acid is ;; 482121 photophobia ;; 482121 latent|hours
+? 3 | Methanol oder Frostschutzmittel getrunken: Was blockiert man? | Alkoholdehydrogenase | Cyclooxygenase | Xanthinoxidase
+w Dann entsteht das eigentliche Gift gar nicht erst.
+t Fomepizol hemmt dieses Leberenzym. Methanol wird nicht mehr zu Ameisensäure und Ethylenglykol nicht mehr zu Oxalsäure. Gibt es kein Fomepizol, kann Ethanol das Enzym besetzen.¶Bei schwerer Vergiftung holt die Dialyse Gift und Säuren aus dem Blut.
+d { s: ['Methanol', 'Enzym blockiert', 'keine Ameisensäure'], h: 1 }
+s 482121 537009
+! 482121 inhibits alcohol dehydrogenase ;; 537009 ethanol or fomepizole ;; 537009 oxalic|oxalate ;; 482121 dialysis
+? 4 | ASS-Überdosis: Tinnitus und schnelles Atmen. Was zeigt das Blutgas? | Alkalose und Azidose zugleich | Nur eine Alkalose | Alles normal
+w ASS reizt das Atemzentrum und macht das Blut sauer.
+t Zuerst atmet die Person zu schnell und bläst Kohlendioxid ab, das heißt respiratorische Alkalose. Dann stört ASS die Energiegewinnung, und Säuren sammeln sich.¶Natriumbikarbonat macht das Blut weniger sauer, und ASS verlässt den Körper schneller. In schweren Fällen hilft eine Dialyse.
+d { s: ['Atemzentrum', 'CO₂ fällt', 'Säuren steigen'], h: 2 }
+s 499879
+! 499879 metabolic acidosis with respiratory ;; 499879 tinnitus ;; 499879 alkalization ;; 499879 hemodialysis ;; 499879 uncoupl|oxidative phos
+? 4 | Rauchgas, hohes Laktat, Kollaps. Welches Gegenmittel fehlt noch? | Hydroxocobalamin | Atropin | Naloxon
+w Im Rauch steckt neben CO oft auch Blausäure.
+t Brennt Kunststoff, entsteht Zyanid. Es blockiert die Atmungskette. Die Zelle kann Sauerstoff nicht nutzen und bildet Laktat.¶Hydroxocobalamin bindet Zyanid und wird dabei zu Vitamin B12. Haut und Urin können sich vorübergehend verfärben.
+d { s: ['Zyanid', 'Hydroxocobalamin', 'Vitamin B12'], h: 1 }
+s 507796 539884 bHoc
+! 507796 electron transport ;; 507796 hydroxocobalamin&(bind|combin|cyanocobalamin) ;; 539884 smoke inhalation ;; 507796 plastics
+? 4 | Schokoladenbraunes Blut, blaue Haut. Was hilft? | Methylenblau | Vitamin B12 | Eisen
+w Das Eisen im Hämoglobin ist falsch geladen.
+t Beim Methämoglobin ist das Eisen dreiwertig statt zweiwertig und trägt keinen Sauerstoff. Auslöser sind zum Beispiel Nitrite, auch Poppers, und örtliche Betäubungsmittel.¶Methylenblau lädt das Eisen wieder um. Bei G6PD-Mangel funktioniert es nicht und kann rote Blutzellen zerstören.
+d { s: ['Fe³⁺', 'Methylenblau', 'Fe²⁺'], h: 1 }
+s 537317 557593
+! 537317 chocolate ;; 537317 ferric ;; 537317 local anesthetics ;; 537317 G6PD ;; 537317 amyl|popper|nitrites ;; 557593 hemolysis
+? 4 | Pilzgericht, erst nach 10 Stunden Erbrechen. Welcher Pilz? | Knollenblätterpilz | Fliegenpilz | Champignon
+w Spätes Erbrechen ist das gefährliche Zeichen.
+t Das Gift Amatoxin blockiert die RNA-Polymerase II. Die Leberzelle kann keine Eiweiße mehr bauen und stirbt. Nach dem Durchfall kann es kurz besser scheinen, dann versagt die Leber.¶Man gibt Aktivkohle, Acetylcystein und in Europa Silibinin aus der Mariendistel. Manchmal hilft nur eine neue Leber.
+d { l: [['ab 6 h', 'Erbrechen'], ['Tag 2', 'scheinbar gut', 1], ['danach', 'Leber versagt']] }
+s 431052
+! 431052 at least 6 hours ;; 431052 RNA polymerase II ;; 431052 silibinin ;; 431052 transplantation ;; 431052 phalloides
+? 5 | Kristalle im Urin nach Frostschutzmittel: Woraus sind sie? | Kalziumoxalat | Harnsäure | Cystin
+w Sie lagern sich in der Niere ab.
+t Frostschutzmittel enthält oft Ethylenglykol. Es schmeckt süß, darum ist es für Kinder gefährlich. Die Leber macht daraus Oxalsäure, die sich mit Kalzium verbindet.¶Kalzium im Blut fällt, die Niere versagt. Vor den Kristallen steigt die osmotische Lücke, danach die Anionenlücke.
+d { s: ['Ethylenglykol', 'Oxalsäure', 'Kalziumoxalat'], h: 2 }
+s 537009
+! 537009 calcium oxalate crystals ;; 537009 sweet ;; 537009 anion gap ;; 537009 hypocalcemia
+? 5 | Kind isst Eisentabletten, wird krank, dann besser. Was tun? | Weiter streng überwachen | Entlassen | Aktivkohle geben
+w Nach der Ruhe kann ein Schock folgen.
+t Eine Eisenvergiftung läuft oft in Phasen. Erst kommen Erbrechen, Bauchweh und Durchfall, dann eine ruhige Zeit. Danach drohen Schock, Übersäuerung und Leberversagen.¶Aktivkohle bindet Eisen kaum. In schweren Fällen gibt man Deferoxamin, das Eisen festhält.
+d { l: [['bis 6 h', 'Erbrechen'], ['dann', 'ruhig', 1], ['6–72 h', 'Schock']] }
+s 459224
+! 459224 6 to 72 hours ;; 459224 latent|resol|second stage ;; 459224 binds iron poorly ;; 459224 deferoxamine
+F Schnaps als Gegenmittel | Bei Methanolvergiftung kann Trinkalkohol in der Klinik helfen. Er besetzt das Enzym, das Methanol giftig macht.
+t Fomepizol ist leichter zu dosieren und macht nicht betrunken, kostet aber mehr. Ethanol ist der Ersatz, wenn es fehlt.¶Zum Selbermachen ist das nichts: Verdacht auf Methanol heißt sofort 112.
+s 482121 537009
+! 482121 easier to dose
