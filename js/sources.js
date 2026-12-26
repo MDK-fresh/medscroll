@@ -3,6 +3,7 @@ const A = 'https://register.awmf.org/assets/guidelines/';
 const TMA = 'https://teachmeanatomy.info/';
 const LT = 'https://med.libretexts.org/Bookshelves/Basic_Science/Cell_Biology_Genetics_and_Biochemistry_for_Pre-Clinical_Students/';
 const PMC = 'https://pmc.ncbi.nlm.nih.gov/articles/';
+import { QUELLEN_NEU } from './neu.js';
 export const SOURCES = {
   // Deutsche Leitlinien und Empfehlungen
   hyp: { k: 'NVL Hypertonie 2023', t: 'Nationale VersorgungsLeitlinie Hypertonie, Kurzfassung', u: A + 'nvl-009k_S3_Hypertonie_2023-06.pdf' },
@@ -107,4 +108,6 @@ export const SOURCES = {
   uAna: { k: 'AAAAI/ACAAI 2023', t: 'Anaphylaxis Practice Parameter (Zusammenfassung AAFP)', u: 'https://www.aafp.org/afp/2024/1100/practice-guidelines-anaphylaxis' },
   uAsb: { k: 'USPSTF 2019', t: 'USPSTF: Asymptomatic Bacteriuria in Adults, Screening', u: 'https://uspstf.ahrq.gov/uspstf/recommendation/asymptomatic-bacteriuria-in-adults-screening' },
   uUti: { k: 'IDSA 2011', t: 'IDSA-Empfehlung, zitiert in BMC Proceedings 2025', u: PMC + 'PMC12224355' },
+  bNdi: { k: 'Übersicht 2024', t: 'Übersichtsarbeit zum Diabetes insipidus, 2024', u: PMC + 'PMC11750692' },
 };
+Object.assign(SOURCES, QUELLEN_NEU);

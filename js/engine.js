@@ -1,11 +1,16 @@
 // Lernlogik ohne DOM: Stufen pro Thema, Fehlertreppe, Wiederholung
 import * as d1 from './data1.js';
 import * as d2 from './data2.js';
+import { FACH } from './neu.js';
 
 export const SUBJECTS = [
   ['innere', 'Innere', d1.INNERE], ['neuro', 'Neurologie', d1.NEURO], ['pharma', 'Pharmakologie', d2.PHARMA],
   ['anatomie', 'Anatomie', d2.ANATOMIE], ['biochemie', 'Biochemie', d2.BIOCHEMIE],
-].map(([id, name, topics]) => ({ id, name, topics }));
+].map(([id, name, topics]) => {
+  const all = topics.map(t => [...t]); // Karten aus inhalt/ anhängen: neues Thema oder Ergänzung
+  for (const [tid, tname, qs, fs] of FACH[id] || []) { const t = all.find(t => t[0] === tid); if (t) { t[2] = [...t[2], ...qs]; t[3] = [...t[3], ...fs]; } else all.push([tid, tname, qs, fs]); }
+  return { id, name, topics: all };
+});
 export const LEVELS = ['', 'Basics', 'Physikum', 'M2', 'M3', 'Facharzt'];
 
 const hash = s => { let h = 5381; for (const c of s) h = (h * 33 ^ c.codePointAt(0)) >>> 0; return h.toString(36); };

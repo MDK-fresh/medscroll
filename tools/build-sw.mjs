@@ -1,6 +1,6 @@
 // Schreibt sw.js mit einer Version aus dem Inhalt aller Dateien. Nach jeder Änderung ausführen: node tools/build-sw.mjs
 import { readFileSync, writeFileSync, readdirSync } from 'node:fs'; import { createHash } from 'node:crypto';
-const files = ['index.html', 'style.css', 'manifest.webmanifest', 'js/app.js', 'js/engine.js', 'js/data1.js', 'js/data2.js', 'js/sources.js', 'js/bilder.js', 'js/schaubild.js', 'js/mehr.js', 'icons/180.png', 'icons/192.png', 'icons/512.png'];
+const files = ['index.html', 'style.css', 'manifest.webmanifest', 'js/app.js', 'js/engine.js', 'js/data1.js', 'js/data2.js', 'js/neu.js', 'js/sources.js', 'js/bilder.js', 'js/schaubild.js', 'js/mehr.js', 'icons/180.png', 'icons/192.png', 'icons/512.png'];
 const sum = f => createHash('sha256').update(readFileSync(new URL('../' + f, import.meta.url))).digest('hex').slice(0, 8);
 const bilder = readdirSync(new URL('../img', import.meta.url)).sort().map(f => `img/${f}?v=${sum('img/' + f)}`); // ?v bleibt gleich, solange das Bild gleich bleibt
 const h = createHash('sha256'); for (const f of files) h.update(readFileSync(new URL('../' + f, import.meta.url))); h.update(bilder.join());

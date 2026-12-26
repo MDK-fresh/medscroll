@@ -87,6 +87,7 @@ export const BILD = {
 const SAEULEN = ['RAAS-Hemmung', 'Betablocker', 'MRA', 'SGLT2-Inhibitor'];
 const CRB = [['C', 'Bewusstsein getrübt'], ['R', 'Atemfrequenz ≥ 30/min'], ['B', 'Blutdruck niedrig'], ['65', 'Alter ab 65']];
 const kanal = i => ({ z: [['Vorne', 'Externusaponeurose'], ['Hinten', 'Fascia transversalis'], ['Boden', 'Leistenband']].map((x, j) => [...x, i === j]) });
+import { ZU_NEU } from './neu.js';
 export const ZU = [
   // Hypertonie
   ['hypertonie', 'Ab welchem Praxisblutdruck', { z: [['< 140/90', 'keine Hypertonie'], ['≥ 140/90', 'Hypertonie', 1]] }],
@@ -306,3 +307,4 @@ export const ZU = [
   // Neue Bildfragen
   ['hand', 'Diese Person soll', 'fallhand'], ['pneumonie', 'Was siehst du', 'lobaer'], ['vte', 'Worauf zeigt', 'reitender-embolus'], ['schlaganfall', 'In welchem Stromgebiet', 'mediainfarkt'],
 ];
+ZU.push(...ZU_NEU);

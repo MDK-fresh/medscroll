@@ -1,5 +1,6 @@
 // Ausführliche Erklärungen für die Bibliothek: Thema → [Anfang der Frage oder des Fakttitels, Text (Absätze mit Leerzeile), weitere Quellen]
 // Regel wie überall: nur, was in einer der verlinkten Quellen steht.
+import { MEHR_NEU } from './neu.js';
 export const MEHR = {
   hypertonie: [
     ["Ab welchem Praxisblutdruck", "Damit der Wert zählt, muss die Messung stimmen: Die Person sitzt und hat vorher mindestens 5 Minuten geruht. Eine Variante der NVL sieht drei Messungen am Oberarm im Abstand von 2 Minuten vor. Gewertet wird der Mittelwert aus der zweiten und dritten.\n\nEin einzelner erhöhter Praxiswert reicht nicht für die Diagnose. Er soll bestätigt werden, am besten mit einer 24-Stunden-Messung.\n\nJede Methode hat ihren eigenen Grenzwert: Praxis 140/90, zu Hause 135/85, im 24-Stunden-Mittel 130/80 mmHg."],
@@ -331,6 +332,7 @@ export const MEHR = {
     ["Auch ohne Antibiotikum", "Neben Ibuprofen nennt die Leitlinie auch Diclofenac, Bärentraubenblätter und eine pflanzliche Kombination (BNO 1045).\n\nWerden die Beschwerden nicht besser, sollte man sich noch einmal untersuchen lassen."],
   ],
 };
+for (const [t, l] of Object.entries(MEHR_NEU)) MEHR[t] = [...(MEHR[t] || []), ...l];
 export function mehr(c) {
   const m = MEHR[c.topic]?.find(([start]) => (c.text || c.title).startsWith(start));
   return m && { text: m[1].split('\n\n'), src: (m[2] || []).filter(k => k !== c.src && k !== c.usa?.[1]) };
