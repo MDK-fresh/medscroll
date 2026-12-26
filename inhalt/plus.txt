@@ -1,0 +1,156 @@
++ glykolyse | Wo in der Zelle läuft
+t Zwei Wege fürs Pyruvat:: Mit Sauerstoff und Mitochondrien wird es zu Acetyl‑CoA und geht in den Citratzyklus. Sonst wird es zu Laktat.¶NAD⁺ ist knapp:: Ohne Nachschub an NAD⁺ stockt die zweite Hälfte der Glykolyse. Darum muss NADH immer wieder entladen werden.¶Klinik:: Arsen nimmt in der Glykolyse den Platz des Phosphats ein. Dann entsteht kein ATP.¶Merke:: Die Glykolyse läuft im Zytosol, der Citratzyklus in der Matrix.
+s 482303 470170
++ glykolyse | Wie viele ATP bringt
+t Wo sie entstehen:: Die Phosphoglyceratkinase und die Pyruvatkinase bilden je zwei ATP pro Glukose. Das heißt Substratkettenphosphorylierung, sie braucht keinen Sauerstoff.¶Wo sie verbraucht werden:: Bei Hexokinase und Phosphofruktokinase.¶Merke:: 2 rein, 4 raus, macht netto 2.
+s 482303
++ glykolyse | Welches Enzym ist geschwindigkeitsbestimmend
+t Einbahnstraßen:: Drei Schritte sind nicht umkehrbar: Hexokinase, PFK‑1 und Pyruvatkinase. Die Glukoneogenese muss sie umgehen.¶Hormone:: Insulin treibt alle drei an. Beim Fasten und bei Diabetes stellt die Zelle weniger von ihnen her.¶Pasteur-Effekt:: Kommt Sauerstoff dazu, läuft die Glykolyse langsamer. Fehlt er, wird sie schneller.
+s 482303 470170
++ glykolyse | Warum gewinnen Erythrozyten
+t Noch ein Beispiel:: Auch die Augenlinse hat keine Mitochondrien, denn sie würden das Licht streuen.¶Wofür das ATP gebraucht wird:: Es treibt Ionenpumpen in der Zellhülle an. Ohne ATP verliert die Zelle ihre glatte Form und zerfällt.¶Merke:: Keine Mitochondrien heißt immer Laktat, auch mit Sauerstoff.
+s 482303 470170
++ glykolyse | Welches Molekül aktiviert die Phosphofruktokinase
+t Der Trick:: Die PFK‑2 ist ein Enzym mit zwei Gesichtern. Ohne Phosphat baut sie das Signal auf, mit Phosphat baut sie es ab.¶Vom Hormon zum Enzym:: Glukagon steigert cAMP, das weckt die Proteinkinase A, und diese hängt das Phosphat an. Dann hat die Glukoneogenese freie Bahn.
+s 482303 470170
++ glykolyse | Hämolytische Anämie durch defekte Glykolyse
+t Mechanismus:: Ohne ATP stehen die Ionenpumpen still, die Zellhülle geht kaputt. Unter dem Mikroskop sieht man Zellen mit Stacheln.¶Ausgleich:: 2,3‑BPG staut sich an und erleichtert die Abgabe von Sauerstoff. Das gleicht die Blutarmut zum Teil aus.¶Vererbung:: Autosomal rezessiv, Gen PKLR.¶Neugeborene:: Die Gelbsucht kann so stark sein, dass ein Blutaustausch nötig wird.
+s 470170 560581
++ glykolyse | Glukokinase im Vergleich
+t Warum das Phosphat:: Es hält Glukose in der Zelle fest, denn mit Phosphat kommt sie nicht mehr durch die Membran.¶Zuckerfühler:: In den Betazellen misst die Glukokinase den Blutzucker und steuert so die Insulinabgabe.¶Klinik:: Ist eine Genkopie defekt, entsteht MODY 2, eine milde Diabetesform. Sind beide defekt, hat schon das Neugeborene Diabetes.
+s 470170
++ glykolyse | Sauerstoff loslassen
+t Wann es steigt:: Bei Sauerstoffmangel bildet die rote Blutzelle mehr 2,3‑BPG, zum Beispiel nach zwei bis drei Tagen in der Höhe.¶Linksverschiebung:: Kohlenmonoxid macht das Gegenteil. Das Hämoglobin hält den Rest Sauerstoff fest, das Gewebe geht leer aus.¶Merke:: Rechts heißt abgeben, links heißt festhalten.
+s 470170 499818
++ citrat | Wo läuft der Citratzyklus
+t Die Ausnahme:: Sieben der acht Schritte laufen frei in der Matrix. Nur die Succinatdehydrogenase sitzt in der inneren Membran und gehört zugleich zur Atmungskette.¶Das Tor:: Die Pyruvatdehydrogenase ist streng geregelt. Viel Acetyl‑CoA und NADH bremsen sie, Kalzium und Insulin fördern sie.
+s 541072
++ citrat | Wie viele NADH entstehen
+t Was daraus wird:: NADH und FADH₂ geben ihre Elektronen an die Atmungskette. Dort entsteht das meiste ATP des Körpers.¶Merke:: Drei Dehydrogenasen machen NADH, eine macht FADH₂. Die FADH₂-Station ist Succinat zu Fumarat, also Komplex II.
+s 541072
++ citrat | Wie viel CO₂ wird
+t Wichtige Folge:: Weil die beiden Kohlenstoffe von Acetyl‑CoA als CO₂ verloren gehen, kann aus den meisten Fettsäuren keine Glukose entstehen.¶Auffüllen:: Die Pyruvatcarboxylase macht aus Pyruvat Oxalacetat. So bleibt der Zyklus gefüllt, auch wenn Bausteine abfließen.
+s 541072 544346
++ citrat | Welches Enzym ist ein irreversibler
+t Was es tut:: Es macht aus Isocitrat α‑Ketoglutarat. Dabei entstehen CO₂ und NADH.¶Die anderen Einbahnstraßen:: Auch die Citratsynthase am Anfang ist praktisch nicht umkehrbar.¶Merke:: ATP und NADH bremsen, ADP und Kalzium geben Gas.
+s 541072
++ citrat | Welches Vitamin fehlt, wenn Pyruvat
+t Fünf Helfer:: Die Pyruvatdehydrogenase braucht Thiaminpyrophosphat, Liponsäure, Coenzym A, FAD und NAD⁺.¶Notfallregel:: Bei Verdacht auf Mangel gibt man Thiamin vor Glukose.¶Beriberi:: Die trockene Form trifft die Nerven, die feuchte das Herz: Ödeme, schneller Puls, warme Hände.
+s 541072 482360
++ citrat | Was macht Citrat mit der Phosphofruktokinase
+t Im Fettaufbau:: Citrat aktiviert die Acetyl‑CoA-Carboxylase, das Startenzym der Fettsäuresynthese.¶Bremse im eigenen Zyklus:: Zu viel Citrat hemmt auch die Citratsynthase, die es herstellt.¶Merke:: Citrat meldet „satt“. Zucker wird nicht mehr verbrannt, sondern als Fett gespeichert.
+s 541072
++ citrat | Kaum ATP, viel Strom
+t Zahlen:: Direkt entsteht nur 1 GTP pro Runde, aber 3 NADH und 1 FADH₂.¶Drehscheibe:: Zucker, Fette und Aminosäuren münden alle hier. Umgekehrt liefert der Zyklus Bausteine für Glukose, Fett und Aminosäuren.¶Merke:: Der Zyklus sammelt Elektronen, die Atmungskette macht daraus ATP.
+s 541072 544346
++ atmungskette | Wer nimmt am Ende
+t Klinik:: Cyanid und Kohlenmonoxid blockieren Komplex IV. Der Sauerstoff ist da, wird aber nicht mehr genutzt.¶Was dann passiert:: NADH bleibt beladen, und die Zelle weicht auf Laktat aus.¶Merke:: Komplex II nimmt FADH₂ an und pumpt selbst keine Protonen.
+s 526105
++ atmungskette | Was treibt die ATP-Synthase an
+t Fachwort:: Diese Kopplung heißt Chemiosmose, der ganze Vorgang oxidative Phosphorylierung.¶Zwei Wege, sie zu stören:: Hemmstoffe halten die Kette an. Entkoppler lassen die Protonen an der Synthase vorbei zurück, dann wird nur Wärme frei.
+s 526105 553192
++ atmungskette | Cyanidvergiftung: Welcher Komplex
+t Woher Cyanid kommt:: Am häufigsten aus Rauch, wenn bei Wohnungsbränden Kunststoffe brennen. Auch schlecht verarbeiteter Maniok und bittere Mandeln enthalten es. Selten steckt langes Nitroprussid dahinter.¶Nicht darauf warten:: Kirschrote Haut und Bittermandelgeruch gibt es nur in 11 bis 15 % der Fälle.
+s 507796
++ atmungskette | Welches Gift hemmt ebenfalls
+t Zahlen:: Kohlenmonoxid bindet 200- bis 250-mal fester an Hämoglobin als Sauerstoff.¶Doppelt ungünstig:: Die Bindungskurve rückt zusätzlich nach links. Der restliche Sauerstoff kommt schlechter im Gewebe an.¶Merke:: Bei Rauchvergiftung an beides denken, Kohlenmonoxid und Cyanid.
+s 430740 526105 507796
++ atmungskette | Dinitrophenol macht Hitze
+t Natürliche Verwandte:: Das braune Fett macht dasselbe absichtlich, mit dem Protein Thermogenin.¶Klinik:: Auch Salicylsäure, der Wirkstoff aus ASS, ist ein Entkoppler.
+s 526105 553192
++ atmungskette | Was hemmt Oligomycin
+t Vergleich:: Cyanid sperrt das Ende der Elektronenkette, Oligomycin den Rückweg der Protonen. In beiden Fällen sinkt der Sauerstoffverbrauch.¶Merke:: I Rotenon, II Carboxin, III Antimycin A, IV Cyanid und CO, Synthase Oligomycin.
+s 526105
++ atmungskette | Eingebaute Heizung
+t Mechanismus:: Die Protonen fließen durch Thermogenin zurück in die Matrix, ohne ATP zu bilden. Die Kette läuft trotzdem weiter.¶Fachwort:: Das heißt Entkopplung. Dinitrophenol macht künstlich dasselbe, nur unkontrolliert.¶Merke:: Weniger ATP, mehr Wärme, mehr Sauerstoffverbrauch.
+s 553192 526105
++ atmungskette | Welcher Stoff blockiert
+t Woran man denkt:: Wohnungsbrand, Bewusstlosigkeit und ein sehr hohes Laktat passen zu Cyanid.¶Quellen im Alltag:: Rauch von brennendem Kunststoff ist die häufigste. Bittere Mandeln, Aprikosenkerne und Maniok enthalten Vorstufen.¶Verlass dich nicht auf den Geruch:: Bittermandel riecht man nur in etwa 15 % der Fälle.
+s 507796 526105
++ harnstoff | In welchem Organ läuft
+t Klinik:: Schafft die Leber das nicht, steigt Ammoniak. Man wird träge, spricht verwaschen, die Hände schlagen beim Ausstrecken grob (Asterixis), und das Gehirn kann anschwellen.¶Im Labor:: Harnstoff im Blut zeigt vor allem, wie gut die Niere arbeitet.¶Merke:: Leber macht Harnstoff, Niere scheidet ihn aus.
+s 513323
++ harnstoff | Welche Aminosäuren transportieren
+t Warum verpacken:: Schon leicht erhöhtes freies Ammoniak schadet dem Gehirn. In Glutamin und Alanin ist es harmlos.¶Weitere Quelle:: Auch Darmbakterien machen aus Harnstoff wieder Ammoniak.¶Niere:: Sie setzt Ammoniak aus Glutamin frei, besonders wenn das Blut zu sauer ist.
+s 541039
++ harnstoff | Zweite Stickstoffquelle
+t Das Enzym dafür:: Die AST überträgt die Aminogruppe und braucht dazu Vitamin B6.¶Fumarat:: Es geht in den Citratzyklus und kann dort wieder zu Oxalacetat werden.¶Merke:: Stickstoff Nummer 1 aus Ammoniak, Nummer 2 aus Aspartat, der Kohlenstoff aus CO₂.
+s 513323
++ harnstoff | Welches Enzym ist das zentrale Regulationsenzym
+t Ort:: Es arbeitet in den Mitochondrien der Leberzelle.¶Woher der Schalter kommt:: N‑Acetylglutamat entsteht aus Glutamat und Acetyl‑CoA. Arginin treibt seine Bildung an.¶Merke:: Kein N‑Acetylglutamat, kein Harnstoff.
+s 513323
++ harnstoff | Häufigster angeborener Harnstoffzyklusdefekt
+t Diagnose:: Ammoniak im Blut ist hoch, Citrullin niedrig, Orotsäure im Urin hoch. Der Gentest bestätigt es, bei etwa 20 % findet er aber nichts.¶Weitere Auslöser:: Langes Fasten, viel Eiweiß, Schwangerschaft und Operationen.¶Therapie:: Eiweiß stoppen, viel Energie zuführen, Ammoniak binden und im Notfall dialysieren.
+s 537257 557504
++ harnstoff | Hyperammonämie, Orotsäure im Urin
+t Was OTC normal macht:: Sie hängt den Carbamoylrest an Ornithin. So entsteht Citrullin.¶Im Zweifel:: Man kann Allopurinol geben und danach die Orotsäure messen. Steigt sie stark, spricht das für einen OTC-Mangel, auch bei gesunden Überträgerinnen.
+s 537257
++ harnstoff | Der X-Faktor
+t Zahlen:: Betroffen ist etwa einer von 14.000 bis 80.000 Menschen.¶Wann es kippt:: Fasten, viel Eiweiß, Schwangerschaft oder eine Operation können bei Trägerinnen den ersten Schub auslösen.¶Merke:: Verwirrtheit nach einer Geburt: auch Ammoniak messen.
+s 537257
++ enzyme | Was ist der Km-Wert
+t Beispiel:: Arzneien werden meist umso schneller abgebaut, je mehr davon im Blut ist. Sind die Enzyme aber voll ausgelastet, bleibt das Tempo gleich. Das heißt Kinetik nullter Ordnung.¶Klinik:: Alkohol und Phenytoin verhalten sich so. Eine kleine Dosis mehr lässt den Spiegel dann stark steigen.
+s 557744
++ enzyme | Niedriger Km heißt
+t Warum das klug ist:: Bei wenig Zucker holen sich Gewebe mit Hexokinase zuerst ihren Anteil. Erst wenn genug da ist, speichert die Leber.¶Zweiter Einsatzort:: In den Betazellen dient die Glukokinase als Zuckerfühler für die Insulinabgabe.¶Merke:: Km klein, Bindung stark.
+s 470170
++ enzyme | Kompetitive Hemmung: Was
+t Noch ein Beispiel:: Methotrexat sieht der Folsäure ähnlich und besetzt die Dihydrofolatreduktase.¶Merke:: Kompetitiv heißt Konkurrenz. Mehr Substrat gewinnt, Vmax bleibt, Km steigt.
+s 556114
++ enzyme | Nichtkompetitive Hemmung: Was
+t Unterschied zur Konkurrenz:: Mehr Substrat hilft hier nicht. Der Hemmstoff sitzt weiter an seinem Platz, und das Enzym arbeitet langsamer.¶Bild dazu:: Von zehn Kassen sind fünf zu. Egal wie viele Kunden kommen, es geht nur halb so schnell.¶Merke:: Vmax sinkt, Km bleibt.
++ enzyme | Lineweaver-Burk: Was
+t So liest du es:: Kompetitiv: gleicher Punkt auf der y-Achse, steilere Gerade. Nichtkompetitiv: gleicher Punkt auf der x-Achse, steilere Gerade.¶Merke:: Oben auf der y-Achse steht 1/Vmax, links auf der x-Achse minus 1/Km.
++ enzyme | Selbstmord-Hemmstoffe
+t Zahlen:: Die Wirkung von ASS auf Thrombozyten hält 7 bis 10 Tage, genau so lange wie ein Thrombozyt lebt.¶Klinik:: Darum reicht zum Schutz vor Gefäßverschlüssen eine kleine Dosis am Tag. Und darum wirkt ASS noch nach, wenn man es absetzt.
+s 519032
++ lipide | Welches Lipoprotein bringt überschüssiges
+t Zweiter Weg:: Das Protein CETP verschiebt Cholesterin von HDL auf VLDL und LDL. Auch so kommt es zur Leber.¶Und dann:: Die Leber scheidet Cholesterin über die Galle aus oder macht Gallensäuren daraus.¶Merke:: HDL holt ab, LDL liefert an.
+s 553193 513326
++ lipide | Schrittmacherenzym der Cholesterinsynthese
+t Was es macht:: Aus HMG‑CoA wird Mevalonat. Ab hier ist der Weg festgelegt.¶Ort:: Zytosol und glattes endoplasmatisches Retikulum, vor allem in der Leber.¶Klinik:: Genau dieses Enzym hemmen Statine.
+s 513326 553193
++ lipide | Welches Apolipoprotein ist typisch
+t Kurios:: B‑48 und B‑100 kommen vom selben Gen. Die Darmversion ist nur 48 % so groß wie die der Leber, daher der Name.¶Zum Sortieren:: Chylomikronen bringen Fett aus dem Essen, VLDL bringt Fett aus der Leber, LDL vor allem Cholesterin.
+s 538139 553193
++ lipide | Welches Apolipoprotein aktiviert
+t Klinik:: Fehlt die Lipase oder ApoC‑II, heißt das familiäre Chylomikronämie. Die Triglyzeride steigen über 1000 mg/dl, und das Plasma sieht milchig aus.¶Wo sie arbeitet:: In Fett, Muskel und Herz. Die Leber hat eine eigene Lipase.¶Merke:: C‑II schaltet an, E lässt die Leber zugreifen, B ist das Gerüst.
+s 537040
++ lipide | Wie senken Statine das LDL
+t Einnahme:: Simvastatin und Pravastatin nimmt man abends, weil sie kurz wirken. Bei Atorvastatin und Rosuvastatin ist die Zeit egal.¶Nebenwirkungen:: Muskelschmerzen, erhöhte Leberwerte und etwas häufiger Diabetes. Muskelbeschwerden bessern sich meist nach dem Absetzen.
+s 430940
++ lipide | Familiäre Hypercholesterinämie: Welches
+t Verteilung:: 85 bis 90 % haben einen Fehler im LDL-Rezeptor, etwa 10 % in ApoB, unter 5 % in PCSK9.¶Folge:: Das LDL bleibt von Geburt an im Blut. Gefäße verkalken Jahrzehnte früher als sonst.¶Vererbung:: Meist autosomal dominant. Darum testet man auch Eltern, Geschwister und Kinder.
+s 556009
++ lipide | Mal tasten
+t Mechanismus:: Fresszellen nehmen das Cholesterin auf und werden zu Schaumzellen. Viele davon zusammen ergeben den Knoten.¶Nicht jedes Xanthelasma heißt krank:: Nur bei etwa der Hälfte der Menschen damit sind die Blutfette erhöht. Nachmessen lohnt sich trotzdem.
+s 562241
++ lipide | Was siehst du an diesen Achillessehnen
+t Mechanismus:: Fresszellen nehmen LDL auf und werden zu Schaumzellen, die sich in der Sehne sammeln.¶Warum es zählt:: Je länger das LDL so hoch bleibt, desto größer wird das Risiko für verengte Herzkranzgefäße, oft schon in jungen Jahren.¶Diagnose:: LDL messen, Familie befragen, Gentest. Meist ist der LDL-Rezeptor betroffen.
+s 562241 556009
++ vitamine | Welcher Vitaminmangel verursacht Skorbut
+t Blickdiagnose:: Haare wie Korkenzieher und kleine Blutungen rund um die Haarwurzeln.¶Zahlen:: Der Körper speichert etwa 1500 mg. Unter 350 mg kommen die Beschwerden.¶Vorkommen:: Zitrusfrüchte, Paprika, Brokkoli, Erdbeeren und Kartoffeln. Hitze zerstört das Vitamin.
+s 493187
++ vitamine | Dermatitis, Diarrhö, Demenz
+t Wer gefährdet ist:: Menschen mit Alkoholabhängigkeit, chronischem Durchfall, Darmentzündung oder Krebs.¶Medikament:: Isoniazid bindet Vitamin B6. Das braucht der Körper aber, um Niacin aus Tryptophan zu bauen.¶Vorkommen:: Fisch, Fleisch, Hülsenfrüchte und Getreide.
+s 557728
++ vitamine | Wofür braucht die Leber Vitamin K
+t Die Faktoren:: II, VII, IX und X, dazu die Gerinnungsbremsen Protein C und S.¶Warum Neugeborene:: Wenig Vitamin K kommt durch die Plazenta, der Darm hat noch keine Bakterien dafür, und Muttermilch enthält wenig.¶Bei Erwachsenen:: Schlechte Fettaufnahme, Leberkrankheiten und manche Medikamente.
+s 536983
++ vitamine | Verwirrtheit, Ataxie, Nystagmus
+t Therapie:: Sofort Thiamin in die Vene, und zwar vor Glukose. Man wartet nicht auf Laborwerte.¶Weitere Ursachen:: Starkes Schwangerschaftserbrechen, Magersucht, Krebs unter Chemotherapie und lange künstliche Ernährung.¶Korsakow:: Neues bleibt nicht hängen, Lücken werden mit Erfundenem gefüllt. Das heißt Konfabulieren.
+s 482360 470344
++ vitamine | Methylmalonsäure erhöht
+t Ursachen:: Perniziöse Anämie, Magen- oder Darmoperationen, streng vegane Ernährung über etwa drei Jahre, Metformin und Lachgas.¶Nicht verwechseln:: Folsäuremangel macht dieselbe Blutarmut mit großen Zellen. Darum misst man immer beide Werte.
+s 441923
++ vitamine | Welcher Cofaktor steckt
+t Zeichen eines Mangels:: Haarausfall, schuppiger Ausschlag, gereizte Augen, Müdigkeit, Kribbeln und gedrückte Stimmung.¶Merke:: Enzyme mit „Carboxylase“ im Namen, die CO₂ anhängen, brauchen Biotin.
+s 547751
++ vitamine | Huckepack
+t Mechanismus:: Bei der perniziösen Anämie greift das Immunsystem die Belegzellen im Magen an. Sie stellen den Intrinsic Factor her.¶Folgen:: Große, zu wenige rote Blutzellen und Nervenschäden mit Kribbeln.¶Vorrat:: Die Leber speichert B12 für Jahre. Darum fällt ein Mangel erst spät auf.
+s 540989 441923
++ vitamine | Dunkler Kragen
+t Mechanismus:: Niacin steckt in NAD⁺ und NADP⁺. Fehlt es, stocken viele Reaktionen, bei denen Elektronen übertragen werden.¶Woher Niacin kommt:: Aus Fisch, Fleisch, Hülsenfrüchten und aus der Aminosäure Tryptophan.¶Unbehandelt:: Pellagra kann tödlich enden. Das vierte D steht für den Tod (death).
+s 557728
++ enzyme | Was machen Enzyme mit der Aktivierungsenergie
+t Vergleich:: Ein Enzym ist wie ein Tunnel durch den Berg. Start und Ziel bleiben gleich hoch, der Weg wird leichter.¶Merke:: Enzyme ändern das Tempo, nicht das Gleichgewicht.

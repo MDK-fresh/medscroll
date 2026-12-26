@@ -186,13 +186,15 @@ function glossar(c) {
   const quelle = k => { const a = link(k); a.replaceChildren('Quelle'); return a; }, l = begriffe(c);
   return l.length ? [el('section', 'begriffe', el('h3', '', 'Begriffe'), ...l.map(([n, t, k]) => el('p', '', el('b', '', n), ' ', t, '\u00a0', quelle(k))))] : [];
 }
+// „Name:: Text“ wird zu kleiner Überschrift und Text
+function absatz(t) { const [, n, x] = /^([^\n]{2,40}?):: ([^]*)$/.exec(t) || []; return n ? el('p', '', el('b', 'teil', n), x) : el('p', '', t); }
 function libCard(c, y) {
   const back = el('button', 'zur', '‹ Bibliothek'), m = mehr(c), box = el('article', 'lang'); box.dataset.s = c.subject;
   back.onclick = () => { libList(); lib.scrollTop = y; };
   box.append(libBar(back, 'Fertig'), meta(c, c.kind === 'q' ? E.LEVELS[c.level] : 'Fakt'), el('h2', '', silben(c.text || c.title)));
   if (c.kind === 'q') box.append(el('p', 'antwort', c.options[0]));
   const show = visual(c) || (c.pic && picture(c.pic));
-  box.append(el('p', 'kurz', c.kind === 'q' ? c.why : c.body), ...[show].filter(Boolean), ...(m?.text || []).map(t => el('p', '', t)), ...glossar(c), ...[usa(c), sources(c)].filter(Boolean));
+  box.append(el('p', 'kurz', c.kind === 'q' ? c.why : c.body), ...[show].filter(Boolean), ...(m?.text || []).map(absatz), ...glossar(c), ...[usa(c), sources(c)].filter(Boolean));
   if (m?.src.length) box.querySelector('.src').append(...m.src.map(k => link(k)));
   lib.replaceChildren(box); lib.scrollTop = 0;
 }

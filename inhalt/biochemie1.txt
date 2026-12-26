@@ -1,549 +1,549 @@
 @ biochemie
 ## zuckervorrat | Zuckerspeicher
 ? 1 | In welcher Form speichert der Körper Zucker? | Glykogen | Stärke | Rohrzucker
-w Vor allem in Leber und Muskeln.
-t Glykogen ist ein stark verzweigtes Molekül aus vielen Glukosebausteinen. An den Enden kann man schnell Zucker abspalten.¶Die Leber gibt ihn ans Blut ab, der Muskel verbraucht ihn selbst.
+w Vor allem in Leber und Muskeln, für schnelle Energie.
+t Glykogen ist ein stark verzweigtes Molekül aus vielen Glukosebausteinen. An den Enden kann man schnell Zucker abspalten.¶Wer nutzt was:: Die Leber gibt ihn ans Blut ab, der Muskel verbraucht ihn selbst.¶Aufbau:: Etwa alle 8 bis 12 Bausteine zweigt ein Ast ab. So löst sich Glykogen besser und hat viele Enden, an denen Enzyme gleichzeitig arbeiten können.¶Weitere Speicher:: Kleine Vorräte gibt es auch in Niere, Herz und Gehirn. Den Aufbau nennt man Glykogenese, den Abbau Glykogenolyse. Insulin, Glukagon und Cortisol steuern beides.¶Merke:: Leberglykogen ist für alle da, Muskelglykogen nur für den Muskel.
 d { z: [['Leber', 'für den ganzen Körper', 1], ['Muskel', 'nur für sich']] }
 s 549820 539802
 ! 549820 liver&muscle ;; 539802 (branched|branch) ;; 549820 (glucose-6-phosphatase|own)
 ? 1 | Nachts isst du nichts. Wer hält deinen Blutzucker oben? | Die Leber | Die Lunge | Die Milz
-w Sie baut Glykogen ab und macht neuen Zucker.
-t Zuerst kommt der Zucker aus dem Glykogen. Dauert das Fasten länger, baut die Leber Glukose aus anderen Stoffen, zum Beispiel aus Laktat und Aminosäuren.¶Dieser Neubau heißt Glukoneogenese.
+w Sie baut Glykogen ab und macht dann neuen Zucker.
+t Reihenfolge:: Zuerst kommt der Zucker aus dem Glykogen. Dauert das Fasten länger, baut die Leber Glukose aus anderen Stoffen, zum Beispiel aus Laktat und Aminosäuren.¶Dieser Neubau heißt Glukoneogenese.¶Zulieferer:: Der Muskel hilft mit: Er baut Eiweiß ab und schickt die Aminosäure Alanin über das Blut zur Leber. Auch Glycerin aus dem Fett wird dort zu Glukose.¶Niere:: Beim langen Fasten springt zusätzlich die Niere ein. Sie übernimmt dann etwa 40 % der Glukoneogenese. Lunge und Milz spielen dabei keine Rolle.¶Merke:: Erst Glykogen leeren, dann Glukose neu bauen.
 d { l: [['zuerst', 'Glykogen'], ['später', 'Neubau', 1]] }
 s 544346 545201
 ! 544346 fasting ;; 544346 lactate ;; 544346 (glycogen) ;; 544346 amino acids
 ? 2 | Muskelglykogen kann den Blutzucker nicht heben. Welches Enzym fehlt? | Glukose-6-Phosphatase | Hexokinase | Laktatdehydrogenase
-w Ohne sie kommt Glukose nicht aus der Zelle.
-t Glukose-6-Phosphat trägt ein Phosphat und bleibt gefangen. Die Leber kann es abspalten.¶Der Muskel verbrennt den Zucker darum selbst.
+w Ohne sie kommt die fertige Glukose nicht aus der Zelle.
+t Warum gefangen:: Glukose-6-Phosphat trägt ein Phosphat und bleibt gefangen. Die Leber kann es abspalten.¶Der Muskel verbrennt den Zucker darum selbst.¶Wo sitzt das Enzym:: Das Enzym sitzt im endoplasmatischen Retikulum von Leber, Niere und Darm. Es schneidet im letzten Schritt das Phosphat ab, dann kann Glukose ins Blut.¶Klinik:: Fehlt es auch in der Leber, heißt das Von-Gierke-Krankheit. Betroffene vertragen Fasten schlecht und rutschen schnell in den Unterzucker. Hexokinase macht das Gegenteil: Sie hängt das Phosphat an.
 d { s: ['Glykogen', 'Glukose-6-Phosphat', 'bleibt im Muskel'], h: 2 }
 s 544346 549820
 ! 544346 Muscle cells do not express
 ? 2 | Welches Hormon startet den Abbau von Leberglykogen? | Glukagon | Insulin | Cortison
-w Insulin macht das Gegenteil.
-t Glukagon kommt aus den Alphazellen des Pankreas, wenn der Zucker sinkt. Über cAMP schaltet es die Phosphorylase an.¶Insulin ist das Signal für satte Zeiten und füllt die Speicher.
+w Insulin macht das Gegenteil und füllt die Speicher.
+t Mechanismus:: Glukagon kommt aus den Alphazellen des Pankreas, wenn der Zucker sinkt. Über cAMP schaltet es die Phosphorylase an.¶Gegenspieler:: Insulin ist das Signal für satte Zeiten und füllt die Speicher.¶In der Zelle:: In der Leberzelle aktiviert cAMP die Proteinkinase A. Sie hängt Phosphat an die Enzyme: Der Abbau läuft an, der Aufbau durch die Glykogensynthase stoppt. Insulin lässt das Phosphat wieder abspalten.¶Klinik:: Zu viel Glukagon macht ein seltener Tumor, das Glukagonom. Typisch sind Diabetes, Gewichtsverlust und ein wandernder Hautausschlag.
 d { z: [['Glukagon', 'Abbau', 1], ['Insulin', 'Aufbau']] }
 s 537082 539802
 ! 537082 pancreatic islet ;; 537082 glycogenolysis ;; 539802 cAMP-dependent
 ? 3 | Welches Vitamin braucht man, um Glykogen abzubauen? | Vitamin B6 | Vitamin C | Vitamin K
-w Genauer Pyridoxalphosphat.
-t Die Phosphorylase spaltet Glukose mit Phosphat ab. Vor jeder Verzweigung bleibt sie stehen.¶Dort hilft das Debranching-Enzym weiter.
+w Genauer Pyridoxalphosphat, die aktive Form davon.
+t Ablauf:: Die Phosphorylase spaltet Glukose mit Phosphat ab. Vor jeder Verzweigung bleibt sie stehen.¶Dort hilft das Debranching-Enzym weiter.¶Vorteil:: Beim Abspalten entsteht Glukose-1-Phosphat. Das spart Energie, denn die Zelle muss das Phosphat nicht erst mit ATP anhängen.¶Klinik:: Vier Bausteine vor einem Ast kommt die Phosphorylase nicht weiter. Fehlt das Debranching-Enzym, sammelt sich Glykogen mit sehr kurzen Ästen an. Das heißt Cori-Krankheit und macht Unterzucker und eine große Leber.¶Merke:: Phosphorylase kürzt die Ketten, das Debranching-Enzym räumt die Äste weg.
 d { s: ['Phosphorylase', 'stoppt vor Ast', 'Debranching'], h: 0 }
 s 539802 549820
 ! 539802 pyridoxal ;; 549820 debranching enzyme
 ? 3 | Baby: dicke Leber, Unterzucker nach wenigen Stunden, Laktat hoch. Was? | Morbus von Gierke | McArdle-Krankheit | Phenylketonurie
-w Die Glukose-6-Phosphatase fehlt.
-t Die Leber speichert Glykogen, kann den Zucker aber nicht freigeben. Auch Harnsäure und Fette sind hoch.¶Man gibt oft kleine Mahlzeiten und rohe Maisstärke.
+w Die Glukose-6-Phosphatase fehlt, der Zucker sitzt fest.
+t Mechanismus:: Die Leber speichert Glykogen, kann den Zucker aber nicht freigeben. Auch Harnsäure und Fette sind hoch.¶Therapie:: Man gibt oft kleine Mahlzeiten und rohe Maisstärke.¶Im Detail:: Normal gelangt Glukose-6-Phosphat ins endoplasmatische Retikulum und wird dort zu freier Glukose. Ist das Gen G6PC defekt, bleibt es liegen und wird zu Laktat, Harnsäure und Fett umgebaut.¶Weitere Therapie:: Gegen die Harnsäure hilft Allopurinol. Galaktose schränkt man ein. In schweren Fällen kommt eine Lebertransplantation infrage.¶Merke:: Leber groß, Zucker tief, Laktat hoch, Harnsäure hoch: denk an von Gierke.
 d { s: ['Glykogen voll', 'Tür zu', 'Unterzucker'], h: 1 }
 s 459277
 ! 459277 (von Gierke|type I)&glucose-6-phosphatase ;; 459277 cornstarch ;; 459277 uric|hyperuricemia ;; 459277 hepatomegaly
 ? 4 | Muskelkrampf beim Sprint, nach kurzer Pause geht es besser. Was ist es? | McArdle-Krankheit | Morbus von Gierke | Muskelkater
-w Dem Muskel fehlt seine Phosphorylase.
-t Er kommt nicht an sein Glykogen. Nach etwa zehn Minuten liefert das Blut Zucker und Fett, das heißt Second Wind.¶Bei starker Belastung kann der Urin dunkel werden, weil Muskelzellen zerfallen.
+w Dem Muskel fehlt seine eigene Glykogenphosphorylase.
+t Mechanismus:: Er kommt nicht an sein Glykogen. Nach etwa zehn Minuten liefert das Blut Zucker und Fett, das heißt Second Wind.¶Warnzeichen:: Bei starker Belastung kann der Urin dunkel werden, weil Muskelzellen zerfallen.¶Diagnose:: Meist fällt die Krankheit in den ersten zwanzig Lebensjahren auf. Die Creatinkinase im Blut ist ständig erhöht, auch in Ruhe.¶Komplikation:: Zerfällt viel Muskel auf einmal, heißt das Rhabdomyolyse. Dann drohen Nierenversagen und ein gefährlich hohes Kalium. Der Second Wind ist typisch für McArdle, andere Muskelkrankheiten haben ihn nicht.
 d { l: [['Start', 'Krampf'], ['nach Minuten', 'zweite Luft', 1]] }
 s 560785
 ! 560785 second wind ;; 560785 myophosphorylase ;; 560785 (myoglobinuria|dark urine) ;; 560785 (10 min|minutes)
 ? 5 | Welches Enzym umgeht den letzten Schritt der Glykolyse rückwärts? | PEP-Carboxykinase | Pyruvatkinase | Hexokinase
-w Davor macht Pyruvatcarboxylase Oxalacetat.
-t Die Pyruvatkinase arbeitet nur in eine Richtung. Also nimmt die Zelle einen Umweg über Oxalacetat.¶Die Pyruvatcarboxylase braucht Biotin und wird von Acetyl‑CoA angeschaltet.
+w Davor macht die Pyruvatcarboxylase aus Pyruvat Oxalacetat.
+t Der Umweg:: Die Pyruvatkinase arbeitet nur in eine Richtung. Also nimmt die Zelle einen Umweg über Oxalacetat.¶Schritt 1:: Die Pyruvatcarboxylase braucht Biotin und wird von Acetyl‑CoA angeschaltet.¶Schritt 2:: Danach wandelt die PEP-Carboxykinase Oxalacetat in PEP um. Das Phosphat dafür kommt von GTP. Cortisol sorgt dafür, dass die Zelle mehr von diesem Enzym herstellt.¶Klinik:: Ein angeborener Mangel an Pyruvatcarboxylase ist selten. Er führt zu Unterzucker, Laktatazidose und zu viel Ammoniak im Blut.
 d { s: ['Pyruvat', 'Oxalacetat', 'PEP'], h: 1 }
 s 544346
 ! 544346 (phosphoenolpyruvate carboxykinase|PEPCK) ;; 544346 pyruvate carboxylase ;; 544346 (biotin|acetyl)
 F Fett wird kaum zu Zucker | Aus den meisten Fettsäuren kann dein Körper keinen Zucker bauen. Das Glycerin aus dem Fett taugt aber dafür.
-t Fettsäuren werden zu Acetyl‑CoA. Von dort führt kein Weg zurück zum Pyruvat.¶Weitere Bausteine für neuen Zucker sind Laktat und einige Aminosäuren.
+t Warum:: Fettsäuren werden zu Acetyl‑CoA. Von dort führt kein Weg zurück zum Pyruvat.¶Was geht:: Weitere Bausteine für neuen Zucker sind Laktat und einige Aminosäuren.¶Das Enzym dahinter:: Schuld ist die Pyruvatdehydrogenase: Ihr Schritt vom Pyruvat zum Acetyl‑CoA ist eine Einbahnstraße.¶Ausnahme:: Eine Ausnahme sind Fettsäuren mit ungerader Zahl an Kohlenstoffen. Aus ihnen entsteht am Ende Succinyl‑CoA, das über den Citratzyklus zu Oxalacetat wird. Auch Leucin und Lysin taugen nicht als Zuckerquelle, sie liefern nur Acetyl‑CoA.
 s 544346
 ! 544346 glycerol ;; 544346 (acetyl-CoA|acetyl CoA) ;; 544346 (odd|fatty acid)
 ## zuckerwege | Zucker auf Abwegen
 ? 1 | Was entsteht im Muskel, wenn der Sauerstoff knapp wird? | Laktat | Harnstoff | Bilirubin
-w So läuft die Glykolyse weiter.
-t Aus Pyruvat wird Laktat, dabei entsteht NAD⁺ neu. Ohne NAD⁺ stünde die Glykolyse still.¶Die Leber macht aus dem Laktat wieder Glukose. So geht nichts verloren.
+w So bleibt NAD⁺ da und die Glykolyse läuft weiter.
+t Mechanismus:: Aus Pyruvat wird Laktat, dabei entsteht NAD⁺ neu. Ohne NAD⁺ stünde die Glykolyse still.¶Kreislauf mit der Leber:: Die Leber macht aus dem Laktat wieder Glukose. So geht nichts verloren.¶Ausbeute:: Der Haken ist die Ausbeute: Ohne Sauerstoff gibt ein Molekül Glukose nur 2 ATP, mit Sauerstoff laut Quelle etwa 36.¶Klinik:: Das Enzym heißt Laktatdehydrogenase und arbeitet in beide Richtungen. Schafft die Leber es nicht mehr, das Laktat abzubauen, wird das Blut sauer. Das nennt man Laktatazidose.
 d { s: ['Pyruvat', 'Laktat', 'Leber', 'Glukose'], h: 1 }
 s 557536 470202
 ! 557536 NAD\+ ;; 557536 anaerobic ;; 470202 transported to the liver
 ? 1 | Welcher Zucker steckt in Milch? | Laktose | Fruktose | Maltose
 w Sie besteht aus Glukose und Galaktose.
-t Das Enzym Laktase spaltet sie im Dünndarm. Fehlt es, vergären Bakterien den Zucker: Blähungen und Durchfall.¶Der Körper braucht Galaktose auch als Baustein für große Moleküle.
+t Beschwerden:: Das Enzym Laktase spaltet sie im Dünndarm. Fehlt es, vergären Bakterien den Zucker: Blähungen und Durchfall.¶Galaktose:: Der Körper braucht Galaktose auch als Baustein für große Moleküle.¶Häufigste Ursache:: Meist lässt die Laktase nach dem Abstillen einfach nach, das ist genetisch so angelegt. Ursprünglich war das sogar der Normalfall: Dass Erwachsene Milch gut vertragen, geht auf eine Mutation zurück.¶Vorübergehend:: Auch Zöliakie oder ein Magen-Darm-Infekt können das Enzym vorübergehend ausschalten. Heilt der Darm, kommt es oft wieder.¶Merke:: Laktose braucht Laktase. Der Name mit -ase am Ende verrät das Enzym, der mit -ose den Zucker.
 d { s: ['Laktose', 'Laktase', 'Glukose + Galaktose'], h: 1 }
 s 532285
 ! 532285 lactase ;; 532285 galactose ;; 532285 fermented by colonic
 ? 2 | Wofür braucht die rote Blutzelle den Pentosephosphatweg? | Für NADPH gegen Oxidation | Für ATP zum Schwimmen | Für den Zellkern
-w NADPH hält Glutathion einsatzbereit.
-t Glutathion fängt aggressive Sauerstoffverbindungen ab. Fehlt das Startenzym G6PD, platzen die Zellen unter Stress.¶Der Weg liefert auch Ribose für DNA und RNA.
+w NADPH hält den Schutzstoff Glutathion einsatzbereit.
+t Schutz:: Glutathion fängt aggressive Sauerstoffverbindungen ab. Fehlt das Startenzym G6PD, platzen die Zellen unter Stress.¶Zweite Aufgabe:: Der Weg liefert auch Ribose für DNA und RNA.¶Mechanismus:: Die Glutathionreduktase nutzt NADPH, um verbrauchtes Glutathion zu erneuern. So werden Radikale und Peroxide entschärft, bevor sie die Zelle schädigen.¶Die zwei Teile:: Der Weg hat zwei Teile: Im ersten entsteht zweimal NADPH, im zweiten die Ribose. Viele Gewebe brauchen NADPH außerdem, um Stoffe aufzubauen.
 d { s: ['G6PD', 'NADPH', 'Glutathion'], h: 1 }
 s 551687 470315
 ! 551687 NADPH ;; 551687 glutathione ;; 551687 ribose ;; 470315 hemoly
 ? 2 | Welches Enzym startet den Pentosephosphatweg? | G6PD | Phosphofruktokinase | Pyruvatkinase
-w Es ist auch der langsamste Schritt.
-t G6PD heißt Glukose-6-Phosphat-Dehydrogenase. Viel NADPH bremst sie.¶Der Weg läuft im Zellplasma, nicht in den Mitochondrien.
+w Es bestimmt das Tempo, denn es ist der langsamste Schritt.
+t Steckbrief:: G6PD heißt Glukose-6-Phosphat-Dehydrogenase. Viel NADPH bremst sie.¶Der Weg läuft im Zellplasma, nicht in den Mitochondrien.¶Regulation:: Viel NADP⁺ treibt das Enzym an, denn dann fehlt NADPH. Nach kohlenhydratreichem Essen arbeitet es mehr, beim Hungern und bei Diabetes weniger.¶Die zwei Teile:: Der erste, oxidative Teil läuft nur in eine Richtung und liefert NADPH. Der zweite Teil ist umkehrbar und liefert Zuckerbausteine. Phosphofruktokinase und Pyruvatkinase gehören dagegen zur Glykolyse.¶Klinik:: Ein Mangel an G6PD ist häufig folgenlos, bis oxidativer Stress dazukommt. Dann zerfallen rote Blutzellen.
 d { s: ['Glukose-6-Phosphat', 'G6PD', 'NADPH'], h: 1 }
-s 551687
+s 551687 470315
 ! 551687 (rate-limiting|rate limiting|committed) ;; 551687 (cytosol|cytoplasm) ;; 551687 NADPH&(inhibit|ratio|NADP)
 ? 3 | G6PD-Mangel: Was sieht man im Blutausstrich? | Heinz-Körper | Auerstäbchen | Mikrofilarien
-w Das ist verklumptes Hämoglobin.
-t Daneben sieht man angebissene Zellen, die Bisszellen.¶Der Mangel wird über das X‑Chromosom vererbt, darum trifft er meist Männer. Auslöser sind Infekte, Favabohnen und manche Medikamente.
+w Das ist verklumptes, oxidiertes Hämoglobin.
+t Im Ausstrich:: Daneben sieht man angebissene Zellen, die Bisszellen.¶Vererbung und Auslöser:: Der Mangel wird über das X‑Chromosom vererbt, darum trifft er meist Männer. Auslöser sind Infekte, Favabohnen und manche Medikamente.¶Mechanismus:: Rote Blutzellen haben keinen Kern und können sich nicht reparieren. Ohne genug NADPH oxidiert ihr Hämoglobin, die Hülle wird steif, und die Zelle zerfällt.¶Diagnose:: Heinz-Körper sieht man nur mit einer Spezialfärbung. Sicher ist die Diagnose mit einem Enzymtest. Im akuten Schub kann er falsch normal sein, darum wiederholt man ihn später.
 d { s: ['Oxidation', 'Heinz-Körper', 'Bisszelle'], h: 1 }
 s 470315
 ! 470315 Heinz ;; 470315 bite ;; 470315 X-linked ;; 470315 fava beans
 ? 3 | Baby bekommt erstmals Obstbrei: Erbrechen, Unterzucker. Welcher Mangel? | Aldolase B | Laktase | G6PD
 w Das heißt hereditäre Fruktoseintoleranz.
-t Fruktose-1-Phosphat staut sich in der Leber und schadet ihr.¶Man meidet Fruktose, Haushaltszucker und Sorbit. Manche Betroffene mögen von sich aus nichts Süßes.
+t Mechanismus:: Fruktose-1-Phosphat staut sich in der Leber und schadet ihr.¶Therapie:: Man meidet Fruktose, Haushaltszucker und Sorbit. Manche Betroffene mögen von sich aus nichts Süßes.¶Folgen:: Ohne Aldolase B stocken auch Glykolyse und Glukoneogenese, darum fällt der Blutzucker. Dazu kommen Laktatazidose und hohe Harnsäure.¶Diagnose:: Man sichert die Diagnose mit einem Gentest. Früher gab man zur Probe Fruktose, doch das kann einen schweren Unterzucker auslösen. Die Diät gilt lebenslang und schützt Leber und Niere.¶Merke:: Beschwerden erst mit Obst, Saft oder Haushaltszucker: denk an Aldolase B.
 d { s: ['Fruktose', 'Stau', 'Unterzucker'], h: 1 }
 s 559102
 ! 559102 aldolase B ;; 559102 fructose-1-phosphate|fructose 1-phosphate ;; 559102 sorbitol ;; 559102 (aversion|avoid)
 ? 4 | Fruktose im Urin, sonst völlig gesund. Welches Enzym fehlt? | Fruktokinase | Aldolase B | Glukokinase
-w Das heißt essentielle Fruktosurie.
-t Ohne dieses Enzym bleibt Fruktose einfach frei und verschwindet über die Niere. Es entstehen keine Beschwerden.¶Darum ist keine Behandlung nötig.
+w Das heißt essentielle Fruktosurie und ist harmlos.
+t Mechanismus:: Ohne dieses Enzym bleibt Fruktose einfach frei und verschwindet über die Niere. Es entstehen keine Beschwerden.¶Therapie:: Darum ist keine Behandlung nötig.¶Normalfall:: Normal hängt die Fruktokinase in der Leber ein Phosphat an, damit Fruktose in der Zelle bleibt. Fehlt das, steigt sie im Blut kurz an und läuft über die Niere ab, weil deren Schwelle für Fruktose niedrig ist.¶Der Rest:: Den Rest verwertet die Hexokinase in anderen Geweben. Vererbt wird die Störung autosomal rezessiv.¶Nicht verwechseln:: Bei der Fruktoseintoleranz fehlt Aldolase B. Sie ist gefährlich, die Fruktosurie nicht.
 d { z: [['Fruktokinase fehlt', 'harmlos', 1], ['Aldolase B fehlt', 'gefährlich']] }
-s 576428
+s 576428 559102
 ! 576428 fructokinase ;; 576428 (essential fructosuria) ;; 576428 (benign|asymptomatic)
 ? 5 | Laktat hoch, aber genug Sauerstoff da. Wie heißt dieser Typ? | Laktatazidose Typ B | Laktatazidose Typ A | Laktatazidose Typ C
 w Typ A heißt: Dem Gewebe fehlt Sauerstoff.
-t Typ B entsteht zum Beispiel durch Metformin, Leberkrankheit, Krebs oder Thiaminmangel.¶Typ A sieht man bei Schock und Sepsis.
+t Typ B:: Typ B entsteht zum Beispiel durch Metformin, Leberkrankheit, Krebs oder Thiaminmangel.¶Typ A:: Typ A sieht man bei Schock und Sepsis.¶Mechanismus:: Fehlt Sauerstoff, stellt die Zelle auf Glykolyse ohne Sauerstoff um und macht aus Pyruvat Laktat. Für die Diagnose misst man Laktat, Blutgase und die Anionenlücke.¶Behandlung:: Wichtig ist die Ursache. Bei einer Vergiftung mit Metformin hilft eine frühe Dialyse. Bikarbonat für alle Fälle bringt dagegen nichts und ging in Studien mit mehr Todesfällen einher.
 d { z: [['Typ A', 'Sauerstoffmangel'], ['Typ B', 'Gifte, Leber, Krebs', 1]] }
 s 470202
 ! 470202 type A ;; 470202 type B ;; 470202 metformin ;; 470202 (thiamine|malignan)
 F Spur im Blut | Gehen irgendwo Zellen kaputt, steigt das Enzym LDH im Blut. Herz und Leber haben dabei eigene Formen davon.
-t Im Herzen überwiegt LDH‑1, in der Leber und im Muskel LDH‑5.¶Normal wandelt das Enzym Pyruvat in Laktat um und zurück.
+t Wo welche Form:: Im Herzen überwiegt LDH‑1, in der Leber und im Muskel LDH‑5.¶Aufgabe:: Normal wandelt das Enzym Pyruvat in Laktat um und zurück.¶Aufbau:: LDH besteht aus vier Teilen vom Typ H oder M. Daraus ergeben sich fünf Formen, die man im Labor nach ihrer Wanderung im elektrischen Feld trennt. LDH‑1 ist die schnellste, LDH‑5 die langsamste.¶Klinik:: Sehr hohe Werte passen zu schwerer Krankheit. Beim metastasierten schwarzen Hautkrebs ist LDH ein wichtiger Blutwert für den Verlauf.
 s 557536
 ! 557536 (LDH-1|LDH1) ;; 557536 heart ;; 557536 (tissue damage|cell)&(damage|injur|lysis) ;; 557536 LDH-5 isozyme
 ## aminosaeuren | Aminosäuren
 ? 1 | Was heißt "essentielle" Aminosäure? | Man muss sie essen | Sie ist besonders groß | Sie macht müde
-w Der Körper kann sie nicht selbst bauen.
-t Es gibt neun davon, zum Beispiel Lysin, Leucin und Tryptophan.¶Insgesamt baut der Körper seine Proteine aus 20 Aminosäuren.
+w Der Körper kann sie nicht selbst herstellen.
+t Es gibt neun davon, zum Beispiel Lysin, Leucin und Tryptophan.¶Baukasten:: Insgesamt baut der Körper seine Proteine aus 20 Aminosäuren.¶Alle neun:: Alle neun sind: Phenylalanin, Valin, Tryptophan, Threonin, Isoleucin, Methionin, Histidin, Leucin und Lysin.¶Zeitweise knapp:: Manche sind nur zeitweise knapp, zum Beispiel Arginin im Wachstum, in der Schwangerschaft oder nach einer Verletzung. Dann schafft der Körper nicht genug davon. Die übrigen baut er selbst, sie müssen nicht im Essen sein.
 d { b: [['essentiell', 45, '9 von 20'], ['Rest', 55, '11 von 20']] }
 s 557845
 ! 557845 (nine|9) ;; 557845 lysine ;; 557845 (20|twenty)
 ? 1 | Welche Krankheit sucht man beim Baby mit ein paar Tropfen Fersenblut? | Phenylketonurie | Masern | Neurodermitis
 w Früh erkannt, entwickelt sich das Kind normal.
-t Phenylalanin wird nicht abgebaut und schadet dem Gehirn. Mit einer Diät ab den ersten Tagen lässt sich das verhindern.¶Süßstoff mit Aspartam ist tabu, denn er enthält Phenylalanin.
+t Mechanismus:: Phenylalanin wird nicht abgebaut und schadet dem Gehirn. Mit einer Diät ab den ersten Tagen lässt sich das verhindern.¶Vorsicht:: Süßstoff mit Aspartam ist tabu, denn er enthält Phenylalanin.¶Diät:: Tabu sind auch Fleisch, Fisch, Eier, Milch, Soja und Nüsse. Kinder bekommen spezielle Eiweißmischungen ohne Phenylalanin, dafür mit Tyrosin, Vitaminen und Mineralstoffen.¶Kontrolle:: Isst man zu wenig Eiweiß, baut der Körper eigenes ab, und Phenylalanin steigt wieder. Darum misst man genau ab und kontrolliert das Blut regelmäßig.
 d { s: ['Fersenblut', 'früh erkannt', 'Diät'], h: 1 }
 s 535378
 ! 535378 newborn screening ;; 535378 (diet) ;; 535378 aspartame
 ? 2 | Welches Enzym fehlt bei Phenylketonurie? | Phenylalaninhydroxylase | Tyrosinase | Homogentisatoxidase
-w Es macht aus Phenylalanin Tyrosin.
-t Fehlt es, wird Tyrosin essentiell. Weil daraus Melanin entsteht, sind Haut und Haare unbehandelt oft heller.¶Manchmal hilft der Kofaktor BH4 dem Enzym auf die Sprünge.
+w Es macht aus Phenylalanin die Aminosäure Tyrosin.
+t Mechanismus:: Fehlt es, wird Tyrosin essentiell. Weil daraus Melanin entsteht, sind Haut und Haare unbehandelt oft heller.¶Therapie:: Manchmal hilft der Kofaktor BH4 dem Enzym auf die Sprünge.¶Was sich staut:: Phenylalanin und seine giftigen Abbauprodukte sammeln sich in Blut und Gehirn, zum Beispiel Phenylpyruvat. Tyrosin fehlt gleichzeitig.¶Das Enzym:: Es sitzt in der Leber und braucht neben BH4 auch Sauerstoff und Eisen.¶Bild ohne Behandlung:: Helle Haut, helles Haar und blaue Augen. Dank Screening sieht man das heute kaum noch.¶Nicht verwechseln:: Fehlt die Homogentisatoxidase, ist es Alkaptonurie.
 d { s: ['Phenylalanin', 'Enzym fehlt', 'kein Tyrosin'], h: 1 }
 s 535378
 ! 535378 phenylalanine hydroxylase ;; 535378 (BH4|tetrahydrobiopterin|sapropterin) ;; 535378 (fair|hypopigment|light)
 ? 2 | Baby trinkt schlecht, der Urin riecht nach Karamell. Was ist es? | Ahornsirupkrankheit | Phenylketonurie | Diabetes
-w Leucin, Isoleucin und Valin stauen sich.
-t Das sind die drei verzweigten Aminosäuren. Ihr Abbau braucht einen Enzymkomplex, der hier fehlt.¶Leucin schadet dem Gehirn. Ohne Behandlung droht rasch ein Koma.
+w Leucin, Isoleucin und Valin stauen sich im Körper.
+t Mechanismus:: Das sind die drei verzweigten Aminosäuren. Ihr Abbau braucht einen Enzymkomplex, der hier fehlt.¶Gefahr:: Leucin schadet dem Gehirn. Ohne Behandlung droht rasch ein Koma.¶Verlauf:: Der süßliche Geruch fällt zuerst im Ohrenschmalz auf, schon 12 Stunden nach der Geburt. Im Urin riecht man ihn gegen Ende der ersten Woche.¶Zeitdruck:: Wird die klassische Form erst nach 7 bis 14 Tagen erkannt, drohen bleibende Hirnschäden, Krampfanfälle und Atemversagen.¶Merke:: Verzweigtkettige Aminosäuren sind Leucin, Isoleucin und Valin.
 d { p: ['Leucin', 'Isoleucin', 'Valin'], h: 0 }
 s 557773
 ! 557773 (maple syrup)&(odor|smell|urine) ;; 557773 branched-chain ;; 557773 leucine&(neuro|toxic|brain) ;; 557773 coma
 ? 3 | Der Urin wird an der Luft schwarz, Gelenke tun weh. Was ist es? | Alkaptonurie | Gicht | Porphyrie
 w Homogentisinsäure lagert sich im Knorpel ab.
-t Sie entsteht beim Abbau von Tyrosin und bleibt liegen, weil ein Enzym fehlt. Ohren und Augen können dunkle Flecken bekommen.¶Oft merkt man es erst um die 30, wenn Rücken und Gelenke schmerzen.
+t Mechanismus:: Sie entsteht beim Abbau von Tyrosin und bleibt liegen, weil ein Enzym fehlt. Ohren und Augen können dunkle Flecken bekommen.¶Verlauf:: Oft merkt man es erst um die 30, wenn Rücken und Gelenke schmerzen.¶Frühes Zeichen:: Dunkle Flecken in der Windel. Der Urin färbt sich, wenn er länger steht, denn die Säure oxidiert an der Luft.¶Achtung:: Bei einem Teil der Betroffenen wird der Urin nie schwarz. Ein heller Urin schließt die Krankheit also nicht aus.¶Fachwort:: Die dunkle Verfärbung des Bindegewebes heißt Ochronose. Es fehlt die Homogentisat-1,2-Dioxygenase.
 d { s: ['Tyrosin', 'Homogentisinsäure', 'schwarzer Urin'], h: 1 }
 s 560571
 ! 560571 homogentisic ;; 560571 (dark|black)&urine ;; 560571 (ear|sclera) ;; 560571 (third|30|fourth|decade)
 ? 3 | Aus welcher Aminosäure macht der Körper Serotonin? | Tryptophan | Tyrosin | Glycin
 w Auch Melatonin und Niacin entstehen daraus.
-t Tyrosin ist dagegen der Baustoff für Dopamin und Adrenalin.¶Aus Histidin wird Histamin.
+t Tyrosin:: Tyrosin ist dagegen der Baustoff für Dopamin und Adrenalin.¶Histidin:: Aus Histidin wird Histamin.¶Weg zum Serotonin:: Erst kommt eine OH-Gruppe an Tryptophan, dann wird CO₂ abgespalten. In der Zirbeldrüse geht es weiter zu Melatonin.¶Wo es entsteht:: In Nervenzellen und in den enterochromaffinen Zellen des Darms. Thrombozyten nehmen es aus dem Blut auf.¶Klinik:: Fehlen Tryptophan und Niacin, entsteht Pellagra.¶Merke:: Tryptophan macht Serotonin, Tyrosin macht Dopamin, Histidin macht Histamin.
 d { z: [['Tryptophan', 'Serotonin, Melatonin', 1], ['Tyrosin', 'Dopamin, Adrenalin']] }
-s 560856 507716 557790
+s 560856 507716 557790 557728
 ! 560856 tryptophan ;; 560856 melatonin ;; 557728 its precursor, tryptophan ;; 557790 L-histidine ;; 507716 tyrosine
 ? 4 | Welches Vitamin brauchen alle Transaminasen? | Vitamin B6 | Vitamin B12 | Vitamin D
-w Sie schieben die Aminogruppe weiter.
-t ALT und AST sind solche Enzyme. Man kennt sie als Leberwerte.¶Das aktive Vitamin heißt Pyridoxalphosphat. Es hilft auch, Glykogen abzubauen und Botenstoffe wie Histamin zu bauen.
+w Damit schieben sie Aminogruppen von Stoff zu Stoff.
+t Bekannte Beispiele:: ALT und AST sind solche Enzyme. Man kennt sie als Leberwerte.¶Weitere Aufgaben:: Das aktive Vitamin heißt Pyridoxalphosphat. Es hilft auch, Glykogen abzubauen und Botenstoffe wie Histamin zu bauen.¶Mechanismus:: Pyridoxalphosphat zieht Elektronen an und lockert so Bindungen in der Aminosäure. Mehr als 100 Reaktionen im Körper brauchen es, auch für Serotonin, Dopamin und GABA.¶Klinik:: Isoniazid, ein Mittel gegen Tuberkulose, schaltet das Vitamin aus. Dann gibt man Pyridoxin dazu.¶Diagnose:: Die Aktivität der Transaminasen in roten Blutzellen zeigt, ob genug B6 da ist.
 d { s: ['Aminosäure A', 'Vitamin B6 hilft', 'Aminosäure B'], h: 1 }
 s 557436 470579
 ! 557436 transamination ;; 470579 transaminase activity ;; 557436 decarboxylation
 ? 5 | Was tut man bei Alkaptonurie, um weniger Homogentisinsäure zu bilden? | Nitisinon geben | Vitamin K geben | Allopurinol geben
-w Es bremst ein Enzym davor.
-t Nitisinon senkt die Säure in Blut und Urin um mehr als 95 %. Tyrosin steigt dabei an und kann die Hornhaut reizen.¶Vitamin C wird oft auch gegeben.
+w Es bremst ein Enzym, das vor der Säure liegt.
+t Wirkung:: Nitisinon senkt die Säure in Blut und Urin um mehr als 95 %. Tyrosin steigt dabei an und kann die Hornhaut reizen.¶Vitamin C:: Vitamin C wird oft auch gegeben.¶Mechanismus:: Nitisinon hemmt die 4-Hydroxyphenylpyruvat-Dioxygenase. Sie liegt im Abbau von Tyrosin eine Stufe vor der Homogentisinsäure.¶Nebenwirkungen:: Neben gereizten Augen sind auch zu wenige weiße Blutzellen und Thrombozyten beschrieben.¶Diät:: Weniger Eiweiß heißt weniger Tyrosin. Im Alltag ist das aber schwer durchzuhalten.¶Einordnung:: Vitamin C bremst die Oxidation der Säure, scheidet sie aber nicht schneller aus.
 d { s: ['Tyrosin', 'Nitisinon stoppt', 'weniger Säure'], h: 1 }
 s 560571
 ! 560571 nitisinone ;; 560571 larger than 95% ;; 560571 (ascorbic|vitamin C)
 F Ohne geht nichts | Fehlt deinem Essen auch nur eine essentielle Aminosäure, kann der Körper viele Proteine nicht fertig bauen.
-t Aminosäuren braucht er auch für Botenstoffe, Hormone und Muskeln.¶Die übrigen Aminosäuren stellt er selbst her.
+t Wofür:: Aminosäuren braucht er auch für Botenstoffe, Hormone und Muskeln.¶Der Rest:: Die übrigen Aminosäuren stellt er selbst her.¶Was passiert:: Fehlt ein Baustein, stockt die Proteinherstellung. Mögliche Folgen sind Müdigkeit, Schwäche, Schlaflosigkeit, gedrückte Stimmung und bei Kindern verzögertes Wachstum.¶Wer gefährdet ist:: Menschen in armen Regionen und ältere Menschen, die schlecht versorgt sind.¶Aufbau:: Jede Aminosäure trägt eine Aminogruppe und eine Säuregruppe. Daran werden sie zur Kette verknüpft.¶Die neun:: Phenylalanin, Valin, Tryptophan, Threonin, Isoleucin, Methionin, Histidin, Leucin, Lysin.
 s 557845
 ! 557845 because of the lack of essential ;; 557845 neurotransmitters and hormones
 ## proteine | Proteine & Kollagen
 ? 1 | Welches Baueiweiß kommt im Körper am häufigsten vor? | Kollagen | Hämoglobin | Insulin
-w Es hält Haut, Knochen und Sehnen zusammen.
-t Kollagen besteht aus drei Ketten, die sich umeinander winden. So ist es fest und doch biegsam.¶Im Knochen lagert sich Kalziumphosphat ein, im Knorpel fängt Kollagen Druck ab.
+w Es hält Haut, Knochen, Sehnen und Knorpel zusammen.
+t Aufbau:: Kollagen besteht aus drei Ketten, die sich umeinander winden. So ist es fest und doch biegsam.¶Je nach Gewebe:: Im Knochen lagert sich Kalziumphosphat ein, im Knorpel fängt Kollagen Druck ab.¶Entstehung:: Die Ketten winden sich noch in der Zelle zu Prokollagen. Über den Golgi-Apparat gelangt es nach außen und wird dort zur Faser.¶In der Haut:: Kollagen gibt ihr Festigkeit und Spannkraft.¶Klinik:: Skorbut, Osteogenesis imperfecta und das Ehlers-Danlos-Syndrom gehen alle auf gestörtes Kollagen zurück.
 d { p: ['Haut', 'Knochen', 'Knorpel', 'Gefäße'], h: 0 }
 s 507709
 ! 507709 most abundant ;; 507709 triple ;; 507709 calcium phosphate ;; 507709 In cartilage
 ? 1 | Zahnfleisch blutet, Wunden heilen schlecht. Welches Vitamin fehlt? | Vitamin C | Vitamin A | Vitamin E
-w Ohne es wird Kollagen instabil.
-t Vitamin C hilft zwei Enzymen, OH-Gruppen an Prolin und Lysin zu hängen. Erst dann halten die drei Ketten fest zusammen.¶Die Krankheit heißt Skorbut.
+w Ohne Vitamin C wird Kollagen instabil und reißt leicht.
+t Mechanismus:: Vitamin C hilft zwei Enzymen, OH-Gruppen an Prolin und Lysin zu hängen. Erst dann halten die drei Ketten fest zusammen.¶Die Krankheit heißt Skorbut.¶Weitere Zeichen:: Müdigkeit und Blutarmut, kleine Blutungen rund um die Haarwurzeln und Haare, die sich wie Korkenzieher drehen.¶Wer gefährdet ist:: Ältere Menschen, Menschen mit Alkoholabhängigkeit und Menschen, die sehr einseitig essen. Insgesamt ist die Krankheit bei uns selten.¶Merke:: Vitamin C ist der Helfer von Prolyl- und Lysylhydroxylase.
 d { s: ['Vitamin C fehlt', 'Kollagen schwach', 'Zahnfleisch blutet'], h: 1 }
 s 507709
 ! 507709 vitamin C|ascorb ;; 507709 (hydroxyl)&(prol|lys) ;; 507709 scurvy
 ? 2 | Jede dritte Aminosäure im Kollagen ist dieselbe. Welche? | Glycin | Leucin | Tryptophan
-w Sie macht die Dreifachspirale möglich.
-t Die anderen Plätze füllen oft Prolin und Hydroxyprolin.¶Ohne Glycin an jeder dritten Stelle gäbe es die Dreifachspirale nicht.
+w Weil sie so klein ist, passt sie in die Mitte.
+t Nachbarn:: Die anderen Plätze füllen oft Prolin und Hydroxyprolin.¶Warum es zählt:: Ohne Glycin an jeder dritten Stelle gäbe es die Dreifachspirale nicht.¶Mechanismus:: Glycin hat die kleinste Seitenkette. Nur so können sich die drei Ketten eng umeinanderlegen. Wasserstoffbrücken zwischen ihnen halten zusätzlich.¶Muster:: Gly, Pro, X oder Gly, X, Hydroxyprolin. Das X kann eine beliebige Aminosäure sein.¶Klinik:: Bei mindestens 90 % der Menschen mit Osteogenesis imperfecta ist Kollagen Typ I genetisch verändert, in der Menge, im Aufbau oder in beidem.
 d { s: ['Glycin', 'X', 'Y'], h: 0 }
 s 536957 507709
 ! 536957 glycine at every third ;; 507709 (proline)
 ? 2 | Kind bricht sich ständig etwas, das Augenweiß ist blau. Name? | Osteogenesis imperfecta | Rachitis im Kleinkindalter | Skorbut
-w Meist ist Kollagen Typ I gestört.
-t Oft sind auch die Zähne weich und die Kinder klein. Viele hören später schlecht.¶Bisphosphonate können Brüche bei Kindern verhindern.
+w Meist ist das Kollagen vom Typ I gestört.
+t Weitere Zeichen:: Oft sind auch die Zähne weich und die Kinder klein. Viele hören später schlecht.¶Therapie:: Bisphosphonate können Brüche bei Kindern verhindern.¶Mechanismus:: Entweder stellt der Körper nur etwa halb so viel normales Kollagen her, oder das Kollagen ist falsch gebaut.¶Schweregrade:: Bei der milden Form häufen sich Brüche, sobald das Kind läuft. Die schwerste Form ist schon um die Geburt tödlich, mit vielen Brüchen im Mutterleib.¶Hören:: Es ist eine Schallleitungsstörung.¶Fachwort:: Das blaue Augenweiß heißt blaue Skleren.
 d { s: ['Kollagen I gestört', 'Glasknochen', 'blaue Skleren'], h: 1 }
 s 536957
 ! 536957 blue sclera ;; 536957 (type I collagen|type 1 collagen|COL1A1) ;; 536957 hearing ;; 536957 bisphosphonate
 ? 2 | Was bestimmt, wie sich ein Protein faltet? | Reihenfolge der Aminosäuren | Größe des Zellkerns | Zahl der Mitochondrien
-w Sie heißt Primärstruktur.
-t Danach formen sich Helix und Faltblatt, dann die ganze 3D-Form. Mehrere Ketten zusammen heißen Quartärstruktur.¶Schon ein falscher Baustein kann viel ändern, wie bei der Sichelzelle.
+w Die Abfolge der Bausteine heißt Primärstruktur.
+t Die vier Ebenen:: Danach formen sich Helix und Faltblatt, dann die ganze 3D-Form. Mehrere Ketten zusammen heißen Quartärstruktur.¶Ein Fehler reicht:: Schon ein falscher Baustein kann viel ändern, wie bei der Sichelzelle.¶Im Detail:: Die Primärstruktur ist die Kette selbst. Sekundär sind Helix und Faltblatt, tertiär ist die ganze Form einer Kette, quartär der Verbund mehrerer Ketten.¶Klinik:: Bei der Sichelzelle macht eine einzige falsche Base im Gen aus Glutamat Valin. Das Hämoglobin verändert seine Form, und die Zelle wird sichelförmig.¶Merke:: Die Form entscheidet, was ein Protein kann.
 d { s: ['Reihenfolge', 'Helix, Faltblatt', '3D-Form', 'mehrere Ketten'], h: 0 }
 s 564343 470269 470235
 ! 564343 primary structure ;; 470269 (quaternary) ;; 470235 alpha-helix ;; 564343 (sickle)
 ? 3 | Wo wird Kollagen am Ende quervernetzt? | Außerhalb der Zelle | Im Zellkern | Im Mitochondrium
-w Das Enzym Lysyloxidase braucht Kupfer.
-t Innen entsteht Prokollagen. Draußen werden die Enden abgeschnitten, dann lagern sich Fasern zusammen und werden verknüpft.¶Fehlt Kupfer, bleiben die Fasern schwach.
+w Dafür braucht das Enzym Lysyloxidase Kupfer.
+t Reihenfolge:: Innen entsteht Prokollagen. Draußen werden die Enden abgeschnitten, dann lagern sich Fasern zusammen und werden verknüpft.¶Klinik:: Fehlt Kupfer, bleiben die Fasern schwach.¶In der Zelle:: Ketten bauen, OH-Gruppen mit Vitamin C anhängen, Zucker anhängen, zur Dreifachspirale winden.¶Außerhalb:: Enden abschneiden, zu Fasern zusammenlagern, quervernetzen.¶Mechanismus:: Lysyloxidase verknüpft Lysin und Hydroxylysin benachbarter Moleküle fest miteinander. Erst dadurch hält die Faser starken Zug aus.¶Merke:: Vitamin C arbeitet drinnen, Kupfer draußen.
 d { l: [['innen', 'Prokollagen'], ['außen', 'schneiden'], ['außen', 'vernetzen', 1]] }
 s 507709
 ! 507709 lysyl oxidase ;; 507709 copper ;; 507709 (procollagen) ;; 507709 (extracellular|outside)
 ? 4 | Kind isst nur Brei ohne Eiweiß: dicker Bauch, Ödeme. Wie heißt das? | Kwashiorkor | Marasmus | Skorbut
-w Es fehlt vor allem Eiweiß.
-t Wasser sammelt sich zuerst in den Füßen und steigt dann höher. Die Leber verfettet.¶Beim Marasmus magern die Kinder stark ab, haben aber keine Ödeme.
+w Dem Kind fehlt im Essen vor allem Eiweiß.
+t Bild:: Wasser sammelt sich zuerst in den Füßen und steigt dann höher. Die Leber verfettet.¶Nicht verwechseln:: Beim Marasmus magern die Kinder stark ab, haben aber keine Ödeme.¶Diagnose:: Man drückt auf beide Füße und schaut, ob eine Delle bleibt. Dazu misst man den Umfang des Oberarms und vergleicht Gewicht und Größe.¶Mechanismus:: Im Blut ist wenig Albumin. Wie stark das allein die Ödeme erklärt, wurde lange diskutiert.¶Merke:: Kwashiorkor heißt Ödeme, Marasmus heißt Abmagerung ohne Ödeme.
 d { z: [['Kwashiorkor', 'mit Ödemen', 1], ['Marasmus', 'ohne Ödeme']] }
 s 507876
 ! 507876 edema ;; 507876 marasmus ;; 507876 pitting edema ;; 507876 fatty
 ? 5 | An welcher Kette sitzt bei der Sichelzelle der Fehler? | Beta-Kette, Position 6 | Alpha-Kette, Position 1 | Gamma-Kette, Position 12
-w Aus Glutamat wird dort Valin.
-t Valin meidet Wasser. Ohne Sauerstoff kleben die Moleküle zu langen Stäben zusammen, und die Zelle wird sichelförmig.¶Träger mit nur einer Kopie sind besser vor schwerer Malaria geschützt.
+w Aus dem Glutamat wird an dieser Stelle Valin.
+t Mechanismus:: Valin meidet Wasser. Ohne Sauerstoff kleben die Moleküle zu langen Stäben zusammen, und die Zelle wird sichelförmig.¶Vorteil für Träger:: Träger mit nur einer Kopie sind besser vor schwerer Malaria geschützt.¶Folgen:: Die steifen Zellen gehen früh kaputt und verstopfen kleine Gefäße. Das macht Blutarmut und starke Schmerzen.¶Schutz durch HbF:: Fetales Hämoglobin stört das Zusammenkleben. Wer mehr davon hat, hat meist weniger Gefäßverschlüsse.¶Verbreitung:: Etwa drei Viertel aller Fälle weltweit betreffen Afrika südlich der Sahara.
 d { s: ['Glutamat', 'Valin', 'Stäbe', 'Sichel'], h: 1 }
 s 482164
 ! 482164 valine ;; 482164 (sixth|6) ;; 482164 polymer ;; 482164 malaria
 F Drei Seile, ein Tau | Kollagen ist gebaut wie ein Tau: Drei Ketten winden sich umeinander. So reißt eine Sehne nicht so leicht.
-t Viele solche Taue liegen versetzt nebeneinander und bilden Fasern.¶Quervernetzungen zwischen ihnen machen das Gewebe reißfest.
+t Von der Spirale zur Faser:: Viele solche Taue liegen versetzt nebeneinander und bilden Fasern.¶Festigkeit:: Quervernetzungen zwischen ihnen machen das Gewebe reißfest.¶Bauanleitung:: Zuerst entstehen einzelne Ketten im rauen endoplasmatischen Retikulum. Dort kommen mit Hilfe von Vitamin C OH-Gruppen daran. Dann winden sich drei zusammen und verlassen die Zelle.¶Draußen:: Enzyme schneiden die Enden ab. Die Lysyloxidase verknüpft die Moleküle fest miteinander.¶Klinik:: Fehlt Vitamin C, bleibt das Tau schwach. Zahnfleisch blutet, und Wunden heilen schlecht.
 s 507709
 ! 507709 triple helix ;; 507709 cross-linking ;; 507709 fibril
 ## dna | DNA & RNA
 ? 1 | Welche Base passt in der DNA zu Adenin? | Thymin | Guanin | Cytosin
-w Guanin passt zu Cytosin.
-t A und T halten mit zwei Wasserstoffbrücken zusammen, G und C mit drei. Darum ist DNA mit viel G und C stabiler.¶In der RNA steht Uracil statt Thymin.
+w Guanin gehört immer zu Cytosin.
+t Wie fest:: A und T halten mit zwei Wasserstoffbrücken zusammen, G und C mit drei. Darum ist DNA mit viel G und C stabiler.¶RNA:: In der RNA steht Uracil statt Thymin.¶Zwei Gruppen:: Adenin und Guanin sind Purine, Thymin und Cytosin sind Pyrimidine. Es paart sich immer ein großes Purin mit einem kleinen Pyrimidin.¶Chargaff-Regel:: Weil die Paare fest sind, gibt es in der DNA so viel A wie T und so viel G wie C.¶Nicht verwechseln:: RNA ist meist einzelsträngig und enthält Ribose, DNA ist doppelsträngig.
 d { z: [['A – T', '2 Brücken', 1], ['G – C', '3 Brücken']] }
 s 538241 558999
 ! 538241 adenine&thymine ;; 538241 (three|3)&(hydrogen) ;; 558999 uracil
 ? 1 | Was macht die mRNA? | Sie bringt den Bauplan zum Ribosom | Sie speichert Energie in der Leber | Sie teilt den Zellkern
-w Dort wird das Protein gebaut.
-t Die tRNA liefert passende Aminosäuren an. Je drei Basen, ein Codon, stehen für eine Aminosäure.¶Das Startsignal heißt AUG und bringt Methionin.
+w Dort wird nach ihrer Vorlage das Protein gebaut.
+t Ablesen:: Die tRNA liefert passende Aminosäuren an. Je drei Basen, ein Codon, stehen für eine Aminosäure.¶Start:: Das Startsignal heißt AUG und bringt Methionin.¶Die drei Helfer:: Die mRNA bringt den Text, die tRNA die Aminosäuren, die rRNA bildet den arbeitenden Kern des Ribosoms.¶Ablauf:: Das Ribosom sucht vom vorderen Ende der mRNA aus das erste AUG. Dort setzt sich die Start-tRNA. Dann wächst die Kette Codon für Codon.¶Merke:: DNA zu RNA heißt Transkription, RNA zu Protein heißt Translation.
 d { s: ['DNA', 'mRNA', 'Ribosom', 'Protein'], h: 1 }
 s 545161 558999
 ! 545161 mRNA&ribosom ;; 545161 codon ;; 545161 AUG ;; 545161 methionine
 ? 2 | Welches Enzym öffnet die DNA vor dem Verdoppeln? | Helikase | Ligase | Primase
-w Ligase klebt am Ende die Stücke zusammen.
-t Die Primase setzt kleine Startstücke aus RNA. Die Polymerase baut dann immer in Richtung 5' nach 3'.¶Darum entsteht ein Strang am Stück, der andere in Okazaki-Fragmenten.
+w Ligase klebt am Ende die fertigen Stücke zusammen.
+t Start:: Die Primase setzt kleine Startstücke aus RNA. Die Polymerase baut dann immer in Richtung 5' nach 3'.¶Zwei Stränge:: Darum entsteht ein Strang am Stück, der andere in Okazaki-Fragmenten.¶Aufräumen:: Eine Polymerase ersetzt die RNA-Startstücke durch DNA, dann schließt die Ligase die Lücken.¶Korrektur:: Manche Polymerasen lesen rückwärts Korrektur und schneiden falsche Bausteine heraus.¶Weitere Helfer:: Topoisomerasen lösen die Spannung in der verdrillten DNA, Telomerase kümmert sich um die Enden.¶Merke:: Helikase öffnet, Primase startet, Polymerase baut, Ligase klebt.
 d { s: ['Helikase', 'Primase', 'Polymerase', 'Ligase'], h: 0 }
 s 482125
 ! 482125 helicase ;; 482125 primase ;; 482125 ligase ;; 482125 Okazaki
 ? 2 | Wie viele Chromosomen hat eine Körperzelle? | 46 | 23 | 92
-w 23 Paare, je eins von Mutter und Vater.
-t Ei- und Samenzelle haben nur 23. Dafür sorgt die Meiose mit zwei Teilungen.¶Beim Verschmelzen sind es dann wieder 46.
+w Das sind 23 Paare, je eins von Mutter und Vater.
+t Keimzellen:: Ei- und Samenzelle haben nur 23. Dafür sorgt die Meiose mit zwei Teilungen.¶Befruchtung:: Beim Verschmelzen sind es dann wieder 46.¶Fachwörter:: 46 heißt diploid, 23 heißt haploid.¶Warum Kinder verschieden sind:: In der Meiose werden die Chromosomen zufällig verteilt, und Paare tauschen Stücke aus. Das heißt Crossing-over.¶Klinik:: Trennen sich Chromosomen nicht richtig, ist eines zu viel oder zu wenig da. Beispiele sind Down-, Klinefelter- und Turner-Syndrom. Die meisten solchen Fehler sind nicht mit dem Leben vereinbar.
 d { z: [['Körperzelle', '46', 1], ['Ei, Spermium', '23']] }
 s 482462
 ! 482462 46 ;; 482462 23 ;; 482462 meiosis
 ? 2 | Womit vervielfacht man im Labor ein Stück DNA? | PCR | Elektrokardiogramm | ELISA
-w Hitze trennt, Primer binden, Polymerase baut.
-t Zuerst trennt Hitze von etwa 95 Grad die beiden Stränge. Die Taq-Polymerase hält das aus.¶So findet man winzige Mengen, zum Beispiel von Viren.
+w Hitze trennt, Primer binden, Polymerase baut neu.
+t Hitze:: Zuerst trennt Hitze von etwa 95 Grad die beiden Stränge. Die Taq-Polymerase hält das aus.¶Nutzen:: So findet man winzige Mengen, zum Beispiel von Viren.¶Die drei Schritte:: Trennen, Primer anlagern, verlängern. Danach beginnt alles von vorn, und mit jeder Runde wird es mehr.¶Woher das Enzym kommt:: Taq stammt aus dem Bakterium Thermus aquaticus und verträgt Hitze.¶Klinik:: Man weist damit HIV, HPV, Herpesviren, Hepatitisviren und SARS-CoV-2 nach, dazu Bakterien und Erbkrankheiten.¶Nicht verwechseln:: Ein ELISA weist Eiweiße mit Antikörpern nach, keine DNA.
 d { s: ['trennen', 'Primer binden', 'verlängern'], h: 2 }
-s 589663 535453
+s 589663 535453 555922
 ! 589663 denatur ;; 589663 anneal ;; 589663 Taq polymerase ;; 589663 viral pathogens
 ? 3 | Kind verbrennt in Minuten in der Sonne und hat früh Hautkrebs. Name? | Xeroderma pigmentosum | Albinismus | Sonnenallergie
-w Es kann UV-Schäden nicht reparieren.
-t UV-Licht verklebt zwei Thymine. Normal schneidet die Nukleotidexzisionsreparatur sie heraus.¶Betroffene bleiben tagsüber möglichst drinnen und cremen sich ständig ein.
+w Der Körper kann UV-Schäden an der DNA nicht reparieren.
+t Mechanismus:: UV-Licht verklebt zwei Thymine. Normal schneidet die Nukleotidexzisionsreparatur sie heraus.¶Schutz:: Betroffene bleiben tagsüber möglichst drinnen und cremen sich ständig ein.¶Verlauf:: Schon vor dem zweiten Geburtstag kommen Sommersprossen und andere Flecken. Der erste helle Hautkrebs tritt im Mittel mit etwa 9 Jahren auf, das erste Melanom mit etwa 22.¶Formen:: Acht verschiedene Gene kommen infrage. Darum unterscheiden sich die Verläufe.¶Merke:: UV-Schäden repariert die Nukleotidexzision, Kopierfehler die Mismatch-Reparatur.
 d { s: ['UV-Licht', 'Thymine verkleben', 'keine Reparatur'], h: 2 }
-s 551563
+s 551563 564511
 ! 551563 nucleotide excision ;; 551563 (dimer) ;; 551563 (skin cancer|carcinoma)
 ? 3 | Eine Base fehlt, der ganze Rest wird falsch gelesen. Wie heißt das? | Frameshift-Mutation | Stille Mutation | Missense-Mutation
-w Das Leseraster verschiebt sich.
-t Man liest immer in Dreiergruppen. Fehlt eine Base, sind alle folgenden Gruppen anders, oft kommt früh ein Stopp.¶Bei einer Missense-Mutation ändert sich nur eine Aminosäure.
+w Das Leseraster verschiebt sich ab dieser Stelle.
+t Mechanismus:: Man liest immer in Dreiergruppen. Fehlt eine Base, sind alle folgenden Gruppen anders, oft kommt früh ein Stopp.¶Missense:: Bei einer Missense-Mutation ändert sich nur eine Aminosäure.¶Regel:: Das Raster kippt immer dann, wenn die Zahl der fehlenden oder zusätzlichen Basen nicht durch 3 teilbar ist.¶Stille Mutation:: Eine Base ist anders, das Codon steht aber für dieselbe Aminosäure. Das Protein bleibt gleich.¶Klinik:: Duchenne-Muskeldystrophie ist ein Beispiel für Frameshift, die Sichelzelle für Missense.
 d { z: [['Frameshift', 'alles danach falsch', 1], ['Missense', 'ein Baustein anders']] }
 s 560519
 ! 560519 A missense mutation ;; 560519 silent mutation is ;; 560519 not divisible by 3
 ? 4 | Lynch-Syndrom: Welche Schäden an der DNA bleiben liegen? | Falsch gepaarte Basen | Gebrochene Doppelstränge | Verklebte Thymine
 w Die Mismatch-Reparatur ist defekt.
-t Sie bessert Kopierfehler der Polymerase aus. Fehlt sie, häufen sich Fehler in kurzen Wiederholungen der DNA.¶Das heißt Mikrosatelliteninstabilität.
+t Mechanismus:: Sie bessert Kopierfehler der Polymerase aus. Fehlt sie, häufen sich Fehler in kurzen Wiederholungen der DNA.¶Fachwort:: Das heißt Mikrosatelliteninstabilität.¶Klinik:: Darmkrebs entsteht früh, oft im rechten Dickdarm, manchmal an mehreren Stellen. Meist gibt es nur wenige Polypen, zusammen unter 10.¶Warum so schnell:: Auch Gene, die Krebs bremsen, sammeln Fehler. Der Weg vom Adenom zum Karzinom ist dadurch verkürzt.¶Nicht verwechseln:: Verklebte Thymine gehören zu Xeroderma pigmentosum.¶Merke:: Lynch-Syndrom heißt auch HNPCC.
 d { s: ['Kopierfehler', 'keine Korrektur', 'Krebs'], h: 1 }
-s 564511
+s 564511 551563
 ! 564511 correct deoxyribonucleic ;; 564511 aberrant microsatellites
 ? 5 | Was wird beim Spleißen aus der RNA geschnitten? | Introns | Exons | Codons
-w Die Exons bleiben und werden verbunden.
-t Am Anfang bekommt die mRNA eine Kappe, am Ende einen Schwanz aus vielen Adeninen. So wird sie reif für das Ribosom.¶Fehler beim Spleißen stecken hinter manchen Erbkrankheiten und Krebsarten.
+w Die Exons bleiben und werden miteinander verbunden.
+t Reifung:: Am Anfang bekommt die mRNA eine Kappe, am Ende einen Schwanz aus vielen Adeninen. So wird sie reif für das Ribosom.¶Klinik:: Fehler beim Spleißen stecken hinter manchen Erbkrankheiten und Krebsarten.¶Kappe und Schwanz:: Vorne sitzt ein 7-Methylguanosin, hinten der Poly-A-Schwanz.¶Der Weg:: Alles passiert im Zellkern. Danach geht die fertige mRNA durch die Kernporen ins Zytosol, und die Translation beginnt.¶Merke:: Introns bleiben im Kern, Exons gehen hinaus und werden exprimiert.
 d { s: ['Vorstufe', 'Introns raus', 'fertige mRNA'], h: 1 }
 s 558999 540152
 ! 540152 intron ;; 540152 (cap) ;; 540152 (poly) ;; 558999 Defects in RNA splicing
 F Zwei Meter im Kern | In jeder deiner Zellen stecken etwa zwei Meter DNA, aufgewickelt in einem winzigen Kern.
-t Sie ist um Proteine gewickelt, die Histone. Eine solche Spule heißt Nukleosom.¶Liegt die DNA locker, kann man sie ablesen, liegt sie dicht, schweigen die Gene.
+t Aufwickeln:: Sie ist um Proteine gewickelt, die Histone. Eine solche Spule heißt Nukleosom.¶An und aus:: Liegt die DNA locker, kann man sie ablesen, liegt sie dicht, schweigen die Gene.¶Stufen:: DNA wickelt sich um Histone, die Nukleosomen wickeln sich zur Chromatinfaser, und diese verdichtet sich zum Chromosom.¶Fachwörter:: Locker und aktiv heißt Euchromatin, dicht und still heißt Heterochromatin.¶Der Schalter:: Kleine chemische Anhängsel an den Histonen öffnen oder schließen das Chromatin. So kommen Transkriptionsfaktoren an ein Gen heran oder nicht. Die Reihenfolge der Basen bleibt dabei gleich.
 s 538241 532999
 ! 538241 two meters long ;; 538241 histone ;; 538241 nucleosome ;; 532999 euchromatin
 ## haem | Blutfarbstoff
 ? 1 | Welches Metall sitzt in der Mitte des Häms? | Eisen | Kupfer | Zink
-w Daran hängt der Sauerstoff.
-t Ein Hämoglobin hat vier Ketten und vier Häm-Gruppen, also Platz für vier Sauerstoffmoleküle.¶Häm entsteht in acht Schritten, zum Teil in den Mitochondrien.
+w Genau dort hängt sich der Sauerstoff an.
+t Aufbau:: Ein Hämoglobin hat vier Ketten und vier Häm-Gruppen, also Platz für vier Sauerstoffmoleküle.¶Entstehung:: Häm entsteht in acht Schritten, zum Teil in den Mitochondrien.¶Synthese:: Start ist Glycin plus Succinyl‑CoA. Am Ende steht ein Ring namens Protoporphyrin IX, in den zuletzt Fe²⁺ eingesetzt wird.¶Klinik:: Nur Fe²⁺ bindet Sauerstoff. Wird es zu Fe³⁺ oxidiert, heißt das Methämoglobin. Die übrigen Eisen geben Sauerstoff dann auch noch schlechter ab.¶Merke:: Häm ist der Ring mit Eisen, Globin die Eiweißkette.
 d { s: ['Eisen', 'Häm', 'Hämoglobin'], h: 0 }
 s 536912 537329 537317
 ! 537317 4 iron moieties ;; 537329 8 enzymatic steps ;; 536912 Fe2\+ ion forms
 ? 1 | Welches Hämoglobin hat das Baby im Bauch vor allem? | HbF | HbA | HbS
-w Es hält Sauerstoff fester als HbA.
-t So kann es ihn aus dem Blut der Mutter übernehmen. HbF hat zwei Alpha- und zwei Gamma-Ketten.¶Der Körper Erwachsener nutzt vor allem HbA mit Beta-Ketten.
+w Es hält Sauerstoff fester als das HbA der Mutter.
+t Vorteil:: So kann es ihn aus dem Blut der Mutter übernehmen. HbF hat zwei Alpha- und zwei Gamma-Ketten.¶Erwachsene:: Der Körper Erwachsener nutzt vor allem HbA mit Beta-Ketten.¶Mechanismus:: Die Bindungskurve ist nach links verschoben. HbF belädt sich also schon bei wenig Sauerstoff.¶Nach der Geburt:: HbF fällt stark ab. Bei Erwachsenen sind es noch 2 bis 3 %.¶Klinik:: Hydroxyurea hebt HbF wieder an. Das nutzt man bei der Sichelzellkrankheit.¶Merke:: Fetal heißt Alpha und Gamma, erwachsen heißt Alpha und Beta.
 d { z: [['HbF', '2 Alpha, 2 Gamma', 1], ['HbA', '2 Alpha, 2 Beta']] }
 s 536912 499818
 ! 536912 two gamma ;; 499818 Fetal HgB ;; 536912 beta
 ? 2 | Muskel arbeitet, wird warm und sauer. Was macht das Hämoglobin? | Es gibt mehr Sauerstoff ab | Es hält ihn fester | Es zerfällt sofort
 w Die Bindungskurve rückt nach rechts.
-t Mehr Säure, CO₂, Wärme und 2,3‑DPG lockern den Sauerstoff. Das heißt Bohr-Effekt, wenn Säure und CO₂ dahinterstecken.¶In der Lunge läuft es umgekehrt.
+t Was lockert:: Mehr Säure, CO₂, Wärme und 2,3‑DPG lockern den Sauerstoff. Das heißt Bohr-Effekt, wenn Säure und CO₂ dahinterstecken.¶Lunge:: In der Lunge läuft es umgekehrt.¶Mechanismus:: 2,3‑DPG setzt sich in die Mitte des Hämoglobins, wenn es Sauerstoff abgegeben hat, und hält es in dieser Form fest.¶Doppelt gut:: CO₂ und Säure erweitern im arbeitenden Muskel zusätzlich die Gefäße. So kommt mehr Blut an.¶In der Höhe:: Nach zwei bis drei Tagen steigt 2,3‑DPG, und die Kurve rückt nach rechts.¶Merke:: Rechts heißt loslassen, links heißt festhalten.
 d { s: ['mehr CO₂, mehr Säure', 'Kurve nach rechts', 'mehr O₂ fürs Gewebe'], h: 1 }
 s 499818
 ! 499818 Bohr effect ;; 499818 rightward shift favors ;; 499818 temperature ;; 499818 2,3
 ? 2 | Neugeborenes ist schon am ersten Lebenstag gelb. Ist das normal? | Nein, sofort abklären | Ja, das haben alle | Ja, wenn es viel trinkt
-w Zu früh gelb heißt oft: Blut zerfällt.
-t Gelbsucht in den ersten 24 Stunden gilt immer als auffällig. Zu viel Bilirubin kann ins Gehirn gelangen.¶Licht wandelt Bilirubin um, dann scheidet das Baby es mit dem Urin aus.
+w So früh gelb heißt oft: Rote Blutzellen zerfallen.
+t Gefahr:: Gelbsucht in den ersten 24 Stunden gilt immer als auffällig. Zu viel Bilirubin kann ins Gehirn gelangen.¶Therapie:: Licht wandelt Bilirubin um, dann scheidet das Baby es mit dem Urin aus.¶Ursachen:: Entweder entsteht zu viel Bilirubin, oder die Leber schafft es zu langsam weg. Rasch zerfallende rote Blutzellen gibt es zum Beispiel beim G6PD-Mangel.¶Alarmzeichen im Labor:: Gelb am ersten Tag oder ein Anstieg um mindestens 5 mg/dl pro Tag.¶Kernikterus:: So heißt der Schaden, wenn Bilirubin ins Gehirn gelangt. Ab welchem Wert genau es giftig wird, ist nicht sicher bekannt.¶Pflege:: Genug trinken hilft, weil das umgewandelte Bilirubin über den Urin geht.
 d { l: [['Tag 1', 'Alarm', 1], ['später', 'oft harmlos']] }
 s 532930
 ! 532930 first 24 hours ;; 532930 (kernicterus|encephalopathy) ;; 532930 phototherapy&(isomer|water|soluble) ;; 532930 hemoly
 ? 3 | Gesund, aber beim Fasten werden die Augen leicht gelb. Was ist es? | Gilbert-Syndrom | Hepatitis B | Gallenstein
-w Es ist erblich und harmlos.
-t Das Enzym, das Bilirubin an Zucker koppelt, arbeitet nur mit 30 bis 50 % Kraft.¶Man braucht keine Behandlung. Auch Infekte und Anstrengung können es auslösen.
+w Das ist erblich, harmlos und braucht keine Therapie.
+t Mechanismus:: Das Enzym, das Bilirubin an Zucker koppelt, arbeitet nur mit 30 bis 50 % Kraft.¶Auslöser:: Man braucht keine Behandlung. Auch Infekte und Anstrengung können es auslösen.¶Ursache:: Im Startbereich des Gens UGT1A1 steht ein kleines Stück zu viel. Darum wird weniger Enzym gebildet.¶Diagnose:: Man schließt andere Ursachen aus. Unnötige Tests lässt man weg.¶Achtung Medikamente:: Manche Mittel werden vom selben Enzym abgebaut oder hemmen es. Sie können dann giftiger wirken.¶Prognose:: Die Leber nimmt keinen Schaden, die Lebenserwartung ist normal.
 d { b: [['Enzym', 40, '30–50 % Kraft']] }
 s 470200
 ! 470200 30% to 50% ;; 470200 benign ;; 470200 fasting ;; 470200 (stress|illness|infection)
 ? 3 | In welcher Form liegt das Eisen im Methämoglobin vor? | Fe³⁺ | Fe²⁺ | Reines Metall
 w So kann es keinen Sauerstoff mehr binden.
-t Auslöser sind Nitrate, Nitrite oder örtliche Betäubungsmittel. Das Pulsoximeter zeigt oft hartnäckig um 85 %.¶Methylenblau hilft, es zurückzuverwandeln.
+t Auslöser und Messung:: Auslöser sind Nitrate, Nitrite oder örtliche Betäubungsmittel. Das Pulsoximeter zeigt oft hartnäckig um 85 %.¶Therapie:: Methylenblau hilft, es zurückzuverwandeln.¶Klinik:: Die Haut wird bläulich, das Blut sieht schokoladenbraun aus. Sauerstoff über die Maske bessert den Wert nicht.¶Diagnose:: Eine Blutgasanalyse mit CO-Oximetrie misst den Anteil direkt. Dem Pulsoximeter darf man nicht trauen.¶Mechanismus:: Fe³⁺ bindet keinen Sauerstoff, und die übrigen Eisen halten ihren zu fest.¶Erster Schritt:: Den Auslöser sofort weglassen.
 d { s: ['Fe²⁺', 'Fe³⁺', 'kein O₂ mehr'], h: 1 }
 s 537317
 ! 537317 chocolate ;; 537317 85% ;; 537317 Fe3 ;; 537317 methylene blue
 ? 3 | Anfälle mit starkem Bauchweh, Urin wird rot, Bauch-CT normal. Was ist es? | Akute intermittierende Porphyrie | Blinddarmentzündung | Nierenbeckenentzündung
-w Vorstufen des Häms stauen sich.
-t Auslöser sind Hungern, Alkohol und manche Medikamente. Auch Nerven und Psyche sind betroffen.¶Man gibt Hämin in die Vene, bei leichten Anfällen reicht oft Glukose.
+w Vorstufen des Häms stauen sich im Körper.
+t Auslöser:: Auslöser sind Hungern, Alkohol und manche Medikamente. Auch Nerven und Psyche sind betroffen.¶Therapie:: Man gibt Hämin in die Vene, bei leichten Anfällen reicht oft Glukose.¶Typisches Bild:: Starker Bauchschmerz ohne passenden Befund, dunkler Urin, Schwäche und Verwirrtheit.¶Vorbeugen:: Kein langes Fasten, keine Crashdiät, kein Alkohol, nicht rauchen. Jedes neue Medikament prüft man vorher in einer Porphyrie-Datenbank.¶Häufige Anfälle:: Givosiran oder vorbeugendes Hämin. Eine Lebertransplantation heilt, bleibt aber seltenen schweren Fällen vorbehalten.
 d { p: ['Bauchweh', 'Nerven', 'Psyche', 'roter Urin'], h: 0 }
 s 547665
 ! 547665 Severe abdominal pain ;; 547665 Intravenous hemin ;; 547665 (alcohol)&(fast|drug|medic) ;; 547665 urine&(dark|red|port) ;; 547665 glucose infusions
 ? 4 | Blasen am Handrücken nach Sonne, dazu Hepatitis C. Woran denkst du? | Porphyria cutanea tarda | Kontaktallergie auf Creme | Windpocken bei Erwachsenen
-w Sie ist die häufigste Porphyrie.
-t Porphyrine in der Haut reagieren mit Licht. Eisen, Alkohol und Hepatitis C fördern sie.¶Man lässt Blut ab oder gibt niedrig dosiertes Hydroxychloroquin.
+w Porphyria cutanea tarda ist die häufigste Porphyrie.
+t Auslöser:: Porphyrine in der Haut reagieren mit Licht. Eisen, Alkohol und Hepatitis C fördern sie.¶Therapie:: Man lässt Blut ab oder gibt niedrig dosiertes Hydroxychloroquin.¶Mechanismus:: Das Enzym Uroporphyrinogen-Decarboxylase arbeitet zu wenig. Hepatitis C erhöht das Eisen in der Leber und hemmt es zusätzlich.¶Weitere Risiken:: Rauchen und Östrogene.¶Nicht verwechseln:: Bei einer anderen Blasenkrankheit, der Epidermolysis bullosa acquisita, sitzen Blasen auch dort, wo keine Sonne hinkommt. Die akute Porphyrie macht Bauchschmerzen, keine Blasen.
 d { s: ['Porphyrin in der Haut', 'Licht', 'Blasen'], h: 1 }
 s 563209
 ! 563209 most common ;; 563209 phlebotomy and hydroxychloroquine ;; 563209 Hepatitis C ;; 563209 (alcohol) ;; 563209 (hands|sun-exposed)
 ? 5 | Welches Enzym der Häm-Bildung braucht Vitamin B6? | ALA-Synthase | Ferrochelatase | Hämoxygenase
-w Sie macht den ersten, langsamsten Schritt.
-t Aus Glycin und Succinyl‑CoA wird Aminolävulinsäure. Häm bremst das Enzym in der Leber.¶Fehlt Häm, läuft es schneller. Das nutzt man bei der Porphyrie mit Hämin.
+w Sie macht den ersten und langsamsten Schritt.
+t Reaktion:: Aus Glycin und Succinyl‑CoA wird Aminolävulinsäure. Häm bremst das Enzym in der Leber.¶Regulation:: Fehlt Häm, läuft es schneller. Das nutzt man bei der Porphyrie mit Hämin.¶Zwei Versionen:: ALAS1 arbeitet in der Leber und wird von Häm gebremst. ALAS2 arbeitet in jungen roten Blutzellen und richtet sich nach dem Eisen.¶Ort:: Der Weg beginnt im Mitochondrium. Aminolävulinsäure wandert dann ins Zytosol, wo zwei davon zu Porphobilinogen werden.¶Merke:: Langsamster Schritt der Häm-Bildung ist die ALA-Synthase, sie braucht Vitamin B6.
 d { s: ['Glycin + Succinyl‑CoA', 'ALA-Synthase', 'ALA'], h: 1 }
 s 537329
 ! 537329 pyridoxal ;; 537329 succinyl ;; 537329 negative feedback ;; 537329 (rate-limiting|first)
 F Eisen mit Türsteher | Das Hormon Hepcidin entscheidet, wie viel Eisen vom Darm ins Blut darf. Es kommt aus der Leber.
-t Bei Entzündung steigt es, und das Eisen bleibt in den Speichern. So entsteht Blutarmut trotz voller Lager.¶Hepcidin baut dafür die Eisentür Ferroportin ab.
+t Bei Entzündung:: Bei Entzündung steigt es, und das Eisen bleibt in den Speichern. So entsteht Blutarmut trotz voller Lager.¶Mechanismus:: Hepcidin baut dafür die Eisentür Ferroportin ab.¶Was es steigert:: Viel Eisen im Körper und Botenstoffe der Entzündung wie IL‑6.¶Im Darm:: Das Eisen bleibt in der Darmzelle liegen. Wird sie abgestoßen, geht es mit dem Stuhl verloren.¶Nicht verwechseln:: Bei Entzündung ist Ferritin hoch und die roten Zellen sind normal groß. Bei Eisenmangel sind sie klein und blass, meist durch Blutverlust, zu wenig Eisen im Essen oder schlechte Aufnahme.
 s 448204
 ! 448204 ferroportin degradation ;; 448204 IL-6 ;; 448204 High levels of iron
 ## signale | Hormone & Signale
 ? 1 | Welches Hormon lässt Zucker in Muskel und Fett? | Insulin | Glukagon | Cortisol
-w Es holt Zuckertüren an die Oberfläche.
-t Die Tür heißt GLUT4. Auch Bewegung bringt sie nach außen, ganz ohne Insulin.¶Darum senkt Sport den Blutzucker.
+w Es holt Zuckertüren an die Oberfläche der Zelle.
+t Mechanismus:: Die Tür heißt GLUT4. Auch Bewegung bringt sie nach außen, ganz ohne Insulin.¶Alltag:: Darum senkt Sport den Blutzucker.¶Im Muskel:: Er baut mehr Glykogen und verbrennt mehr Zucker.¶In der Leber:: Insulin stoppt Glykogenabbau und Zuckerneubildung. Stattdessen füllt es das Glykogen auf und macht aus dem Rest Fett.¶In den Gefäßen:: Es fördert Stickstoffmonoxid, die Gefäße werden weiter.¶Merke:: Insulin baut Vorräte auf, Glukagon und Cortisol geben Zucker frei.
 d { s: ['Insulin', 'GLUT4 an die Oberfläche', 'Zucker rein'], h: 1 }
-s 525983
+s 525983 537082 538239
 ! 525983 GLUT4 translocation ;; 525983 insulin-independent
 ? 1 | Wann ist dein Cortisol am höchsten? | Früh am Morgen | Um Mitternacht | Nach dem Abendessen
-w Nachts ist es am niedrigsten.
-t Hypothalamus und Hypophyse steuern es über CRH und ACTH. Ist genug da, bremst es sich selbst.¶Bei Stress steigt es zusätzlich.
+w Nachts ist es am niedrigsten, gegen Morgen steigt es.
+t Steuerung:: Hypothalamus und Hypophyse steuern es über CRH und ACTH. Ist genug da, bremst es sich selbst.¶Stress:: Bei Stress steigt es zusätzlich.¶Was es macht:: Cortisol baut Eiweiß und Fett ab und liefert der Leber Bausteine für neuen Zucker. Es dämpft außerdem die Abwehr.¶Tagesverlauf:: Der Anstieg beginnt in den letzten Schlafstunden, der Gipfel liegt um das Aufwachen.¶Klinik:: Wer Cortisol als Tablette ersetzen muss, braucht bei Krankheit oder Operation mehr. Sonst droht eine Nebennierenkrise.
 d { l: [['morgens', 'hoch', 1], ['Mitternacht', 'niedrig']] }
 s 538239
 ! 538239 (morning|circadian|diurnal) ;; 538239 negative feedback ;; 538239 (gluconeogenesis) ;; 538239 stress
 ? 2 | Was schaltet Glukagon in der Leberzelle an? | cAMP | Tyrosinkinase | Den Zellkern direkt
-w cAMP weckt die Proteinkinase A.
-t Der Rezeptor sitzt in der Zellhaut und gibt das Signal über ein G‑Protein an die Adenylatzyklase weiter. Sie macht cAMP aus ATP.¶Phosphodiesterasen räumen cAMP wieder weg.
+w cAMP weckt danach die Proteinkinase A.
+t Signalweg:: Der Rezeptor sitzt in der Zellhaut und gibt das Signal über ein G‑Protein an die Adenylatzyklase weiter. Sie macht cAMP aus ATP.¶Abschalten:: Phosphodiesterasen räumen cAMP wieder weg.¶Wirkung:: Die Proteinkinase A schaltet die Glykogenphosphorylase an, Glykogen wird abgebaut. Zugleich bremst sie die Pyruvatkinase und damit die Glykolyse. So bleibt der Zucker fürs Blut übrig.¶Aus dem Alltag:: Koffein hemmt Phosphodiesterasen. Das cAMP-Signal hält dann länger.¶Nicht verwechseln:: Insulin arbeitet über eine Tyrosinkinase, nicht über cAMP.
 d { s: ['Glukagon', 'G‑Protein', 'cAMP', 'Proteinkinase A'], h: 2 }
 s 535431
 ! 535431 Glucagon binds ;; 535431 phosphodiesterase ;; 535431 ATP&(cAMP)
 ? 2 | Wo wirkt Cortisol in der Zelle? | Erst Zellplasma, dann Zellkern | Nur außen an der Zelle | Nur in den Mitochondrien
-w Es ist fettlöslich und schlüpft hinein.
-t Es bindet innen an seinen Rezeptor. Zusammen gehen beide in den Kern und schalten Gene an oder aus.¶So ändert es, welche Proteine die Zelle baut.
+w Es ist fettlöslich und schlüpft durch die Zellhaut.
+t Mechanismus:: Es bindet innen an seinen Rezeptor. Zusammen gehen beide in den Kern und schalten Gene an oder aus.¶Folge:: So ändert es, welche Proteine die Zelle baut.¶Im Detail:: Der Rezeptor wartet im Zellplasma, festgehalten von einem Begleitprotein (hsp90). Mit Cortisol geht er in den Kern und bindet dort an feste Stellen der DNA.¶Steuerung:: Der Hypothalamus schickt CRH, die Hypophyse ACTH, die Nebennierenrinde macht Cortisol.¶Nicht verwechseln:: Insulin und Glukagon sind Eiweißhormone. Sie bleiben draußen und binden an der Zelloberfläche.
 d { s: ['durch die Membran', 'Rezeptor', 'Zellkern'], h: 1 }
 s 538239
 ! 538239 cytoplasmic glucocorticoid receptor ;; 538239 (nucleus|DNA|transcription)
 ? 3 | Reiswasserdurchfall nach einer Reise. Was macht das Choleragift? | cAMP bleibt dauerhaft hoch | Es zerstört die Darmzotten | Es blockiert Insulin
 w Das G‑Protein lässt sich nicht mehr abschalten.
-t Die Darmzelle pumpt Chlorid hinaus, Wasser folgt. So verliert man literweise Flüssigkeit.¶Das Wichtigste ist, Wasser und Salze zu ersetzen.
+t Folge:: Die Darmzelle pumpt Chlorid hinaus, Wasser folgt. So verliert man literweise Flüssigkeit.¶Therapie:: Das Wichtigste ist, Wasser und Salze zu ersetzen.¶Mechanismus:: Das Gift hängt einen Rest an das Gs‑Protein (ADP-Ribosylierung). Die Adenylatzyklase läuft dann ohne Pause.¶Was verloren geht:: Chlorid, Bikarbonat, Natrium und Kalium. Wasser zieht hinterher.¶Nicht verwechseln:: Das Gift des Keuchhustens schaltet das hemmende Gi‑Protein aus. Auch so steigt cAMP, nur über den anderen Weg.¶Merke:: cAMP hoch im Darm heißt wässriger Durchfall.
 d { s: ['Choleragift', 'cAMP hoch', 'Wasser strömt aus'], h: 1 }
 s 470232 518966
 ! 518966 Cholera toxin interferes ;; 470232 increasing cAMP ;; 470232 secretion of chloride
 ? 3 | Welche Art von Rezeptor hat Insulin? | Tyrosinkinase | G‑Protein-Rezeptor | Ionenkanal
-w Er hängt sich selbst Phosphat an.
-t Insulin bindet außen an die Alpha-Einheit, innen startet die Beta-Einheit die Signalkette.¶Am Ende wandert GLUT4 zur Zelloberfläche, und die Zelle baut Glykogen und Fett auf.
+w Er hängt sich selbst Phosphat an und startet so.
+t Aufbau:: Insulin bindet außen an die Alpha-Einheit, innen startet die Beta-Einheit die Signalkette.¶Wirkung:: Am Ende wandert GLUT4 zur Zelloberfläche, und die Zelle baut Glykogen und Fett auf.¶Signalkette:: Der Rezeptor hängt Phosphat an seine Helfer, die Insulinrezeptor-Substrate. Darüber wird der Weg PI3K und Akt aktiv.¶Auf Fett umgestellt:: Insulin steigert die Enzyme der Fettsäuresynthese und hemmt den Fettabbau.¶Nicht verwechseln:: Glukagon nutzt einen G‑Protein-Rezeptor und cAMP. Der Muskel kann GLUT4 beim Sport auch ohne Insulin nach außen holen.
 d { s: ['Insulin außen', 'Tyrosinkinase innen', 'GLUT4'], h: 1 }
-s 525983
+s 525983 535431 518966
 ! 525983 tyrosine kinase activity ;; 525983 lipogenesis
 ? 4 | Woran erkennt man, ob der Körper selbst Insulin macht? | C‑Peptid | HbA1c | Ketone im Urin
-w Es wird mit Insulin zusammen freigesetzt.
-t Insulin entsteht aus einer langen Kette. Beim Zuschneiden fällt das C‑Peptid heraus.¶Gespritztes Insulin enthält keins. So kann man beides unterscheiden.
+w Es wird immer zusammen mit Insulin freigesetzt.
+t Mechanismus:: Insulin entsteht aus einer langen Kette. Beim Zuschneiden fällt das C‑Peptid heraus.¶Vergleich:: Gespritztes Insulin enthält keins. So kann man beides unterscheiden.¶Herstellung:: In den Betazellen entsteht erst Präproinsulin, dann Proinsulin. Im Golgi-Apparat und in den Speicherbläschen wird es zu Insulin und C‑Peptid geschnitten.¶Klinik:: Unterzucker mit viel Insulin und viel C‑Peptid passt zum Insulinom. Viel Insulin ohne C‑Peptid heißt: Es wurde gespritzt.¶Merke:: Auf ein Molekül Insulin kommt genau ein C‑Peptid.
 d { s: ['Proinsulin', 'schneiden', 'Insulin + C‑Peptid'], h: 2 }
 s 525983
 ! 525983 C-peptide ;; 525983 preproinsulin
 ? 5 | Wie hemmt das Gi‑Protein die Zelle? | Es bremst die Adenylatzyklase | Es öffnet den Zellkern | Es baut Insulin ab
-w Dadurch sinkt cAMP.
-t Gs macht das Gegenteil und steigert cAMP. Gq geht einen anderen Weg über IP3 und Kalzium.¶Alle bestehen aus drei Teilen und schalten sich mit GTP an.
+w Dadurch sinkt der Botenstoff cAMP.
+t Die anderen:: Gs macht das Gegenteil und steigert cAMP. Gq geht einen anderen Weg über IP3 und Kalzium.¶Aufbau:: Alle bestehen aus drei Teilen und schalten sich mit GTP an.¶Gq im Detail:: IP3 setzt Kalzium aus dem endoplasmatischen Retikulum frei, DAG schaltet die Proteinkinase C an.¶Ausschalten:: Die Alpha-Einheit spaltet GTP selbst wieder. Regulatorproteine (RGS) beschleunigen das.¶Klinik:: Das Gift des Keuchhustens legt Gi lahm.¶Merke:: Gs heißt cAMP hoch, Gi heißt cAMP runter, Gq heißt Kalzium hoch.
 d { z: [['Gs', 'cAMP hoch'], ['Gi', 'cAMP runter', 1]] }
 s 518966
 ! 518966 Gi ;; 518966 (IP3|phospholipase) ;; 518966 GTP
 F Sieben Mal durch die Wand | Die größte Familie von Rezeptoren in deinen Zellen zieht sieben Mal durch die Zellhaut.
-t Sie heißen G‑Protein-gekoppelte Rezeptoren. Glukagon und Adrenalin nutzen sie.¶Sehr viele Medikamente greifen hier an.
+t Beispiele:: Sie heißen G‑Protein-gekoppelte Rezeptoren. Glukagon und Adrenalin nutzen sie.¶Medikamente:: Sehr viele Medikamente greifen hier an.¶Aufbau:: Ein Ende schaut nach außen und fängt das Signal, das andere liegt innen beim G‑Protein. Dazwischen liegen sieben Spiralen in der Membran.¶Zahlen:: Der Mensch hat fast 800 solcher Rezeptoren, das sind über 3 % aller Gene.¶Was sie erkennen:: Licht, Gerüche, Hormone und Botenstoffe wie Dopamin und Serotonin.¶Noch offen:: Bei vielen kennt man den passenden Botenstoff bis heute nicht. Sie heißen Waisenrezeptoren.
 s 518966
 ! 518966 largest class ;; 518966 (seven|7) ;; 518966 drugs targeting GPCRs
 ## speicherkrank | Speicherkrankheiten
 ? 1 | Was machen Lysosomen in der Zelle? | Sie bauen Abfall ab | Sie machen Energie | Sie speichern Gene
-w Darin arbeiten Enzyme in saurer Umgebung.
-t Fehlt eines davon, bleibt sein Stoff liegen und füllt die Zelle. Das heißt lysosomale Speicherkrankheit.¶Die meisten werden autosomal rezessiv vererbt.
+w Darin arbeiten viele Enzyme in saurer Umgebung.
+t Klinik:: Fehlt eines davon, bleibt sein Stoff liegen und füllt die Zelle. Das heißt lysosomale Speicherkrankheit.¶Vererbung:: Die meisten werden autosomal rezessiv vererbt.¶Ausnahmen:: Hunter, Fabry und Danon werden über das X‑Chromosom vererbt.¶Ursachen:: Meist ist das Enzym selbst defekt. Es kann aber auch sein Helfer, ein Transporter oder die Adressmarke fehlen.¶Diagnose:: Man misst die Aktivität des Enzyms. Ein niedriger Wert allein reicht nicht, manche Menschen haben wenig Enzym und bleiben gesund.¶Beispiele:: Gaucher, Tay-Sachs, Fabry und Pompe.
 d { s: ['Enzym fehlt', 'Stoff staut sich', 'Zelle krank'], h: 1 }
-s 563270
+s 563270 448080 564432 435996 470558
 ! 563270 (lysosome)&(degrad|breakdown|enzyme|digest) ;; 563270 autosomal recessive ;; 563270 (acid|pH)
 ? 1 | Junge hat Gicht und beißt sich in Lippen und Finger. Name? | Lesch-Nyhan-Syndrom | Down-Syndrom | Tay-Sachs-Krankheit
-w Das Recycling der Purine fehlt.
-t Ohne das Enzym HPRT werden alte Purine zu Harnsäure statt zu neuen Bausteinen. Oft fallen orange Kristalle in der Windel auf.¶Die Krankheit liegt auf dem X‑Chromosom, fast nur Jungen sind betroffen.
+w Das Recycling der Purine funktioniert nicht.
+t Mechanismus:: Ohne das Enzym HPRT werden alte Purine zu Harnsäure statt zu neuen Bausteinen. Oft fallen orange Kristalle in der Windel auf.¶Vererbung:: Die Krankheit liegt auf dem X‑Chromosom, fast nur Jungen sind betroffen.¶Folgen der Harnsäure:: Kristalle im Urin, Nierensteine, Gicht und Gelenkentzündung schon in jungen Jahren.¶Das Leitsymptom:: Etwa 85 % verletzen sich selbst. Das beginnt meist zwischen 2 und 4 Jahren.¶Mildere Formen:: Ist noch etwas Enzym da, fehlt die Selbstverletzung meist.¶Merke:: HPRT macht aus Hypoxanthin und Guanin wieder brauchbare Bausteine.
 d { s: ['HPRT fehlt', 'Purine nicht recycelt', 'Harnsäure hoch'], h: 1 }
 s 556079
 ! 556079 self-injur ;; 556079 X-linked ;; 556079 (orange|crystal) ;; 556079 purine&(salvage|recyc)
 ? 2 | Große Milz, Knochenschmerz, blaue Flecken, seltenes Enzym fehlt. Was? | Morbus Gaucher | Morbus Wilson | Phenylketonurie
-w Glukozerebrosid füllt die Fresszellen.
-t Die Milz kann auf das Fünfzehnfache wachsen. Unter dem Mikroskop sehen die Zellen aus wie zerknülltes Papier.¶Man kann das fehlende Enzym als Infusion geben.
+w Glukozerebrosid füllt die Fresszellen des Körpers.
+t Bild:: Die Milz kann auf das Fünfzehnfache wachsen. Unter dem Mikroskop sehen die Zellen aus wie zerknülltes Papier.¶Therapie:: Man kann das fehlende Enzym als Infusion geben.¶Mechanismus:: Das Enzym Glukozerebrosidase fehlt. Der Fettstoff bleibt in den Makrophagen von Milz, Leber und Knochenmark liegen. Darum fehlen Thrombozyten und rote Blutzellen.¶Diagnose:: Eine Blutprobe reicht, man misst das Enzym in weißen Blutzellen. Eine Punktion des Knochenmarks ist dafür meist unnötig.¶Gut zu wissen:: Selbst mit derselben Mutation können Menschen sehr unterschiedlich krank sein.
 d { b: [['Milz normal', 7, '1×'], ['bei Gaucher', 100, 'bis 15×']] }
 s 448080
 ! 448080 15-fold ;; 448080 enzyme replacement ;; 448080 (crumpled|wrinkled|tissue paper|fibril) ;; 448080 bone
 ? 2 | Baby verlernt das Sitzen, erschrickt stark, roter Fleck im Auge. Was? | Tay-Sachs-Krankheit | Morbus Gaucher | Zystische Fibrose
-w Das Enzym Hexosaminidase A fehlt.
-t Ein Fettstoff namens GM2 staut sich in den Nervenzellen. Leber und Milz bleiben normal groß.¶Der Fleck ist kirschrot, weil die Netzhaut drumherum blass wird.
+w Das Enzym Hexosaminidase A fehlt im Lysosom.
+t Mechanismus:: Ein Fettstoff namens GM2 staut sich in den Nervenzellen. Leber und Milz bleiben normal groß.¶Der Fleck:: Der Fleck ist kirschrot, weil die Netzhaut drumherum blass wird.¶Vererbung:: Autosomal rezessiv, das Gen heißt HEXA. Es gibt eine frühkindliche, eine jugendliche und eine erwachsene Form.¶Nicht verwechseln:: Morbus Sandhoff sieht genauso aus, greift aber auch Leber, Milz, Herz und Knochen an.¶Merke:: Kirschroter Fleck, Schreckhaftigkeit, normale Leber: denk an Tay-Sachs.
 d { s: ['Hexosaminidase A fehlt', 'GM2 staut sich', 'Nervenzellen sterben'], h: 0 }
 s 564432
 ! 564432 hexosaminidase A ;; 564432 startle ;; 564432 cherry-red ;; 564432 (hepatosplenomegaly|organomegaly)
 ? 3 | Morbus Gaucher hat drei Typen. Welcher ist der häufigste? | Typ 1 | Typ 2 | Typ 3
 w Er verschont meist das Gehirn.
-t Typ 2 trifft Babys schwer, Typ 3 verläuft langsamer. Beide greifen auch das Nervensystem an.¶Die Diagnose stellt man über die Aktivität des Enzyms in weißen Blutzellen.
+t Die anderen:: Typ 2 trifft Babys schwer, Typ 3 verläuft langsamer. Beide greifen auch das Nervensystem an.¶Diagnose:: Die Diagnose stellt man über die Aktivität des Enzyms in weißen Blutzellen.¶Typ 1:: Manche sind schon als Kind krank, andere merken ihr Leben lang nichts. Mit Behandlung ist die Lebenserwartung fast normal.¶Zahlen:: Unter 15 % der normalen Enzymaktivität beweist die Krankheit.¶Verbreitung:: Unter aschkenasischen Juden trägt etwa jeder Sechzehnte eine veränderte Genkopie, sonst weniger als jeder Hundertste.¶Merke:: Typ 2 und 3 greifen das Nervensystem an.
 d { z: [['Typ 1', 'ohne Gehirn', 1], ['Typ 2, 3', 'mit Gehirn']] }
 s 448080
 ! 448080 most common ;; 448080 leukocytes ;; 448080 type 2 ;; 448080 type 3
 ? 3 | Junger Mann: Brennen in Händen und Füßen, kleine rote Punkte. Was? | Morbus Fabry | Morbus Gaucher | Tay-Sachs-Krankheit
-w Später leiden Herz, Niere und Gehirn.
-t Die Alpha-Galaktosidase A fehlt, ein Fettstoff lagert sich in Gefäßen ab. Viele schwitzen kaum.¶Die Krankheit liegt auf dem X‑Chromosom.
+w Später leiden oft Herz, Niere und Gehirn.
+t Mechanismus:: Die Alpha-Galaktosidase A fehlt, ein Fettstoff lagert sich in Gefäßen ab. Viele schwitzen kaum.¶Vererbung:: Die Krankheit liegt auf dem X‑Chromosom.¶Frühe Zeichen:: Brennende Hände und Füße, wenig Schweiß und kleine dunkelrote Punkte, die Angiokeratome.¶Späte Folgen:: Schlaganfall in jungen Jahren, Herzschäden und Nierenversagen.¶Therapie:: Man ersetzt das Enzym, je früher, desto besser. Dazu kommen Mittel gegen Nervenschmerzen und Schutz vor Schlaganfall.¶Merke:: Junger Mann mit Schlaganfall und Nierenschaden: auch an Fabry denken.
 d { p: ['Haut', 'Nerven', 'Niere', 'Herz'], h: 1 }
 s 435996
 ! 435996 alpha-galactosidase ;; 435996 X-linked ;; 435996 angiokeratoma ;; 435996 (hypohidrosis|anhidrosis|sweat) ;; 435996 pain
 ? 4 | Schlaffes Baby mit dickem Herzmuskel: Welche Glykogenkrankheit? | Morbus Pompe | Morbus von Gierke | McArdle-Krankheit
-w Das Enzym fehlt im Lysosom.
-t Es heißt saure Alpha-Glukosidase. Glykogen staut sich in Herz und Muskeln, auch das Atmen wird schwach.¶Man kann das Enzym regelmäßig als Infusion ersetzen.
+w Das abbauende Enzym fehlt im Lysosom.
+t Mechanismus:: Es heißt saure Alpha-Glukosidase. Glykogen staut sich in Herz und Muskeln, auch das Atmen wird schwach.¶Therapie:: Man kann das Enzym regelmäßig als Infusion ersetzen.¶Beim Säugling:: Die ersten Monate bringen schlaffe Muskeln, ein dickes Herz und Atemnot. Am häufigsten führt die Atemschwäche zum Tod.¶Bei Älteren:: Erst werden Hüfte und Schultern schwach, später das Zwerchfell. Das Herz ist selten betroffen.¶Diagnose:: Enzymtest im Blut, dann Bestätigung in Haut- oder Muskelzellen oder über das Gen.¶Merke:: Schlaffer Säugling mit dickem Herzen: denk an Pompe.
 d { s: ['Glykogen im Lysosom', 'Herz verdickt', 'Muskel schlaff'], h: 0 }
 s 470558 459277
 ! 470558 (alpha-glucosidase|maltase) ;; 470558 cardiomegaly|cardiomyopathy ;; 470558 (hypotonia|floppy) ;; 470558 enzyme replacement
 ? 5 | Womit markiert die Zelle Enzyme für das Lysosom? | Mannose-6-Phosphat | Ubiquitin | Cholesterin
-w Es ist der Adressaufkleber.
-t Der Golgi-Apparat klebt ihn an. Fehlt er, landen die Enzyme außerhalb der Zelle, und im Lysosom sammelt sich Müll.¶So eine Krankheit heißt Mukolipidose.
+w Das ist der Adressaufkleber für das Lysosom.
+t Mechanismus:: Der Golgi-Apparat klebt ihn an. Fehlt er, landen die Enzyme außerhalb der Zelle, und im Lysosom sammelt sich Müll.¶Klinik:: So eine Krankheit heißt Mukolipidose.¶Der Weg:: Ribosomen bauen das Enzym, das endoplasmatische Retikulum faltet es, der Golgi-Apparat beschriftet es. Dann bringen Bläschen es zum Lysosom.¶Für die Therapie:: Manche Enzympräparate tragen dieselbe Marke, damit sie nach der Infusion am richtigen Ort landen.¶Nicht verwechseln:: Ubiquitin gehört zum Proteasom, dem zweiten Abbauweg für fehlerhafte Proteine.
 d { s: ['Golgi', 'Mannose-6-Phosphat', 'Lysosom'], h: 1 }
-s 563270
+s 563270 470269
 ! 563270 mannose 6-phosphate ;; 563270 Golgi ;; 563270 In mucolipidosis
 F Enzym aus dem Beutel | Bei einigen Speicherkrankheiten tropft das fehlende Enzym einfach per Infusion in die Vene.
-t Bei Morbus Gaucher schrumpfen Leber und Milz dadurch oft, und das Blutbild bessert sich.¶Manche Präparate tragen Mannose-6-Phosphat, damit sie im Lysosom ankommen.
+t Beispiel Gaucher:: Bei Morbus Gaucher schrumpfen Leber und Milz dadurch oft, und das Blutbild bessert sich.¶Der Trick:: Manche Präparate tragen Mannose-6-Phosphat, damit sie im Lysosom ankommen.¶Wirkung:: Das zugeführte Enzym baut den gestauten Stoff ab. Auch Herz, Lunge und Gelenke können sich je nach Krankheit bessern.¶Grenzen:: Schäden am Knochen bleiben oft bestehen. Bei schweren Formen mit Hirnbeteiligung wie Gaucher Typ 2 hilft die Therapie kaum.¶Ausnahme:: Bei der Hirnkrankheit CLN2 gibt man das Enzym direkt in die Hirnkammer.
 s 448080 563270
 ! 448080 often improve with enzyme ;; 563270 Some preparations are tagged
 ## vererbung | Vererbung & Syndrome
 ? 1 | Beide Eltern tragen ein rezessives Gen. Wie oft ist ein Kind krank? | In 25 % der Fälle | In 50 % der Fälle | In 100 % der Fälle
-w Es braucht das Gen von beiden.
-t Die Hälfte der Kinder trägt es selbst, ohne krank zu sein. Ein Viertel hat es gar nicht.¶So vererbt sich zum Beispiel die Mukoviszidose.
+w Es braucht das kranke Gen von beiden Eltern.
+t Die anderen Kinder:: Die Hälfte der Kinder trägt es selbst, ohne krank zu sein. Ein Viertel hat es gar nicht.¶Beispiel:: So vererbt sich zum Beispiel die Mukoviszidose.¶Rechnung:: Mutter und Vater geben das Gen je mit 50 % weiter. 50 % mal 50 % sind 25 %.¶Weitere Beispiele:: Sichelzellkrankheit, Thalassämie und Tay-Sachs.¶Typisch im Stammbaum:: Kranke Geschwister, aber gesunde Eltern.¶Merke:: 25 % krank, 50 % Träger, 25 % ohne das Gen. Das gilt bei jeder Schwangerschaft neu.
 d { b: [['krank', 25, '25 %'], ['Träger', 50, '50 %'], ['frei', 25, '25 %']] }
 s 546620
 ! 546620 25% chance ;; 546620 cystic fibrosis ;; 546620 (50%|unaffected)
 ? 1 | Welches Chromosom ist beim Down-Syndrom dreifach da? | 21 | 13 | 18
 w Darum heißt es auch Trisomie 21.
-t Meist trennen sich die Chromosomen bei der Bildung von Ei- oder Samenzelle nicht richtig. Das Risiko steigt mit dem Alter der Mutter.¶Etwa die Hälfte der Babys hat einen Herzfehler, darum macht man immer ein Herzecho.
+t Mechanismus:: Meist trennen sich die Chromosomen bei der Bildung von Ei- oder Samenzelle nicht richtig. Das Risiko steigt mit dem Alter der Mutter.¶Herz:: Etwa die Hälfte der Babys hat einen Herzfehler, darum macht man immer ein Herzecho.¶Der typische Herzfehler:: Beim atrioventrikulären Septumdefekt fehlt ein Teil der Wand zwischen Vorhöfen und Kammern. Er macht etwa 40 % der Herzfehler bei Down-Syndrom aus.¶Wichtig:: Das Herzecho gehört auch dann dazu, wenn vor der Geburt alles normal aussah.¶Zahlen:: Je nach Bevölkerung 1 von 319 bis 1 von 1000 Lebendgeburten.
 d { b: [['Herzfehler', 50, 'bis zu 50 %']] }
 s 526016 482240
 ! 526016 up to 50% ;; 526016 maternal age ;; 482240 trisomy of chromosome 21 ;; 526016 echocardiography
 ? 2 | Salzige Haut, zäher Schleim, viele Infekte. Welcher Test? | Schweißtest | Blutzuckertest | Lungenröntgen
-w Verdacht: Mukoviszidose.
-t Der Chloridkanal CFTR ist kaputt. In Lunge und Pankreas wird der Schleim zäh, im Schweiß bleibt Salz übrig.¶Ab 60 mmol/l Chlorid gilt der Test als positiv.
+w Dahinter steckt der Verdacht auf Mukoviszidose.
+t Mechanismus:: Der Chloridkanal CFTR ist kaputt. In Lunge und Pankreas wird der Schleim zäh, im Schweiß bleibt Salz übrig.¶Grenzwert:: Ab 60 mmol/l Chlorid gilt der Test als positiv.¶Graubereich:: 30 bis 59 mmol/l sind unklar. Dann wiederholt man den Test und untersucht das Gen CFTR.¶Pankreas:: Der zähe Schleim verstopft die Gänge. Die Enzyme schaden der Drüse, später kann auch die Insulinbildung ausfallen.¶Hitze:: Mit dem Schweiß geht viel Salz verloren, es droht Austrocknung.¶Merke:: Normaler Test, aber typische Beschwerden: noch einmal testen.
 d { s: ['CFTR kaputt', 'zäher Schleim', 'salziger Schweiß'], h: 0 }
 s 493206
 ! 493206 greater than 60 ;; 493206 diagnostic cornerstone ;; 493206 chloride channel ;; 493206 pancrea
 ? 2 | Vater hat eine X‑chromosomal rezessive Krankheit. Welche Söhne erben sie? | Keiner | Alle | Jeder zweite
-w Söhne bekommen vom Vater das Y.
-t Alle Töchter bekommen aber sein krankes X und sind Trägerinnen.¶Darum springt so eine Krankheit oft vom Großvater auf den Enkel.
+w Söhne bekommen vom Vater nur das Y.
+t Töchter:: Alle Töchter bekommen aber sein krankes X und sind Trägerinnen.¶Im Stammbaum:: Darum springt so eine Krankheit oft vom Großvater auf den Enkel.¶Und die Mutter:: Ist sie Trägerin, gibt sie das Gen an jedes Kind mit 50 % weiter. Betroffene Söhne werden krank, Töchter meist nicht.¶Warum Männer:: Sie haben nur ein X. Frauen gleicht das zweite, gesunde X meist aus.¶Beispiele:: Duchenne, G6PD-Mangel und Lesch-Nyhan-Syndrom.¶Merke:: Vererbung vom Vater auf den Sohn schließt X‑chromosomal aus.
 d { z: [['Söhne', 'gesund', 1], ['Töchter', 'Trägerinnen']] }
-s 557383
+s 557383 482346 470315 556079
 ! 557383 (male-to-male|father) ;; 557383 (carrier)&daughter
 ? 2 | Junge stützt sich beim Aufstehen an den Beinen ab, dicke Waden. Name? | Muskeldystrophie Duchenne | Spinale Kinderlähmung | Muskelzerrung
-w Das Abstützen heißt Gowers-Zeichen.
-t Das Protein Dystrophin fehlt fast ganz, die Muskelzellen gehen nach und nach zugrunde. Viele brauchen mit etwa 12 Jahren einen Rollstuhl.¶Auch Herz und Atmung werden schwach.
+w Das Abstützen am eigenen Bein heißt Gowers-Zeichen.
+t Mechanismus:: Das Protein Dystrophin fehlt fast ganz, die Muskelzellen gehen nach und nach zugrunde. Viele brauchen mit etwa 12 Jahren einen Rollstuhl.¶Verlauf:: Auch Herz und Atmung werden schwach.¶Die Waden:: Sie sehen kräftig aus, der Oberschenkel ist dagegen dünn. Das heißt Pseudohypertrophie: Fett und Bindegewebe ersetzen den Muskel.¶Diagnose:: Gentest. Im Muskel findet man unter 5 % der normalen Menge Dystrophin.¶Therapie:: Kortison und Physiotherapie.¶Prognose:: Die meisten sterben in den Zwanzigern an Atem- oder Herzversagen.
 d { s: ['Dystrophin fehlt', 'Muskel zerfällt', 'Gowers-Zeichen'], h: 0 }
 s 482346
 ! 482346 Gower ;; 482346 less than 5% ;; 482346 age of 12 years ;; 482346 calf|calves ;; 482346 (cardi|respirat)
 ? 3 | Sehr groß, lange Finger, die Augenlinse verrutscht. Was wird gefährlich? | Die Aorta | Die Milz | Die Schilddrüse
-w Verdacht: Marfan-Syndrom.
-t Fibrillin‑1 ist verändert, das Bindegewebe gibt nach. Die Aorta weitet sich und kann reißen.¶Man misst sie regelmäßig und gibt oft Betablocker.
+w Dahinter steckt der Verdacht auf ein Marfan-Syndrom.
+t Mechanismus:: Fibrillin‑1 ist verändert, das Bindegewebe gibt nach. Die Aorta weitet sich und kann reißen.¶Kontrolle:: Man misst sie regelmäßig und gibt oft Betablocker.¶Ursache:: Das Gen FBN1 liegt auf Chromosom 15. Die Schwere reicht von einzelnen Zeichen bis zu schweren Verläufen bei Neugeborenen.¶Auge:: Neben der verrutschten Linse drohen Netzhautablösung, grüner und grauer Star. Darum gehört ein Augenarzt dazu.¶Medikamente:: Atenolol und Metoprolol bremsen die Erweiterung. In der Schwangerschaft nimmt man eher Labetalol, weil Atenolol das Wachstum des Kindes stören kann.
 d { s: ['Fibrillin‑1', 'Aorta weitet sich', 'Riss droht'], h: 1 }
 s 537339
 ! 537339 fibrillin ;; 537339 lens ;; 537339 dissection ;; 537339 beta-blocker|beta blocker
 ? 3 | Mädchen, klein, Periode bleibt aus. Welche Chromosomen? | 45,X | 47,XXY | 47,XX,+21
-w Verdacht: Turner-Syndrom.
-t Ein X fehlt ganz oder teilweise. Man sucht nach einer engen Aorta und einer Herzklappe mit zwei statt drei Taschen.¶Wachstumshormon und später Östrogen helfen.
+w Dahinter steckt der Verdacht auf ein Turner-Syndrom.
+t Ursache:: Ein X fehlt ganz oder teilweise. Man sucht nach einer engen Aorta und einer Herzklappe mit zwei statt drei Taschen.¶Therapie:: Wachstumshormon und später Östrogen helfen.¶Herz:: Etwa die Hälfte hat einen angeborenen Herzfehler. Im Lauf des Lebens bekommt fast ein Viertel ein Aortenaneurysma, darum bleibt man in Kontrolle.¶Pubertät:: Etwa ein Drittel kommt mit 45,X von selbst in die Pubertät. Eine Schwangerschaft bleibt selten.¶Zeitplan:: Wachstumshormon geht ab etwa 2 Jahren, Östrogen beginnt man meist mit 11 bis 12.
 d { p: ['klein', 'Eierstöcke arbeiten nicht', 'Herz prüfen'], h: 0 }
 s 554621
 ! 554621 45,X ;; 554621 bicuspid ;; 554621 growth hormone ;; 554621 estrogen
 ? 4 | Mann, groß, kleine feste Hoden, unerfüllter Kinderwunsch. Karyotyp? | 47,XXY | 45,X | 46,XY
-w Das heißt Klinefelter-Syndrom.
-t Viele erfahren es erst als Erwachsene. Das Testosteron ist niedrig, manche haben Brustwachstum.¶Man kann Testosteron geben.
+w Das heißt Klinefelter-Syndrom, ein X ist zu viel da.
+t Klinik:: Viele erfahren es erst als Erwachsene. Das Testosteron ist niedrig, manche haben Brustwachstum.¶Therapie:: Man kann Testosteron geben.¶Mechanismus:: Die Chromosomen trennen sich bei der Bildung der Keimzelle oder kurz nach der Befruchtung nicht richtig. Das ist Zufall.¶Hormone:: Testosteron ist niedrig, Östradiol im Verhältnis hoch. Das erklärt das Brustwachstum.¶Kinderwunsch:: Mit moderner Fortpflanzungsmedizin können viele doch Vater werden.¶Nicht verwechseln:: Turner ist 45,X, die Betroffenen sind klein und weiblich.
 d { b: [['47,XXY', 90, 'über 90 %'], ['andere Formen', 10, 'selten']] }
 s 482314
 ! 482314 47,XXY, accounting ;; 482314 small, firm testes ;; 482314 gynecomastia ;; 482314 testosterone
 ? 5 | Fragiles‑X-Syndrom: Was wiederholt sich im Gen zu oft? | CGG | CAG | GAA
 w Dadurch schaltet sich das Gen FMR1 ab.
-t Es ist die häufigste erbliche Ursache einer geistigen Behinderung. Auch Autismus gehört oft dazu.¶Das Gen selbst ist da, es wird nur chemisch stummgeschaltet.
+t Klinik:: Es ist die häufigste erbliche Ursache einer geistigen Behinderung. Auch Autismus gehört oft dazu.¶Mechanismus:: Das Gen selbst ist da, es wird nur chemisch stummgeschaltet.¶Zahlen:: Normal sind 5 bis 44 Wiederholungen. Ab 55 spricht man von Prämutation, über 200 von Vollmutation.¶Folge:: Das Protein FMRP fehlt. Es kommt besonders in Gehirn und Hoden vor.¶Von Generation zu Generation:: Die Zahl der Wiederholungen kann wachsen. Das heißt Antizipation.¶Einordnung:: Etwa die Hälfte aller X‑chromosomal vererbten geistigen Behinderungen geht auf dieses Gen zurück.
 d { s: ['viele CGG', 'Gen stumm', 'Protein fehlt'], h: 0 }
 s 459243
 ! 459243 CGG ;; 459243 hypermethylated ;; 459243 most prevalent inherited ;; 459243 autism
 F Ein Riesen-Gen | Das Gen für das Muskelprotein Dystrophin ist eines der größten in deinem ganzen Erbgut.
-t Darum passiert darin leicht ein Fehler. Fehlt das Protein fast ganz, entsteht Duchenne, ist noch etwas da, die mildere Form Becker.¶Beide liegen auf dem X‑Chromosom.
+t Die Folgen:: Darum passiert darin leicht ein Fehler. Fehlt das Protein fast ganz, entsteht Duchenne, ist noch etwas da, die mildere Form Becker.¶Vererbung:: Beide liegen auf dem X‑Chromosom.¶Zahlen:: Das Gen hat 79 Exons und ist rund 2,5 Millionen Basen lang. In 70 bis 80 % der Fälle fehlen Stücke oder sind doppelt.¶Neue Mutationen:: Etwa 30 % der Fälle entstehen neu, die Mutter ist dann keine Trägerin.¶Was es tut:: Dystrophin stabilisiert die Hülle der Muskelfaser. Ohne es geht sie immer wieder kaputt, bis Fett und Bindegewebe den Muskel ersetzen.
 s 482346
 ! 482346 one of the largest genes ;; 482346 (Becker|BMD) ;; 482346 X-linked
 ## hunger | Hunger, Fett & Säure
 ? 1 | Du fastest tagelang. Welcher Ersatz nährt dein Gehirn? | Ketonkörper | Cholesterin | Harnstoff
-w Die Leber macht sie aus Fett.
-t Fettsäuren selbst kommen kaum ins Gehirn, Ketonkörper schon. So spart der Körper Zucker.¶Einer davon, Aceton, wird ausgeatmet und riecht fruchtig.
+w Die Leber macht sie aus Fettsäuren.
+t Warum nicht Fett:: Fettsäuren selbst kommen kaum ins Gehirn, Ketonkörper schon. So spart der Körper Zucker.¶Aceton:: Einer davon, Aceton, wird ausgeatmet und riecht fruchtig.¶Welche es gibt:: Acetoacetat und Beta-Hydroxybutyrat versorgen Gehirn, Herz und Muskel. Aceton ist nur Abfall.¶Klinik:: Fehlt bei Diabetes Insulin, entstehen viel zu viele Ketone. Das Blut wird sauer, das heißt diabetische Ketoazidose.¶Ketonurie:: Was der Körper nicht verbraucht, landet im Urin.¶Merke:: Hunger macht wenige Ketone, Insulinmangel gefährlich viele.
 d { s: ['Fett', 'Leber', 'Ketone', 'Gehirn'], h: 2 }
 s 493179 554523
 ! 493179 brain ;; 493179 Acetone is ;; 554523 (starvation|fasting) ;; 554523 breath
 ? 1 | Welcher pH-Wert ist im Blut normal? | Etwa 7,4 | Etwa 6,4 | Etwa 8,4
-w Schon kleine Abweichungen sind gefährlich.
-t Normal sind 7,35 bis 7,45. Darunter heißt es Azidose, darüber Alkalose.¶Lunge und Niere halten den Wert: Die Lunge atmet CO₂ ab, die Niere steuert Bikarbonat.
+w Schon kleine Abweichungen stören den Stoffwechsel.
+t Grenzen:: Normal sind 7,35 bis 7,45. Darunter heißt es Azidose, darüber Alkalose.¶Wer steuert:: Lunge und Niere halten den Wert: Die Lunge atmet CO₂ ab, die Niere steuert Bikarbonat.¶Lunge:: Weniger Atmung heißt mehr CO₂ und mehr Säure. Ursachen sind COPD, Opioide, starkes Übergewicht und Hirnschäden.¶Ausgleich:: Fällt der pH durch den Stoffwechsel, atmet der Körper schneller. Das wirkt in Minuten bis Stunden.¶Niere:: Sie scheidet Säure aus und holt Bikarbonat zurück.¶Merke:: CO₂ ist die saure Seite, Bikarbonat die basische.
 d { l: [['unter 7,35', 'Azidose'], ['7,4', 'normal', 1], ['über 7,45', 'Alkalose']] }
 s 507807
 ! 507807 7.35 ;; 507807 7.45 ;; 507807 kidney ;; 507807 lung|respiratory
 ? 2 | Wie kommen lange Fettsäuren ins Mitochondrium? | Mit Carnitin | Mit Insulin | Mit Hämoglobin
-w Das ist der langsamste Schritt der Verbrennung.
-t Das Enzym CPT I koppelt die Fettsäure an Carnitin. Innen wird sie Stück für Stück in Acetyl‑CoA zerlegt.¶Ist viel Zucker da, bremst Malonyl‑CoA diesen Transport.
+w Dieser Transport bestimmt das Tempo der Verbrennung.
+t Mechanismus:: Das Enzym CPT I koppelt die Fettsäure an Carnitin. Innen wird sie Stück für Stück in Acetyl‑CoA zerlegt.¶Bremse:: Ist viel Zucker da, bremst Malonyl‑CoA diesen Transport.¶Drinnen:: Ein Transporter tauscht Acylcarnitin gegen freies Carnitin aus. Jede Runde der Betaoxidation liefert ein Acetyl‑CoA, ein NADH und ein FADH₂.¶Was danach kommt:: Beim langen Fasten baut die Leber aus Acetyl‑CoA Ketonkörper.¶Kürzere Ketten:: Sie haben eigene Wege und hängen weniger an CPT I.¶Merke:: Fettaufbau und Fettverbrennung laufen nie gleichzeitig, dafür sorgt Malonyl‑CoA.
 d { s: ['Fettsäure', 'Carnitin', 'Mitochondrium'], h: 1 }
 s 556002 554523
 ! 556002 rate-limiting step ;; 556002 carnitine ;; 554523 Malonyl-CoA ;; 556002 acetyl
 ? 2 | Panik, sehr schnelle Atmung. Was passiert im Blut? | Alkalose, weil CO₂ sinkt | Azidose, weil CO₂ steigt | Der Zucker fällt
-w Mit CO₂ atmet man Säure ab.
-t Das heißt respiratorische Alkalose. Sie bessert sich, wenn die Atmung wieder ruhig wird.¶Umgekehrt steigt CO₂ bei zu flacher Atmung. Dann wird das Blut sauer.
+w Mit dem CO₂ atmet man Säure ab.
+t Name:: Das heißt respiratorische Alkalose. Sie bessert sich, wenn die Atmung wieder ruhig wird.¶Umkehr:: Umgekehrt steigt CO₂ bei zu flacher Atmung. Dann wird das Blut sauer.¶Mechanismus:: CO₂ bildet mit Wasser Kohlensäure. Weniger CO₂ heißt weniger Säure, der pH steigt.¶Gegenmaßnahme:: Die Niere scheidet mehr Bikarbonat aus. Das dauert länger als die Atmung.¶Andere Ursachen:: Lungenembolie, Lungenentzündung und eine Vergiftung mit Salicylaten. Panik ist also erst dann die Erklärung, wenn nichts Gefährliches dahintersteckt.
 d { s: ['schnell atmen', 'CO₂ fällt', 'pH steigt'], h: 1 }
 s 507807
 ! 507807 respiratory alkalosis ;; 507807 hyperventilat ;; 507807 hypoventilation
 ? 3 | Baby fastet beim Infekt: Zucker tief, kaum Ketone. Welcher Defekt? | MCAD-Mangel | Phenylketonurie | Laktasemangel
-w Es kann Fett nicht richtig verbrennen.
-t Ohne Fettverbrennung fehlen Energie und Ketone, der Zucker ist schnell aufgebraucht. Unbehandelt droht ein Koma.¶Wichtig ist, nie lange zu fasten. Das Neugeborenenscreening findet den Defekt früh.
+w Es kann mittellange Fettsäuren nicht verbrennen.
+t Mechanismus:: Ohne Fettverbrennung fehlen Energie und Ketone, der Zucker ist schnell aufgebraucht. Unbehandelt droht ein Koma.¶Vorbeugen:: Wichtig ist, nie lange zu fasten. Das Neugeborenenscreening findet den Defekt früh.¶Ablauf:: Beim Fasten schickt das Fettgewebe Fettsäuren ins Blut. Bei MCAD-Mangel stockt der Abbau bei 6 bis 8 Kohlenstoffen, und Ketone bleiben aus.¶Diagnose:: Octanoylcarnitin ist im Blut erhöht.¶Im Notfall:: Eine heilende Therapie gibt es nicht. Für Infekte braucht die Familie einen festen Notfallplan.¶Merke:: Unterzucker ohne Ketone heißt: Die Fettverbrennung klemmt.
 d { s: ['Fett nicht nutzbar', 'keine Ketone', 'Unterzucker'], h: 0 }
 s 560837 556002
 ! 560837 Newborn screening has ;; 556002 medium-chain acyl-CoA dehydrogenase|MCAD ;; 556002 hypoketotic|hypoglycemia ;; 556002 fasting
 ? 3 | Anionenlücke: Welche Formel stimmt? | Na minus Cl und HCO₃ | K plus Ca minus Cl | Na plus K plus Glukose
-w Normal sind etwa 4 bis 12.
-t Ist sie groß, steckt eine fremde Säure im Blut: Laktat, Ketone oder Gifte.¶Ist sie normal, ging meist Bikarbonat verloren, zum Beispiel bei Durchfall.
+w Normal sind etwa 4 bis 12 mmol/l.
+t Große Lücke:: Ist sie groß, steckt eine fremde Säure im Blut: Laktat, Ketone oder Gifte.¶Normale Lücke:: Ist sie normal, ging meist Bikarbonat verloren, zum Beispiel bei Durchfall.¶Die Idee:: Blut ist elektrisch neutral, gemessen wird aber nicht jedes Ion. Die Lücke zeigt, wie viele ungemessene Säurereste da sind.¶Merkwort GOLDMARK:: Glykole, Oxoprolin, Laktat, Methanol, Aspirin, Nierenversagen (renal failure), Ketone.¶Warum sie normal bleiben kann:: Geht Bikarbonat verloren, rückt Chlorid nach.¶Nächster Schritt:: Mit der Winter-Formel prüft man, ob das CO₂ zur Azidose passt.
 d { z: [['große Lücke', 'Laktat, Ketone, Gift', 1], ['normale Lücke', 'Durchfall']] }
 s 507807
 ! 507807 formula for the anion gap ;; 507807 (lactic|keto) ;; 507807 diarrhea ;; 507807 normal anion gap
 ? 4 | Metabolische Azidose: Wie gleicht der Körper sofort aus? | Er atmet tiefer und schneller | Er hält die Luft an | Er schwitzt Säure aus
-w So wird CO₂ abgeatmet.
-t Das passiert in Minuten bis Stunden. Bei der Ketoazidose sieht man die tiefe Kussmaul-Atmung.¶Die Niere hilft langsamer, über Tage.
+w So atmet er CO₂ und damit Säure ab.
+t Tempo:: Das passiert in Minuten bis Stunden. Bei der Ketoazidose sieht man die tiefe Kussmaul-Atmung.¶Niere:: Die Niere hilft langsamer, über Tage.¶Mechanismus:: CO₂ wird im Wasser des Körpers zu Kohlensäure. Je mehr man abatmet, desto weniger Säure bleibt.¶Was die Niere macht:: Sie holt Bikarbonat zurück und scheidet feste Säuren aus.¶Klinik:: Bei diabetischer Ketoazidose riecht der Atem oft fruchtig. Trockene Schleimhäute und niedriger Blutdruck zeigen den Wassermangel.¶Merke:: Ein Patient mit tiefer, schneller Atmung hat nicht immer ein Lungenproblem.
 d { l: [['Minuten', 'Lunge', 1], ['Tage', 'Niere']] }
 s 507807 560723
 ! 507807 minutes to hours ;; 560723 Kussmaul ;; 507807 (days|hours|minutes)
 ? 5 | Warum kann die Leber ihre eigenen Ketone nicht verbrennen? | Ihr fehlt das Enzym Thiophorase | Ihr fehlen Mitochondrien | Ihr fehlt der Sauerstoff
 w So bleiben sie für andere Organe übrig.
-t Thiophorase hängt CoA an Acetoacetat. Gehirn, Herz und Muskel haben sie, die Leber nicht.¶Darum exportiert die Leber alles ins Blut.
+t Mechanismus:: Thiophorase hängt CoA an Acetoacetat. Gehirn, Herz und Muskel haben sie, die Leber nicht.¶Export:: Darum exportiert die Leber alles ins Blut.¶Fachname:: Succinyl‑CoA-Acetoacetat-CoA-Transferase. Ohne sie wird aus Ketonkörpern kein Acetyl‑CoA mehr, und der Citratzyklus bekommt nichts.¶Abnehmer:: Gehirn, Herz, Skelettmuskel und Niere gewinnen daraus ATP. Fürs Gehirn sind sie beim langen Fasten der wichtigste Ersatz für Glukose.¶Merke:: Die Leber kocht, isst aber nicht mit.¶Regelung:: Ketonkörper entstehen vor allem beim Fasten und bei entgleistem Diabetes.
 d { z: [['Leber', 'stellt her', 1], ['Gehirn, Muskel', 'verbrauchen']] }
 s 493179 554523
 ! 493179 liver cannot utilize ;; 493179 Hepatocytes lack thiophorase
 F Du bist ein See | Etwa 60 von 100 Teilen deines Körpergewichts sind Wasser. Bei 70 Kilo sind das rund 42 Liter.
-t Zwei Drittel davon stecken in den Zellen. Im Blutplasma sind nur etwa 3,5 Liter.¶Das Hormon ADH entscheidet, wie viel Wasser die Niere behält.
+t Verteilung:: Zwei Drittel davon stecken in den Zellen. Im Blutplasma sind nur etwa 3,5 Liter.¶Regler:: Das Hormon ADH entscheidet, wie viel Wasser die Niere behält.¶Zahlen zum Merken:: 28 Liter in den Zellen, 14 Liter außerhalb. Davon liegen 10,5 Liter zwischen den Zellen und 3,5 Liter im Plasma.¶Durchfall:: Man verliert Salz und Wasser zu gleichen Teilen. Es schrumpft nur der Raum außerhalb der Zellen.¶Diabetes insipidus:: ADH fehlt oder wirkt nicht, reines Wasser geht verloren. Das Blut wird konzentrierter und zieht Wasser aus den Zellen.
 s 541059
 ! 541059 42 L ;; 541059 3.5 L ;; 541059 (two-thirds|2/3|67%|28 L) ;; 541059 ADH

@@ -14,7 +14,7 @@ for (const n of Object.keys(P.BILD)) if (!gebraucht.has(n)) bad.push('Bild unben
 for (const f of readdirSync(new URL('../img', import.meta.url))) if (!gebraucht.has(f.replace('.webp', ''))) bad.push('Datei unbenutzt ' + f);
 // Ausführliche Erklärungen: jeder Eintrag trifft genau eine Karte
 const M = await import('../js/mehr.js'), lang = new Set, worte = [];
-for (const [t, L] of Object.entries(M.MEHR)) for (const [start, text, src = []] of L) { const m = cards.filter(c => c.topic === t && (c.text || c.title).startsWith(start)); if (m.length !== 1 || lang.has(m[0]?.id)) bad.push(`Mehr ${t}: ${start} (${m.length})`); else lang.add(m[0].id); for (const k of src) { if (!S[k]) bad.push('Mehr Quelle ' + k); used.add(k); } worte.push(text.split(/\s+/).length); if (/[—–] /.test(text)) bad.push('Strich ' + start); }
+for (const [t, L] of Object.entries(M.MEHR)) for (const [start, text, src = []] of L) { const m = cards.filter(c => c.topic === t && (c.text || c.title).startsWith(start)); if (m.length !== 1 || lang.has(m[0]?.id)) bad.push(`Mehr ${t}: ${start} (${m.length})`); else lang.add(m[0].id); for (const k of src) { if (!S[k]) bad.push('Mehr Quelle ' + k); used.add(k); } worte.push(text.split(/\s+/).length); if (/[—–] /.test(text)) bad.push('Strich ' + start); if (text.split('\n\n').some(x => (x.match(/::/g) || []).length > 1 || (x.includes('::') && !/^[^\n]{2,40}?:: /.test(x)))) bad.push('Überschrift ' + start); }
 // Fachwörter der Bibliothek: Quelle vorhanden, Karte bekommt höchstens fünf
 for (const [, name, , k] of (await import('../js/neu.js')).BEGRIFFE) { if (!S[k]) bad.push('Begriff ' + name); used.add(k); }
 for (const c of cards) if (M.begriffe(c).length > 5) bad.push('Begriffe ' + c.id);

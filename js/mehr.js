@@ -1,6 +1,6 @@
 // Ausführliche Erklärungen für die Bibliothek: Thema → [Anfang der Frage oder des Fakttitels, Text (Absätze mit Leerzeile), weitere Quellen]
 // Regel wie überall: nur, was in einer der verlinkten Quellen steht.
-import { MEHR_NEU, BEGRIFFE } from './neu.js';
+import { MEHR_NEU, BEGRIFFE, PLUS } from './neu.js';
 export const MEHR = {
   hypertonie: [
     ["Ab welchem Praxisblutdruck", "Damit der Wert zählt, muss die Messung stimmen: Die Person sitzt und hat vorher mindestens 5 Minuten geruht. Eine Variante der NVL sieht drei Messungen am Oberarm im Abstand von 2 Minuten vor. Gewertet wird der Mittelwert aus der zweiten und dritten.\n\nEin einzelner erhöhter Praxiswert reicht nicht für die Diagnose. Er soll bestätigt werden, am besten mit einer 24-Stunden-Messung.\n\nJede Methode hat ihren eigenen Grenzwert: Praxis 140/90, zu Hause 135/85, im 24-Stunden-Mittel 130/80 mmHg."],
@@ -333,6 +333,11 @@ export const MEHR = {
   ],
 };
 for (const [t, l] of Object.entries(MEHR_NEU)) MEHR[t] = [...(MEHR[t] || []), ...l];
+// Zusätzliche Absätze aus inhalt/plus.txt für ältere Karten
+for (const [t, l] of Object.entries(PLUS)) for (const [start, text, src] of l) {
+  const m = MEHR[t]?.find(([s]) => s === start || s.startsWith(start)); if (!m) throw Error('plus.txt: ' + start);
+  m[1] += '\n\n' + text; m[2] = [...new Set([...(m[2] || []), ...src])];
+}
 const SUCHE = BEGRIFFE.map(([rx, ...b]) => [new RegExp(rx, 'i'), ...b]);
 // Fachwörter der Karte in der Reihenfolge, in der sie vorkommen, höchstens fünf: [Name, Erklärung, Quelle]
 export function begriffe(c) {
