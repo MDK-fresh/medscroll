@@ -12,7 +12,7 @@ t Man schreibt das EKG innerhalb von zehn Minuten. Sind die ST-Strecken gehoben,
 d { l: [['0 min', 'Ankunft'], ['bis 10 min', 'EKG', 1], ['dann', 'Troponin']] }
 s 459157 459269
 ! 459157 10 minutes ;; 459269 electrocardiogram|ECG ;; 459157 ST.(segment )?elevation
-? 2 | Was verstopft beim Herzinfarkt meist das Gefäß? | Ein Gerinnsel auf einer Plaque | Eine Luftblase | Ein Kalkstein
+? 2 | Was verstopft beim Herzinfarkt meist das Gefäß? | Ein Gerinnsel auf einer Plaque | Eine Luftblase aus der Lunge | Ein gelöster Kalkstein
 w Die Plaque reißt auf, und Blutplättchen verkleben.
 t In der Wand der Herzkranzgefäße sammeln sich über Jahre Fett und Entzündungszellen. Das ist eine Plaque. Reißt ihre Kappe, hält der Körper das für eine Wunde.¶Thrombozyten und Fibrin bilden ein Gerinnsel. Dahinter bekommt der Muskel kein Blut mehr.
 d { s: ['Plaque reißt', 'Gerinnsel', 'kein Blut'], h: 1 }
@@ -24,7 +24,7 @@ t II, III und aVF schauen von unten auf das Herz. Die Unterwand wird meist von d
 d { z: [['II, III, aVF', 'Unterwand', 1], ['V3, V4', 'Vorderwand']] }
 s 459269 534790
 ! 459269 inferior: leads II, III, aVF ;; 459269 anterior: V3, V4 ;; 534790 right coronary artery|RCA ;; 534790 inferior infarction
-? 3 | STEMI: Was öffnet das Gefäß am besten? | Herzkatheter mit Stent | Aspirin allein | Betablocker
+? 3 | STEMI: Was öffnet das Gefäß am besten? | Herzkatheter mit Stent | Aspirin als Kautablette | Ein starker Betablocker
 w Je früher, desto mehr Muskel überlebt.
 t STEMI heißt Infarkt mit ST-Hebung. Man schiebt einen Katheter bis zum Verschluss, weitet ihn mit einem Ballon und setzt meist einen Stent.¶Ist kein Katheterlabor schnell genug erreichbar, löst man das Gerinnsel mit einer Lyse auf.
 d { s: ['Verschluss', 'Ballon', 'Stent'], h: 2 }
@@ -101,7 +101,7 @@ t Man braucht mehrere getrennte Blutkulturen. Wächst mehrmals derselbe Keim, is
 d { s: ['Blutkulturen', 'Echo', 'Antibiotikum'], h: 0 }
 s 557641
 ! 557641 separate blood cultures ;; 557641 transesophageal
-? 3 | Aortenstenose: Wohin strahlt das Geräusch aus? | In die Halsschlagadern | In die Achsel | In den Bauch
+? 3 | Aortenstenose: Wohin strahlt das Geräusch aus? | In die Halsschlagadern | In die linke Achsel | In den Oberbauch
 w Die Mitralinsuffizienz strahlt in die Achsel aus.
 t Bei der Aortenstenose hört man ein raues Geräusch in der Systole, am lautesten rechts oben neben dem Brustbein. Es folgt dem Blutstrom in den Hals.¶Der Puls kommt bei schwerer Enge langsam und schwach an.
 d { z: [['Aortenklappe', 'Hals', 1], ['Mitralklappe', 'Achsel']] }
@@ -142,7 +142,7 @@ t Man atmet kräftig aus. Bei COPD kommt in der ersten Sekunde zu wenig Luft her
 d { s: ['Spray', 'FEV1/FVC < 0,7', 'COPD'], h: 1 }
 s 559281
 ! 559281 0\.7 ;; 559281 post-?bronchodilator ;; 559281 asthma
-? 2 | Emphysem: Was geht in der Lunge verloren? | Wände der Lungenbläschen | Das Rippenfell | Der Kehldeckel
+? 2 | Emphysem: Was geht in der Lunge verloren? | Wände der Lungenbläschen | Das Rippenfell außen | Die Knorpel der Luftröhre
 w So bleibt weniger Fläche für Sauerstoff.
 t Enzyme aus Abwehrzellen zerlegen das elastische Gewebe. Viele kleine Bläschen verschmelzen zu wenigen großen.¶Ohne Spannung fallen kleine Bronchien beim Ausatmen zusammen. Luft bleibt gefangen, der Brustkorb wird fassförmig.
 d { s: ['Rauch', 'Enzyme', 'Bläschen platzen'], h: 2 }
@@ -166,7 +166,7 @@ t Die Maske liegt dicht auf dem Gesicht und drückt Luft in die Lunge. Das entla
 d { s: ['CO₂ hoch', 'Maske', 'CO₂ sinkt'], h: 1 }
 s 559281
 ! 559281 noninvasive ;; 559281 intubat
-? 4 | COPD mit 38, kaum geraucht. Welcher Mangel steckt dahinter? | Alpha-1-Antitrypsin | Vitamin D | Laktase
+? 4 | COPD mit 38, kaum geraucht. Welcher Mangel steckt dahinter? | Alpha-1-Antitrypsin | Vitamin B12 | Intrinsischer Faktor
 w Dann fehlt der Schutz vor einem Enzym.
 t Alpha-1-Antitrypsin bremst die Elastase aus Abwehrzellen. Fehlt es, zerlegt sie das Lungengewebe. Das Emphysem sitzt eher unten.¶Das falsch gefaltete Eiweiß staut sich in der Leber und kann sie vernarben. Man testet es mit einer Blutprobe.
 d { s: ['Antitrypsin fehlt', 'Elastase frei', 'Emphysem'], h: 0 }
@@ -195,7 +195,7 @@ t Kreatinin kommt aus den Muskeln und verlässt den Körper über die Niere. Aus
 d { s: ['Muskel', 'Kreatinin', 'Niere scheidet aus'], h: 1 }
 s 535404
 ! 535404 creatinine ;; 535404 3 months ;; 535404 60 mL
-? 1 | Was schädigt auf Dauer die meisten Nieren? | Diabetes und Bluthochdruck | Zu viel Wasser | Kalte Füße
+? 1 | Was schädigt auf Dauer die meisten Nieren? | Diabetes und Bluthochdruck | Zu viel Wasser trinken | Kalte Füße im Winter
 w Beides macht die feinen Filter kaputt.
 t In jeder Niere filtern kleine Gefäßknäuel das Blut. Hoher Druck und hoher Zucker lassen sie vernarben. Das tut nicht weh und fällt lange nicht auf.¶Darum misst man bei diesen Krankheiten regelmäßig Kreatinin und Eiweiß im Urin.
 d { p: ['Diabetes', 'Bluthochdruck'], h: 0, t: 'häufigste Ursachen' }
@@ -349,7 +349,7 @@ t Der direkte Coombs-Test sucht Antikörper oder Komplement auf den roten Blutze
 d { s: ['Antikörper', 'Milz frisst Zelle', 'Blutarmut'], h: 0 }
 s 558904
 ! 558904 coombs|direct antiglobulin ;; 558904 warm ;; 558904 steroid
-? 4 | Sichelzellkrankheit: Was löst eine Schmerzkrise aus? | Kälte und Flüssigkeitsmangel | Zu viel Schlaf | Vitamin C
+? 4 | Sichelzellkrankheit: Was löst eine Schmerzkrise aus? | Kälte und Flüssigkeitsmangel | Viel Schlaf und Ruhe | Obst mit Vitamin C
 w Die Zellen werden krumm und verstopfen Gefäße.
 t Bei wenig Sauerstoff lagert sich das veränderte Hämoglobin S zu Stäben zusammen. Die Zelle wird steif wie eine Sichel und bleibt in kleinen Gefäßen stecken.¶Das tut stark weh und schädigt Organe. Hydroxyurea hebt das fetale Hämoglobin und senkt die Zahl der Krisen.
 d { s: ['wenig O₂', 'Sichelform', 'Gefäß zu'], h: 1 }

@@ -1,0 +1,332 @@
+@ innere
+## leber | Kranke Leber
+? 1 | Haut und Augen werden gelb. Welcher Stoff staut sich? | Bilirubin | Kreatinin | Harnsäure
+w Es entsteht, wenn alte Blutzellen abgebaut werden.
+t Die Leber macht Bilirubin wasserlöslich und gibt es mit der Galle in den Darm. Klappt das nicht, lagert es sich in Haut und Augen ab.¶Der Grund liegt vor der Leber (zu viele zerfallene Blutzellen), in der Leber oder dahinter (Gallengang zu).
+d { p: ['vor der Leber', 'in der Leber', 'dahinter'], h: 1 }
+s 549796 518996
+! 549796 conversion of heme ;; 549796 conjugation ;; 518996 obstruction of the common bile duct
+? 1 | Leberzirrhose: Was ist mit der Leber passiert? | Narben ersetzen gesundes Gewebe | Sie ist doppelt so groß | Sie ist voller Luft
+w Das Blut kommt kaum noch hindurch.
+t Viele Jahre Entzündung oder Alkohol lassen die Leber vernarben. Zwischen den Narben wachsen Knoten. Die Leber arbeitet schlechter, und das Blut staut sich davor.¶Häufige Ursachen sind Alkohol, Fettleber und Hepatitis B oder C.
+d { s: ['Entzündung', 'Narben', 'Blutstau'], h: 1 }
+s 482419
+! 482419 fibrosis ;; 482419 nodul ;; 482419 alcohol&hepatitis
+? 2 | Zirrhose und dicker Bauch. Was hat sich dort gesammelt? | Wasser | Luft | Fett
+w Das heißt Aszites.
+t Das Blut staut sich in der Pfortader, und der Körper hält Salz und Wasser zurück. Flüssigkeit tritt in den Bauchraum.¶Man behandelt mit weniger Salz und Spironolacton. Bei sehr viel Wasser lässt man es mit einer Nadel ab.
+d { s: ['Pfortader-Hochdruck', 'Salz bleibt', 'Aszites'], h: 2 }
+s 470482 482419
+! 470482 portal hypertension ;; 470482 sodium restrict|spironolactone ;; 470482 therapeutic paracentesis
+? 2 | Zirrhose: Warum bekommen Männer Spinnennävi und Brustwachstum? | Zu viel Östrogen | Zu viel Insulin | Zu wenig Eisen
+w Das Verhältnis zu Testosteron verschiebt sich.
+t Die kranke Leber bringt die Geschlechtshormone aus dem Gleichgewicht. Im Blut ist mehr Östrogen im Vergleich zu Testosteron.¶Das weitet kleine Hautgefäße. Sie sehen aus wie Spinnen, und die Handflächen werden rot.
+d { p: ['Spinnennävi', 'rote Handflächen', 'Gynäkomastie'], h: 0 }
+s 482419
+! 482419 spider nevi ;; 482419 palmar ;; 482419 gynecomastia
+? 2 | Welcher Wert zeigt gut, wie die Leber Eiweiße baut? | Quick oder INR | Blutzucker | Natrium
+w Die Leber baut die Gerinnungsfaktoren.
+t Albumin und Gerinnungsfaktoren kommen aus der Leber. Arbeitet sie schlecht, sinkt das Albumin, und die INR steigt.¶Darum heißen beide Werte Syntheseparameter.
+d { s: ['Leber schwach', 'wenig Eiweiß', 'INR hoch, Albumin tief'], h: 2 }
+s 482419
+! 482419 synthetic
+? 3 | Zirrhose, plötzlich ein Schwall Blut im Mund. Woher kommt es? | Krampfadern der Speiseröhre | Entzündetes Zahnfleisch | Gefäß der Nasenscheidewand
+w Sie platzen, weil die Pfortader unter Druck steht.
+t Das Blut sucht einen Umweg um die vernarbte Leber und nimmt die Venen der Speiseröhre. Sie werden dick und dünnwandig.¶Man gibt ein Mittel wie Terlipressin, ein Antibiotikum und bindet die Venen im Magenspiegel mit Gummiringen ab.
+d { s: ['Druck in der Pfortader', 'Varizen', 'Blutung'], h: 1 }
+s 448078
+! 448078 terlipressin ;; 448078 band ;; 448078 antibiotic|ceftriaxone ;; 448078 portal hypertension
+? 3 | Zirrhose, neu verwirrt, die Hände flattern. Was ist das? | Hepatische Enzephalopathie | Migräne mit Aura | Schlafapnoe-Syndrom
+w Giftstoffe wie Ammoniak erreichen das Gehirn.
+t Die Leber entgiftet Ammoniak nicht mehr richtig. Beim Strecken der Hände fallen sie kurz ab. Das heißt Flapping Tremor oder Asterixis.¶Man sucht den Auslöser, zum Beispiel eine Blutung, einen Infekt oder Verstopfung, und gibt Lactulose.
+d { s: ['Ammoniak', 'Gehirn', 'verwirrt'], h: 0 }
+s 430869
+! 430869 asterixis ;; 430869 ammonia ;; 430869 infection&bleed|constipation ;; 430869 lactulose
+? 3 | Aszites und Fieber: Was musst du sofort tun? | Bauchwasser punktieren | Abwarten | Bauchgurt anlegen
+w Es kann von selbst bakteriell entzündet sein.
+t Ab 250 neutrophilen Granulozyten pro Mikroliter nimmt man eine spontane bakterielle Peritonitis an und gibt ein Antibiotikum.¶Typisch sind Fieber, Bauchschmerz und Verwirrtheit.
+d { b: [['Neutrophile', 100, '≥ 250/µl']] }
+s 470482
+! 470482 250 ;; 470482 spontaneous bacterial ;; 470482 antibiotic|cef
+? 4 | Zirrhose: Wonach sucht man alle sechs Monate im Ultraschall? | Nach Leberkrebs | Nach Nierensteinen | Nach Aneurysmen
+w Früh gefunden ist er oft heilbar.
+t Die meisten Leberzellkarzinome entstehen auf dem Boden einer Zirrhose. Sie wachsen lange unbemerkt.¶Kleine Herde kann man operieren, verkochen oder mit einer neuen Leber behandeln.
+d { s: ['Zirrhose', 'alle 6 Monate Schall', 'früh finden'], h: 1 }
+s 559177
+! 559177 (6|six).months ;; 559177 ablation ;; 559177 transplant ;; 559177 cirrhosis
+? 4 | HBs-Antigen positiv seit über sechs Monaten. Was heißt das? | Chronische Hepatitis B | Schutz durch Impfung | Hepatitis A
+w Nach einer Impfung findet man nur Anti-HBs.
+t HBs-Antigen ist ein Stück Virushülle. Bleibt es länger als sechs Monate, ist die Infektion chronisch.¶Anti-HBs heißt Schutz. Anti-HBc hat nur, wer mit dem echten Virus Kontakt hatte. So trennt man Impfung und durchgemachte Infektion.
+d { p: ['HBs-Ag: Virus da', 'Anti-HBs: Schutz', 'Anti-HBc: Kontakt'], h: 0 }
+s 555945
+! 555945 (6|six) months ;; 555945 HBsAg ;; 555945 anti-HBc|core ;; 555945 vaccin
+? 5 | Aszites: Was bedeutet ein Serum-Aszites-Albumin-Gradient ab 1,1? | Pfortader-Hochdruck | Bauchfellkrebs | Tuberkulose
+w Der hohe Druck presst Wasser ohne Eiweiß heraus.
+t Man zieht das Albumin im Aszites vom Albumin im Blut ab. Ist der Unterschied groß, steckt meist hoher Druck in der Pfortader dahinter.¶Ist er klein, sucht man nach Krebs, Infektion oder Pankreas.
+d { z: [['≥ 1,1 g/dl', 'Pfortader', 1], ['< 1,1 g/dl', 'Krebs, Infekt']] }
+s 470482
+! 470482 1\.1 ;; 470482 malignan|tubercul
+F Heilbar in Wochen | Hepatitis C lässt sich heute meist mit Tabletten heilen, oft in etwa 12 Wochen.
+t Früher dauerte die Behandlung bis zu 48 Wochen und brauchte Spritzen mit Interferon.¶Mit den neuen Tabletten liegt die Heilungsrate bei 90 bis 97 %.
+s 430897
+! 430897 48 weeks to 12 weeks ;; 430897 interferon
+## magen | Magen & Speiseröhre
+? 1 | Sodbrennen: Was fließt in die Speiseröhre zurück? | Magensäure | Galle aus der Leber | Speichel
+w Der Schließmuskel darüber hält nicht dicht.
+t Am Übergang zum Magen sitzt ein Muskelring. Erschlafft er zu oft, steigt Säure auf und brennt hinter dem Brustbein.¶Übergewicht und spätes Essen machen es schlimmer. Ein höheres Kopfende hilft nachts.
+d { s: ['Muskelring schlaff', 'Säure steigt', 'Brennen'], h: 0 }
+s 554462
+! 554462 lower esophageal sphincter ;; 554462 obes|weight ;; 554462 head of (the )?bed|elevat
+? 1 | Schwarzer, klebriger Stuhl. Was steckt oft dahinter? | Blutung oben im Bauch | Zu viel Milch am Abend | Verstopfung
+w Auf dem Weg durch den Darm wird Blut schwarz.
+t Das heißt Teerstuhl oder Meläna. Er riecht auffällig. Die Blutung sitzt meist in Speiseröhre, Magen oder Zwölffingerdarm.¶Auch Eisentabletten färben den Stuhl dunkel, aber nicht klebrig.
+d { s: ['Blutung im Magen', 'Blut wird zersetzt', 'Teerstuhl'], h: 2 }
+s 470300
+! 470300 melena&(black|tarry) ;; 470300 iron
+? 2 | Was sind die zwei häufigsten Ursachen von Magengeschwüren? | H. pylori und NSAR | Kaffee und Chili | Stress und Zugluft
+w Beide zerstören den Schleimschutz.
+t Magenschleim und Bikarbonat schützen die Wand vor Säure. Das Bakterium entzündet die Schleimhaut, NSAR stoppen die Prostaglandine.¶Man nimmt den Auslöser weg und gibt einen Säureblocker.
+d { p: ['H. pylori', 'NSAR'], h: 0 }
+s 534792
+! 534792 pylori&NSAID ;; 534792 prostaglandin ;; 534792 proton pump
+? 2 | H. pylori überlebt die Säure. Mit welchem Enzym? | Urease | Lipase | Amylase
+w Es macht aus Harnstoff basisches Ammoniak.
+t So baut sich das Bakterium eine kleine neutrale Wolke. Der Atemtest nutzt genau das: Man trinkt markierten Harnstoff und misst danach das markierte CO₂ in der Atemluft.¶Der Test zeigt auch, ob die Behandlung gewirkt hat.
+d { s: ['Harnstoff', 'Urease', 'Ammoniak puffert'], h: 1 }
+s 542286 534233
+! 542286 ammonia ;; 534233 confirm H pylori eradication
+? 3 | Schmerz wie ein Messerstich, Bauch bretthart, Luft unterm Zwerchfell? | Durchbruch eines Geschwürs | Reizmagen durch Stress | Einfache Gallenkolik
+w Das muss sofort operiert werden.
+t Frisst sich ein Geschwür durch die Wand, treten Luft und Säure in den Bauchraum. Im Röntgen oder CT sieht man die freie Luft.¶Das Bauchfell entzündet sich innerhalb von Stunden.
+d { s: ['Geschwür', 'Loch', 'freie Luft'], h: 2 }
+s 534792 537224
+! 534792 perforation ;; 537224 free air|pneumoperiton ;; 537224 peritonitis ;; 537224 surgical
+? 3 | Sodbrennen und das Schlucken wird immer schwerer. Was folgt? | Magenspiegelung | Mehr Kamillentee | Blutdruckmessung
+w Schluckstörung ist ein Warnzeichen für Krebs.
+t Weitere Warnzeichen sind Gewichtsverlust, Blutarmut, Blutung und ständiges Erbrechen.¶Ohne Warnzeichen darf man erst ein paar Wochen einen Säureblocker probieren.
+d { p: ['Schluckstörung', 'Gewicht sinkt', 'Blutarmut', 'Blutung'], h: 0 }
+s 534792 554462
+! 554462 dysphagia ;; 554462 weight loss|anemia ;; 554462 trial of PPI|empiric
+? 3 | Jahrelanges Sodbrennen: Wie heißt die umgebaute Schleimhaut? | Barrett-Schleimhaut | Crohn-Schleimhaut | Peyer-Schleimhaut
+w Daraus kann Krebs entstehen, meist aber nicht.
+t Das normale Plattenepithel wird durch Zylinderepithel mit Becherzellen ersetzt, wie im Darm. Es hält Säure besser aus.¶Man kontrolliert es mit Spiegelungen und nimmt Proben.
+d { s: ['Säure', 'Barrett', 'selten Krebs'], h: 1 }
+s 430979
+! 430979 goblet|intestinal metaplasia ;; 430979 columnar&squamous ;; 430979 surveillance|biops ;; 430979 adenocarcinoma
+? 4 | Magenblutung und Schock. Was kommt zuerst? | Kreislauf stabilisieren | Sofort spiegeln | Eisentabletten geben
+w Danach spiegelt man, meist innerhalb von 24 Stunden.
+t Zwei große Zugänge, Flüssigkeit und wenn nötig Blut. Bei Hämoglobin unter etwa 7 g/dl gibt man meist Blutkonserven.¶In der Spiegelung stoppt man die Blutung mit Clips, Hitze oder Spritze.
+d { l: [['zuerst', 'Kreislauf', 1], ['dann', 'PPI'], ['bis 24 h', 'Spiegelung']] }
+s 470300
+! 470300 resuscitat ;; 470300 24 hours ;; 470300 7 g ;; 470300 clip
+? 4 | Geschwüre kommen trotz PPI immer wieder. Welches Hormon messen? | Gastrin | Insulin | TSH
+w Dahinter kann ein Gastrinom stecken.
+t Das heißt Zollinger-Ellison-Syndrom. Ein Tumor, meist in Pankreas oder Zwölffingerdarm, schüttet Gastrin aus. Der Magen macht dann ohne Pause Säure.¶Das ist selten. Viel häufiger stecken H. pylori oder NSAR dahinter.
+d { s: ['Gastrinom', 'Säureflut', 'Geschwüre'], h: 0 }
+s 534792
+! 534792 gastrinoma causes ;; 534792 pancreas or duodenum
+? 5 | Welcher Magentumor kann allein durch Antibiotika verschwinden? | MALT-Lymphom | GIST | Siegelringkarzinom
+w Weil H. pylori ihn am Leben hält.
+t Die dauernde Entzündung lockt Lymphzellen in die Magenwand. Aus ihnen kann ein Lymphom entstehen, das vom Bakterium abhängt.¶Ist das Bakterium weg, bildet sich ein früher Tumor oft zurück.
+d { s: ['H. pylori weg', 'kein Reiz', 'Lymphom schrumpft'], h: 2 }
+s 567799 534233
+! 534233 lymphoid tissue lymphoma ;; 567799 eradicat
+F Erst 1983 entdeckt | Barry Marshall und Robin Warren fanden H. pylori erst 1983 im Magen. Heute weiß man, dass es Geschwüre macht.
+t Das Bakterium kann auch eine chronische Magenentzündung, Magenkrebs und ein Lymphom auslösen.¶Darum behandelt man es, wenn man es findet.
+s 542286 534233
+! 542286 1983 ;; 534233 major cause of chronic gastritis
+## darm | Darm
+? 1 | Woraus entsteht Darmkrebs meistens? | Aus Polypen | Aus Hämorrhoiden | Aus Narben am Bauch
+w Das dauert meist viele Jahre.
+t Polypen sind kleine Wucherungen der Schleimhaut. Einige verändern sich langsam zu Krebs. Bei der Darmspiegelung trägt man sie gleich ab.¶Darum kann die Vorsorge Krebs sogar verhindern.
+d { s: ['Polyp', 'Jahre', 'Krebs'], h: 0 }
+s 470380
+! 470380 polyps ;; 470380 several years ;; 470380 polypectomy|premalignant
+? 1 | Zöliakie: Was verträgt der Dünndarm nicht? | Gluten | Milchzucker | Fruchtzucker
+w Gluten steckt in Weizen, Roggen und Gerste.
+t Das Immunsystem reagiert auf Gluten und zerstört die Zotten des Dünndarms. Dann nimmt er Nährstoffe schlechter auf.¶Die Behandlung ist eine lebenslange Kost ohne Gluten. Mais, Reis und Buchweizen sind erlaubt.
+d { s: ['Gluten', 'Abwehr reagiert', 'Zotten flach'], h: 0 }
+s 441900
+! 441900 wheat ;; 441900 villous atrophy ;; 441900 rice ;; 441900 lifelong|gluten-free
+? 2 | Crohn oder Colitis ulcerosa: Was befällt nur den Dickdarm? | Colitis ulcerosa | Morbus Crohn | Beide
+w Crohn kann vom Mund bis zum After auftreten.
+t Die Colitis beginnt im Enddarm, breitet sich ohne Lücken aus und bleibt in der Schleimhaut. Typisch ist blutiger Durchfall.¶Crohn springt, lässt gesunde Stücke aus und geht durch die ganze Wand.
+d { z: [['Colitis', 'lückenlos, flach', 1], ['Crohn', 'springt, tief']] }
+s 470312 436021
+! 470312 uninterrupted ;; 470312 bloody diarrhea ;; 470312 transmural ;; 436021 skip
+? 2 | Verdacht auf Zöliakie: Welcher Antikörper wird zuerst getestet? | Transglutaminase-IgA | Antikörper gegen CCP | Mitochondrien-AK
+w Dazu misst man das gesamte IgA.
+t Manche Menschen haben von Geburt an kein IgA. Dann ist der Test falsch negativ, und man nimmt IgG.¶Wichtig: vor dem Test weiter Gluten essen, sonst verschwinden die Antikörper.
+d { s: ['Gluten essen', 'Blut testen', 'Gewebeprobe'], h: 1 }
+s 441900
+! 441900 tTG-IgA&total ;; 441900 IgG ;; 441900 gluten&(before|prior|during|while)&(test|diagnos)
+? 3 | Fisteln am After und Schmerzen rechts unten. Welche Krankheit passt? | Morbus Crohn | Colitis ulcerosa | Reizdarm
+w Die Entzündung bohrt sich durch die ganze Wand.
+t So entstehen Gänge zu Haut, Blase oder anderen Darmschlingen. Am häufigsten ist das letzte Stück des Dünndarms betroffen, das liegt rechts unten.¶Rauchen macht Crohn schlimmer.
+d { s: ['tiefe Entzündung', 'Gang durch die Wand', 'Fistel'], h: 2 }
+s 436021
+! 436021 fistul ;; 436021 terminal ileum ;; 436021 smok ;; 436021 transmural
+? 3 | Rechtsseitiger Darmkrebs: Womit fällt er oft auf? | Blutarmut | Frühem Darmverschluss | Sodbrennen
+w Er blutet still, und der Stuhl passt noch vorbei.
+t Links ist der Darm enger und der Stuhl fester. Dort ändern sich eher die Stuhlgewohnheiten.¶Eine neue Blutarmut im Alter ist deshalb ein Grund für eine Darmspiegelung.
+d { z: [['rechts', 'Blutarmut', 1], ['links', 'Stuhl verändert']] }
+s 470380
+! 470380 Right-sided tumors often present
+? 3 | Colitis ulcerosa, Fieber, riesig weiter Dickdarm. Was droht? | Darmriss | Darmpolyp | Gallenstein
+w Das heißt toxisches Megakolon.
+t Die Entzündung lähmt die Darmwand, und der Darm bläht sich auf über sechs Zentimeter. Er kann platzen.¶Man behandelt auf der Intensivstation und holt früh die Chirurgie. Loperamid ist dann tabu.
+d { b: [['Dickdarm', 100, '> 6 cm']] }
+s 547679
+! 547679 6 cm ;; 547679 perforat ;; 547679 antimotil|loperamide|opioid ;; 547679 surg
+? 4 | Colitis ulcerosa, dazu steigen die Gallenwerte. Woran denken? | PSC | Hepatitis A | Gilbert-Syndrom
+w PSC heißt primär sklerosierende Cholangitis.
+t Die Gallengänge entzünden sich und vernarben. Im MRT sehen sie aus wie eine Perlenkette.¶Viele Menschen mit PSC haben auch eine Darmentzündung, meist Colitis ulcerosa. Das Krebsrisiko an Gallengang und Darm steigt.
+d { s: ['Colitis', 'Gallengänge vernarben', 'Perlenkette'], h: 1 }
+s 537181
+! 537181 ulcerative colitis ;; 537181 bead ;; 537181 cholangiocarcinoma ;; 537181 MRCP|magnetic
+? 4 | Stark juckende Bläschen auf der Haut. Welche Darmkrankheit passt? | Zöliakie | Reizdarm | Divertikel
+w Das heißt Dermatitis herpetiformis.
+t Die Haut reagiert auf dieselbe Krankheit wie der Darm. Viele Betroffene merken am Bauch wenig.¶Eine Kost ohne Gluten bessert meist auch die Haut.
+d { s: ['Gluten', 'Antikörper', 'Haut juckt'], h: 2 }
+s 441900
+! 441900 dermatitis herpetiformis ;; 441900 (elbow|knee|vesic|prurit|itch)
+? 5 | Darmkrebs mit 40, auch Mutter und Onkel krank. Welches Syndrom? | Lynch-Syndrom | Down-Syndrom | Marfan-Syndrom
+w Die Reparatur der DNA ist gestört.
+t Vererbt wird ein Fehler in Genen wie MLH1 oder MSH2. Kopierfehler bleiben stehen, das heißt Mikrosatelliteninstabilität.¶Auch das Risiko für Gebärmutterkrebs ist hoch. Betroffene gehen früh und oft zur Darmspiegelung.
+d { s: ['MLH1 oder MSH2', 'Fehler bleiben', 'früher Krebs'], h: 0 }
+s 470380 564511
+! 470380 lynch ;; 470380 MLH1|MSH2 ;; 564511 endometri ;; 564511 colonoscopy
+F Verwechslung mit Folgen | Bei Zöliakie findet das Immunsystem ausgerechnet ein eigenes Enzym feindlich: die Transglutaminase.
+t Sie verändert Gluten so, dass es noch besser an die Abwehrzellen passt. Dabei gerät sie selbst ins Visier.¶Genau diese Antikörper misst man im Blut.
+s 441900
+! 441900 transglutaminase ;; 441900 deamidat
+## galle | Galle & Pankreas
+? 1 | Woraus bestehen die meisten Gallensteine? | Cholesterin | Kalk | Harnsäure
+w Die Galle enthält dann zu viel davon.
+t Kann die Galle das Cholesterin nicht mehr lösen, bildet es Kristalle. Aus Kristallen werden Steine.¶Die meisten Menschen mit Gallensteinen merken nie etwas davon.
+d { b: [['Cholesterin', 90, '90 %']] }
+s 470440
+! 470440 Ninety percent ;; 470440 asymptomatic
+? 1 | Akute Pankreatitis: Wo sitzt der Schmerz? | Oberbauch, zieht in den Rücken | Unterbauch links, zieht ins Bein | Nur in der Schulter
+w Er ist oft gürtelförmig.
+t Das Pankreas liegt hinter dem Magen, direkt vor der Wirbelsäule. Ist es entzündet, tut es heftig und dauernd weh. Dazu kommen Übelkeit und Erbrechen.¶
+d { p: ['Oberbauch', 'Rücken', 'Erbrechen'], h: 0 }
+s 482468
+! 482468 epigastric&back ;; 482468 vomit
+? 2 | Was sind die zwei häufigsten Auslöser der akuten Pankreatitis? | Gallensteine und Alkohol | Kaffee und Milch | Viren und Pilze
+w Das Pankreas verdaut sich dann selbst.
+t Die Verdauungsenzyme werden zu früh aktiv, schon im Pankreas. Ein Gallenstein kann den gemeinsamen Ausgang verstopfen.¶Seltener sind sehr hohe Triglyceride, Kalzium oder Medikamente schuld.
+d { s: ['Stein oder Alkohol', 'Enzyme aktiv', 'Selbstverdauung'], h: 1 }
+s 482468
+! 482468 most common causes ;; 482468 autodigest|premature|activat ;; 482468 hypertriglyceridemia
+? 2 | Welcher Laborwert zeigt eine akute Pankreatitis am besten? | Lipase | Troponin | TSH
+w Sie steigt auf mindestens das Dreifache.
+t Zwei von drei Punkten reichen für die Diagnose: typischer Schmerz, Lipase mindestens dreimal so hoch wie normal, passendes Bild.¶Sind Schmerz und Lipase eindeutig, braucht man für die Diagnose kein CT.
+d { p: ['Schmerz', 'Lipase ×3', 'Bild'], h: 1, t: '2 von 3' }
+s 482468
+! 482468 lipase&(3|three) ;; 482468 (2|two) of
+? 3 | Fieber, Gelbsucht, Schmerz rechts oben. Wie heißt das Trio? | Charcot-Trias | Virchow-Trias | Beck-Trias
+w Es spricht für eine Gallengangsentzündung.
+t Ein Stein staut die Galle, und Bakterien steigen auf. Kommen Schock und Verwirrtheit dazu, heißt es Reynolds-Pentade.¶Man gibt Antibiotika und öffnet den Gang, meist mit einer ERCP.
+d { p: ['Fieber', 'Gelbsucht', 'Schmerz'], h: 1, t: 'Cholangitis' }
+s 558946
+! 558946 charcot ;; 558946 reynolds ;; 558946 ERCP ;; 558946 antibiotic
+? 3 | Beim Einatmen stoppt der Druck rechts oben den Atem. Welches Zeichen? | Murphy-Zeichen | Babinski-Zeichen | Tinel-Zeichen
+w Die entzündete Gallenblase stößt an die Hand.
+t Es passt zur Cholezystitis. Ein Stein verstopft den Ausgang der Gallenblase, sie schwillt und entzündet sich.¶Der Ultraschall zeigt Steine und eine dicke Wand. Meist entfernt man die Gallenblase früh per Bauchspiegelung.
+d { s: ['Stein im Ausgang', 'Entzündung', 'Murphy positiv'], h: 2 }
+s 459171
+! 459171 murphy ;; 459171 wall&thick ;; 459171 laparoscopic ;; 459171 cystic duct
+? 3 | Akute Pankreatitis: Was ist in den ersten Stunden am wichtigsten? | Infusionen und Schmerzmittel | Sofort das Pankreas operieren | Immer ein Antibiotikum
+w Man isst früh wieder, sobald es geht.
+t Viel Flüssigkeit tritt ins Gewebe, deshalb fehlt sie im Kreislauf. Man gibt Ringer-Laktat, aber nicht maßlos.¶Antibiotika gibt man nur bei einer Infektion, nicht vorbeugend.
+d { p: ['Infusion', 'Schmerzmittel', 'früh essen'], h: 0 }
+s 482468
+! 482468 lactated ringer ;; 482468 prophylactic antibiotic ;; 482468 early&(feed|oral|enteral)
+? 4 | Schmerzlose Gelbsucht und eine tastbare Gallenblase. Verdacht? | Tumor am Pankreaskopf | Stein in der Gallenblase | Akute Hepatitis A
+w Das heißt Courvoisier-Zeichen.
+t Der Tumor drückt den Gallengang langsam zu. Die Galle staut sich ohne Kolik, und die Gallenblase wird groß.¶Oft kommen Juckreiz, dunkler Urin und heller Stuhl dazu.
+d { s: ['Tumor', 'Gang zu', 'Gallenblase groß'], h: 0 }
+s 518996
+! 518996 courvoisier ;; 518996 painless jaundice ;; 518996 palpable, non-tender
+? 4 | Jahre Alkohol, Fettstuhl und Gewichtsverlust. Was fehlt? | Pankreasenzyme | Magensäure | Gallensteine
+w Ohne Lipase bleibt Fett im Stuhl.
+t Bei der chronischen Pankreatitis ersetzt Narbengewebe das Pankreas. Im CT sieht man oft Verkalkungen.¶Man nimmt Enzyme als Kapsel zum Essen. Später kann auch Insulin fehlen, dann entsteht Diabetes.
+d { s: ['Pankreas vernarbt', 'keine Lipase', 'Fettstuhl'], h: 1 }
+s 482325
+! 482325 steatorrhea ;; 482325 calcif ;; 482325 enzyme ;; 482325 diabetes
+? 5 | Vier Wochen nach Pankreatitis: Zyste mit fester Wand. Was ist es? | Pseudozyste | Abszess | Karzinom
+w Ihre Wand hat keine eigene Zellschicht.
+t Austretender Pankreassaft sammelt sich, und Bindegewebe kapselt ihn nach etwa vier Wochen ein. Darum heißt sie Pseudo.¶Kleine ohne Beschwerden beobachtet man. Machen sie Schmerzen oder drücken, leitet man sie ab, oft mit dem Endoskop.
+d { l: [['Tag 0', 'Pankreatitis'], ['4 Wochen', 'feste Wand', 1]] }
+s 557594
+! 557594 4 to 6 weeks ;; 557594 lack of epithelium ;; 557594 asymptomatic ;; 557594 endoscopic&drainage
+F Grey-Turner und Cullen | Blaue Flecken an Flanke oder Nabel können zeigen, dass es tief im Bauch blutet.
+t Bei schwerer Pankreatitis wandert Blut entlang des Bindegewebes bis unter die Haut.¶Die Zeichen sind selten, aber ein Alarm.
+s 482468
+! 482468 cullen ;; 482468 turner
+## rheuma | Rheuma
+? 1 | Morgens sind die Finger lange steif. Woran denkst du? | Rheumatoide Arthritis | Arthrose der Finger | Muskelkater
+w Bei Arthrose löst sich die Steife schneller.
+t Bei der rheumatoiden Arthritis greift das Immunsystem die Gelenkhaut an. Die Morgensteife hält lange an.¶Betroffen sind oft beide Hände gleich. Bei Arthrose ist die Steife meist unter 30 Minuten vorbei.
+d { z: [['Rheuma', 'lange steif', 1], ['Arthrose', 'kurz steif']] }
+s 441999 482326
+! 441999 morning stiffness ;; 441999 synovi ;; 482326 stiffness&30 ;; 441999 symmetr
+? 1 | Was tun, wenn die Diagnose Rheuma steht? | Früh mit Basistherapie starten | Erst mal ein Jahr abwarten | Nur Salbe nehmen
+w Die Entzündung kann sonst den Knochen anfressen.
+t Meist beginnt man mit Methotrexat. Bis es wirkt, überbrückt man oft kurz mit Kortison.¶Das Ziel ist, dass die Krankheit ganz still wird.
+d { s: ['früh starten', 'Entzündung ruht', 'Gelenk bleibt'], h: 0 }
+s 441999
+! 441999 initial drug of choice ;; 441999 bone erosions ;; 441999 corticosteroids are ;; 441999 clinical remission
+? 2 | Welcher Antikörper spricht stark für rheumatoide Arthritis? | Anti-CCP | Anti-TPO | Anti-dsDNA
+w Der Rheumafaktor ist weniger genau.
+t Anti-CCP richtet sich gegen veränderte Eiweiße. Es kann schon Jahre vor den Beschwerden im Blut sein.¶Der Rheumafaktor allein beweist kein Rheuma.
+d { z: [['Anti-CCP', 'sehr genau', 1], ['Rheumafaktor', 'weniger']] }
+s 441999
+! 441999 up to 10 years ;; 441999 not diagnostic ;; 441999 specificity of
+? 2 | Schmetterling im Gesicht, Gelenkschmerz, müde. Woran denkst du? | Lupus | Gicht | Borreliose
+w Lupus trifft vor allem junge Frauen.
+t Beim systemischen Lupus greift die Abwehr viele Organe an. Der Ausschlag liegt über Wangen und Nase und spart die Falten daneben aus.¶Sonne kann einen Schub auslösen.
+d { p: ['Haut', 'Gelenke', 'Niere', 'Blut'], h: 0 }
+s 535405
+! 535405 malar|butterfly ;; 535405 nasolabial ;; 535405 sun|ultraviolet|photosens ;; 535405 women|female
+? 3 | Lupus: Welches Mittel soll fast jeder dauerhaft nehmen? | Hydroxychloroquin | Amoxicillin | Levothyroxin
+w Es senkt die Zahl der Schübe.
+t Ursprünglich war es ein Malariamittel. Es kann sich in der Netzhaut ablagern, deshalb gehört regelmäßig die Augenkontrolle dazu.¶Es wird nicht einfach abgesetzt, wenn es gut läuft.
+d { s: ['Hydroxychloroquin', 'weniger Schübe', 'Augen prüfen'], h: 1 }
+s 535405 537086
+! 535405 continued indefinitely ;; 535405 should be prescribed ;; 537086 retinal pigment ;; 537086 screening
+? 3 | Neuer Schläfenkopfschmerz mit 74, Kiefer schmerzt beim Kauen. Was tun? | Sofort Kortison geben | Eine Woche warten | Zum Zahnarzt schicken
+w Sonst kann man blind werden.
+t Bei der Riesenzellarteriitis sind große Gefäße am Kopf entzündet. BSG und CRP sind meist hoch.¶Ultraschall und Gewebeprobe folgen rasch, denn unter Kortison werden sie nach Tagen ungenauer.
+d { s: ['Gefäß entzündet', 'Auge bedroht', 'Kortison sofort'], h: 2 }
+s 459376
+! 459376 jaw ;; 459376 Timely initiation ;; 459376 after 5 days ;; 459376 (ESR|CRP) ;; 459376 visual loss|blind
+? 3 | Rückenschmerz mit 25, besser bei Bewegung als in Ruhe. Woran denken? | Morbus Bechterew | Bandscheibe | Osteoporose
+w Das ist entzündlicher Rückenschmerz.
+t Die Entzündung beginnt meist in den Kreuzdarmbeingelenken. Das MRT zeigt sie früh, das Röntgen erst spät.¶Bewegung und NSAR sind die Basis der Behandlung.
+d { z: [['Bechterew', 'besser in Bewegung', 1], ['Bandscheibe', 'oft schlechter']] }
+s 470173
+! 470173 exercise|activity&improv ;; 470173 sacroili ;; 470173 MRI ;; 470173 NSAID
+? 4 | Lupus und Eiweiß im Urin. Welche Untersuchung folgt? | Nierenbiopsie | Gelenkröntgen | Hörtest
+w Sie zeigt, wie stark die Niere entzündet ist.
+t Die Nierenentzündung kommt oft früh im Verlauf. Vom Ergebnis der Biopsie hängt die Behandlung ab.¶Hohe Anti-dsDNA-Werte passen zu aktiver Krankheit und Nierenbefall. Komplement C3 und C4 sind oft niedrig.
+d { p: ['Eiweiß im Urin', 'dsDNA ↑', 'C3, C4 ↓'], h: 0 }
+s 535405
+! 535405 early in the course ;; 535405 dictate the treatment ;; 535405 Low C3 ;; 535405 correlate with disease
+? 4 | Kalte Finger werden weiß, die Haut wird hart. Welche Krankheit? | Systemische Sklerose | Chronische Gicht | Schuppenflechte
+w Bindegewebe wuchert in Haut und Organen.
+t Das Weißwerden heißt Raynaud-Phänomen und ist oft das erste Zeichen. Später können Lunge, Niere und Speiseröhre betroffen sein.¶Steigt der Blutdruck plötzlich stark, kann es eine Nierenkrise sein. Dann hilft ein ACE-Hemmer.
+d { s: ['Raynaud', 'harte Haut', 'Organe'], h: 1 }
+s 430875
+! 430875 early and common ;; 430875 renal crisis ;; 430875 angiotensin-converting|ACE ;; 430875 lung|esophag
+? 5 | Blutige Nase, Lungenherde, Nierenentzündung, c-ANCA. Was ist es? | Granulomatose mit Polyangiitis | Morbus Crohn der Lunge | Riesenzellarteriitis
+w Früher hieß sie Morbus Wegener.
+t Kleine Gefäße entzünden sich in Nase, Lunge und Niere. Der Antikörper c-ANCA richtet sich gegen Proteinase 3.¶Ohne Behandlung ist sie gefährlich. Man gibt Kortison meist zusammen mit Rituximab.
+d { p: ['Nase', 'Lunge', 'Niere'], h: 0, t: 'drei Orte' }
+s 557827
+! 557827 PR3|proteinase ;; 557827 rituximab&(induc|glucocort|steroid) ;; 557827 (nasal|sinus)
+F HLA-B27 heißt nicht krank | Viele Menschen tragen dieses Merkmal. Nur wenige davon bekommen Morbus Bechterew.
+t Von 100 Menschen mit HLA-B27 bekommen ihn etwa 5 bis 6. Der Test allein beweist also nichts.¶Entscheidend sind Beschwerden und Bilder.
+s 470173
+! 470173 HLA-B27&(prevalence|positive|%)
