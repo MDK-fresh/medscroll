@@ -1,0 +1,361 @@
+@ innere
+## schilddruese | Schilddrüse
+? 1 | Immer müde, frieren, zunehmen. Welcher Blutwert zuerst? | TSH | Troponin | Lipase
+w Es könnte eine Schilddrüsenunterfunktion sein.
+t Die Hirnanhangsdrüse schickt TSH an die Schilddrüse. Fehlen Schilddrüsenhormone, ruft sie lauter: TSH steigt.¶Bei zu vielen Hormonen wird sie still, und TSH sinkt.
+d { z: [['TSH hoch', 'Unterfunktion', 1], ['TSH tief', 'Überfunktion']] }
+s 519536
+! 519536 typically used to assess ;; 519536 negative feedback ;; 519536 cold ;; 519536 weight gain
+? 1 | Herzrasen, Schwitzen, Abnehmen trotz Hunger. Was passt? | Überfunktion der Schilddrüse | Unterfunktion der Schilddrüse | Eisenmangel ohne Blutarmut
+w Der Körper läuft auf zu hohen Touren.
+t Schilddrüsenhormone treiben Stoffwechsel und Herz an. Typisch sind auch Zittern, Unruhe und Hitzegefühl.¶Auch Vorhofflimmern kann dahinterstecken.
+d { p: ['Herzrasen', 'Zittern', 'Schwitzen', 'Gewicht sinkt'], h: 0 }
+s 537053
+! 537053 palpitation ;; 537053 weight loss ;; 537053 tremor ;; 537053 atrial fibrillation|elderly|older
+? 2 | Morbus Basedow: Was treibt die Schilddrüse an? | Antikörper am TSH-Rezeptor | Zu viel Jod im Salz | Ein Virus in der Drüse
+w Sie wirken wie TSH, nur ohne Pause.
+t Der Körper bildet Antikörper, die den TSH-Rezeptor einschalten. Die Schilddrüse wächst und macht zu viel Hormon. International heißt die Krankheit Graves disease.¶Die Antikörper heißen TRAK.
+d { s: ['TRAK', 'TSH-Rezeptor an', 'zu viel Hormon'], h: 0 }
+s 448195 537053
+! 448195 stimulating (immunoglobulin|antibody) ;; 448195 diagnosis of Graves
+? 2 | Hashimoto: Welcher Antikörper passt? | Anti-TPO | Anti-CCP | Anti-GBM
+w TPO ist ein Enzym der Schilddrüse.
+t Bei Hashimoto zerstört das Immunsystem die Schilddrüse langsam. TPO baut Jod in die Hormone ein.¶In Ländern mit genug Jod ist Hashimoto die häufigste Ursache der Unterfunktion. Man ersetzt das Hormon mit L‑Thyroxin.
+d { s: ['Anti-TPO', 'Drüse geht kaputt', 'Unterfunktion'], h: 0 }
+s 459262 519536
+! 459262 most common antibody ;; 459262 most common cause ;; 519536 levothyroxine
+? 3 | Überfunktion und hervortretende Augen. Was verschlimmert die Augen? | Rauchen | Milch | Sport
+w Das heißt endokrine Orbitopathie.
+t Bei Morbus Basedow entzündet sich auch das Gewebe hinter dem Auge. Es schwillt und schiebt den Augapfel nach vorn.¶Doppelbilder oder schlechteres Sehen gehören schnell zum Augenarzt.
+d { s: ['Basedow', 'Gewebe schwillt', 'Auge nach vorn'], h: 1 }
+s 448195
+! 448195 smok ;; 448195 orbit&(diplopia|double|vision) ;; 448195 proptosis|exophthalm
+? 3 | Knoten in der Schilddrüse. Wie klärt man, ob er bösartig ist? | Mit Ultraschall und Feinnadel | Nur mit dem TSH | Mit einem Röntgenbild
+w Die meisten Knoten sind harmlos.
+t Im Ultraschall achtet man auf dunkle Knoten, unscharfen Rand und kleinste Verkalkungen. Verdächtige punktiert man mit einer feinen Nadel.¶Ist das TSH niedrig, folgt eine Szintigrafie. Heiße Knoten sind fast nie bösartig.
+d { s: ['TSH', 'Ultraschall', 'Feinnadel'], h: 2 }
+s 535422
+! 535422 fine needle ;; 535422 benign ;; 535422 microcalcif|hypoechoic ;; 535422 scintigraphy|hot|hyperfunction
+? 4 | Überfunktion, 40 °C Fieber, verwirrt, Puls 160. Was ist das? | Thyreotoxische Krise | Myxödemkoma | Hitzekollaps
+w Sie ist lebensgefährlich.
+t Auslöser können ein Infekt oder plötzlich abgesetzte Tabletten sein. Man wartet nicht auf Laborwerte.¶Man gibt einen Betablocker, Thyreostatika, erst danach Jod, und Kortison.
+d { l: [['zuerst', 'Betablocker'], ['dann', 'Thyreostatikum', 1], ['danach', 'Jod']] }
+s 448095
+! 448095 wait for lab ;; 448095 beta-blocker ;; 448095 iodi ;; 448095 (infection|surgery) ;; 448095 steroid|hydrocort
+? 4 | Unterfunktion, 34 °C kalt, schläfrig, Natrium niedrig. Was droht? | Myxödemkoma | Thyreotoxische Krise | Addison-Krise
+w Man behandelt sofort, vor dem Labor.
+t Alles läuft zu langsam: Atmung, Herz, Kreislauf. Auslöser kann ein Infekt sein.¶Man gibt Schilddrüsenhormon in die Vene und vorher Hydrocortison, weil die Nebenniere mit betroffen sein kann.
+d { p: ['kalt', 'schläfrig', 'langsamer Puls'], h: 1 }
+s 545193 519536
+! 545193 hypothermia ;; 545193 hydrocortisone ;; 545193 infection ;; 545193 intravenous|IV
+? 5 | Medulläres Schilddrüsenkarzinom: Welcher Marker passt? | Calcitonin | Thyreoglobulin | CA 19‑9
+w Es entsteht aus den C-Zellen.
+t C-Zellen bilden Calcitonin, keine Schilddrüsenhormone. Darum hilft Radiojod hier nicht.¶Etwa ein Viertel ist vererbt, durch eine Mutation im RET-Gen. Dann sucht man auch nach einem Phäochromozytom.
+d { s: ['C-Zelle', 'Calcitonin', 'RET-Gen testen'], h: 1 }
+s 459354
+! 459354 calcitonin ;; 459354 RET ;; 459354 25% of MTC ;; 459354 pheochromocytoma
+F Kleine Drüse, zwei Hormone | Die Schilddrüse macht vor allem T4. Erst im Gewebe wird daraus das stärkere T3.
+t T4 trägt vier Jodatome, T3 drei. Ein Enzym nimmt ein Jod ab.¶Deshalb reicht als Tablette meist T4 allein.
+s 519536 500006
+! 519536 T4&T3&(conver|periph) ;; 500006 T4&(conver|deiodin)
+## nebenniere | Hormondrüsen
+? 1 | Welches Organ macht Cortisol und Adrenalin? | Die Nebenniere | Die Bauchspeicheldrüse | Die Milz
+w Sie sitzt wie eine Kappe auf der Niere.
+t Die Rinde macht Aldosteron, Cortisol und Geschlechtshormone. Das Mark macht Adrenalin und Noradrenalin.¶Die Hirnanhangsdrüse steuert das Cortisol mit dem Hormon ACTH.
+d { z: [['Rinde', 'Cortisol, Aldosteron', 1], ['Mark', 'Adrenalin']] }
+s 537260
+! 537260 medulla ;; 537260 cortisol&aldosterone|glomerulosa ;; 537260 superior|top
+? 1 | Rundes Gesicht, dünne Haut, lila Streifen am Bauch. Welches Hormon? | Zu viel Cortisol | Zu viel Insulin | Zu wenig TSH
+w Das heißt Cushing-Syndrom.
+t Am häufigsten kommt es von Kortison als Medikament. Seltener macht der Körper selbst zu viel davon.¶Zu viel Cortisol baut Eiweiß ab. Muskeln und Knochen werden schwach, der Zucker steigt.
+d { p: ['rundes Gesicht', 'dünne Haut', 'lila Streifen'], h: 2 }
+s 470218
+! 470218 striae ;; 470218 exogenous|iatrogenic ;; 470218 osteoporosis ;; 470218 moon|round|facial
+? 2 | Müde, niedriger Blutdruck, braune Haut. Welches Organ fällt aus? | Nebennierenrinde | Hypophysenhinterlappen | Bauchspeicheldrüse
+w Das heißt Morbus Addison.
+t Cortisol und Aldosteron fehlen. Natrium sinkt, Kalium steigt, und man hat Lust auf Salz.¶Das Gehirn schüttet viel ACTH aus. Dabei entsteht auch ein Stoff, der die Haut dunkler macht.
+d { p: ['Natrium ↓', 'Kalium ↑', 'ACTH ↑', 'braune Haut'], h: 3 }
+s 568775
+! 568775 hyperpigment ;; 568775 hyponatremia ;; 568775 hyperkal ;; 568775 salt ;; 568775 MSH|melanocyt|pro-?opiomel
+? 2 | Schuhe und Ringe passen nicht mehr. Welches Hormon ist zu hoch? | Wachstumshormon | Schilddrüsenhormon | Oxytocin
+w Das heißt Akromegalie.
+t Meist steckt ein gutartiger Tumor der Hypophyse dahinter. Hände, Füße, Nase und Kinn wachsen langsam.¶Man misst IGF-1. Meist operiert man durch die Nase.
+d { s: ['Hypophysentumor', 'Wachstumshormon', 'IGF-1 hoch'], h: 1 }
+s 431086
+! 431086 IGF-1 ;; 431086 transsphenoid ;; 431086 pituitary adenoma ;; 431086 (hand|feet|ring|shoe)
+? 3 | Anfälle mit Kopfschmerz, Schwitzen, Herzrasen, hohem Druck. Verdacht? | Phäochromozytom | Migräne mit Aura | Spannungskopfschmerz
+w Der Tumor schüttet Adrenalin aus.
+t Man misst freie Metanephrine im Blut oder Metanephrine im Urin. Danach sucht man den Tumor im CT oder MRT.¶Vor der Operation blockiert man Alpha- und Betarezeptoren, damit der Blutdruck nicht entgleist.
+d { p: ['Kopfschmerz', 'Schwitzen', 'Herzrasen'], h: 0, t: 'Trias' }
+s 589700
+! 589700 metanephrines ;; 589700 headaches, sweating ;; 589700 hypertensive crises
+? 3 | Hoher Blutdruck, Kalium niedrig, Renin niedrig. Was steckt dahinter? | Zu viel Aldosteron | Zu wenig Cortisol | Zu viel Calcitonin
+w Das heißt Conn-Syndrom.
+t Aldosteron hält Natrium fest und schickt Kalium in den Urin. Weil der Druck hoch ist, schaltet die Niere Renin ab.¶Oft ist das Kalium aber normal. Sitzt ein Adenom auf einer Seite, kann man es entfernen.
+d { s: ['Aldosteron hoch', 'Natrium bleibt', 'Renin tief'], h: 0 }
+s 539779
+! 539779 renin ;; 539779 hypokalemia ;; 539779 unilateral&adrenalectomy ;; 539779 normokal|normal potassium|only|percent|%
+? 3 | Verdacht auf Cushing-Syndrom. Welcher Test passt? | Dexamethason-Hemmtest | Belastungs-EKG | Glukosetrinktest
+w Gesunde senken danach ihr Cortisol.
+t Man nimmt abends 1 mg Dexamethason. Am Morgen sollte das Cortisol tief sein. Bleibt es hoch, macht der Körper unkontrolliert Cortisol.¶Auch Cortisol um Mitternacht im Speichel oder im 24-Stunden-Urin hilft.
+d { l: [['abends', 'Dexamethason'], ['morgens', 'Cortisol', 1]] }
+s 470218
+! 470218 dexamethasone&(1.?mg|overnight|low-dose) ;; 470218 salivary ;; 470218 24-hour|urinary
+? 4 | Addison-Patient erbricht, Blutdruck 70/40. Was gibst du sofort? | Hydrocortison und Kochsalz | Insulin und Glukose | Nur ein Antiemetikum
+w Das ist eine Addison-Krise.
+t Bei Fieber, Erbrechen oder Operation braucht der Körper mehr Cortisol. Fehlt es, bricht der Kreislauf zusammen.¶Man gibt 100 mg Hydrocortison in die Vene und viel Flüssigkeit. Betroffene tragen einen Notfallausweis.
+d { b: [['Hydrocortison', 100, '100 mg']] }
+s 499968 568775
+! 499968 100 mg ;; 499968 saline|fluid ;; 499968 (vomit|gastroenter|infection) ;; 499968 bracelet|card|identification
+? 4 | 8 Liter Urin am Tag, wasserklar, ständig Durst, Zucker normal? | Diabetes insipidus | Diabetes mellitus | Harnwegsinfekt
+w Es fehlt ADH, oder die Niere hört nicht darauf.
+t ADH holt Wasser aus dem Urin zurück. Im zentralen Typ hilft Desmopressin. Im renalen Typ reagiert die Niere nicht, zum Beispiel nach langer Lithiumeinnahme.¶Seit Kurzem heißen sie AVP-Mangel und AVP-Resistenz.
+d { z: [['zentral', 'ADH fehlt', 1], ['renal', 'Niere taub']] }
+s 470458
+! 470458 AVP-D ;; 470458 AVP-R&lithium ;; 470458 desmopressin ;; 470458 (3|liters|L\/)
+? 5 | Cushing: ACTH hoch, viel Dexamethason bremst nicht. Woher kommt es? | Ektope ACTH-Quelle | Nebennierenadenom | Kortisontabletten
+w Oft ist es ein Lungentumor.
+t Ein Hypophysentumor lässt sich mit sehr viel Dexamethason meist noch etwas bremsen. Ein Tumor außerhalb kümmert sich nicht darum.¶Bei einem Tumor der Nebenniere selbst wäre ACTH niedrig.
+d { p: ['Hypophyse', 'Lunge', 'Nebenniere'], h: 1 }
+s 470218
+! 470218 high-dose&dexa ;; 470218 ectopic ;; 470218 (lung|small cell|bronch) ;; 470218 ACTH-independent
+F Cortisol hat einen Tagesplan | Morgens ist es am höchsten, um Mitternacht am tiefsten.
+t Darum misst man es morgens, wenn man einen Mangel sucht, und nachts, wenn man zu viel vermutet.¶Gegen Ende des Schlafs steigt es an und hilft beim Wachwerden.
+s 538239
+! 538239 (morning|circadian|diurnal|midnight)
+## kalzium | Kalzium & Knochen
+? 1 | Kalzium zu hoch: Was sind die zwei häufigsten Ursachen? | Nebenschilddrüse und Krebs | Milch, Käse und Joghurt | Sport und Sonne
+w Sie erklären etwa 90 von 100 Fällen.
+t Das Parathormon im Blut trennt beide. Kommt das Kalzium von der Nebenschilddrüse, ist es nicht niedrig.¶Zeichen sind Durst, viel Urin, Verstopfung und Verwirrtheit.
+d { b: [['beide zusammen', 90, '90 %']] }
+s 430714
+! 430714 About 90% ;; 430714 constipation ;; 430714 polyuria ;; 430714 confusion|letharg
+? 1 | Osteoporose: Was ist mit dem Knochen los? | Er wird dünn und bricht leicht | Er wird zu hart und dick | Er wird zu Knorpel
+w Oft merkt man es erst beim ersten Bruch.
+t Der Körper baut Knochen ständig ab und auf. Überwiegt der Abbau, wird das Gerüst dünn. Nach den Wechseljahren fehlt Östrogen, das den Knochen schützt.¶Typische Brüche sind Wirbel, Hüfte und Handgelenk.
+d { p: ['Wirbel', 'Hüfte', 'Handgelenk'], h: 0, t: 'typische Brüche' }
+s 441901 538531
+! 441901 (vertebra|hip|wrist) ;; 441901 estrogen ;; 538531 silent disease
+? 2 | Kalzium hoch, Phosphat niedrig, Parathormon hoch. Was ist es? | Primärer Hyperparathyreoidismus | Schwerer Vitamin-D-Mangel | Knochenmetastasen
+w Meist ist ein einzelnes Adenom schuld.
+t Parathormon holt Kalzium aus dem Knochen und lässt die Niere Phosphat ausscheiden.¶Ist das Parathormon nicht schuld, sucht man nach Krebs und anderen Ursachen.
+d { p: ['Kalzium ↑', 'Phosphat ↓', 'PTH ↑'], h: 2 }
+s 441895 430714
+! 441895 single adenoma ;; 441895 phosph ;; 430714 key diagnostic step
+? 2 | Womit misst man die Knochendichte? | DXA | MRT | Szintigrafie
+w Der T-Wert ab −2,5 heißt Osteoporose.
+t Der T-Wert vergleicht mit gesunden jungen Erwachsenen. Gemessen wird an Hüfte und Wirbelsäule, mit Röntgenstrahlen in sehr kleiner Dosis.¶Der Z-Wert vergleicht dagegen mit Menschen im selben Alter.
+d { z: [['T bis −1', 'normal'], ['T ab −2,5', 'Osteoporose', 1]] }
+s 441901
+! 441901 T-score&2\.5 ;; 441901 dual.?energy|DEXA|DXA
+? 3 | Kribbeln um den Mund und Krämpfe nach Schilddrüsen-OP. Was fehlt? | Kalzium | Natrium | Eisen
+w Die Nebenschilddrüsen wurden verletzt.
+t Sie sitzen hinter der Schilddrüse. Fehlt ihr Hormon, fällt das Kalzium. Klopft man auf die Wange, zuckt das Gesicht. Das heißt Chvostek-Zeichen.¶Bei starken Beschwerden gibt man Kalzium in die Vene.
+d { s: ['PTH fehlt', 'Kalzium tief', 'Krämpfe'], h: 1 }
+s 430912
+! 430912 chvostek ;; 430912 surg ;; 430912 perioral|paresthes|tetany ;; 430912 calcium gluconate|intravenous
+? 3 | Kalzium sehr hoch, Patient verwirrt. Was gibst du zuerst? | Viel Kochsalzlösung | Vitamin D | Kalziumtabletten
+w Fast alle sind stark ausgetrocknet.
+t Hohes Kalzium lässt die Niere Wasser verlieren. Flüssigkeit hilft ihr, Kalzium loszuwerden.¶Dazu kommen Calcitonin, das schnell wirkt, und Bisphosphonate, die länger wirken.
+d { l: [['sofort', 'Infusion', 1], ['Stunden', 'Calcitonin'], ['Tage', 'Bisphosphonat']] }
+s 430714
+! 430714 (saline|hydration) ;; 430714 calcitonin ;; 430714 bisphosphonate
+? 4 | Wirbelbruch ohne Sturz mit 70. Was tut man neben Kalzium und Vitamin D? | Bisphosphonat geben | Nur Bettruhe | Kortison geben
+w Es bremst die Zellen, die Knochen abbauen.
+t Schon der Bruch ohne richtigen Unfall reicht für die Diagnose Osteoporose.¶Die Tablette nimmt man nüchtern mit viel Wasser und bleibt 30 Minuten aufrecht. Sonst reizt sie die Speiseröhre.
+d { s: ['Bruch', 'Osteoporose', 'Bisphosphonat'], h: 2 }
+s 441901 470248
+! 441901 fragility ;; 441901 bisphosphonate ;; 470248 (upright|30 minutes) ;; 470248 osteoclast
+? 5 | Kalzium hoch, PTH leicht hoch, kaum Kalzium im Urin. Was ist es? | Familiäre Form (FHH) | Nebenschilddrüsenkrebs | Milch-Alkali-Syndrom
+w Man operiert dann nicht.
+t Der Kalziumsensor ist von Geburt an etwas unempfindlich. Der Körper hält das zu hohe Kalzium für normal. FHH heißt familiäre hypokalziurische Hyperkalzämie.¶Beschwerden gibt es meist keine. Eltern oder Geschwister haben oft dieselben Werte.
+d { s: ['Sensor träge', 'Kalzium hoch', 'wenig im Urin'], h: 2 }
+s 459190
+! 459190 calcium-sensing ;; 459190 (asymptomatic|benign) ;; 459190 (surgery|parathyroidectomy) ;; 459190 urin
+F Oft ein Zufallsfund | Zu viel Parathormon macht oft keine Beschwerden. Später drohen Nierensteine und dünne Knochen.
+t Man merkt es an einem hohen Kalzium im Blut.¶Meist ist nur eine der Nebenschilddrüsen vergrößert. Entfernt man sie, gibt es weniger Nierensteine.
+s 441895
+! 441895 many patients are asymptomatic ;; 441895 recurrence of kidney stones
+## blutkrebs | Blutkrebs
+? 1 | Leukämie: Was vermehrt sich unkontrolliert? | Weiße Blutzellen | Rote Blutzellen | Blutplättchen
+w Sie verdrängen im Knochenmark die gesunden Zellen.
+t Dann fehlen rote Blutzellen, Plättchen und gesunde Abwehrzellen. Man wird blass, blutet leicht und bekommt Infekte.¶Akute Leukämien entwickeln sich in Tagen bis Wochen, chronische viel langsamer.
+d { p: ['blass', 'Blutungen', 'Infekte'], h: 0 }
+s 507875 470433
+! 507875 recurrent infections, anemia ;; 507875 days to weeks ;; 470433 observed
+? 1 | Nachtschweiß, Fieber und Gewichtsverlust: Wie heißt das Trio? | B-Symptomatik | A-Symptomatik | Virchow-Trias
+w Es kommt oft bei Lymphomen vor.
+t Gemeint sind hohes Fieber, Nachtschweiß, der alles durchnässt, und deutlicher Gewichtsverlust ohne Grund.¶Ärzte fragen danach, weil es zeigt, wie aktiv die Krankheit ist.
+d { p: ['Fieber', 'Nachtschweiß', 'Gewicht sinkt'], h: 1 }
+s 499969
+! 499969 drenching night sweats
+? 2 | Schmerzloser Knoten am Hals mit 22, Reed-Sternberg-Zellen. Was ist es? | Hodgkin-Lymphom | Multiples Myelom | Halszyste
+w Es ist sehr gut heilbar, etwa 80 % werden gesund.
+t Reed-Sternberg-Zellen sind riesig und haben mindestens zwei Kerne. Mit ihren großen Kernkörperchen fallen sie sofort auf.¶Zur Diagnose entfernt man am besten einen ganzen Lymphknoten.
+d { b: [['geheilt', 80, 'etwa 80 %']] }
+s 499969
+! 499969 80% ;; 499969 at least 2 nucleoli ;; 499969 excision
+? 2 | Philadelphia-Chromosom: Zu welcher Leukämie gehört es? | CML | CLL | AML mit Auerstäbchen
+w Es verschmilzt BCR mit ABL1.
+t Zwei Chromosomen, 9 und 22, haben Stücke getauscht. Das neue Eiweiß ist ein Schalter, der immer an ist.¶Tyrosinkinasehemmer wie Imatinib schalten ihn ab.
+d { s: ['9 und 22 tauschen', 'BCR-ABL1', 'Dauer-An'], h: 1 }
+s 531459
+! 531459 t\(9;22\)|chromosomes? 9 ;; 531459 imatinib ;; 531459 tyrosine kinase
+? 3 | Rückenschmerz, Blutarmut, Kalzium und Kreatinin hoch, 68 Jahre? | Multiples Myelom | Osteoporose | Arthrose
+w Krebs der Plasmazellen im Knochenmark.
+t Plasmazellen machen Antikörper. Hier macht ein Klon Unmengen vom selben, das M-Protein. Die Zellen lösen Knochen auf und schaden der Niere.¶Man merkt sich CRAB: Kalzium, Niere, Anämie, Knochen.
+d { p: ['Kalzium', 'Niere', 'Anämie', 'Knochen'], h: 0, t: 'CRAB' }
+s 534764
+! 534764 CRAB ;; 534764 lytic ;; 534764 (monoclonal|M.protein) ;; 534764 renal
+? 3 | Mann, 70, fühlt sich gut, sehr viele Lymphozyten. Was ist es wohl? | CLL | AML | Hodgkin-Lymphom
+w Oft beobachtet man erst einmal nur.
+t CLL heißt chronische lymphatische Leukämie. Reife B-Zellen sammeln sich an. Im Ausstrich sieht man oft zerdrückte Zellen, die Gumprecht-Schatten.¶Man behandelt erst, wenn Beschwerden kommen oder die Blutwerte schlechter werden.
+d { s: ['Zufallsfund', 'beobachten', 'bei Beschwerden Therapie'], h: 1 }
+s 470433
+! 470433 B.cell ;; 470433 smudge ;; 470433 asymptomatic|watch|observ
+? 3 | Juckreiz nach dem Duschen, rotes Gesicht, Hämatokrit 58 %. Verdacht? | Polycythaemia vera | Eisenmangel | Duschgel-Allergie
+w Fast immer ist das Gen JAK2 verändert.
+t Das Knochenmark macht zu viele rote Blutzellen, das Blut wird dick. Es drohen Thrombosen und Schlaganfall.¶Man lässt Blut ab, bis der Hämatokrit unter 45 % liegt, und gibt niedrig dosiertes ASS.
+d { b: [['jetzt', 58, '58 %'], ['Ziel', 45, 'unter 45 %']] }
+s 557660
+! 557660 less than 45% ;; 557660 Aquagenic ;; 557660 aspirin ;; 557660 thrombo ;; 557660 JAK2
+? 4 | Auerstäbchen und starke Blutungen. Was gibst du sofort? | ATRA | Vitamin K | Eisen
+w Es ist wohl eine Promyelozytenleukämie.
+t Diese Form der AML bringt die Gerinnung durcheinander, und Menschen verbluten früh. ATRA ist mit Vitamin A verwandt und lässt die Zellen ausreifen.¶Man wartet damit nicht auf den Gentest. Zusammen mit Arsentrioxid heilt sie oft.
+d { s: ['unreife Zellen', 'ATRA', 'reifen aus'], h: 1 }
+s 459352 507875
+! 459352 even before cytogenetic ;; 459352 rapidly fatal ;; 459352 arsenic ;; 459352 Auer
+? 5 | M-Protein 18 g/l, 5 % Plasmazellen, keine Beschwerden. Was ist es? | MGUS | Myelom | Amyloidose
+w Etwa 1 von 100 wird pro Jahr zum Myelom.
+t MGUS heißt monoklonale Gammopathie unbestimmter Signifikanz. Das Eiweiß ist da, aber es richtet keinen Schaden an.¶Man behandelt nicht, sondern kontrolliert Blut und Urin.
+d { b: [['pro Jahr zum Myelom', 1, '1 %']] }
+s 507880 534764
+! 507880 1% ;; 507880 (30 g|3 g) ;; 507880 10%
+F Schmerz beim Anstoßen | Bei Hodgkin-Lymphom können die Lymphknoten nach einem Glas Alkohol wehtun.
+t Sonst tun die Knoten meistens nicht weh. Sie sitzen oft oberhalb des Zwerchfells, zum Beispiel am Hals.¶Weil die Krankheit so gut heilbar ist, lohnt frühes Nachschauen.
+s 499969
+! 499969 alcohol consumption ;; 499969 supra-diaphragmatic
+## gerinnung | Blutung & Gerinnung
+? 1 | Welche Zellen stopfen als Erstes ein Loch im Gefäß? | Blutplättchen | Rote Blutzellen | Lymphozyten
+w Danach festigt Fibrin den Pfropf.
+t Die Plättchen kleben an der Wunde und aneinander. Dabei hilft der Von-Willebrand-Faktor.¶Dann laufen die Gerinnungsfaktoren an und spinnen ein Netz aus Fibrin.
+d { s: ['Plättchen kleben', 'Fibrin-Netz', 'Loch zu'], h: 0 }
+s 545263
+! 545263 platelet&(plug|adhe) ;; 545263 fibrin ;; 545263 willebrand
+? 1 | Hämophilie A: Was fehlt im Blut? | Faktor VIII | Faktor XII | Vitamin K
+w Bei Hämophilie B fehlt Faktor IX.
+t Das Gen liegt auf dem X-Chromosom. Darum sind fast nur Männer schwer betroffen.¶Ohne Behandlung blutet es vor allem in Gelenke und Muskeln.
+d { z: [['Hämophilie A', 'Faktor VIII', 1], ['Hämophilie B', 'Faktor IX']] }
+s 551607
+! 551607 factor IX ;; 551607 X-linked|X chromosome ;; 551607 joint
+? 2 | Punktförmige Blutungen und Nasenbluten. Was ist eher gestört? | Die Blutplättchen | Die Gerinnungsfaktoren | Die roten Blutzellen
+w Kaputte Faktoren machen eher Gelenkblutungen.
+t Plättchen dichten kleine Lecks in Haut und Schleimhaut ab. Fehlen sie, sieht man winzige rote Punkte, die Petechien.¶Fehlen Faktoren, blutet es tief und oft verzögert.
+d { z: [['Plättchen', 'Haut, Nase', 1], ['Faktoren', 'Gelenk, Muskel']] }
+s 562282 551607
+! 562282 petechia ;; 562282 (epistaxis|mucos) ;; 551607 joint&(bleed|muscle)
+? 2 | Was ist die häufigste vererbte Blutungsneigung? | Von-Willebrand-Syndrom | Hämophilie A | Faktor-V-Leiden
+w Typisch sind starke Regelblutungen und Nasenbluten.
+t Dem Klebstoff für die Plättchen fehlt es an Menge oder Qualität. Er schützt auch Faktor VIII.¶Bei milden Formen hilft oft Desmopressin, weil es gespeicherten Faktor freisetzt.
+d { s: ['vWF fehlt', 'Plättchen kleben schlecht', 'Schleimhaut blutet'], h: 0 }
+s 459222
+! 459222 most common ;; 459222 (menorrhagia|heavy menstrual|epistaxis) ;; 459222 desmopressin ;; 459222 factor VIII
+? 3 | Nur die Plättchen sind niedrig, sonst alles normal. Woran denken? | Immunthrombozytopenie | Akute Leukämie | Hämophilie A
+w Antikörper markieren die eigenen Plättchen.
+t Die Milz frisst sie dann auf. Es gibt keinen beweisenden Test. Man schließt andere Ursachen aus.¶Bei Blutungen oder sehr niedrigen Werten beginnt man mit Kortison.
+d { s: ['Antikörper', 'Milz', 'wenig Plättchen'], h: 0 }
+s 562282
+! 562282 isolated ;; 562282 exclusion ;; 562282 first-line ;; 562282 spleen|splenic
+? 3 | Sepsis, Blutung aus allen Stichstellen, Fibrinogen tief. Was ist das? | DIC | Hämophilie A | Skorbut
+w Gerinnung überall, bis nichts mehr übrig ist.
+t DIC heißt disseminierte intravasale Gerinnung. Winzige Gerinnsel verbrauchen Plättchen und Faktoren. D‑Dimer steigt stark.¶Entscheidend ist, die Ursache zu behandeln. Bei Blutung ersetzt man, was fehlt.
+d { s: ['Sepsis', 'Gerinnsel überall', 'alles verbraucht'], h: 2 }
+s 441834
+! 441834 underlying disorder ;; 441834 D-dimer ;; 441834 sepsis&most common ;; 441834 consum
+? 4 | Wenig Plättchen, Blutarmut, zerrissene Blutzellen, verwirrt. Was hilft? | Plasmaaustausch | Plättchenkonzentrat | Abwarten
+w Es ist wohl eine TTP, ein Notfall.
+t Das Enzym ADAMTS13 fehlt. Es schneidet sonst den Von-Willebrand-Faktor klein. Zu lange Ketten fangen Plättchen und verstopfen kleine Gefäße.¶Dazu gibt man Kortison. Plättchen gibt man möglichst nicht.
+d { s: ['ADAMTS13 fehlt', 'Gerinnsel', 'Zellen reißen'], h: 0 }
+s 430721
+! 430721 ADAMTS13&(cleav|enzyme) ;; 430721 plasma exchange ;; 430721 platelet transfusion ;; 430721 steroid
+? 4 | aPTT verlängert, normalisiert sich nach Mischung mit Normalplasma? | Ein Faktor fehlt | Ein Hemmkörper stört | Zu viele Plättchen
+w Gesundes Plasma liefert das Fehlende nach.
+t Bleibt die Zeit lang, hemmt ein Antikörper die Gerinnung.¶Danach misst man einzelne Faktoren, vor allem VIII und IX.
+d { z: [['wird normal', 'Faktor fehlt', 1], ['bleibt lang', 'Hemmkörper']] }
+s 551607
+! 551607 mixing
+? 5 | Heparin seit Tag 7, Plättchen halbiert, neue Thrombose. Was tun? | Heparin stoppen, Argatroban geben | Heparin weitergeben, Dosis erhöhen | Plättchen geben
+w Das heißt HIT, eine Reaktion auf Heparin.
+t Antikörper gegen Heparin und Plättchenfaktor 4 schalten die Plättchen an. Darum gerinnt das Blut, obwohl Plättchen fehlen.¶Heparin stoppen allein reicht nicht. Man braucht einen anderen Gerinnungshemmer.
+d { l: [['Tag 0', 'Heparin'], ['Tag 5–10', 'HIT', 1], ['sofort', 'umstellen']] }
+s 482330
+! 482330 platelet factor 4 ;; 482330 argatroban ;; 482330 (5|five) (to|and) (10|14) ;; 482330 50%
+F Königliche Krankheit | Hämophilie heißt auch Krankheit der Könige. Königin Victoria gab sie an Nachkommen weiter.
+t Das Gen liegt auf dem X-Chromosom. Darum erkranken vor allem Söhne.¶Heute stellt man die fehlenden Faktoren im Labor her.
+s 551607
+! 551607 victoria ;; 551607 recombinant ;; 551607 more in males
+## gefaesse | Gefäße & Herzbeutel
+? 1 | Wadenschmerz beim Gehen, weg beim Stehenbleiben. Woran denkst du? | Verengte Beinarterien | Muskelkater | Zu wenig Magnesium
+w Im Volksmund: Schaufensterkrankheit.
+t Beim Gehen brauchen die Muskeln mehr Blut, als durch die enge Arterie passt. In Ruhe reicht es wieder. Das heißt pAVK.¶Rauchen ist der stärkste Risikofaktor, den man ändern kann.
+d { s: ['enge Arterie', 'Muskel hungert', 'Pause hilft'], h: 0 }
+s 430745
+! 430745 intermittent claudication ;; 430745 strongest modifiable
+? 1 | Womit prüft man eine pAVK schnell und ohne Nadel? | Knöchel-Arm-Index | Blutzucker | Lungenröntgen
+w Ein Wert unter 0,9 ist auffällig.
+t Man misst den Blutdruck am Knöchel und teilt ihn durch den am Arm. Beide sollten etwa gleich sein.¶Bei Diabetes sind die Arterien oft verkalkt. Dann wird der Wert falsch hoch.
+d { z: [['1,0', 'normal'], ['unter 0,9', 'pAVK', 1]] }
+s 430745
+! 430745 0\.9 ;; 430745 (noncompress|calcif)
+? 2 | Was gehört bei pAVK immer zur Behandlung? | Rauchstopp, Gehtraining, Statin | Bettruhe und Hochlagern | Kompression und Wärme
+w Gehtraining verbessert die Durchblutung.
+t Wer pAVK hat, hat auch ein höheres Risiko für Herzinfarkt und Schlaganfall.¶Darum behandelt man alle Gefäße: Blutfette, Blutdruck, Zucker und dazu ein Plättchenhemmer.
+d { p: ['Rauchstopp', 'Gehen', 'Statin', 'ASS oder Clopidogrel'], h: 1 }
+s 430745
+! 430745 structured walking ;; 430745 statin ;; 430745 clopidogrel ;; 430745 (myocardial|cardiovascular)&(death|mortality|risk)
+? 2 | Bauchaorta beim Mann erweitert: Ab welcher Größe operiert man? | 5,5 cm | 2,5 cm | 9 cm
+w Bei Frauen etwas früher, ab etwa 5 cm.
+t Unter 3 cm ist das Risiko klein. Je größer der Sack, desto eher reißt er. Dann stirbt mehr als die Hälfte.¶Kleinere kontrolliert man mit Ultraschall.
+d { b: [['unauffällig', 30, 'unter 3 cm'], ['Eingriff', 55, '5,5 cm']] }
+s 470237
+! 470237 5\.5 cm ;; 470237 <3 cm ;; 470237 exceed 50%
+? 3 | Plötzlicher Riss-Schmerz im Rücken, Blutdruck an beiden Armen ungleich? | Aortendissektion | Hexenschuss | Nierenkolik
+w Die innerste Wandschicht ist eingerissen.
+t Blut wühlt sich zwischen die Schichten und kann Äste abdrücken. Das CT mit Kontrastmittel zeigt es schnell.¶Man senkt sofort Puls und Blutdruck, zuerst mit einem Betablocker.
+d { s: ['Riss innen', 'Blut in der Wand', 'Äste zu'], h: 1 }
+s 441963
+! 441963 intima ;; 441963 between arms ;; 441963 beta.?blocker ;; 441963 CT angio|computed tomograph
+? 3 | Aortendissektion: Welche muss sofort operiert werden? | Typ A, aufsteigende Aorta | Typ B, absteigende Aorta | Beide immer
+w Sonst droht Blut im Herzbeutel.
+t Typ A betrifft die aufsteigende Aorta direkt am Herzen. Typ B beginnt erst dahinter und wird oft mit Medikamenten behandelt.¶So teilt Stanford ein.
+d { z: [['Typ A', 'Operation', 1], ['Typ B', 'meist Medikamente']] }
+s 441963
+! 441963 type A&(surg|emergen) ;; 441963 type B&medical ;; 441963 tamponade
+? 3 | Brustschmerz, besser beim Vorbeugen, ST-Hebung fast überall. Was ist es? | Perikarditis | Herzinfarkt | Lungenembolie
+w Der Herzbeutel ist entzündet, oft durch Viren.
+t Beim Infarkt sind nur die Ableitungen eines Gefäßes betroffen. Hier sind es fast alle, und PR ist gesenkt.¶Man gibt NSAR und für etwa drei Monate Colchicin. Das verhindert Rückfälle.
+d { z: [['Perikarditis', 'ST überall', 1], ['Infarkt', 'ein Gebiet']] }
+s 431080
+! 431080 widespread ST ;; 431080 (leaning|sitting) ;; 431080 colchicine&(3|three) ;; 431080 viral
+? 4 | Halsvenen voll, Herztöne leise, Blutdruck fällt. Was hilft? | Herzbeutel punktieren | Wassertablette geben | Beine tief lagern
+w Das heißt Herzbeuteltamponade.
+t Flüssigkeit im Herzbeutel drückt von außen, das Herz kann sich nicht mehr füllen. Die drei Zeichen heißen Beck-Trias.¶Entwässern macht es schlimmer, weil dann noch weniger Blut ankommt.
+d { p: ['Halsvenen voll', 'Töne leise', 'Druck tief'], h: 0, t: 'Beck-Trias' }
+s 431090
+! 431090 Beck triad ;; 431090 pericardiocentesis ;; 431090 (diuretic|preload)
+? 4 | Bein plötzlich kalt, blass, pulslos. Was ist passiert? | Arterie plötzlich zu | Tiefe Venenthrombose | Eingeklemmter Nerv
+w Es ist ein Notfall, das Bein braucht sofort Blut.
+t Oft hat ein Gerinnsel aus dem Herzen die Arterie verstopft, zum Beispiel bei Vorhofflimmern.¶Man gibt Heparin und holt sofort die Gefäßchirurgie. Kribbeln und Lähmung sind schlechte Zeichen.
+d { p: ['Schmerz', 'blass', 'pulslos', 'taub', 'gelähmt'], h: 2 }
+s 441851
+! 441851 6 Ps ;; 441851 emergent vascular ;; 441851 heparin ;; 441851 (atrial fibrillation|embol) ;; 441851 paralysis
+? 5 | Aortenwurzel weit, sehr groß, lange Finger, Linse verrutscht. Welches Gen? | Fibrillin-1 | Kollagen 1 | Dystrophin
+w Das heißt Marfan-Syndrom.
+t Fibrillin gehört zum elastischen Gerüst von Aorta, Augen und Gelenken. Fehlt es, leiert die Aorta aus und kann reißen.¶Man kontrolliert sie regelmäßig und bremst mit Betablocker oder Sartan.
+d { s: ['Fibrillin-1', 'Gerüst schwach', 'Aorta weit'], h: 0 }
+s 537339
+! 537339 FBN1|fibrillin ;; 537339 lens|ectopia ;; 537339 beta.?blocker|losartan
+F Puls, der verschwindet | Bei Herzbeuteltamponade wird der Puls beim Einatmen schwächer. Das heißt Pulsus paradoxus.
+t Beim Einatmen füllt sich die rechte Kammer. Im engen Beutel drückt sie auf die linke, und weniger Blut kommt heraus.¶Der obere Blutdruck fällt dann um mehr als 10 mmHg.
+s 431090
+! 431090 pulsus paradoxus ;; 431090 10 mm
