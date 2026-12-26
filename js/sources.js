@@ -108,6 +108,9 @@ export const SOURCES = {
   uAna: { k: 'AAAAI/ACAAI 2023', t: 'Anaphylaxis Practice Parameter (Zusammenfassung AAFP)', u: 'https://www.aafp.org/afp/2024/1100/practice-guidelines-anaphylaxis' },
   uAsb: { k: 'USPSTF 2019', t: 'USPSTF: Asymptomatic Bacteriuria in Adults, Screening', u: 'https://uspstf.ahrq.gov/uspstf/recommendation/asymptomatic-bacteriuria-in-adults-screening' },
   uUti: { k: 'IDSA 2011', t: 'IDSA-Empfehlung, zitiert in BMC Proceedings 2025', u: PMC + 'PMC12224355' },
+  bMeta: { k: 'BfArM Rote-Hand-Brief 2024', t: 'BfArM: Rote-Hand-Brief zu metamizolhaltigen Arzneimitteln (Agranulozytose), 09.12.2024', u: 'https://www.bfarm.de/SharedDocs/Risikoinformationen/Pharmakovigilanz/DE/RHB/2024/rhb-metamizol.html' },
+  bDeno: { k: 'Übersicht 2021', t: 'Denosumab Discontinuation and the Rebound Phenomenon: A Narrative Review, 2021', u: PMC + 'PMC7796169' },
+  bLipo: { k: 'Studie 2020', t: 'Insulin-Induced Skin Lipohypertrophy in Type 2 Diabetes, 2020', u: PMC + 'PMC7435140' },
   bNdi: { k: 'Übersicht 2024', t: 'Übersichtsarbeit zum Diabetes insipidus, 2024', u: PMC + 'PMC11750692' },
 };
 Object.assign(SOURCES, QUELLEN_NEU);

@@ -1,0 +1,851 @@
+@ pharma
+## schmerzmittel | Schmerz- und Fiebermittel
+? 1 | Ibuprofen, Diclofenac, Naproxen: Welches Enzym hemmen sie? | Cyclooxygenase (COX) | Lipase | Xanthinoxidase
+w So entstehen weniger Prostaglandine.
+t Prostaglandine sind Botenstoffe, die der Körper aus Arachidonsäure baut, einer Fettsäure in der Zellmembran. Sie erweitern Gefäße, machen empfindlicher für Schmerz und stellen im Gehirn die Temperatur höher.¶Die Cyclooxygenase, kurz COX, macht den ersten Schritt. Mittel, die sie hemmen, heißen NSAR: nichtsteroidale Antirheumatika. Sie lindern Schmerz, Fieber und Entzündung.
+d { s: ['Arachidonsäure', 'COX', 'Prostaglandine'], h: 1 }
+s 547742
+! 547742 arachidonic acid ;; 547742 vasodilation&temperature ;; 547742 inflammation|anti-inflamm
+? 1 | Welches Organ ist bei zu viel Paracetamol zuerst in Gefahr? | Leber | Lunge | Milz
+w Überdosierung kann ein Leberversagen auslösen.
+t Erwachsene sollen höchstens 4 g am Tag nehmen. Bei Leberkrankheit oder viel Alkohol gilt eine deutlich kleinere Grenze.¶Tückisch: Am ersten Tag nach einer Überdosis fühlen sich viele noch recht wohl. Der Leberschaden zeigt sich erst später im Blut. Deshalb wartet man nicht auf Beschwerden.
+d { p: ['Leber', 'max. 4 g am Tag'], h: 0 }
+s 482369 441917
+! 482369 4000 mg ;; 482369 alcohol&reduce ;; 441917 asymptomatic|no symptoms|normal, but
+? 2 | Paracetamol senkt Fieber. Was kann es kaum? | Entzündung hemmen | Schmerzen lindern | Ins Gehirn gelangen
+w Es wirkt vor allem im Gehirn, kaum im Gewebe.
+t NSAR hemmen die Cyclooxygenase überall im Körper, also auch im entzündeten Gelenk. Paracetamol scheint sie nur im zentralen Nervensystem zu bremsen. Ganz geklärt ist der Weg nicht.¶Darum hilft es gegen Schmerz und Fieber, aber ein geschwollenes Gelenk beeindruckt es wenig.
+d { z: [['Paracetamol', 'Schmerz, Fieber', 1], ['NSAR', 'auch Entzündung']] }
+s 482369
+! 482369 peripheral ;; 482369 central nervous
+? 2 | Warum können NSAR ein Magengeschwür auslösen? | Der Schleimhautschutz fehlt | Sie ätzen wie Säure | Sie lähmen den Magen
+w COX-1 hält normalerweise die Schleimhaut gesund.
+t Es gibt zwei wichtige Formen des Enzyms. COX-1 ist immer da und schützt Magen, Niere und Blutplättchen. COX-2 wird vor allem bei Entzündung gebildet.¶Die meisten NSAR hemmen beide. Dann fehlen im Magen schützende Prostaglandine, und die Säure greift die Wand an. Wer schon einmal ein Geschwür hatte, ist besonders gefährdet.
+d { z: [['COX-1', 'schützt Magen', 1], ['COX-2', 'Entzündung']] }
+s 547742
+! 547742 COX-1&mucosa ;; 547742 prior history of peptic ;; 542299 COX-2&inflammat
+? 2 | Was ist das Besondere an Celecoxib? | Hemmt vor allem COX-2 | Wirkt am Opioidrezeptor | Hemmt nur COX-1
+w Der Magen wird eher geschont, das Risiko fürs Herz bleibt.
+t Mittel, die gezielt COX-2 hemmen, heißen Coxibe. COX-1 bleibt weitgehend aktiv, deshalb gibt es weniger Probleme mit dem Magen. Ausgeschlossen sind Blutungen aber nicht.¶Auch unter Celecoxib steigt das Risiko für Herzinfarkt und Schlaganfall. Man nimmt es so niedrig und so kurz wie möglich.
+d { z: [['COX-1', 'kaum gehemmt'], ['COX-2', 'gehemmt', 1]] }
+s 535359 547742
+! 535359 selective ;; 535359 heart attacks and strokes ;; 535359 lowest effective dose ;; 547742 lower-risk alternative
+? 3 | Metamizol, dann Fieber und Halsweh. Was prüfst du sofort? | Das Blutbild | Den Harnstoff | Das Kalium
+w Dahinter kann eine Agranulozytose stecken.
+t Bei der Agranulozytose fehlen fast alle neutrophilen Granulozyten, das sind weiße Blutzellen gegen Bakterien. Ohne sie wird ein Infekt schnell lebensgefährlich.¶Warnzeichen sind Fieber, Schüttelfrost, Halsschmerzen und wunde Schleimhäute. Dann Metamizol sofort absetzen und ein Blutbild mit Differenzialblutbild machen. Die Nebenwirkung ist sehr selten, sie trifft bis zu 1 von 10.000 Behandelten.
+d { s: ['Metamizol', 'Granulozyten weg', 'Infekt'], h: 1 }
+s bMeta
+? 3 | Welches Gegenmittel gibt man bei Paracetamol-Vergiftung? | Acetylcystein | Naloxon | Atropin
+w Es füllt den Schutzstoff Glutathion wieder auf.
+t Ein kleiner Teil des Paracetamols wird in der Leber zu NAPQI, einem giftigen Zwischenprodukt. Glutathion fängt es ab. Bei einer Überdosis ist das Glutathion aufgebraucht, und NAPQI zerstört Leberzellen.¶Acetylcystein liefert den Baustein für neues Glutathion. In den ersten 8 Stunden schützt es die Leber sehr zuverlässig.
+d { s: ['NAPQI', 'Glutathion', 'harmlos'], h: 1 }
+s 441917 537183
+! 441917 within 8 hours ;; 482369 NAPQI is neutralized ;; 537183 cysteine&glutathione
+? 3 | NSAR in der Spätschwangerschaft: Was kann sich beim Kind schließen? | Ductus arteriosus | Foramen magnum | Leistenkanal
+w Prostaglandine halten dieses Gefäß offen.
+t Der Ductus arteriosus verbindet vor der Geburt die Lungenarterie mit der Aorta. So umgeht das Blut die Lunge, die noch nicht atmet. Prostaglandin E2 hält ihn offen.¶Im letzten Schwangerschaftsdrittel sind NSAR deshalb nicht erlaubt. Umgekehrt nutzt man Indometacin oder Ibuprofen bei Frühgeborenen, wenn sich der Gang nach der Geburt nicht schließt.
+d { s: ['weniger PGE2', 'Ductus wird eng'], h: 1 }
+s 547742 555936 542299
+! 547742 third trimester ;; 555936 ductus ;; 542299 ductus
+? 3 | Welches NSAR belastet Herz und Gefäße wohl am stärksten? | Diclofenac | Naproxen | Ibuprofen
+w Als Gel gelangt viel weniger davon in den Körper.
+t Für Diclofenac ist unter den NSAR der stärkste Anstieg von Herz-Kreislauf-Ereignissen beschrieben. Das Risiko wächst mit der Dosis und mit bestehenden Herzkrankheiten.¶Als Gel auf der Haut wird nur wenig aufgenommen. Deshalb sind solche Folgen dabei unwahrscheinlicher.
+d { p: ['Diclofenac', 'Dosis', 'Herzkrankheit'], h: 0, t: 'erhöht das Risiko' }
+s 547742 557879
+! 547742 diclofenac seems ;; 557879 less likely&topical ;; 557879 increasing doses
+? 4 | Warum können NSAR die Nierenleistung verschlechtern? | Zuführendes Gefäß wird enger | Harnleiter wird verlegt | Blase entleert sich nicht
+w Prostaglandine halten es normalerweise weit.
+t Jedes Nierenkörperchen hat ein zuführendes Gefäß, das Vas afferens. Prostaglandine halten es weit. Fehlen sie, kommt weniger Blut an, und die Niere filtert weniger.¶Besonders riskant ist das bei Flüssigkeitsmangel. NSAR halten außerdem Natrium und Wasser zurück und können so eine Herzschwäche entgleisen lassen.
+d { s: ['weniger Prostaglandin', 'Vas afferens eng', 'GFR sinkt'], h: 1 }
+s 547742 542299
+! 547742 afferent ;; 542299 dehydration ;; 547742 sodium and water retention
+? 4 | Täglich ASS fürs Herz und ab und zu Ibuprofen. Worauf achten? | ASS mindestens 2 h vorher | Beides zusammen schlucken | Ibuprofen immer zuerst
+w Ibuprofen kann ASS sonst den Platz am Enzym wegnehmen.
+t ASS schaltet die COX-1 der Blutplättchen dauerhaft aus und beugt so Gerinnseln vor. Sitzt schon Ibuprofen am Enzym, kommt ASS nicht mehr heran.¶Darum nimmt man normales, niedrig dosiertes ASS mindestens 2 Stunden vor Ibuprofen. Wer Ibuprofen regelmäßig braucht, sollte das ärztlich besprechen.
+d { l: [['0 h', 'ASS', 1], ['ab 2 h', 'Ibuprofen']] }
+s 542299 519032
+! 542299 2 hours before ;; 542299 interact|interf ;; 519032 irrevers
+? 5 | Paracetamol-Überdosis: Wann nimmst du den Spiegel ab? | Nach 4 Stunden | Sofort | Nach 24 Stunden
+w Erst dann passt er zum Nomogramm.
+t Das Rumack-Matthew-Nomogramm ist eine Kurve. Sie zeigt für jede Stunde nach der Einnahme, ab welchem Spiegel die Leber gefährdet ist. Vor Stunde 4 ist noch nicht alles aufgenommen.¶Sie gilt nur für eine einzelne Einnahme mit bekannter Uhrzeit. Liegt der Wert über der Linie, gibt man Acetylcystein.
+d { l: [['0 h', 'Einnahme'], ['4 h', 'Spiegel', 1], ['bis 8 h', 'Acetylcystein']] }
+s 441917 482369
+! 441917 4 hours after ;; 441917 nomogram ;; 482369 treatment line
+F 1 von 10.000 | So selten ist die Agranulozytose unter Metamizol höchstens. Fieber und Halsweh sind trotzdem ein Alarmzeichen.
+t Die Zahl steht in den deutschen Fachinformationen und bedeutet „sehr selten“. Weil sie jederzeit auftreten kann, auch kurz nach dem Ende der Behandlung, müssen alle die Warnzeichen kennen.¶Seit Ende 2024 empfiehlt man keine routinemäßigen Blutbildkontrollen mehr. Es gibt keinen Beleg, dass sie die Agranulozytose früh genug zeigen.
+s bMeta
+## gichtmittel | Gicht
+? 1 | Welcher Stoff bildet bei Gicht Kristalle im Gelenk? | Harnsäure | Milchsäure | Zitronensäure
+w Die Kristalle lösen eine heftige Entzündung aus.
+t Harnsäure bleibt übrig, wenn der Körper Purine abbaut, also Bausteine der Erbsubstanz. Ist zu viel davon im Blut, bildet sie Kristalle, die man Urat nennt.¶Weiße Blutzellen greifen die Kristalle an. Das Gelenk wird rot, heiß und sehr schmerzhaft. Man behandelt den Anfall und senkt auf Dauer die Harnsäure.
+d { s: ['Purine', 'Harnsäure', 'Kristalle'], h: 1 }
+s 555936 499942
+! 555936 urate crystals ;; 499942 purine ;; 499942 uric acid
+? 1 | Welches Mittel nimmt man auf Dauer, um Harnsäure zu senken? | Allopurinol | Ibuprofen | Prednisolon
+w Es bremst die Bildung der Harnsäure.
+t Allopurinol hemmt die Xanthinoxidase. Dieses Enzym macht die beiden letzten Schritte vom Purin zur Harnsäure.¶Gegen den Schmerz im akuten Anfall hilft es nicht. Dafür gibt es Entzündungshemmer. Allopurinol soll verhindern, dass überhaupt neue Kristalle entstehen.
+d { s: ['Hypoxanthin', 'Xanthin', 'Harnsäure'], h: 2, t: 'Allopurinol bremst beide Schritte' }
+s 499942
+! 499942 xanthine oxidase inhibitor ;; 499942 hypoxanthine
+? 2 | Akuter Gichtanfall: Welche drei Mittel kommen infrage? | NSAR, Colchicin, Kortison | Allopurinol, Insulin, ASS | Penicillin, Eisen, Zink
+w Alle drei bremsen die Entzündung.
+t Welches passt, hängt von den Begleitkrankheiten ab. NSAR sind bei schwacher Niere oder Magengeschwür ungünstig. Kortison kann den Zucker erhöhen. Colchicin macht oft Durchfall.¶Eine gut informierte Person nimmt das Mittel gleich bei den ersten Anzeichen.
+d { p: ['NSAR', 'Colchicin', 'Kortison'], h: 0 }
+s 431102 547742
+! 431102 first-line ;; 431102 first sign ;; 431102 diarrhea
+? 2 | Colchicin: Welche Nebenwirkung ist am häufigsten? | Durchfall | Verstopfung | Husten
+w Er kann auch ein Zeichen für zu viel Colchicin sein.
+t In Studien hatte etwa jede vierte Person Durchfall, dazu kamen Übelkeit und Erbrechen. Colchicin stammt aus der Herbstzeitlose, einer Giftpflanze.¶Der Abstand zwischen wirksamer und giftiger Menge ist klein. Darum hält man sich genau an die Höchstmenge.
+d { b: [['Durchfall', 23, '23 %'], ['Erbrechen', 17, '17 %']] }
+s 431102
+! 431102 23% ;; 431102 autumn crocus|colchicum ;; 431102 narrow
+? 3 | Woran greift Colchicin in den weißen Blutzellen an? | Mikrotubuli | Ribosomen | Zellkern
+w Ohne sie wandern Neutrophile schlechter ins Gelenk.
+t Mikrotubuli sind Röhrchen aus Tubulin, das Schienennetz der Zelle. Colchicin verhindert, dass sie sich zusammenbauen.¶Neutrophile, die ersten Fresszellen im entzündeten Gelenk, werden dadurch weniger aktiv und wandern schlechter ein. Colchicin hilft auch beim familiären Mittelmeerfieber.
+d { s: ['Tubulin blockiert', 'Neutrophile träge', 'Entzündung sinkt'], h: 0 }
+s 431102
+! 431102 tubulin ;; 431102 mediterranean
+? 3 | Neu Allopurinol, und trotzdem kommt ein Gichtanfall. Warum? | Alte Kristalle lösen sich | Die Dosis ist zu hoch | Es ist eine Allergie
+w Das ist anfangs häufig und kein Grund zum Aufhören.
+t Sinkt die Harnsäure, werden alte Ablagerungen im Gelenk instabil. Freigesetzte Kristalle können eine neue Entzündung anstoßen, vor allem in den ersten Monaten.¶Darum beginnt man niedrig, meist mit 100 mg am Tag, und steigert langsam. Zur Vorbeugung gibt man anfangs oft niedrig dosiertes Colchicin oder ein NSAR dazu.
+d { l: [['Start', '100 mg'], ['erste Monate', 'mehr Anfälle', 1], ['später', 'Ruhe']] }
+s 499942 544239
+! 499942 microtophi ;; 499942 100 mg daily, to be ;; 544239 prophylaxis
+? 4 | Allopurinol: Welches Mittel wird dadurch gefährlich stark? | Azathioprin | Metoprolol | Amoxicillin
+w Beide hängen am selben Enzym.
+t Azathioprin dämpft das Immunsystem. Sein Wirkstoff 6-Mercaptopurin wird unter anderem durch die Xanthinoxidase abgebaut. Hemmt man sie, staut er sich an und schädigt das Knochenmark.¶Muss es doch zusammen sein, senkt man die Azathioprin-Dosis stark. Auch Febuxostat hemmt dieses Enzym und ist dann verboten.
+d { s: ['Xanthinoxidase gehemmt', 'Wirkstoff staut sich', 'Knochenmark'], h: 0 }
+s 499942 544239
+! 499942 azathioprine and 6 ;; 499942 bone marrow|myelosupp|low-dose azathioprine ;; 544239 azathioprine
+? 4 | Allopurinol, dann Ausschlag mit Fieber. Was tust du? | Sofort absetzen | Dosis verdoppeln | Abwarten
+w Es droht eine schwere Überempfindlichkeit.
+t Das Allopurinol-Hypersensitivitätssyndrom kann Haut, Leber und Nieren angreifen und tödlich enden. Es tritt vor allem in den ersten Monaten auf.¶Gefährdet sind Menschen mit schwacher Niere, mit hoher Startdosis und mit dem Gen HLA-B*58:01. Das kommt bei Menschen koreanischer, han-chinesischer und thailändischer Herkunft öfter vor.
+d { p: ['Ausschlag', 'Fieber', 'Leber', 'Niere'], h: 0 }
+s 499942
+! 499942 stevens ;; 499942 B\*5801 ;; 499942 first few months ;; 499942 discontinu|stop
+? 5 | Pegloticase senkt Harnsäure extrem. Was prüfst du vorher? | G6PD-Mangel | Blutgruppe | Zöliakie
+w Sonst können rote Blutzellen zerfallen.
+t Pegloticase ist eine Uricase. Sie wandelt Harnsäure in gut lösliches Allantoin um, das leicht in den Urin geht.¶Das Enzym G6PD schützt rote Blutzellen vor oxidativem Stress, also vor aggressiven Sauerstoffverbindungen. Fehlt es, können sie unter Pegloticase zerfallen. Pegloticase ist für Gicht gedacht, die auf alles andere nicht anspricht.
+d { s: ['Harnsäure', 'Uricase', 'Allantoin'], h: 1 }
+s 572054 470315
+! 572054 allantoin ;; 470315 oxidative ;; 572054 hemolysis ;; 572054 contraindicated&G6PD ;; 572054 refractory
+F Mehr Anfälle am Anfang | Wer Harnsäure senkt, hat zuerst oft mehr Gichtanfälle. Erst nach Monaten wird es ruhiger.
+t Der Grund sind alte Kristalle, die beim Sinken der Harnsäure in Bewegung kommen. Viele hören dann auf, weil das Mittel scheinbar schadet.¶Besser ist es, das vorher zu wissen, langsam zu steigern und eine Zeit lang vorzubeugen.
+s 499942
+! 499942 microtophi
+## kortison | Kortison
+? 1 | Kortison wirkt wie welches körpereigene Hormon? | Cortisol | Insulin | Thyroxin
+w Es kommt aus der Nebennierenrinde.
+t Die Nebennieren sitzen wie kleine Kappen auf den Nieren. Ihre Rinde bildet Cortisol, das Stresshormon. Es hebt den Zucker, stützt den Kreislauf und dämpft Entzündungen.¶Mittel wie Prednisolon oder Dexamethason ahmen es nach. Im Alltag nennt man alle „Kortison“, fachlich heißen sie Glukokortikoide.
+d { s: ['Nebenniere', 'Cortisol', 'weniger Entzündung'], h: 1 }
+s 531462 554612
+! 531462 adrenal cortex ;; 554612 anti-inflammatory ;; 554612 glucocorticoid
+? 1 | Lange Kortison genommen: Darf man plötzlich aufhören? | Nein, langsam senken | Ja, jederzeit | Ja, aber nur abends
+w Die eigene Nebenniere braucht Zeit zum Aufwachen.
+t Bekommt der Körper Cortisol von außen, stellt die Nebenniere ihre Arbeit ein. Fehlt das Mittel dann plötzlich, fehlt Cortisol ganz. Das kann lebensgefährlich sein.¶Nach weniger als einer Woche kann man meist einfach aufhören. Nach mehr als drei Wochen muss man ausschleichen.
+d { z: [['< 1 Woche', 'meist absetzen'], ['> 3 Wochen', 'ausschleichen', 1]] }
+s 554612 531462
+! 554612 less than one week ;; 531462 more than 3 weeks ;; 554612 suppression
+? 2 | Vollmondgesicht, Stammfett, dünne Haut. Was steckt dahinter? | Zu viel Kortison | Zu wenig Kortison | Zu wenig Insulin
+w Das nennt man Cushing-Syndrom.
+t Zu viel Glukokortikoid verteilt das Fett um: ins Gesicht, in den Nacken, an den Bauch. Haut und Muskeln werden dünner, Blutdruck und Zucker steigen.¶Die häufigste Form kommt durch Medikamente. Das kann bei jeder Art der Anwendung passieren, auch bei Sprays oder Cremes.
+d { p: ['Vollmondgesicht', 'Stammfett', 'dünne Haut'], h: 0 }
+s 554612 531462
+! 554612 cushing ;; 554612 all routes ;; 531462 moon|facial|truncal ;; 531462 hypertension
+? 2 | Wo im Körper beginnt die Wirkung von Kortison? | Am Rezeptor in der Zelle | Am Natriumkanal | An der Zellwand
+w Danach ändert die Zelle, welche Gene sie abliest.
+t Glukokortikoide schlüpfen durch die Zellmembran und binden im Zellplasma an ihren Rezeptor. Der wandert in den Zellkern und schaltet Gene an oder aus.¶So entstehen weniger Entzündungsstoffe. Das braucht Zeit. Schnellere Effekte gibt es auch, sie laufen nicht über die Gene.
+d { s: ['Rezeptor', 'Zellkern', 'Gene'], h: 0 }
+s 554612
+! 554612 cytoplasm ;; 554612 non-genomic
+? 2 | Welcher Laborwert steigt unter Kortison oft an? | Blutzucker | Kalium | TSH
+w Es kann sogar ein Diabetes entstehen.
+t Cortisol soll in Stresslagen Energie bereitstellen. Die Leber macht mehr Zucker, und Muskeln und Fett nehmen weniger davon auf.¶Vor einer längeren Behandlung misst man deshalb Blutzucker, Blutdruck und Knochendichte und schaut nach den Augen.
+d { s: ['Kortison', 'Zucker steigt'], h: 1 }
+s 554612 531462
+! 554612 blood glucose ;; 531462 gluconeogenesis|insulin resist|hyperglyc
+? 3 | Monatelang Kortison: Was schützt du von Anfang an mit? | Die Knochen | Die Zähne | Die Haare
+w Schon kleine Tagesdosen kosten Knochenmasse.
+t Bereits 5 mg Prednison am Tag können die Knochen schwächen. Knochenbrüche, oft an der Wirbelsäule, sind eine typische Folge.¶Darum achtet man auf genug Kalzium und Vitamin D. Bei höherem Risiko kommt ein Bisphosphonat dazu, das den Knochenabbau bremst.
+d { p: ['Kalzium', 'Vitamin D', 'Bisphosphonat'], h: 2 }
+s 554612 531462
+! 554612 5 mg/day ;; 531462 vitamin D ;; 531462 bisphosph ;; 531462 vertebr
+? 3 | Kortison plus NSAR: Was droht dem Magen? | Geschwür und Blutung | Zu wenig Säure | Magenlähmung
+w Zusammen steigt das Risiko fast auf das Vierfache.
+t Kortison allein schadet dem Magen wohl nur wenig. Zusammen mit einem NSAR wie Ibuprofen wird es ernst: Das Risiko für Magen-Darm-Probleme steigt fast auf das Vierfache.¶Braucht jemand wirklich beides, gibt man meist einen Protonenpumpenhemmer dazu, der die Säure bremst.
+d { z: [['Kortison', 'wenig Risiko'], ['+ NSAR', 'fast 4-fach', 1]] }
+s 554612 531462
+! 554612 four-fold ;; 531462 PPI ;; 554612 PPI|proton
+? 4 | Kortison seit Jahren, jetzt große OP. Was passiert mit der Dosis? | Erhöhen | Weglassen | Halbieren
+w Bei Stress braucht der Körper mehr Cortisol.
+t Gesunde schütten bei Operation, Unfall oder hohem Fieber viel mehr Cortisol aus. Eine unterdrückte Nebenniere kann das nicht. Die Folge wäre eine Addison-Krise mit Blutdruckabfall und Schock.¶Darum gibt es die „Stressdosis“. In der Krise selbst spritzt man sofort 100 mg Hydrocortison und gibt Flüssigkeit.
+d { s: ['OP oder Fieber', 'Bedarf steigt', 'Stressdosis'], h: 2 }
+s 499968 554612
+! 499968 100 mg ;; 499968 stress dos ;; 554612 stress doses ;; 499968 surgery ;; 499968 shock
+? 4 | Hüftschmerz unter hoch dosiertem Kortison. Woran denken? | Hüftkopfnekrose | Gichtanfall | Leistenbruch
+w Der Knochen im Hüftkopf kann absterben.
+t Bei der Osteonekrose stirbt Knochen ab, weil er nicht mehr gut durchblutet wird. Am häufigsten trifft es den Hüftkopf.¶Das Risiko steigt vor allem bei mehr als 20 mg Prednison am Tag über längere Zeit. Ein Röntgenbild kann anfangs normal sein, eine MRT zeigt es früher.
+d { s: ['viel Kortison', 'Knochen stirbt ab', 'Hüftschmerz'], h: 1 }
+s 531462
+! 531462 osteonecrosis ;; 531462 hips and knees ;; 482130 femoral head ;; 531462 MRI|magnetic
+? 5 | Prednison ist selbst unwirksam. Wo wird es aktiv? | In der Leber | In der Niere | In der Haut
+w Dort entsteht Prednisolon.
+t Prednison ist eine Vorstufe, ein Prodrug. Die Leber wandelt sie in Prednisolon um, das dann wirkt. Eine Zwischenstation, die das Mittel erst scharf stellt.¶Man nimmt es am besten morgens vor 9 Uhr. Das passt zum Tagesrhythmus des eigenen Cortisols.
+d { s: ['Prednison', 'Leber', 'Prednisolon'], h: 2 }
+s 534809
+! 534809 biologically inert ;; 534809 9:00 ;; 534809 prednisolone&(hepatic|liver) 
+? 5 | Dexamethason statt Fludrocortison: Was fehlt fast ganz? | Wirkung auf Salz und Wasser | Wirkung auf Entzündung | Wirkung auf Zucker
+w Dafür dämpft es Entzündungen sehr stark.
+t Die Nebennierenrinde macht zwei Hormontypen. Glukokortikoide wie Cortisol dämpfen Entzündungen. Mineralokortikoide wie Aldosteron halten Natrium und Wasser zurück und scheiden Kalium aus.¶Dexamethason wirkt fast nur glukokortikoid, Fludrocortison vor allem mineralokortikoid. Es ersetzt Aldosteron, wenn die Nebennierenrinde versagt. Zu viel davon macht hohen Blutdruck und niedriges Kalium.
+d { z: [['Dexamethason', 'Entzündung', 1], ['Fludrocortison', 'Salz, Wasser']] }
+s 482130 564331
+! 482130 very little ;; 430766 aldosterone ;; 564331 hypokalemia ;; 564331 adrenocortical insuff
+F Über Nacht hellwach | Kortison kann Schlaf und Stimmung durcheinanderbringen, bei hohen Dosen selten bis zur Psychose.
+t Möglich sind Unruhe, gehobene Stimmung, Reizbarkeit und Schlafprobleme. Bei hohen Dosen kann eine akute Psychose auftreten.¶Auch deshalb nimmt man Kortison meist morgens. Wenn man die Dosis senkt, bessert es sich in der Regel wieder.
+s 531462
+! 531462 psychosis ;; 531462 insomnia|sleep ;; 531462 resolve|subside
+## magenmittel | Mittel für den Magen
+? 1 | Pantoprazol, Omeprazol: Was blockieren sie im Magen? | Die Protonenpumpe | Den Schließmuskel | Den Nerv
+w Der Magen macht dann viel weniger Säure.
+t Die Belegzellen der Magenwand pumpen Säureteilchen, also Protonen, in den Magen. Das macht die H⁺/K⁺-ATPase, kurz Protonenpumpe.¶Protonenpumpenhemmer, kurz PPI, schalten sie ab. Man nutzt sie bei Sodbrennen, bei Geschwüren und als Magenschutz.
+d { s: ['Belegzelle', 'Protonenpumpe', 'Säure'], h: 1 }
+s 557385
+! 557385 H\+/K\+ ;; 557385 ulcer|reflux
+? 1 | Wann nimmt man einen Säureblocker wie Pantoprazol ein? | Vor dem Essen | Nach dem Essen | Beim Einschlafen
+w Beim Essen werden die Pumpen aktiv, dann trifft er sie.
+t Ein PPI wirkt nur an Pumpen, die gerade arbeiten. Das Essen schaltet sie ein. Deshalb nimmt man ihn etwa 30 Minuten vor der Mahlzeit.¶Gegen plötzliches Sodbrennen ist er nicht ideal, denn die volle Wirkung baut sich über Tage auf.
+d { l: [['0 min', 'Tablette', 1], ['30 min', 'Essen']] }
+s 557385
+! 557385 30 minutes ;; 557385 before food intake ;; 557385 days
+? 2 | Famotidin senkt die Magensäure. Welchen Rezeptor blockiert es? | Histamin H2 | Serotonin 5-HT3 | Dopamin D2
+w Histamin ist ein starker Antreiber der Säure.
+t Drei Signale regen die Belegzelle an: Histamin, Acetylcholin und das Hormon Gastrin. Famotidin nimmt nur das Histamin weg. Deshalb wirkt es schwächer als ein PPI.¶Nachts hilft es gut. Bei schwacher Niere senkt man die Dosis, sonst staut es sich und kann ältere Menschen verwirrt machen.
+d { p: ['Histamin', 'Acetylcholin', 'Gastrin'], h: 0, t: 'treiben die Säure an' }
+s 534778 557385
+! 534778 histamine&H2 ;; 534778 delirium ;; 534778 renal impairment ;; 557385 gastrin ;; 534778 night
+? 2 | Welches Bakterium verursacht viele Magengeschwüre? | Helicobacter pylori | Escherichia coli | Salmonella
+w Mit Antibiotika wird man es los.
+t Helicobacter pylori überlebt in der Säure, weil es mit dem Enzym Urease Ammoniak bildet und sich so abpuffert. Es entzündet die Schleimhaut und erhöht das Risiko für Magenkrebs.¶Nachweisen lässt es sich ohne Spiegelung im Atemtest oder im Stuhl.
+d { s: ['Urease', 'Ammoniak', 'Säure abgepuffert'], h: 0 }
+s 534233
+! 534233 urease ;; 534233 gastric cancer|carcinoma ;; 534233 breath test ;; 534233 peptic ulcer
+? 3 | PPI über Jahre: Welches Vitamin kann knapp werden? | Vitamin B12 | Vitamin C | Vitamin K
+w Man braucht Säure, um es aus der Nahrung zu lösen.
+t Vitamin B12 ist an Eiweiß gebunden. Magensäure hilft, es freizusetzen. Fehlt sie lange, kann B12 sinken. Das ist aber selten.¶Beschrieben sind auch Eisenmangel und niedriges Magnesium. Darum prüft man immer wieder, ob das Mittel noch nötig ist.
+d { p: ['B12', 'Eisen', 'Magnesium'], h: 0, t: 'können sinken' }
+s 557385
+! 557385 B12&(acid|clinically rare) ;; 557385 iron deficiency ;; 557385 hypomagnesemia
+? 3 | PPI plötzlich abgesetzt, Sodbrennen schlimmer als vorher. Warum? | Säure schießt über | Neue Infektion | Allergie
+w Der Magen hat unter dem Mittel aufgerüstet.
+t Unter einem PPI bildet der Körper mehr Gastrin, das Hormon, das Säure anfordert. Fällt die Bremse weg, kommt vorübergehend zu viel Säure. Das heißt Rebound.¶Es heißt also nicht automatisch, dass man das Mittel für immer braucht.
+d { l: [['mit PPI', 'wenig Säure'], ['abgesetzt', 'Überschuss', 1], ['später', 'normal']] }
+s 557385
+! 557385 rebound ;; 557385 gastrin
+? 3 | Misoprostol: Wer darf es nicht als Magenschutz nehmen? | Schwangere | Menschen mit Asthma | Kinder ab 12
+w Es löst Wehen aus.
+t Misoprostol ist ein künstliches Prostaglandin E1. Im Magen ersetzt es den Schutz, den NSAR wegnehmen: mehr Schleim, mehr Bikarbonat, weniger Säure.¶In der Gebärmutter macht es Wehen und kann zur Fehlgeburt führen. In der Frauenheilkunde nutzt man genau das. Häufigste Nebenwirkung ist Durchfall.
+d { z: [['Magen', 'mehr Schleim'], ['Gebärmutter', 'Wehen', 1]] }
+s 539873
+! 539873 prostaglandin E1 ;; 539873 mucus and bicarbonate ;; 539873 abortion|miscarr ;; 539873 diarrhea
+? 4 | Lange PPI, jetzt Krämpfe und Herzstolpern. Was misst du? | Magnesium | Harnsäure | Ammoniak
+w Ein PPI kann es gefährlich absinken lassen.
+t Magnesium beruhigt Nerven, Muskeln und Herz. Bei einem Mangel drohen Muskelkrämpfe, Schwäche, Verwirrtheit, Krampfanfälle und Rhythmusstörungen.¶Bei langer Einnahme eines PPI kann eine Kontrolle deshalb sinnvoll sein, vor allem nach einer Nierentransplantation.
+d { s: ['PPI', 'Magnesium sinkt', 'Rhythmusstörung'], h: 1 }
+s 557385
+! 557385 tetany ;; 557385 kidney transplant
+? 4 | Omeprazol und Clopidogrel zusammen: Was ist das Problem? | Clopidogrel wirkt schwächer | Omeprazol wirkt stärker | Der Blutdruck steigt
+w Beide brauchen das Leberenzym CYP2C19.
+t Clopidogrel hemmt Blutplättchen, muss aber erst in der Leber aktiviert werden. Das macht vor allem CYP2C19. Omeprazol hemmt dieses Enzym, also entsteht weniger Wirkstoff.¶Braucht jemand beides, wählt man einen anderen Säureblocker. Rabeprazol hängt zum Beispiel kaum von diesem Enzym ab.
+d { s: ['Clopidogrel', 'CYP2C19', 'aktiver Wirkstoff'], h: 1 }
+s 470539 557385
+! 557385 CYP2C19 ;; 470539 omeprazole ;; 470539 rabeprazole ;; 470539 CYP2C19
+? 5 | H. pylori: Warum gibt man Clarithromycin nicht mehr blind? | Viele Keime sind resistent | Es schadet der Niere | Es wirkt im Magen nie
+w Stattdessen kombiniert man vier Mittel.
+t Weil Makrolide oft bei Atemwegsinfekten gegeben wurden, sind viele Stämme unempfindlich geworden. Die Dreifachtherapie mit Clarithromycin ist deshalb nur noch bei geringer Resistenz sinnvoll.¶Üblich ist die Vierfachtherapie mit Bismut: ein PPI, Bismut, Metronidazol und Tetrazyklin.
+d { p: ['PPI', 'Bismut', 'Metronidazol', 'Tetrazyklin'], h: 1 }
+s 534233
+! 534233 clarithromycin resistance ;; 534233 bismuth&(tetracycline|quadruple)
+F Säure nach Bedarf | Eine Protonenpumpe im Magen arbeitet vor allem beim Essen. Genau dann sollte der Säureblocker schon da sein.
+t Ein PPI ist eine Vorstufe. Erst in der Säure der Belegzelle wird er scharf und trifft dann die Pumpe.¶Weil der Magen seine Pumpen laufend austauscht, dauert es ein paar Tage bis zur vollen Wirkung.
+s 557385
+! 557385 activated during meals ;; 557385 prodrugs ;; 557385 recycle
+## darmmittel | Übelkeit, Durchfall, Verstopfung
+? 1 | Loperamid stoppt Durchfall. Wie macht es das? | Es bremst den Darm | Es tötet Bakterien | Es bindet Gift
+w Es wirkt an Opioidrezeptoren in der Darmwand.
+t Loperamid ist mit den Opioiden verwandt. In normaler Dosis kommt es aber kaum ins Gehirn, deshalb macht es nicht high.¶Der Darm bewegt sich langsamer und hat mehr Zeit, Wasser aufzunehmen. Die Ursache des Durchfalls behandelt es nicht, und trinken muss man trotzdem.
+d { s: ['Opioidrezeptor', 'Darm langsamer', 'mehr Wasser zurück'], h: 0 }
+s 557885
+! 557885 μ-receptor|mu-opioid ;; 557885 peristalsis|motility|transit ;; 557885 blood-brain
+? 1 | Welches Abführmittel weicht den Stuhl mit Wasser auf? | Macrogol | Bisacodyl | Loperamid
+w Es hält das Wasser im Darm fest.
+t Macrogol ist ein langes Molekül, das Wasser bindet und fast nicht ins Blut gelangt. Man nennt solche Mittel osmotische Abführmittel.¶Bisacodyl wirkt anders: Es regt den Dickdarm an, sich zu bewegen. In großer Menge nutzt man Macrogol auch, um den Darm vor einer Spiegelung zu leeren.
+d { z: [['Macrogol', 'bindet Wasser', 1], ['Bisacodyl', 'regt an']] }
+s 557652 547733
+! 557652 hydrogen bonds ;; 557652 minimally absorbed ;; 557652 colonoscopy ;; 547733 stimula|motility|peristal
+? 2 | Blutiger Durchfall mit Fieber: Warum kein Loperamid? | Keime bleiben im Darm | Es macht Blutungen | Es senkt Fieber
+w Bei blutigem Durchfall ist es verboten.
+t Blut und Fieber sprechen für eine Infektion, die in die Darmwand geht, oder für eine starke Entzündung. Hier soll man den Darm nicht bremsen.¶Auch bei akuter Colitis ulcerosa und bei Kindern unter 2 Jahren ist Loperamid verboten.
+d { p: ['Blut im Stuhl', 'Fieber', 'unter 2 Jahre'], h: 0, t: 'kein Loperamid' }
+s 557885
+! 557885 bloody ;; 557885 megacolon|ileus ;; 557885 younger than 2
+? 2 | Ondansetron gegen Übelkeit: Welchen Rezeptor blockiert es? | Serotonin 5-HT3 | Dopamin D2 | Histamin H1
+w Es hilft gut bei Chemotherapie und nach Operationen.
+t Bei einer Chemotherapie schüttet der Darm viel Serotonin aus. Es reizt den Nervus vagus, und der meldet dem Brechzentrum im Gehirn Alarm. Ondansetron blockiert dieses Signal am Nerv und im Gehirn.¶Häufig sind Kopfschmerzen und Verstopfung.
+d { s: ['Serotonin', 'Vagusnerv', 'Brechzentrum'], h: 0 }
+s 499839
+! 499839 vagus ;; 499839 area postrema ;; 499839 headache ;; 499839 constipation
+? 2 | Lactulose bei Leberkranken: Welcher Stoff soll sinken? | Ammoniak | Harnsäure | Cholesterin
+w Zu viel davon macht das Gehirn benommen.
+t Darmbakterien bilden Ammoniak. Eine kranke Leber kann ihn nicht mehr entgiften, und es kommt zur hepatischen Enzephalopathie: verwirrt, schläfrig, zittrige Hände.¶Lactulose ist ein Zucker, den wir nicht verdauen. Bakterien machen daraus Säuren. Im sauren Darm wird weniger Ammoniak gebildet und aufgenommen. Ziel sind 2 bis 3 weiche Stühle am Tag.
+d { s: ['Lactulose', 'Darm sauer', 'weniger Ammoniak'], h: 2 }
+s 536930
+! 536930 2 or 3 soft ;; 536930 acidic pH ;; 536930 non-absorb
+? 3 | Metoclopramid (MCP): Warum nur kurz nehmen? | Bewegungsstörungen drohen | Es macht süchtig | Es zerstört die Leber
+w Es blockiert Dopamin, auch im Gehirn.
+t MCP hilft gegen Übelkeit und schiebt den Mageninhalt schneller weiter. Weil es Dopamin blockiert, kann es plötzliche Muskelkrämpfe auslösen, sogenannte Dystonien.¶Bei langer Einnahme drohen Spätdyskinesien: unwillkürliches Schmatzen oder Grimassieren, das bleiben kann. Bei Parkinson ist MCP ungeeignet.
+d { s: ['D2 blockiert', 'Übelkeit weg', 'Bewegung gestört'], h: 0 }
+s 519517
+! 519517 tardive ;; 519517 dyston ;; 519517 gastric emptying|motility ;; 519517 parkinson
+? 3 | Opioide machen Verstopfung. Was gibt man am besten gleich dazu? | Ein Abführmittel | Ein Antibiotikum | Loperamid
+w An Verstopfung gewöhnt sich der Darm kaum.
+t Opioide bremsen den Darm. Gegen Schmerz kann die Wirkung nachlassen, die Verstopfung bleibt meist bestehen.¶Man beginnt mit normalen Abführmitteln wie Macrogol oder Bisacodyl. Reicht das nicht, gibt es Mittel wie Naloxegol. Sie blockieren Opioidrezeptoren nur im Darm, der Schmerz bleibt behandelt.
+d { z: [['Darm', 'Opioid blockiert', 1], ['Gehirn', 'Opioid wirkt']] }
+s 537246 526029
+! 537246 without penetrating ;; 537246 first-line agents and ;; 526029 persistent
+? 3 | Flohsamen gegen Verstopfung: Was ist dabei wichtig? | Viel trinken | Nüchtern bleiben | Nur abends nehmen
+w Sonst kann der Darm verstopfen statt sich zu leeren.
+t Flohsamenschalen sind Ballaststoffe. Sie saugen sich mit Wasser voll, der Stuhl wird größer und weicher. Das regt den Darm von selbst an.¶Ohne Flüssigkeit entsteht ein zäher Klumpen, im schlimmsten Fall ein Darmverschluss. Für bettlägerige Menschen sind sie deshalb nicht geeignet.
+d { s: ['Ballaststoff', 'Wasser', 'weicher Stuhl'], h: 1 }
+s 537246
+! 537246 ample water ;; 537246 bowel obstruction ;; 537246 bedridden
+? 4 | Vor Ondansetron im EKG: Worauf schaust du? | QT-Zeit | P-Welle | ST-Strecke
+w Es kann sie verlängern.
+t Die QT-Zeit zeigt, wie lange die Herzkammern brauchen, um sich elektrisch zu erholen. Ist sie zu lang, droht eine gefährliche Rhythmusstörung, die Torsade de pointes.¶Bei gesunden Menschen ist das meist unbedeutend. Vorsicht gilt mit anderen QT-Mitteln wie Amiodaron und bei niedrigem Kalium oder Magnesium.
+d { s: ['QT-Zeit länger', 'Torsade', 'Ohnmacht'], h: 0 }
+s 499839
+! 499839 QTc ;; 499839 amiodarone ;; 499839 hypokal|magnes|torsade
+? 4 | Colitis ulcerosa, leicht, nur im Enddarm. Womit beginnt man? | Mesalazin örtlich | Kortison als Infusion | Loperamid
+w Als Zäpfchen wirkt es direkt an der Schleimhaut.
+t Mesalazin, auch 5-ASA, dämpft die Entzündung in der Darmschleimhaut. Beim Befall des Enddarms nimmt man es als Zäpfchen, weiter oben als Einlauf oder Tablette.¶Selten schadet es der Niere. Deshalb kontrolliert man die Nierenwerte und ist vorsichtig mit NSAR.
+d { p: ['Zäpfchen', 'Einlauf', 'Tablette'], h: 0 }
+s 551714
+! 551714 topical mesalamine ;; 551714 suppository ;; 551714 nephr|renal
+? 5 | Octreotid ahmt ein Hormon nach. Welches? | Somatostatin | Gastrin | Sekretin
+w Es bremst viele andere Hormone.
+t Somatostatin ist der große Bremser unter den Hormonen. Octreotid hält länger. Man nutzt es bei Akromegalie, wo zu viel Wachstumshormon da ist, und bei Tumoren, die Hormone ausschütten.¶Weil sich die Gallenblase weniger bewegt, können Gallensteine entstehen.
+d { p: ['Wachstumshormon', 'TSH', 'Darmhormone'], h: 0, t: 'werden gebremst' }
+s 544333
+! 544333 analog of the polypeptide ;; 544333 growth hormone, and hormones ;; 544333 cholelithiasis ;; 544333 acromegaly ;; 544333 carcinoid
+F Ein Zucker als Medikament | Lactulose schmeckt süß, aber wir können sie nicht verdauen. Erst die Darmbakterien zerlegen sie.
+t Lactulose besteht aus Galactose und Fructose. Unser Dünndarm hat kein Enzym dafür, also kommt sie unverändert im Dickdarm an.¶Dort entstehen Säuren und Gase. Darum macht sie oft Blähungen. Sie hilft bei Verstopfung und bei Leberkranken mit zu viel Ammoniak.
+s 536930
+! 536930 galactose ;; 536930 colonic bacteria ;; 536930 flatulence|gas|bloat
+## lungenmittel | Asthma- und COPD-Mittel
+? 1 | Salbutamol-Spray bei Atemnot: Was entspannt es? | Muskeln der Bronchien | Das Zwerchfell | Die Stimmbänder
+w Es regt Beta-2-Rezeptoren an.
+t In der Wand der Bronchien liegen glatte Muskeln. Beim Asthmaanfall ziehen sie sich zusammen, und die Luft kommt schlecht heraus. Beta-2-Rezeptoren geben das Signal zum Lockerlassen.¶Salbutamol wirkt in wenigen Minuten. Solche Sprays heißen SABA: schnelle, kurz wirksame Beta-2-Mittel.
+d { s: ['Beta-2', 'Muskel locker', 'Bronchien weit'], h: 0 }
+s 482272
+! 482272 bronchial smooth muscle relax ;; 482272 minutes
+? 1 | Kortison-Spray bei Asthma: Was macht man direkt danach? | Mund ausspülen | Hinlegen | Eiskalt trinken
+w Das beugt Pilz im Mund vor.
+t Ein Teil des Sprays bleibt im Mund und Rachen. Dort dämpft das Kortison die Abwehr, und der Hefepilz Candida kann wachsen. Man sieht weiße Beläge, das heißt Soor.¶Spülen, Gurgeln oder Zähneputzen hilft. Auch eine Vorschaltkammer, der Spacer, senkt das Risiko. Möglich ist außerdem Heiserkeit.
+d { s: ['Spray', 'Mund spülen', 'kein Soor'], h: 1 }
+s 470556
+! 470556 rinse ;; 470556 spacer ;; 470556 dysphonia
+? 2 | Hände zittern, Herz rast nach dem Asthmaspray. Woran liegt das? | Beta-2-Wirkung im Körper | Kortison im Spray | Zu wenig Zucker
+w Das ist typisch für Salbutamol.
+t Auch Skelettmuskeln haben Beta-2-Rezeptoren, daher das Zittern. Das Herz schlägt schneller.¶In hoher Dosis wandert zusätzlich Kalium in die Zellen, und im Blut wird es knapp. Das kann Rhythmusstörungen begünstigen. Den gleichen Effekt nutzt man, um zu hohes Kalium zu senken.
+d { p: ['Zittern', 'Herzrasen', 'Kalium sinkt'], h: 0 }
+s 482272
+! 482272 tremor is thought ;; 482272 tachycardia ;; 482272 intracellular potassium ;; 482272 hyperkal
+? 2 | Tiotropium bei COPD: Welchen Botenstoff blockiert es? | Acetylcholin | Histamin | Adrenalin
+w So bleiben die Bronchien länger weit.
+t Acetylcholin ist der Botenstoff des Parasympathikus. An M3-Rezeptoren zieht er die Bronchien zusammen. Tiotropium blockiert sie rund um die Uhr. Deshalb reicht einmal am Tag.¶Es ist ein Mittel für jeden Tag und nicht für den Notfall. Typisch ist ein trockener Mund.
+d { s: ['Acetylcholin', 'M3 blockiert', 'Bronchien weit'], h: 1 }
+s 541127
+! 541127 rescue ;; 541127 once daily ;; 541127 dry mouth ;; 541127 M3&(contract|bronch|smooth)
+? 2 | Montelukast wirkt gegen welche Botenstoffe? | Leukotriene | Prostaglandine | Endorphine
+w Sie machen die Bronchien eng und entzündet.
+t Leukotriene entstehen aus Arachidonsäure, wie die Prostaglandine, aber über ein anderes Enzym. Sie verengen die Bronchien und lassen die Schleimhaut anschwellen.¶Montelukast blockiert ihren Rezeptor. Man nimmt es als Tablette, auch zur Vorbeugung bei Belastungsasthma.
+d { s: ['Arachidonsäure', 'Leukotriene', 'Bronchien eng'], h: 1 }
+s 459301
+! 459301 leukotriene receptor antagonist ;; 459301 exercise-induced ;; 459301 bronchoconstr|edema|smooth muscle
+? 3 | Asthma: Salmeterol nie allein. Was gehört dazu? | Kortison zum Einatmen | Ein Antibiotikum | Ein Hustenstiller
+w Sonst bleibt die Entzündung unbehandelt.
+t Salmeterol ist ein LABA, ein lang wirksames Beta-2-Mittel. Es weitet die Bronchien, aber gegen die Entzündung tut es nichts. Allein genommen hat man bei Asthma mehr schwere Anfälle und Todesfälle gesehen.¶Darum kombiniert man es immer mit inhalativem Kortison, kurz ICS.
+d { z: [['LABA', 'Bronchien weit'], ['ICS', 'Entzündung', 1]] }
+s 557453 470556
+! 557453 monotherapy is contra ;; 557453 asthma-related death ;; 470556 anti-inflamm|inflammation
+? 3 | Montelukast: Wonach fragst du nach ein paar Wochen? | Stimmung und Schlaf | Sehen und Hören | Durst und Harnmenge
+w Es kann die Psyche verändern.
+t Beschrieben sind Albträume, Unruhe, Aggression, depressive Stimmung und auch Suizidgedanken. Das kommt auch bei Menschen vor, die vorher nie psychisch krank waren.¶Bei solchen Zeichen spricht man sofort darüber und setzt das Mittel in der Regel ab.
+d { p: ['Albträume', 'Unruhe', 'Traurigkeit'], h: 0 }
+s 459301
+! 459301 without a history ;; 459301 nightmare|dream|sleep ;; 459301 suicid ;; 459301 discontinu|stop
+? 3 | Ipratropium-Spray: Bei welcher Augenkrankheit Vorsicht? | Engwinkelglaukom | Kurzsichtigkeit | Grauer Star
+w Gelangt etwas ins Auge, kann der Druck steigen.
+t Ipratropium blockiert Acetylcholin. Im Auge wird die Pupille dadurch weit, und bei einem engen Kammerwinkel kann das Kammerwasser schlechter abfließen. Dann steigt der Augendruck.¶Auch bei vergrößerter Prostata ist man vorsichtig, weil das Wasserlassen schwerer werden kann.
+d { s: ['Spray im Auge', 'Pupille weit', 'Druck steigt'], h: 2 }
+s 544261
+! 544261 closed-angle ;; 544261 prostatic ;; 544261 mydriasis
+? 4 | Mit Theophyllin plötzlich nicht mehr rauchen: Was passiert? | Der Spiegel steigt | Der Spiegel fällt | Nichts
+w Rauch kurbelt den Abbau an, das fällt nun weg.
+t Stoffe im Tabakrauch vermehren das Leberenzym CYP1A2. Wer raucht, baut Theophyllin schneller ab und braucht mehr. Nach dem Rauchstopp wird die alte Dosis zu hoch.¶Theophyllin hat einen schmalen Bereich zwischen Wirkung und Gift. Bei Überdosis drohen Erbrechen, Rhythmusstörungen und Krampfanfälle.
+d { s: ['Rauchstopp', 'CYP1A2 sinkt', 'Spiegel steigt'], h: 1 }
+s 519024 532962
+! 519024 smoking cessation can ;; 519024 CYP1A2 inducers ;; 532962 vomiting, cardiac ;; 519024 narrow
+? 4 | Welches Antibiotikum kann Theophyllin gefährlich erhöhen? | Ciprofloxacin | Penicillin V | Cefuroxim
+w Es hemmt das Enzym, das Theophyllin abbaut.
+t Theophyllin wird vor allem über CYP1A2 abgebaut. Ciprofloxacin hemmt dieses Enzym. Auch Fluvoxamin und Erythromycin lassen den Spiegel steigen.¶Das ist tückisch, weil Menschen mit COPD oft gerade dann ein Antibiotikum bekommen, wenn es ihnen schlecht geht.
+d { s: ['Ciprofloxacin', 'CYP1A2 gehemmt', 'Theophyllin hoch'], h: 2 }
+s 519024
+! 519024 ciprofloxacin, fluvox ;; 519024 CYP1A2
+? 5 | Omalizumab bei schwerem Asthma: Was fängt es ab? | IgE | Interleukin-5 | TNF-alpha
+w Ohne IgE springen die Mastzellen nicht an.
+t IgE ist der Antikörper der Allergie. Er sitzt auf Mastzellen und löst bei Kontakt mit dem Allergen die Ausschüttung von Histamin aus. Omalizumab bindet freies IgE im Blut.¶Man spritzt es alle 2 bis 4 Wochen unter die Haut. Selten kommt es selbst zur Anaphylaxie, deshalb überwacht man die ersten Gaben.
+d { s: ['IgE gebunden', 'Mastzelle ruhig', 'weniger Anfälle'], h: 0 }
+s 545183
+! 545183 free IgE|binds ;; 545183 mast cell ;; 545183 anaphylaxis ;; 545183 2 to 4 weeks|every 2|2 or 4
+F Drei Buchstaben, ein Unterschied | SABA wirkt in Minuten und kurz, LABA hält etwa einen halben Tag. ICS ist das Kortison gegen die Entzündung.
+t SABA steht für short-acting beta agonist, zum Beispiel Salbutamol. LABA heißt long-acting beta agonist, zum Beispiel Salmeterol oder Formoterol. ICS heißt inhaled corticosteroid.¶Formoterol ist ein Sonderfall: Es wirkt lang und schnell. Zusammen mit einem ICS kann es deshalb auch als Bedarfsspray dienen.
+s 557453 482272
+! 557453 ICS-formoterol ;; 557453 12 hours ;; 482272 short-acting
+## allergiehusten | Allergie und Husten
+? 1 | Cetirizin bei Heuschnupfen: Was blockiert es? | Histamin-Rezeptor H1 | Kortisol-Rezeptor | Beta-Rezeptor
+w Histamin macht Juckreiz, Niesen und Quaddeln.
+t Bei einer Allergie schütten Mastzellen Histamin aus. An H1-Rezeptoren erweitert es kleine Gefäße, lässt Gewebe anschwellen und reizt Nerven.¶Antihistaminika besetzen diesen Rezeptor. Gegen Heuschnupfen und Nesselsucht hilft das gut. Bei einer Anaphylaxie zählt aber zuerst Adrenalin.
+d { s: ['Mastzelle', 'Histamin', 'H1 blockiert'], h: 2 }
+s 549776 538188
+! 549776 H1 ;; 538188 urticaria ;; 538188 mast cell ;; 538188 anaphylaxis&epinephrine
+? 1 | Welches Allergiemittel macht stark müde? | Diphenhydramin | Fexofenadin | Loratadin
+w Es gehört zur alten Generation und gelangt ins Gehirn.
+t Auch das Gehirn hat H1-Rezeptoren. Mittel der ersten Generation kommen durch die Blut-Hirn-Schranke und blockieren sie dort. Man wird müde.¶Die zweite Generation, zum Beispiel Cetirizin, Loratadin und Fexofenadin, bleibt fast ganz draußen. Sie ist bei Allergien die bessere Wahl.
+d { z: [['1. Generation', 'macht müde', 1], ['2. Generation', 'kaum müde']] }
+s 538188
+! 538188 penetrate the CNS ;; 538188 second-generation&improved safety ;; 538188 fexofenadine
+? 2 | Codein bei Husten: Ab welchem Alter überhaupt erst? | Ab 12 Jahren | Ab 2 Jahren | Ab 6 Jahren
+w Bei jüngeren Kindern kann die Atmung aussetzen.
+t Codein wird in der Leber zu Morphin. Manche Menschen machen das besonders schnell, und bei Kindern führte das zu Todesfällen.¶Zugelassen ist es bei Husten deshalb erst ab 12. Eine häufige Nebenwirkung ist Verstopfung.
+d { s: ['Codein', 'Leber', 'Morphin'], h: 2 }
+s 526029
+! 526029 less than 12 ;; 526029 have died ;; 526029 constipation is one
+? 2 | Diphenhydramin im Alter: Warum meidet man es? | Verwirrtheit und Harnverhalt | Blutungen und Bluthochdruck | Haarausfall und Akne
+w Es blockiert nebenbei Acetylcholin.
+t Alte Antihistaminika treffen auch die Rezeptoren für Acetylcholin. Das heißt anticholinerge Wirkung: trockener Mund, Verstopfung, Probleme beim Wasserlassen, Verwirrtheit.¶Obwohl man es rezeptfrei als Schlafmittel bekommt, raten Fachleute bei Schlafstörungen davon ab.
+d { p: ['Mund trocken', 'Harnverhalt', 'verwirrt'], h: 2 }
+s 526010 538188
+! 526010 urinary retention ;; 526010 should not use ;; 538188 older adults|elderly ;; 538188 anticholinergic
+? 3 | Dextromethorphan (Hustenstiller) plus SSRI: Was droht? | Serotoninsyndrom | Leberversagen | Nierensteine
+w Beide erhöhen Serotonin.
+t Dextromethorphan bremst den Hustenreflex im Gehirn. Nebenbei hemmt es die Wiederaufnahme von Serotonin. Mit einem SSRI oder MAO-Hemmer kann es zu viel werden.¶Zeichen sind Unruhe, Schwitzen, Zittern und Muskelzucken. In hoher Dosis macht es auch Rausch und Halluzinationen.
+d { s: ['Hustenstiller + SSRI', 'viel Serotonin', 'Zucken, Fieber'], h: 1 }
+s 538216
+! 538216 SSRIs or MAOIs ;; 538216 euphoria ;; 538216 serotonin reuptake
+? 3 | Cetirizin: Bei welcher Krankheit senkt man die Dosis? | Niereninsuffizienz | Asthma | Schilddrüsenunterfunktion
+w Es wird vor allem über die Niere ausgeschieden.
+t Cetirizin verlässt den Körper vor allem mit dem Urin. Arbeitet die Niere schlecht, bleibt es länger im Körper und macht eher müde.¶Es macht deutlich weniger müde als die alten Allergiemittel.
+d { s: ['Cetirizin', 'Niere', 'Urin'], h: 1 }
+s 549776
+! 549776 renal impairment should ;; 549776 excreted through the kidney ;; 549776 minimal sedation
+? 4 | Zu viel Diphenhydramin, QRS im EKG breit. Was hilft? | Natriumbikarbonat | Kalziumkarbonat | Kaliumchlorid
+w Es blockiert Natriumkanäle im Herzen.
+t In hoher Dosis wirkt Diphenhydramin wie eine Vergiftung mit Trizyklika. Es bremst Natriumkanäle, die Erregung läuft langsamer durch die Kammern, und der QRS-Komplex wird breit.¶Natriumbikarbonat hilft, diese Blockade zu überwinden. Dazu kommen weite Pupillen, Herzrasen, Halluzinationen und Krampfanfälle.
+d { s: ['Na⁺-Kanal blockiert', 'QRS breit', 'Bikarbonat'], h: 2 }
+s 526010
+! 526010 sodium bicarbonate ;; 526010 hallucinations, mydriasis
+? 4 | Fexofenadin gegen Allergie: Was trinkt man besser nicht dazu? | Fruchtsaft | Wasser | Schwarztee
+w Dann kommt weniger Wirkstoff an.
+t Fexofenadin braucht einen Transporter in der Darmwand, um ins Blut zu gelangen. Apfel-, Orangen- und Grapefruitsaft hemmen ihn.¶Auch Magenmittel mit Aluminium oder Magnesium verringern die Aufnahme. Am besten nimmt man die Tablette mit Wasser.
+d { s: ['Saft', 'Transporter gehemmt', 'weniger Wirkung'], h: 1 }
+s 538188
+! 538188 fruit juices
+? 5 | Chronische Nesselsucht trotz Antihistaminikum. Was hilft weiter? | Omalizumab | Penicillin | Betablocker
+w Die Spritze bindet IgE.
+t Bei der chronischen Form kommen die Quaddeln immer wieder, über Wochen und Monate. Man beginnt mit einem Antihistaminikum der zweiten Generation. Reicht das nicht, kommt Omalizumab infrage.¶Es wird alle 4 Wochen gespritzt. Anders als beim Asthma richtet sich die Dosis hier nicht nach dem IgE-Wert oder dem Gewicht.
+d { l: [['Schritt 1', 'Antihistaminikum'], ['Schritt 2', 'Omalizumab', 1]] }
+s 545183
+! 545183 independent of serum IgE ;; 545183 every 4 weeks ;; 545183 antihistamines
+F Allergiemittel als Schlafmittel | Alte Allergiemittel blockieren Histamin auch im Gehirn. Darum stecken sie in rezeptfreien Schlafmitteln.
+t Ein Beispiel ist Diphenhydramin. Neue Mittel wie Cetirizin gelangen kaum ins Gehirn und machen viel weniger müde.¶Zum Schlafen ist Diphenhydramin trotzdem keine gute Wahl, davon raten Fachleute ab. Bei Kindern unter 6 Jahren soll man alte Antihistaminika meiden, weil Atmung und Herzrhythmus leiden können.
+s 538188 526010
+! 538188 younger than 6 ;; 526010 insomnia
+## diabetesmittel | Diabetesmittel
+? 1 | Metformin senkt den Zucker. Wo wirkt es vor allem? | In der Leber | Im Gehirn | In der Lunge
+w Die Leber gibt dann weniger Zucker ab.
+t Auch nüchtern stellt die Leber Zucker her. Das heißt Glukoneogenese. Bei Typ-2-Diabetes macht sie zu viel davon. Metformin bremst das und macht die Muskeln empfindlicher für Insulin.¶Es regt die Bauchspeicheldrüse nicht an. Deshalb führt es allein kaum zu Unterzucker und macht nicht dick.
+d { s: ['Leber gebremst', 'weniger Zucker im Blut'], h: 0 }
+s 518983
+! 518983 hepatic ;; 518983 weight-neutral ;; 518983 hypoglyc ;; 518983 insulin sensitivity|peripheral
+? 1 | Welches Diabetesmittel wird gespritzt und dämpft den Hunger? | Semaglutid | Metformin | Glimepirid
+w Es ahmt das Darmhormon GLP-1 nach.
+t GLP-1 kommt nach dem Essen aus dem Darm. Es lockt Insulin hervor, bremst das Gegenhormon Glukagon und lässt den Magen langsamer leer werden.¶Semaglutid spritzt man einmal pro Woche unter die Haut. Es gibt auch eine Tablette. Viele nehmen dabei deutlich ab.
+d { p: ['mehr Insulin', 'weniger Glukagon', 'weniger Hunger'], h: 2 }
+s 603723 551568 542331
+! 603723 appetite ;; 603723 weekly ;; 542331 delaying gastric ;; 603723 oral ;; 603723 weight (loss|reduc)
+? 2 | Glimepirid: Welche Nebenwirkung ist am wichtigsten? | Unterzuckerung | Bluthochdruck | Haarausfall
+w Es presst Insulin heraus, auch wenn wenig Zucker da ist.
+t Glimepirid gehört zu den Sulfonylharnstoffen. Es schließt Kaliumkanäle an den Betazellen der Bauchspeicheldrüse. Die Zelle wird erregt, Kalzium strömt ein, und Insulin wird ausgeschüttet.¶Darum muss man dazu essen. Ältere Menschen und Menschen mit schwacher Niere sind besonders gefährdet. Viele nehmen zu.
+d { s: ['K⁺-Kanal zu', 'Kalzium rein', 'Insulin raus'], h: 0 }
+s 513225
+! 513225 potassium ;; 513225 calcium ;; 513225 weight gain is common ;; 513225 older adults ;; 513225 CKD|renal
+? 2 | SGLT2-Hemmer: Wohin verschwindet der Zucker? | In den Urin | In den Stuhl | In die Muskeln
+w Die Niere holt ihn nicht mehr zurück.
+t Die Niere filtert Zucker ab und holt ihn normalerweise fast ganz zurück. Das erledigt vor allem der Transporter SGLT2 am Anfang des Nierenkanälchens. Empagliflozin und Dapagliflozin blockieren ihn.¶Mit dem Zucker gehen Natrium und Wasser verloren. Das entlastet Herz und Niere, auch bei Menschen ohne Diabetes.
+d { s: ['Filter', 'SGLT2 blockiert', 'Zucker im Urin'], h: 1 }
+s 576405 470386
+! 576405 natriuresis ;; 470386 90% ;; 576405 heart failure ;; 576405 without diabetes|regardless|nondiabet
+? 2 | Metformin neu: Welche Beschwerden sind am häufigsten? | Durchfall und Übelkeit | Husten und Heiserkeit | Hautausschlag
+w Zum Essen genommen verträgt man es besser.
+t Der Darm muss sich an Metformin gewöhnen. Man beginnt mit einer kleinen Dosis und steigert langsam. Es gibt auch Tabletten, die den Wirkstoff nach und nach abgeben.¶Bei langer Einnahme kann Vitamin B12 sinken. Bei Blutarmut oder Kribbeln in den Füßen misst man es nach.
+d { l: [['Start', 'wenig'], ['langsam', 'mehr'], ['dabei', 'essen', 1]] }
+s 518983
+! 518983 diarrhea ;; 518983 with a meal ;; 518983 peripheral neuropathy ;; 518983 extended
+? 3 | SGLT2-Hemmer: Welche Infektion ist typisch? | Pilz im Genitalbereich | Lungenentzündung | Mittelohrentzündung
+w Zucker im Urin ist Nahrung für Keime.
+t Der süße Urin hilft Hefepilzen wie Candida. Es juckt und brennt, bei Frauen und bei Männern. Gute Hygiene und eine Pilzcreme reichen meist.¶Sehr selten ist die Fournier-Gangrän, eine schwere Infektion am Damm. Starke Schmerzen, Schwellung und Fieber dort sind ein Notfall.
+d { s: ['Zucker im Urin', 'Hefepilz wächst', 'Juckreiz'], h: 0 }
+s 576405
+! 576405 mycotic infections in both ;; 576405 rare but life ;; 576405 fever, pain
+? 3 | Metformin: Welche seltene Übersäuerung fürchtet man? | Laktatazidose | Ketoazidose | Atemazidose
+w Bei schwacher Niere staut sich Metformin an.
+t Laktat ist Milchsäure. Normalerweise baut die Leber es ab. Bei zu viel Metformin geht das schlechter, das Blut wird sauer.¶Verboten ist es bei einer eGFR unter 30. Man pausiert es auch bei einer Operation, bei starkem Erbrechen oder Austrocknung.
+d { s: ['Niere schwach', 'Metformin staut sich', 'Laktat steigt'], h: 2 }
+s 518983
+! 518983 lactate accumulation ;; 518983 below 30 ;; 518983 nausea, vomiting, and dehydration ;; 518983 day of any surgery
+? 3 | Welches Mittel macht Wasser in den Beinen und schwache Knochen? | Pioglitazon | Sitagliptin | Metformin
+w Bei Herzschwäche ist es tabu.
+t Pioglitazon schaltet über den Rezeptor PPAR-gamma Gene in Fettzellen um. Der Körper spricht dann besser auf Insulin an.¶Es hält aber Wasser zurück, das Gewicht steigt, und eine Herzschwäche kann sich verschlechtern. Auch Knochenbrüche an Armen und Beinen sind häufiger.
+d { p: ['Ödeme', 'Gewicht', 'Knochenbrüche'], h: 0 }
+s 544287
+! 544287 PPAR ;; 544287 edema and weight ;; 544287 distal upper ;; 544287 NYHA
+? 4 | SGLT2-Hemmer, Übelkeit, Zucker nur 180 mg/dl. Woran denken? | An eine Ketoazidose | An einen Unterzucker | An eine Gicht
+w Der Zucker kann dabei fast normal sein.
+t Bei der Ketoazidose fehlt Insulin. Der Körper verbrennt Fett, und saure Ketonkörper sammeln sich. Normalerweise ist der Zucker dabei hoch. SGLT2-Hemmer spülen ihn aber in den Urin.¶Euglykämisch heißt: Zucker unter 250 mg/dl. Man misst Ketone und pH und setzt das Mittel ab. Vor Operationen pausiert man es rechtzeitig.
+d { p: ['Ketone hoch', 'pH niedrig', 'Zucker fast normal'], h: 2 }
+s 576405 560723
+! 576405 below 250 ;; 576405 discontinued immediately ;; 576405 surg&(days|before|prior)
+? 4 | GLP-1-Mittel: Bei welcher Vorgeschichte gibt man es nicht? | Medullärer Schilddrüsenkrebs | Allergisches Asthma | Häufige Gichtanfälle
+w Das gilt auch, wenn er in der Familie vorkam.
+t Dieser seltene Krebs geht von den C-Zellen der Schilddrüse aus, die Calcitonin bilden. Er kann zum Erbsyndrom MEN 2 gehören. Bei Ratten und Mäusen lösten GLP-1-Mittel solche Tumoren aus. Ob das für Menschen gilt, ist unklar.¶Bei starken Bauchschmerzen denkt man an eine Entzündung der Bauchspeicheldrüse.
+d { p: ['MEN 2', 'C-Zellen', 'Calcitonin'], h: 0 }
+s 551568 603723
+! 551568 medullary ;; 603723 C-cell|rodent|rats|mice ;; 551568 pancreatitis
+? 4 | Unterzucker unter Acarbose: Was hilft? | Traubenzucker | Haushaltszucker | Vollkornbrot
+w Acarbose bremst die Spaltung von anderem Zucker.
+t Acarbose hemmt im Dünndarm Enzyme, die Zuckerketten zerlegen. Der Blutzucker steigt nach dem Essen langsamer. Haushaltszucker müsste erst gespalten werden und hilft deshalb zu spät. Traubenzucker ist schon Glukose.¶Allein macht Acarbose keinen Unterzucker, nur zusammen mit anderen Mitteln. Typisch sind Blähungen.
+d { z: [['Traubenzucker', 'sofort', 1], ['Haushaltszucker', 'zu langsam']] }
+s 493214 557848
+! 493214 monotherapy ;; 493214 flatulence ;; 493214 alpha-glucosidase ;; 557848 glucose to reverse ;; 493214 sucrose|dextrose
+? 5 | Sitagliptin hemmt DPP‑4. Welcher Effekt folgt? | GLP-1 bleibt länger aktiv | Insulin wird schneller abgebaut | Mehr Glukagon
+w DPP-4 baut GLP-1 sonst in Minuten ab.
+t GLP-1 und GIP heißen Inkretine. Der Darm schickt sie nach dem Essen los, damit rechtzeitig Insulin kommt. Das Enzym DPP-4 zerstört sie sofort wieder.¶Gliptine wie Sitagliptin bremsen es. Sie sind gewichtsneutral und machen selten Unterzucker. Bei Verdacht auf eine Pankreatitis setzt man sie ab.
+d { s: ['Darm', 'GLP-1', 'DPP-4 gehemmt'], h: 2 }
+s 542331
+! 542331 fewer than 2 minutes ;; 542331 weight-neutral ;; 542331 pancreatitis is suspected ;; 542331 GIP
+F Süßer Urin mit Absicht | SGLT2-Hemmer lassen Zucker in den Urin. Heute nimmt man sie auch bei Herz- und Nierenschwäche.
+t Empagliflozin und Dapagliflozin waren als Diabetesmittel gedacht. Dann zeigte sich, dass Menschen mit Herzschwäche seltener ins Krankenhaus mussten.¶Der Zuckertest im Urin ist unter diesen Mitteln immer positiv. Das ist kein Zeichen für einen schlecht eingestellten Diabetes.
+s 576405
+! 576405 hospitalization ;; 576405 chronic kidney disease ;; 576405 urine glucose|glucosuria
+## insulin | Insulin
+? 1 | Welches Organ bildet Insulin? | Bauchspeicheldrüse | Hirnanhangsdrüse | Nebenniere
+w Genauer die Betazellen in den Langerhans-Inseln.
+t Steigt der Zucker nach dem Essen, schütten die Betazellen Insulin aus. Es wirkt wie ein Signal zum Einlagern: Muskeln und Fett nehmen Zucker auf, die Leber speichert ihn.¶Bei Typ-1-Diabetes zerstört das Immunsystem die Betazellen. Dann muss man Insulin spritzen.
+d { s: ['Betazelle', 'Insulin', 'Zucker in die Zelle'], h: 1 }
+s 560688
+! 560688 beta cells ;; 560688 type 1 ;; 560688 muscle
+? 1 | Zittern, Schwitzen, Heißhunger nach Insulin. Was gibst du zuerst? | Schnellen Zucker | Mehr Insulin | Ein Glas Wasser
+w Das sind Zeichen von Unterzucker.
+t Sinkt der Zucker, schlägt der Körper mit Adrenalin Alarm: zittern, schwitzen, Herzklopfen. Fehlt dem Gehirn Zucker, kommen Verwirrtheit, Krampfanfall und Bewusstlosigkeit dazu.¶Wer wach ist und schlucken kann, trinkt Saft oder nimmt Traubenzucker. Bewusstlosen gibt man nichts in den Mund.
+d { p: ['Zittern', 'Schwitzen', 'Verwirrtheit'], h: 0 }
+s 534841 560688
+! 534841 sweat|tremor|diaphor ;; 534841 juice|oral ;; 560688 sweating ;; 534841 seizure|coma
+? 2 | Insulin lispro und aspart: Wann spritzt man sie? | Direkt vor dem Essen | Nur zur Nacht | Einmal pro Woche
+w Sie wirken nach 5 bis 15 Minuten.
+t Diese Insuline hat man so verändert, dass sie schnell ins Blut gelangen. Sie fangen den Zucker einer Mahlzeit ab. Normalinsulin braucht länger, etwa 30 Minuten.¶Wer spritzt, muss dann auch essen. Sonst droht ein Unterzucker.
+d { b: [['Lispro', 12, 'ab 5–15 min'], ['Normalinsulin', 35, 'ab 30–40 min'], ['Glargin', 90, 'ab 1–2 h']] }
+s 560688
+! 560688 lispro and aspart ;; 560688 regular insulin ;; 560688 glargine and detemir
+? 2 | Insulin glargin: Wozu dient es? | Grundbedarf über den Tag | Zucker nach dem Essen | Notfall bei Unterzucker
+w Es wirkt langsam und gleichmäßig.
+t Auch ohne Essen braucht der Körper etwas Insulin. Das deckt man mit einem Basalinsulin wie Glargin oder Detemir. Es hat keine hohe Spitze und wirkt 12 bis 24 Stunden.¶Zu den Mahlzeiten kommt ein schnelles Insulin dazu. Beides zusammen heißt Basis-Bolus-Therapie.
+d { z: [['Basal', 'ganzer Tag', 1], ['Bolus', 'zum Essen']] }
+s 560688
+! 560688 plateau effect ;; 560688 basal
+? 2 | Immer dieselbe Einstichstelle: Was passiert dort? | Das Fettgewebe verdickt sich | Der Muskel darunter reißt | Die Haut wird dauerhaft taub
+w Insulin wirkt dort dann unberechenbar.
+t Insulin lässt Fettgewebe wachsen. Spritzt man immer an derselben Stelle, entstehen weiche Knoten, die Lipohypertrophien. Aus ihnen gelangt Insulin mal schnell, mal langsam ins Blut.¶Darum wechselt man jedes Mal die Stelle, zum Beispiel am Bauch oder Oberschenkel.
+d { s: ['gleiche Stelle', 'Knoten', 'Zucker schwankt'], h: 1 }
+s bLipo 560688
+! 560688 lipodystrophy|lipohyper ;; 560688 lipogenesis
+? 3 | Ketoazidose: Kalium 3,0 mmol/l. Was tust du vor dem Insulin? | Kalium geben | Mehr Insulin | Bikarbonat geben
+w Insulin drückt es sonst noch tiefer.
+t Insulin schiebt Kalium in die Zellen. Bei einer Ketoazidose ist der Körper schon leer, weil viel davon mit dem Urin verloren ging. Startet man sofort mit Insulin, drohen Rhythmusstörungen.¶Erst ab etwa 3,5 mmol/l beginnt man mit Insulin. Flüssigkeit gibt man dagegen gleich.
+d { l: [['zuerst', 'Flüssigkeit'], ['dann', 'Kalium', 1], ['ab 3,5', 'Insulin']] }
+s 560723
+! 560723 3.5 mmol ;; 560723 loss of potassium ;; 560723 hydration|fluid resus
+? 3 | Kalium lebensbedrohlich hoch: Warum hilft Insulin mit Glukose? | Kalium geht in die Zellen | Kalium geht in den Darm | Die Niere wacht auf
+w Es kauft Zeit, entfernt aber kein Kalium.
+t Insulin treibt die Natrium-Kalium-Pumpe an, die Kalium in die Zellen holt. Damit der Zucker nicht abstürzt, gibt man Glukose dazu.¶Das Herz schützt man zusätzlich mit Kalzium. Loswerden muss der Körper das Kalium danach über Niere, Darm oder Dialyse.
+d { s: ['Insulin', 'Na⁺/K⁺-Pumpe', 'Kalium in die Zelle'], h: 1 }
+s 470284 430940
+! 430940 first-line treatment for moderate ;; 470284 ATPase ;; 537168 intravenous calcium
+? 4 | Bewusstlos mit Unterzucker, keine Vene. Was hilft? | Glukagon | Salbutamol | Naloxon
+w Man spritzt es in den Muskel oder gibt es in die Nase.
+t Glukagon ist der Gegenspieler von Insulin. Es befiehlt der Leber, ihren gespeicherten Zucker, das Glykogen, freizugeben. Angehörige können es geben, bis Hilfe kommt.¶Ist der Speicher leer, zum Beispiel nach viel Alkohol oder langem Hungern, wirkt es schlecht. Liegt eine Vene, gibt man Glukose direkt.
+d { s: ['Glukagon', 'Leberspeicher', 'Zucker steigt'], h: 1 }
+s 534841
+! 534841 intranasally ;; 534841 intravenous \(IV\) dextrose ;; 534841 glycogen
+? 4 | Unterzucker, Insulin hoch, C-Peptid niedrig. Was steckt dahinter? | Gespritztes Insulin | Ein Insulinom | Sulfonylharnstoff
+w Eigenes Insulin bringt immer C-Peptid mit.
+t Die Betazelle baut Proinsulin. Daraus schneidet sie Insulin und das C-Peptid, immer eins zu eins. In Spritzen ist nur Insulin.¶Sind beide hoch, kommt das Insulin aus dem Körper: durch ein Insulinom, einen Tumor der Betazellen, oder durch Sulfonylharnstoffe.
+d { z: [['Spritze', 'C-Peptid niedrig', 1], ['Insulinom', 'C-Peptid hoch']] }
+s 534841
+! 534841 exogenous insulin ;; 534841 elevated c-peptide ;; 534841 insulinoma ;; 534841 cleaves
+? 5 | Insulin bindet: Was für ein Rezeptor ist das? | Tyrosinkinase | Ionenkanal | Kernrezeptor
+w Danach wandern Zuckertransporter an die Zelloberfläche.
+t Der Insulinrezeptor hat zwei Teile außen und zwei Teile, die durch die Membran reichen. Dockt Insulin an, hängt der innere Teil Phosphatgruppen an die Aminosäure Tyrosin. Das ist der Startschuss.¶Am Ende schiebt die Muskel- oder Fettzelle den Transporter GLUT4 nach außen. Durch ihn strömt Zucker hinein.
+d { s: ['Insulin', 'Tyrosinkinase', 'GLUT4 außen'], h: 1 }
+s 560688 537322
+! 560688 tyrosine kinase activity in the ;; 537322 translocation
+F Zucker und Kalium zusammen | Insulin holt nicht nur Zucker in die Zelle, sondern auch Kalium. Deshalb ist es ein Notfallmittel bei zu viel Kalium.
+t In der Klinik hängt beides zusammen: Bei der Ketoazidose muss man Kalium auffüllen, bei gefährlich hohem Kalium nutzt man Insulin als Medikament.
+s 470284 560723
+! 430940 first-line treatment for moderate ;; 560723 total body potassium
+## schilddruesenmittel | Schilddrüse
+? 1 | L-Thyroxin: Was ersetzt man damit? | Schilddrüsenhormon | Wachstumshormon | Nebennierenhormon
+w Man nimmt es bei Schilddrüsenunterfunktion.
+t Die Schilddrüse macht vor allem T4, das Thyroxin. Im Gewebe entsteht daraus das stärkere T3. Fehlt es, wird man müde, friert, nimmt zu und der Puls wird langsam.¶L-Thyroxin ist nachgebautes T4. Die meisten nehmen es dauerhaft einmal am Tag.
+d { s: ['L-Thyroxin (T4)', 'Gewebe', 'T3'], h: 0 }
+s 539808 519536
+! 539808 synthetic version ;; 539808 active metabolite ;; 519536 cold intolerance&fatigue
+? 1 | L-Thyroxin: Wann nimmt man die Tablette am besten? | Vor dem Frühstück | Zum Mittagessen | Mit dem Kaffee
+w Essen stört die Aufnahme.
+t Man nimmt es mit Wasser, mindestens 30 bis 60 Minuten vor dem Frühstück. Alternativ geht es spätabends, 3 bis 4 Stunden nach dem Essen.¶Kalzium und Eisen halten es im Darm fest. Dazwischen sollten etwa 4 Stunden liegen.
+d { l: [['0 min', 'L-Thyroxin', 1], ['30–60 min', 'Frühstück'], ['4 h', 'Eisen, Kalzium']] }
+s 539808
+! 539808 30 to 60 ;; 539808 at least 4 hours ;; 539808 (calcium|iron)&(absor|reduc|interfer|carbonate)
+? 2 | L-Thyroxin neu eingestellt: Wann misst du TSH wieder? | Nach 6 bis 8 Wochen | Nach 2 bis 3 Tagen | Nach einem Jahr
+w Der Körper braucht Zeit für ein neues Gleichgewicht.
+t TSH ist das Hormon, mit dem das Gehirn die Schilddrüse antreibt. Fehlt Schilddrüsenhormon, ist TSH hoch. Mit der richtigen Dosis wird es wieder normal.¶T4 bleibt lange im Blut. Wer zu früh misst, ändert die Dosis unnötig.
+d { l: [['Start', 'Dosis'], ['6–8 Wochen', 'TSH', 1]] }
+s 539808
+! 539808 6 to 8 weeks after ;; 539808 half-life ;; 539808 elevated TSH|high TSH|TSH&hypothyroid
+? 2 | Zu viel L-Thyroxin: Was merkt man? | Herzrasen und Schwitzen | Frieren und Müdigkeit | Verstopfung
+w Es ist wie eine Überfunktion.
+t Zu viel Hormon treibt den Körper an: schneller Puls, Zittern, Unruhe, Durchfall, Schlafprobleme. Auf Dauer leiden Herzrhythmus und Knochen.¶Bei älteren Menschen und bei Herzkrankheit beginnt man deshalb mit kleiner Dosis.
+d { p: ['Herzrasen', 'Zittern', 'Schwitzen'], h: 0 }
+s 539808
+! 539808 tremulousness ;; 539808 bone mineral ;; 539808 (elder|older|cardiac|coronary)&(low|12.5|25)
+? 2 | Thiamazol: Was macht es mit der Schilddrüse? | Bremst die Hormonbildung | Ersetzt Hormone | Verkleinert Knoten sofort
+w Es ist das Standardmittel bei Überfunktion.
+t Um Hormone zu bauen, heftet die Schilddrüse Jod an ein Eiweiß. Das macht das Enzym Thyreoperoxidase. Thiamazol hemmt es.¶Schon gebildetes Hormon ist noch da. Deshalb dauert es Wochen, bis die Beschwerden weg sind. Bis dahin hilft ein Betablocker gegen das Herzrasen.
+d { s: ['Jod', 'Peroxidase', 'Hormon'], h: 1 }
+s 545223
+! 545223 peroxidase ;; 545223 weeks ;; 545223 beta|propranolol ;; 545223 graves
+? 3 | Thiamazol, dann Fieber und Halsschmerzen. Was tust du? | Sofort Blutbild machen | Dosis verdoppeln | Mit Jod gurgeln
+w Es droht eine Agranulozytose.
+t Bei der Agranulozytose fehlen die weißen Blutzellen gegen Bakterien, es sind weniger als 500 pro Mikroliter. Meist passiert das in den ersten 3 Monaten.¶Das Mittel setzt man ab. Auf Propylthiouracil auszuweichen ist keine Lösung, denn es kann dasselbe auslösen.
+d { s: ['Thiamazol', 'Granulozyten weg', 'Halsweh, Fieber'], h: 1 }
+s 545223
+! 545223 initial 3 months ;; 545223 less than 500 ;; 545223 cross-reactivity ;; 545223 sore throat
+? 3 | Überfunktion in der Frühschwangerschaft: Welches Mittel? | Propylthiouracil | Thiamazol | Radiojod
+w Thiamazol kann in dieser Zeit Fehlbildungen machen.
+t Beide Mittel bremsen die Schilddrüse. Propylthiouracil, kurz PTU, ist in den ersten drei Monaten für das Kind sicherer. Es kann aber die Leber der Mutter schwer schädigen.¶Darum wechselt man danach oft zu Thiamazol. Radiojod ist in der ganzen Schwangerschaft verboten, es würde die Schilddrüse des Kindes zerstören.
+d { l: [['1. Drittel', 'PTU', 1], ['danach', 'Thiamazol']] }
+s 549828 545223 580567
+! 549828 second and third ;; 545223 (congenital|teratogen|aplasia|birth) ;; 580567 absolute contra
+? 4 | Schwanger mit L‑Thyroxin: Was passiert meist mit der Dosis? | Man braucht mehr | Man braucht weniger | Man setzt es ab
+w Der Bedarf steigt schon früh.
+t Mutter und Kind brauchen beide Schilddrüsenhormon. In den ersten Monaten ist das Kind ganz auf die Mutter angewiesen. Zu wenig kann seiner Entwicklung schaden.¶Oft braucht man 30 bis 50 % mehr. Man kontrolliert TSH deshalb öfter und passt die Dosis an. Nach der Geburt geht man wieder auf die alte Dosis zurück.
+d { l: [['vorher', 'normal'], ['schwanger', 'mehr', 1], ['danach', 'normal']] }
+s 539808 538485
+! 539808 increase levothyroxine requirements ;; 539808 after pregnancy ;; 538485 30% to 50% ;; 538485 fetal
+? 4 | Thyreotoxische Krise: Was gibst du vor dem Jod? | Ein Thyreostatikum | L-Thyroxin | Noch gar nichts
+w Sonst baut die Schilddrüse aus dem Jod neues Hormon.
+t Die Krise ist eine lebensgefährliche Überfunktion mit hohem Fieber, Herzrasen und Verwirrtheit. Auslöser sind oft Infekte oder Operationen.¶Man geht in Schritten vor: ein Betablocker fürs Herz, ein Thyreostatikum wie PTU oder Thiamazol, dann Jod, das die Ausschüttung stoppt. Dazu kommt Hydrocortison.
+d { s: ['Betablocker', 'Thyreostatikum', 'Jod'], h: 1 }
+s 448095
+! 448095 before starting iodine ;; 448095 imminent increase ;; 448095 hydrocortisone ;; 448095 infection|surgery
+? 5 | Was kann PTU zusätzlich, was Thiamazol nicht kann? | T4 zu T3 bremsen | TSH ersetzen | Jod entfernen
+w Das hilft in der thyreotoxischen Krise.
+t T3 ist viel wirksamer als T4 und entsteht zum großen Teil erst im Gewebe. PTU hemmt das Enzym dafür, die Dejodase. Auch Propranolol bremst diesen Schritt.¶Wegen der Gefahr für die Leber ist PTU im Alltag trotzdem nicht die erste Wahl.
+d { s: ['T4', 'Dejodase', 'T3'], h: 1 }
+s 549828 539808
+! 549828 conversion of T4 to T3 ;; 539808 propranolol also blocks ;; 549828 liver injury ;; 539808 80%
+F Jod kann beides | Amiodaron, ein Mittel fürs Herz, enthält viel Jod. Es kann die Schilddrüse zu langsam oder zu schnell machen.
+t Eine Unterfunktion ist dabei fast doppelt so häufig wie eine Überfunktion. Deshalb misst man die Schilddrüsenwerte, bevor man Amiodaron beginnt, und danach regelmäßig.¶Auch Lithium kann eine Unterfunktion auslösen.
+s 482154 519062
+! 482154 twice as prevalent ;; 482154 iodine content ;; 519062 hypothyroidism
+## knochenmittel | Mittel für die Knochen
+? 1 | Alendronat bei Osteoporose: Welche Zellen bremst es? | Osteoklasten | Osteoblasten | Muskelzellen
+w Osteoklasten bauen Knochen ab.
+t Knochen wird ständig umgebaut: Osteoblasten bauen auf, Osteoklasten bauen ab. Bei Osteoporose überwiegt der Abbau, und Knochen brechen leichter.¶Alendronat ist ein Bisphosphonat. Es lagert sich in den Knochen ein. Osteoklasten nehmen es auf und gehen zugrunde.
+d { z: [['Osteoblast', 'baut auf'], ['Osteoklast', 'baut ab', 1]] }
+s 470248 526073
+! 470248 osteoclast apoptosis ;; 470248 hydroxyapatite|bone mineral ;; 526073 osteoporosis
+? 1 | Nach der Alendronat-Tablette: Was muss man tun? | 30 Minuten aufrecht bleiben | Eine Stunde liegen | Sofort essen
+w Sonst kann sie die Speiseröhre verätzen.
+t Bleibt die Tablette in der Speiseröhre hängen, entstehen Entzündungen und Geschwüre. Darum schluckt man sie morgens nüchtern mit einem großen Glas Wasser, im Sitzen oder Stehen.¶Essen, Kaffee, Saft und Milch stören die Aufnahme. Erst nach mindestens 30 Minuten gibt es Frühstück.
+d { l: [['0 min', 'Tablette, Wasser'], ['30 min', 'aufrecht', 1], ['danach', 'Frühstück']] }
+s 470248 526073
+! 470248 at least 30 minutes ;; 526073 full glass ;; 526073 esophageal ;; 470248 coffee, orange
+? 2 | Vitamin D: Wobei hilft es dem Darm? | Kalzium aufnehmen | Eisen ausscheiden | Fett verdauen
+w Ohne Vitamin D kommt nur wenig davon an.
+t Mit Vitamin D nimmt der Darm etwa 30 bis 40 % des Kalziums aus dem Essen auf, ohne nur 10 bis 15 %. Die Haut bildet es mit Sonnenlicht.¶Fehlt es lange, wird der Knochen weich: Bei Kindern heißt das Rachitis, bei Erwachsenen Osteomalazie.
+d { b: [['mit Vitamin D', 40, '30–40 %'], ['ohne', 15, '10–15 %']] }
+s 441912
+! 441912 10 to 15% ;; 441912 30%-40% ;; 441912 rickets ;; 441912 osteomalacia
+? 2 | Vor Bisphosphonaten: Welchen Blutwert gleichst du aus? | Zu niedriges Kalzium | Zu hohes Eisen | Zu niedriges TSH
+w Das Mittel senkt Kalzium sonst weiter.
+t Wird weniger Knochen abgebaut, kommt auch weniger Kalzium ins Blut. War der Wert schon niedrig, drohen Kribbeln, Muskelkrämpfe und Rhythmusstörungen.¶Deshalb gleicht man Kalzium und Vitamin D vorher aus. Auch die Niere schaut man an, denn bei schwerer Nierenschwäche sind viele Bisphosphonate nicht geeignet.
+d { s: ['Abbau gebremst', 'weniger Kalzium im Blut'], h: 1 }
+s 470248
+! 470248 correct hypocalcemia ;; 470248 35 mL ;; 470248 can cause hypocalcemia
+? 3 | Vor Bisphosphonat-Infusionen: Zu wem schickst du noch? | Zahnarztpraxis | Augenarztpraxis | Hautarztpraxis
+w Der Kiefer kann nach Eingriffen schlecht heilen.
+t Bei der Kieferosteonekrose liegt Knochen im Mund frei und stirbt ab. Sie ist unter normalen Osteoporose-Dosen selten, häufiger bei den hohen Dosen in der Krebstherapie.¶Darum repariert man die Zähne vor der Behandlung und pflegt den Mund danach gut.
+d { s: ['Zahn gezogen', 'Knochen liegt frei', 'heilt nicht'], h: 1 }
+s 470248
+! 470248 MRONJ is uncommon ;; 470248 dental ;; 470248 exposed bone
+? 3 | Denosumab ist ein Antikörper. Wen fängt er ab? | RANKL | IgE | TNF-alpha
+w Ohne dieses Signal reifen keine Osteoklasten.
+t RANKL ist der Weckruf für Osteoklasten. Es dockt an deren Rezeptor RANK an. Denosumab bindet RANKL vorher weg.¶Man spritzt es alle 6 Monate unter die Haut. Anders als Bisphosphonate lagert es sich nicht im Knochen ein. Kalzium kann stark fallen.
+d { s: ['RANKL', 'RANK', 'Osteoklast reift'], h: 0 }
+s 535388
+! 535388 high affinity ;; 535388 every 6 months ;; 535388 hypocalcemia
+? 4 | Jahrelang Bisphosphonat, jetzt Schmerz im Oberschenkel. Verdacht? | Atypischer Knochenbruch | Muskelfaserriss | Leistenbruch
+w Er kommt fast ohne Unfall.
+t Wird Knochen lange kaum umgebaut, kann der Schaft des Oberschenkelknochens fast ohne Anlass brechen. Oft tut es schon Wochen bis Monate vorher weh.¶Das Risiko steigt mit den Jahren. Bei niedrigem Bruchrisiko macht man deshalb nach einiger Zeit eine Pause, die Drug Holiday heißt.
+d { s: ['kaum Umbau', 'Schmerz', 'Bruch'], h: 1 }
+s 535388 470248 526073
+! 535388 prodromal ;; 535388 little to no trauma ;; 470248 atypical femoral ;; 526073 drug holiday
+? 4 | Teriparatid ahmt Parathormon nach. Was macht es mit Knochen? | Baut ihn auf | Baut ihn ab | Gar nichts
+w Entscheidend ist der kurze Reiz einmal am Tag.
+t Parathormon holt eigentlich Kalzium aus dem Knochen. Ist es ständig hoch, verliert man Knochen. Ein kurzer täglicher Reiz tut das Gegenteil: Osteoblasten leben länger und bauen auf.¶Man spritzt es sich selbst. Es ist für Menschen mit hohem Bruchrisiko gedacht. Kalzium im Blut kann steigen.
+d { z: [['dauernd', 'Abbau'], ['kurz, täglich', 'Aufbau', 1]] }
+s 559248
+! 559248 dose and pattern ;; 559248 osteoblast survival ;; 559248 hypercalcemia ;; 559248 high (risk|fracture)
+? 5 | Denosumab wird einfach abgesetzt. Was droht? | Wirbelbrüche | Nierensteine | Haarausfall
+w Der Knochenabbau schießt danach über.
+t Bisphosphonate bleiben jahrelang im Knochen, Denosumab nicht. Lässt die Wirkung nach, wachen viele Osteoklasten gleichzeitig auf, und die gewonnene Knochendichte geht verloren.¶Darum spritzt man pünktlich alle 6 Monate. Wer aufhört, bekommt meist ein Bisphosphonat im Anschluss.
+d { l: [['alle 6 Monate', 'geschützt'], ['abgesetzt', 'Abbau hoch', 1], ['danach', 'Wirbelbruch']] }
+s bDeno 535388
+F 10 Jahre im Knochen | So lange dauert es etwa, bis die Hälfte des eingelagerten Alendronats den Knochen wieder verlassen hat.
+t Deshalb schützt Alendronat noch eine Weile, wenn man es absetzt. Bei Menschen mit niedrigem Risiko kann man darum eine Pause von einigen Jahren machen.
+s 526073
+! 526073 10 years ;; 526073 3 to 5 years
+## sexualhormone | Pille, Hormone und Potenzmittel
+? 1 | Die Pille verhütet vor allem, indem sie was verhindert? | Den Eisprung | Die Periode | Den Sex
+w Ohne Eizelle gibt es keine Befruchtung.
+t Die Kombinationspille enthält ein Östrogen und ein Gestagen. Sie täuschen dem Gehirn vor, dass genug Hormone da sind. Die Hirnanhangsdrüse schickt dann kein Signal zum Eisprung.¶Das Gestagen macht außerdem den Schleim am Muttermund zäh. Spermien kommen schlecht hindurch.
+d { s: ['Pille', 'Gehirn', 'kein Eisprung'], h: 2 }
+s 430882
+! 430882 main mechanism ;; 430882 thicken cervical ;; 430882 LH|luteiniz|gonadotropin|FSH
+? 1 | Sildenafil: Welches Herzmittel darf man nie dazu nehmen? | Nitrate | Statine | Betablocker
+w Der Blutdruck kann lebensgefährlich abstürzen.
+t Sildenafil hemmt das Enzym PDE5. Dadurch bleibt der Botenstoff cGMP länger da, und Gefäße im Penis bleiben weit. Nitrate wie das Nitrospray erhöhen cGMP ebenfalls.¶Zusammen werden die Gefäße im ganzen Körper zu weit. Darum fragt man bei Brustschmerz immer nach Potenzmitteln.
+d { s: ['Nitrat + Sildenafil', 'viel cGMP', 'Blutdruck stürzt'], h: 1 }
+s 558978
+! 558978 nitrate ;; 558978 breakdown of vasodilatory cGMP ;; 558978 hypotens
+? 2 | Pille mit Östrogen: Welche Gefahr steigt? | Thrombose | Diabetes | Asthma
+w Am höchsten ist das Risiko im ersten Jahr.
+t Östrogen macht das Blut gerinnungsfreudiger. Ein Gerinnsel im Bein kann in die Lunge wandern. Plötzliche Atemnot, Brustschmerz oder ein einseitig dickes Bein sind Warnzeichen.¶Reine Gestagenpillen, die Minipillen, erhöhen das Risiko nicht.
+d { p: ['Thrombose', 'Lungenembolie', 'Schlaganfall'], h: 0 }
+s 430882
+! 430882 first year of use ;; 430882 POPs do not increase
+? 2 | Pille und Rauchen: Ab welchem Alter wird es besonders heikel? | Ab 35 | Ab 20 | Ab 50
+w Herzinfarkt und Schlaganfall werden dann häufiger.
+t Rauchen und Östrogen belasten beide die Gefäße, und mit dem Alter steigt das Risiko. Ab 35 und mit 15 oder mehr Zigaretten am Tag gilt die Kombinationspille als nicht vertretbar.¶Auch bei Migräne mit Aura rät man ab, weil das Schlaganfallrisiko höher ist.
+d { p: ['Rauchen', 'ab 35', 'Östrogen'], h: 1 }
+s 430882
+! 430882 35 years or older ;; 430882 migraine&aura ;; 430882 increases with age and
+? 2 | Finasterid lässt die Prostata schrumpfen. Welches Hormon sinkt? | DHT | Östrogen | Cortisol
+w Es hemmt die 5-Alpha-Reduktase.
+t Dieses Enzym macht aus Testosteron das stärkere DHT. DHT lässt die Prostata wachsen und am Kopf Haare ausfallen. Mit Finasterid sinkt es im Blut um etwa 70 %.¶Es braucht 6 bis 12 Monate, bis man den Nutzen beurteilen kann. Schwangere dürfen es nicht nehmen, weil es einem männlichen Kind schadet.
+d { s: ['Testosteron', '5-Alpha-Reduktase', 'DHT'], h: 1 }
+s 513329
+! 513329 upwards of 90% ;; 513329 6 to 12 months ;; 513329 pregnant ;; 513329 male fetus|genital
+? 3 | Pille und welches Antibiotikum? Da ist der Schutz unsicher. | Rifampicin | Amoxicillin | Doxycyclin
+w Es kurbelt den Abbau der Hormone an.
+t Rifampicin vermehrt Leberenzyme, vor allem CYP3A4. Die Hormone der Pille verschwinden dann schneller. Ähnlich wirken einige Mittel gegen Epilepsie, zum Beispiel Carbamazepin, und Johanniskraut.¶Andere Antibiotika schwächen die Pille nach heutigem Wissen nicht. Bei starkem Erbrechen oder Durchfall kann der Schutz trotzdem fehlen.
+d { s: ['Rifampicin', 'Leber baut ab', 'Pille zu schwach'], h: 1 }
+s 430882
+! 430882 nonrifamycin ;; 430882 rifamp ;; 430882 carbamaz|anticonvuls|antiepil ;; 430882 vomiting|diarrhea
+? 3 | Levonorgestrel als Pille danach: Bis wann nimmt man sie? | Bis 72 Stunden | Bis 14 Tage | Bis zur nächsten Periode
+w Je früher, desto besser wirkt sie.
+t Levonorgestrel verschiebt den Eisprung. Dafür muss es vor dem LH-Anstieg wirken, dem Startsignal des Eisprungs. War er schon, hilft sie kaum.¶Innerhalb von 24 Stunden ist der Schutz am besten. Wer in den ersten 2 Stunden erbricht, braucht eine neue Tablette.
+d { l: [['bis 24 h', 'am besten', 1], ['bis 72 h', 'zugelassen']] }
+s 539737
+! 539737 within 24 hours ;; 539737 luteinizing hormone surge ;; 539737 within two hours ;; 539737 within 72
+? 3 | Tamoxifen schützt die Brust. Wo wirkt es wie Östrogen? | Gebärmutter | Brustdrüse | Schilddrüse
+w Dort steigt das Risiko für Krebs etwas.
+t Tamoxifen ist ein SERM: Je nach Gewebe blockiert oder aktiviert es den Östrogenrezeptor. In der Brust blockiert es ihn und bremst hormonabhängigen Krebs.¶In der Gebärmutterschleimhaut regt es an. Neue Blutungen nach den Wechseljahren muss man deshalb abklären. Auch Thrombosen sind häufiger, dazu kommen Hitzewallungen.
+d { z: [['Brust', 'blockiert'], ['Gebärmutter', 'regt an', 1]] }
+s 532905
+! 532905 agonist and antagonist ;; 532905 endometrial cancers ;; 532905 boxed warning ;; 532905 hot flashes ;; 532905 bleeding
+? 3 | Hormone in den Wechseljahren: Wer braucht ein Gestagen dazu? | Wer eine Gebärmutter hat | Wer raucht oder trinkt | Wer über 50 Jahre ist
+w Es schützt die Schleimhaut vor Krebs.
+t Östrogen hilft gegen Hitzewallungen. Allein lässt es aber die Gebärmutterschleimhaut wuchern. Ein Gestagen verhindert das. Ohne Gebärmutter ist es nicht nötig.¶Als Pflaster oder Gel umgeht Östrogen die Leber zuerst. Nach Brustkrebs, Thrombose oder Schlaganfall gibt man es in der Regel nicht.
+d { s: ['Östrogen', 'Schleimhaut wächst', 'Gestagen bremst'], h: 2 }
+s 493191
+! 493191 hysterectomy ;; 493191 prevents the lining ;; 493191 vasomotor|hot flash ;; 493191 breast cancer
+? 4 | Oxytocin in den Wehen: Was macht zu viel davon? | Dauerkontraktion | Wehen hören auf | Blutzucker fällt
+w Das Kind bekommt dann zu wenig Sauerstoff.
+t Oxytocin kommt aus der Hirnanhangsdrüse und löst Wehen aus. Als Infusion leitet man damit die Geburt ein, und danach hilft es gegen starke Blutungen.¶Bei hoher Dosis kann die Gebärmutter verkrampfen oder sogar reißen. Weil es dem ADH ähnelt, hält der Körper auch Wasser zurück, und Natrium sinkt.
+d { p: ['Dauerkontraktion', 'Riss', 'Natrium sinkt'], h: 0 }
+s 507848
+! 507848 uterine rupture, hyper ;; 507848 water intoxication ;; 507848 hemorrhage ;; 507848 fetal
+? 4 | Letrozol wirkt nach den Wechseljahren. Welches Enzym hemmt es? | Aromatase | 5-Alpha-Reduktase | Cyclooxygenase
+w Aromatase macht aus Androgenen Östrogen.
+t Nach den Wechseljahren kommt Östrogen nicht mehr aus den Eierstöcken, sondern entsteht vor allem im Fettgewebe. Letrozol stoppt diesen Schritt und nimmt Brustkrebs das Wachstumssignal.¶Der Preis: Gelenkschmerzen und Knochenverlust. Deshalb misst man die Knochendichte.
+d { s: ['Androgene', 'Aromatase', 'Östrogen'], h: 1 }
+s 557856
+! 557856 androgen ;; 557856 joint pain ;; 557856 adipose|fat ;; 557856 bone (mineral )?density
+? 5 | Clomifen soll einen Eisprung auslösen. Wo greift es an? | Im Hypothalamus | In der Gebärmutter | In der Schilddrüse
+w Das Gehirn glaubt, es fehle Östrogen.
+t Clomifen blockiert dort Östrogenrezeptoren. Der Hypothalamus lässt mehr FSH und LH ausschütten, und im Eierstock reift eine Eizelle.¶Manchmal reifen mehrere, dann sind Zwillinge möglich. Selten schwellen die Eierstöcke stark an, das heißt Überstimulation. Bei Sehstörungen setzt man es ab.
+d { s: ['Östrogenrezeptor blockiert', 'FSH und LH hoch', 'Eisprung'], h: 0 }
+s 559292
+! 559292 hypothalamus ;; 559292 multiple|twin ;; 559292 visual symptoms ;; 559292 hyperstimulation
+? 5 | Anabolika: Warum schrumpfen die Hoden? | LH und FSH fallen ab | Sie werden vergiftet | Zu viel Cortisol
+w Das Gehirn meldet: Es ist genug Testosteron da.
+t LH regt den Hoden an, Testosteron zu machen, FSH braucht er für die Spermien. Künstliches Testosteron schaltet beide ab. Die Folge kann Unfruchtbarkeit sein.¶Bis Spermien wieder normal gebildet werden, kann es 1 bis 3 Jahre dauern. Dazu kommen Brustwachstum, Akne, hoher Blutdruck und Leberschäden.
+d { s: ['viel Testosteron', 'LH und FSH sinken', 'Hoden schrumpft'], h: 1 }
+s 482418 526128
+! 482418 1 to 3 years ;; 526128 testicular atrophy ;; 482418 gynecomastia ;; 482418 hypertension, and poly ;; 482418 negative feedback|suppress
+F Potenzmittel für die Lunge | Sildenafil hilft nicht nur bei der Erektion. Es senkt auch zu hohen Druck in den Lungengefäßen.
+t Der Wirkstoff erweitert Gefäße, indem er das Enzym PDE5 hemmt.¶Bei der pulmonalen Hypertonie ist der Druck in den Lungenarterien zu hoch, und das rechte Herz leidet. Dort senkt Sildenafil den Druck.¶Manche Menschen sehen unter Sildenafil Farben kurz verändert.
+s 558978
+! 558978 color vision ;; 558978 pulmonary arterial hypertension
+## wasserhormone | ADH und Desmopressin
+? 1 | ADH (Vasopressin): Was macht es mit dem Wasser? | Hält es im Körper | Scheidet es aus | Bindet es im Darm
+w Der Urin wird weniger und dunkler.
+t ADH heißt antidiuretisches Hormon, also „gegen das Wasserlassen“. Es kommt aus der Hirnanhangsdrüse, wenn wir zu wenig getrunken haben.¶In der Niere öffnet es Wasserkanäle, die Aquaporine. Wasser strömt zurück ins Blut.
+d { s: ['ADH', 'Wasserkanal auf', 'wenig Urin'], h: 1 }
+s 526069
+! 526069 aquaporin ;; 526069 pituitary ;; 526069 water reabsorption|reabsor
+? 2 | Desmopressin beim Bettnässen: Was darf das Kind abends nicht? | Viel trinken | Lange aufbleiben | Milch essen
+w Sonst wird das Blut zu stark verdünnt.
+t Desmopressin ist ein nachgebautes ADH. Es lässt die Niere nachts weniger Urin machen. Trinkt man trotzdem viel, bleibt das Wasser im Körper, und Natrium sinkt.¶Zeichen sind Kopfschmerz, Übelkeit und Verwirrtheit, im schlimmsten Fall ein Krampfanfall. Bei Kindern unter 2 Jahren meidet man es.
+d { s: ['Desmopressin', 'Wasser bleibt', 'Natrium sinkt'], h: 2 }
+s 554582
+! 554582 nocturnal enuresis ;; 554582 precipitate seizures ;; 554582 under the age of 2 ;; 554582 water intoxication
+? 3 | Welchen Rezeptor nutzt Desmopressin in der Niere? | V2 | V1 | D2
+w Dort holt es Wasser zurück ins Blut.
+t ADH hat zwei wichtige Rezeptoren. Der eine, V1, sitzt an Gefäßen und verengt sie. Der andere, V2, sitzt im Sammelrohr der Niere. Desmopressin wirkt gezielt an V2.¶Darum nimmt man es beim zentralen Diabetes insipidus, bei dem das Gehirn zu wenig ADH liefert.
+d { z: [['V1', 'Gefäß eng'], ['V2', 'Wasser zurück', 1]] }
+s 554582 526069
+! 554582 selective vasopressin V2 ;; 526069 vascular smooth muscle ;; 554582 central
+? 4 | Leichtes Von-Willebrand-Syndrom vor einer OP. Was kann helfen? | Desmopressin | Heparin | Vitamin K
+w Es setzt gespeicherten Gerinnungsfaktor frei.
+t Der Von-Willebrand-Faktor klebt Blutplättchen an die verletzte Gefäßwand und schützt Faktor VIII. Die Gefäßwand hat einen Vorrat davon, und Desmopressin leert ihn ins Blut.¶Beim schwersten Typ 3 fehlt der Faktor fast ganz. Dann gibt es nichts freizusetzen, und es wirkt nicht. Auch bei leichter Hämophilie A kann es helfen.
+d { s: ['Desmopressin', 'Vorrat frei', 'Blutung stoppt'], h: 1 }
+s 554582 459222
+! 554582 type 3 ;; 459222 release from endo ;; 554582 mild to moderate cases
+? 5 | Tolvaptan blockiert V2. Was scheidet man vermehrt aus? | Fast reines Wasser | Vor allem Natrium | Vor allem Kalium
+w So steigt ein zu niedriges Natrium im Blut.
+t Bei der SIADH schüttet der Körper zu viel ADH aus. Wasser bleibt, und Natrium wird verdünnt. Tolvaptan nimmt dem ADH die Wirkung.¶Steigt Natrium zu schnell, leidet das Gehirn: Es droht eine osmotische Demyelinisierung. Man kontrolliert Natrium deshalb engmaschig. Bei Leberkranken gibt man es nicht.
+d { s: ['V2 blockiert', 'Wasser raus', 'Natrium steigt'], h: 0 }
+s 507777 470386
+! 507777 free water retention ;; 470386 rapid correction ;; 507777 oral tolvaptan
