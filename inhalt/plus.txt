@@ -154,3 +154,177 @@ t Mechanismus:: Niacin steckt in NAD⁺ und NADP⁺. Fehlt es, stocken viele Rea
 s 557728
 + enzyme | Was machen Enzyme mit der Aktivierungsenergie
 t Vergleich:: Ein Enzym ist wie ein Tunnel durch den Berg. Start und Ziel bleiben gleich hoch, der Weg wird leichter.¶Merke:: Enzyme ändern das Tempo, nicht das Gleichgewicht.
++ hand | Fallhand
+t Ursachen:: Bruch am Oberarm, Druck im Schlaf (Parkbanklähmung) oder eine Krücke in der Achsel.¶Verlauf:: Ist der Nerv nur gedrückt, erholt er sich meist von selbst. Ist er durchtrennt, bleibt oft etwas zurück.¶Therapie:: Schiene für das Handgelenk, Übungen, bei schweren Schäden eine Operation.¶Merke:: Fallhand Radialis, Krallenhand Ulnaris, Schwurhand Medianus.
+s 532993 534840
++ hand | Welcher Nerv läuft durch den Karpaltunnel
+t Warum nachts:: Knickt das Handgelenk im Schlaf ab, steigt der Druck im Tunnel auf das Acht- bis Zehnfache.¶Therapie:: Zuerst eine Schiene in gerader Stellung, vor allem nachts. Bei schwerem Verlauf spaltet man das Band.¶Zahlen:: Etwa 90 % aller Engpässe an einem einzelnen Nerv sind Karpaltunnel.
+s 448179
++ hand | Welcher Nerv liegt direkt am Epicondylus
+t Verlauf:: Erst kribbelt der kleine Finger, später werden die kleinen Handmuskeln dünn.¶Krallenhand:: Ring- und Kleinfinger sind im Grundgelenk überstreckt und in den anderen Gelenken gebeugt.¶Zweite Enge:: Die Guyon-Loge am Handgelenk, oft durch ein Überbein.¶Merke:: Klein- und halber Ringfinger gehören dem Ulnaris.
+s 555929 499892
++ hand | Humerusschaftfraktur
+t Vorgehen:: Man prüft, ob Handgelenk und Finger sich strecken lassen und ob die Haut hinter dem Daumen fühlt.¶Prognose:: War der Nerv nur gequetscht, kommt die Funktion meist zurück. Bis dahin hält eine Schiene das Handgelenk gestreckt.¶Merke:: Schulterhals: Axillaris. Schaft: Radialis. Innen am Ellenbogen: Ulnaris.
+s 532993
++ hand | Froment-Zeichen positiv
+t Häufigste Orte:: Kubitaltunnel am Ellenbogen und Guyon-Loge am Handgelenk.¶Weitere Zeichen:: Taubheit an Klein- und halbem Ringfinger, schwacher Griff, schmale Zwischenräume zwischen den Handknochen.¶Merke:: Der Daumen knickt ein, weil der Medianus für den Ulnaris einspringt.
+s 555929
++ hand | Beim Faustschluss beugen nur
+t OK-Zeichen:: Kann jemand mit Daumen und Zeigefinger keinen runden Kreis formen, ist der vordere Ast des Medianus im Unterarm betroffen.¶Hoch oder tief:: Beim Karpaltunnel bleibt der Faustschluss normal, denn die langen Beuger werden schon am Unterarm versorgt. Die Schwurhand heißt also: Der Schaden liegt höher.
+s 448084
++ hand | Welche Segmente bilden den N. ulnaris
+t Klinik:: Reißt der untere Teil des Plexus, fallen C8 und Th1 aus. Dann steht die ganze Hand in Krallenstellung (Klumpke-Lähmung). Ist auch der Sympathikus aus Th1 betroffen, kommt ein Horner-Syndrom dazu: hängendes Lid, enge Pupille, trockene Gesichtshälfte.¶Merke:: Kleine Handmuskeln hängen an C8 und Th1.
+s 499892
++ hand | Sensibilität über dem lateralen Handrücken
+t Wann nur das Gefühl fehlt:: Ein enges Armband, ein Gips oder Handschellen können den oberflächlichen Ast drücken. Das heißt Wartenberg-Syndrom. Die Kraft bleibt dabei normal.¶Merke:: Kleiner Finger Ulnaris, Zeigefingerkuppe Medianus, Haut hinter dem Daumen Radialis. Diese drei Punkte reichen für den schnellen Test.
+s 534840
++ hand | Merke dir die Hand
+t Schneller Krafttest:: Daumen hoch: Radialis. OK-Zeichen: Medianus. Finger spreizen: Ulnaris.¶Karpaltunnel:: Der Daumenballen wird schmal.¶Ulnarisschaden:: Die Räume zwischen den Handknochen fallen ein, und der Griff mit dem Daumen wird schwach.
+s 555929 448179 448084
++ hand | Diese Person soll das Handgelenk strecken
+t Ursachen:: Oberarmbruch, langer Druck im Schlaf, Krücken, selten Entzündungen oder Stoffwechselkrankheiten.¶Untersuchung:: Messung der Nervenleitung und Ultraschall zeigen, wo und wie schwer der Nerv geschädigt ist.¶Therapie:: Schiene, Bewegungsübungen, bei durchtrenntem Nerv eine Naht.
+s 532993
++ herz | Welche Klappe trennt linken Vorhof
+t Klinik:: Eine undichte Mitralklappe ist weltweit die häufigste Klappenkrankheit. Das Blut schießt in der Systole zurück in den Vorhof.¶Akut:: Reißt nach einem Infarkt ein Papillarmuskel, läuft die Lunge voll Wasser, und der Kreislauf bricht ein.¶Merke:: Links zwei, rechts drei Segel.
+s 553135 557802
++ herz | Woraus entspringen die Koronararterien
+t Wohin sie gehen:: Links teilt sich der Stamm in RIVA und Ramus circumflexus. Rechts läuft die Arterie um das Herz nach hinten.¶Klinik:: Verengungen durch Plaques heißen koronare Herzkrankheit. Der genaueste Nachweis ist der Herzkatheter.
+s 534790
++ herz | Wann fließt am meisten Blut
+t Zahlen:: Etwa 80 % des Blutes der linken Kammer fließen in Ruhe in der Diastole.¶Keine Reserve:: Der Herzmuskel nimmt schon in Ruhe 70 bis 80 % des Sauerstoffs aus dem Blut. Braucht er mehr, muss mehr Blut fließen.¶Am verletzlichsten:: Die innerste Schicht, denn dort ist der Druck am höchsten.¶Rechts:: Die dünne rechte Kammer wird auch in der Systole gut versorgt.
+s 482413
++ herz | Wohin mündet der Sinus coronarius
+t Wozu er dient:: Er sammelt das verbrauchte Blut des Herzmuskels. Dieses Blut ist besonders arm an Sauerstoff, weil das Herz ihn fast ganz ausschöpft.¶Merke:: Arterien des Herzens kommen aus der Aorta, die Venen gehen in den rechten Vorhof.
+s 482413
++ herz | Welches Gefäß versorgt die vorderen
+t Klinik:: Ein Vorderwandinfarkt ist meist schlimmer als ein Infarkt der Unterwand. Er trifft den größten Teil der linken Kammer.¶Muskelbrücke:: Manchmal läuft der RIVA ein Stück im Herzmuskel statt darauf. Meist merkt man das nie.¶Merke:: Vorn RIVA, seitlich Circumflexus, unten meist rechts.
+s 534790 470572
++ herz | Verschluss der rechten Koronararterie
+t Zahlen:: Der AV-Knoten hängt bei etwa 90 % an der rechten Kranzarterie, der Sinusknoten bei etwa 60 %.¶Rechte Kammer:: Sie ist bei bis zu 40 % mitbetroffen. Dann hängt der Blutdruck stark von genug Volumen ab.¶Typische Folgen:: Langsamer Puls, AV-Block, niedriger Blutdruck.¶Prognose:: Meist besser als beim Vorderwandinfarkt.
+s 534790 470572
++ herz | Aus welchem Gefäß kommt der Ramus interventricularis
+t Zahlen:: Bei etwa 70 % kommt er von rechts, bei 10 % von links, bei 20 % von beiden Seiten. Man spricht von Rechts-, Links- und ausgeglichenem Versorgungstyp.¶Klinik:: Der Typ entscheidet, ob ein Verschluss links auch die Unterwand trifft.
+s 534790
++ herz | Drei rechts
+t Aufgabe:: Papillarmuskeln heben die Segel nicht. Sie halten sie nur fest, wenn der Druck steigt.¶Klinik:: Der hintere Papillarmuskel links bekommt sein Blut meist nur aus der rechten Kranzarterie. Darum reißt er nach einem Infarkt eher als der vordere, und die Mitralklappe wird plötzlich undicht.
+s 557802
++ herz | Welche Klappe zeigt der Pfeil
+t Klinik:: Undicht wird die Klappe durch Verschleiß, gerissene Sehnenfäden, Entzündung oder eine geweitete Kammer. Man hört ein Geräusch in der Systole über der Herzspitze.¶Therapie:: Man repariert sie nach Möglichkeit, per Operation oder mit einem Clip über den Katheter.
+s 553135
++ herz | Diese Klappe liegt mitten
+t Klinik:: Im Alter verkalkt sie oft. Unter den über 75-Jährigen haben etwa 3 % eine schwere Verengung.¶Warnzeichen:: Atemnot, Brustschmerz und Ohnmacht bei Belastung. Vorher bleibt sie lange still, weil sich die Kammer verdickt.¶Therapie:: Kein Medikament bremst sie. Man ersetzt die Klappe durch Operation oder Katheter.
+s 557628
++ herz | Welches Gefäß ist hier markiert
+t Klinik:: Er ist oft von Engstellen betroffen, und sein Verschluss macht den Vorderwandinfarkt.¶Nachbarn:: Er gibt Septumäste in die Scheidewand und Diagonaläste zur Vorderwand ab.¶Merke:: Wer den RIVA verliert, verliert die Vorderwand.
+s 534790
++ herz | Welche Struktur ist hier markiert
+t Versorgung:: Bei etwa 90 % kommt das Blut aus der rechten Kranzarterie. Darum gibt es beim Infarkt der Unterwand oft einen AV-Block.¶AV-Block:: Die Leitung ist verzögert oder unterbrochen. Beim kompletten Block schlagen Vorhöfe und Kammern unabhängig voneinander.¶Merke:: Sinusknoten gibt den Takt, AV-Knoten macht die Pause.
+s 534790 470572
++ hirnnerven | Wie viele Hirnnervenpaare
+t Woher sie kommen:: I und II gehören eigentlich zum Großhirn. III und IV entspringen im Mittelhirn, V bis VIII an der Brücke, IX bis XII am verlängerten Mark.¶Klinik:: Fallen mehrere zusammen aus, verrät das Muster den Ort.
+s 470353
++ hirnnerven | Welcher Hirnnerv steuert den M. rectus lateralis
+t Warum er so oft ausfällt:: Er ist in einem engen Kanal festgehalten. Steigt der Hirndruck, wird er gedehnt.¶Beschwerden:: Doppelbilder vor allem beim Blick in die Ferne, das Auge steht leicht nach innen.¶Merke:: Abduzensparese ohne klaren Ort: an Hirndruck denken.
+s 430711
++ hirnnerven | Durch welches Loch zieht V3
+t Klinik:: Trigeminusneuralgie macht blitzartige, stechende Schmerzen in einem oder mehreren Ästen, oft schon beim Kauen oder bei leichter Berührung.¶Merkhilfe:: SRO: Superior, Rotundum, Ovale, in der Reihenfolge V1, V2, V3.
+s 482283
++ hirnnerven | Welcher Trigeminusast hat motorische
+t Klinik:: Ist V3 gestört, wird das Kauen schwach, und der Unterkiefer fühlt sich taub an.¶Reflex:: Ein Klopfen aufs Kinn lässt den Kiefer zuschnappen. Hin- und Rückweg laufen beide über den Trigeminus.¶Merke:: Kauen V, Lächeln VII, Schlucken IX und X.
+s 482283
++ hirnnerven | Zunge weicht beim Herausstrecken
+t Am Nerv selbst:: Die Zungenhälfte wird dünn und zuckt.¶Im Gehirn:: Sie wird nicht dünn, bewegt sich aber ungeschickt. Häufigste Ursache ist ein Schlaganfall.¶Merke:: Kranker Nerv: Die Zunge leckt ihre Wunde.
+s 532869
++ hirnnerven | Welche Nerven ziehen durch das Foramen jugulare
+t Klinik:: Drückt dort etwas, fallen IX, X und XI zusammen aus: Heiserkeit, Schluckstörung, schwacher Würgereflex und eine hängende Schulter. Das heißt Vernet-Syndrom.¶Ursachen:: Metastasen, Paragangliome, Schwannome und Meningeome.
+s 549871
++ hirnnerven | Zentrale Fazialisparese
+t Bell-Parese:: Sie kommt rasch, einseitig, oft mit Ohrenschmerz, verändertem Geschmack und lautem Hören.¶Verlauf:: 70 bis 80 % heilen ganz von allein, mit früher Behandlung über 95 %.¶Auge schützen:: Es schließt nicht mehr richtig und trocknet aus.¶Merke:: Stirn frei heißt Gehirn, Stirn gelähmt heißt Nerv.
+s 482290
++ hirnnerven | Doppelbilder beim Treppabgehen
+t Ursachen:: Viele Fälle sind angeboren und fallen erst im Erwachsenenalter auf, wenn das Gehirn die Abweichung nicht mehr ausgleicht. Ein Schlag auf die Stirn kann beide Nerven treffen.¶Test:: Betroffene neigen den Kopf von selbst zur gesunden Seite, damit die Doppelbilder verschwinden.
+s 565850
++ hirnnerven | Der Außenseiter
+t Klinik:: Der lange, dünne Verlauf macht ihn bei Unfällen verletzlich.¶Zeichen:: Doppelbilder übereinander, vor allem beim Blick nach unten und innen.¶Merke:: IV ist der einzige, der hinten austritt und komplett kreuzt.
+s 565850
++ hirnnerven | Blinzelreflex
+t Drei Muster:: Kein Auge schließt sich: V1 der berührten Seite ist gestört. Nur das Auge derselben Seite bleibt offen, egal wo man berührt: Der Facialis dieser Seite ist gestört.¶Klinik:: Der Hinweg läuft über V1, die Schaltstelle liegt im Hirnstamm, der Rückweg läuft über den Facialis.¶Wozu:: Er schützt die Hornhaut.
+s 534247 482283
++ hirnnerven | Welcher Hirnnerv ist hier markiert
+t Ursprung:: Er kommt als einziger seitlich aus der Brücke. Im Ganglion Gasseri liegen seine Nervenzellen.¶Klinik:: Bei der Trigeminusneuralgie schießt der Schmerz elektrisch ein und dauert nur Sekunden. Zuerst behandelt man mit Tabletten, später kommt eine Operation infrage.
+s 482283
++ hirnnerven | Welcher Nerv versorgt den markierten Muskel
+t Klinik:: Eine Lähmung kann das erste Zeichen von erhöhtem Hirndruck sein, denn der Nerv ist fest verankert und wird leicht gedehnt.¶Beim Blick:: Das Auge steht in Ruhe leicht nach innen. Doppelbilder stören am meisten in der Ferne.
+s 430711
++ bein | Welche Muskelgruppe streckt
+t Nerv:: Alle vier versorgt der Nervus femoralis.¶Reflex:: Ein Schlag auf die Sehne unter der Kniescheibe lässt das Knie strecken. Der Reflex prüft vor allem L4.¶Klinik:: Bei einer Reizung der Wurzel L4 fehlt der Reflex, und das Heben des Fußes ist schwach.
+s 500017
++ bein | Um welchen Knochen schlingt
+t Ursachen:: Enger Gips, langes Übereinanderschlagen der Beine, langes Liegen, Bruch am Wadenbeinkopf.¶Zeichen:: Fallfuß. Beim Gehen hebt man das Knie hoch, damit die Zehen nicht schleifen (Steppergang).¶Therapie:: Druck wegnehmen, Fußheberschiene, Übungen.
+s 549859 554393
++ bein | Der N. ischiadicus besteht
+t Klinik:: Bei einem Bandscheibenvorfall zieht der Schmerz vom Kreuz ins Bein, meist nur auf einer Seite. Das heißt Ischialgie.¶Spritzen:: In den Gesäßmuskel sticht man oben außen.¶Merke:: Tibialis: Zehenstand. Fibularis: Hackengang.
+s 557509 507908
++ bein | Zu enger Unterschenkelgips
+t Vorgehen:: Bei Schmerzen, Taubheit oder schwachem Fuß wird der Gips sofort geöffnet.¶Abgrenzen:: Auch die Wurzel L5 macht einen Fallfuß. Dann ist aber auch das Abspreizen der Hüfte schwach. Eine Messung der Muskelströme hilft beim Unterscheiden.¶Therapie:: Fußheberschiene und Übungen.
+s 549859 554393
++ bein | Taubheit nur zwischen erster
+t Klinik:: Der tiefe Nerv läuft durch die vordere Muskelloge am Unterschenkel. Steigt dort der Druck (Kompartmentsyndrom), prüft man deshalb seine Funktion.¶Test:: Großzehe heben lassen und die Haut zwischen den ersten beiden Zehen berühren.¶Merke:: Tief heißt Zehenzwischenraum, oberflächlich heißt Fußrücken.
+s 549859 441851
++ bein | Trendelenburg-Gang nach
+t So prüfst du es:: Auf einem Bein stehen lassen. Sinkt das Becken auf der freien Seite, ist die Standbeinseite schwach.¶Weitere Ursachen:: Eine Spritze an der falschen Stelle oder eine starke Reizung der Wurzel L5.¶Sicher spritzen:: Oben außen am Gesäß.
+s 555987 557509 546593
++ bein | Oben raus
+t Unten raus:: Unterhalb des Piriformis verlassen Ischiadicus, Gluteus inferior und Pudendus das Becken.¶Klinik:: Fällt der obere Nerv aus, sinkt das Becken beim Gehen zur gesunden Seite. Er kann durch eine Spritze ins Gesäß verletzt werden.
+s 557509
++ bein | Welcher Nerv tritt hier oberhalb
+t Klinik:: Auch eine Spritze ins Gesäß kann ihn verletzen. Darum sticht man oben außen.¶Funktion:: Der Nerv hält das Becken gerade, sobald ein Fuß in der Luft ist.¶Merke:: Oberhalb: Gluteus superior. Unterhalb: alles andere.
+s 557509
++ leiste | Was läuft beim Mann
+t Inhalt:: Samenleiter, Hodenarterie, Venengeflecht, Lymphbahnen und Nerven.¶Klinik:: Weil der Hoden hier durchgewandert ist, bleibt eine Schwachstelle. Darum betreffen etwa 90 % der Leistenbrüche Männer.¶Zahlen:: Rund ein Viertel aller Männer bekommt im Leben einen.
+s 513332
++ leiste | Was bildet den Boden
+t Unter dem Band:: Dort laufen Nerv, Arterie und Vene zum Bein.¶Klinik:: Tritt ein Bruch unter dem Leistenband hervor, ist es eine Schenkelhernie. Sie macht nur etwa 3 % der Leistenbrüche aus und betrifft zu etwa 70 % Frauen.
+s 513332 538262
++ leiste | Welche Leistenhernie ist häufiger
+t Untersuchung:: Im Stehen husten oder pressen lassen und den Finger an den äußeren Leistenring legen.¶Alarm:: Starke Schmerzen, Erbrechen und eine harte Beule heißen eingeklemmter Darm. Das ist ein Notfall.¶Therapie:: Meist verstärkt man die Wand mit einem Netz.
+s 513332
++ leiste | Direkte Leistenhernie: Wo
+t Hesselbach-Dreieck:: Außen die epigastrischen Gefäße, innen der gerade Bauchmuskel, unten das Leistenband. Hier tritt die direkte Hernie durch.¶Risiko:: Familie, schwaches Bindegewebe und dauernder Druck im Bauch.¶Merke:: Direkt innen, indirekt außen.
+s 513332
++ leiste | Welcher Nerv ist bei der Leistenhernien-OP
+t Folge:: Nach der Operation können Taubheit oder Brennen an Leiste, innerem Oberschenkel und Hodensack bleiben.¶Vorbeugen:: Man sucht den Nerv und legt ihn beiseite.¶Weitere Nerven:: Der Genitofemoralis zieht ebenfalls durch den Leistenkanal. Der Iliohypogastricus läuft nicht hindurch.
+s 513332
++ leiste | Woraus besteht die Hinterwand
+t Klinik:: Wird diese Schicht mit den Jahren dünn, wölbt sich der Darm direkt nach vorn. Bei Menschen mit Leistenbruch fand man mehr weiches Kollagen Typ III und weniger festes Typ I.¶Operation:: Ein Netz verstärkt genau diese Wand.
+s 513332
++ leiste | Zwei Ringe
+t Klinik:: Eine indirekte Hernie geht durch beide Ringe, eine direkte nur durch den äußeren.¶Zum Tasten:: Der äußere Ring liegt knapp oberhalb und außen vom Schambeinhöcker. Eine Schenkelhernie tastet man dagegen unter dem Leistenband.
+s 513332
++ bauchgefaesse | Welches Gefäß bringt
+t Klinik:: Tabletten kommen auf diesem Weg zuerst in die Leber. Ein Teil wird abgebaut, bevor er im Körper ankommt. Das heißt First-Pass-Effekt.¶Blutspeicher:: Die Leber enthält viel Blut. Verletzungen bluten darum stark.
+s 554589
++ bauchgefaesse | Welche drei Äste hat
+t Zahlen:: Diese Dreiteilung haben etwa 89 % der Menschen.¶Klinik:: Verschließt sich die Milzarterie, fehlt dem oberen Teil des Magens Blut, denn dort gibt es kaum Umwege.¶Merke:: Vorderdarm Truncus coeliacus, Mitteldarm Mesenterica superior, Enddarm Mesenterica inferior.
+s 459241
++ bauchgefaesse | Auf welcher Höhe entspringt
+t Reihenfolge:: Danach folgen Mesenterica superior und weiter unten, bei L3, Mesenterica inferior. Sie hält bei der Hufeisenniere die Niere fest.¶Rundherum:: Ein Nervengeflecht, das Plexus coeliacus heißt. Es steuert Magen, Leber, Pankreas und Dünndarm.
+s 459241
++ bauchgefaesse | Welche zwei Venen bilden
+t Klinik:: Ein Gerinnsel in der Pfortader entsteht vor allem bei Leberzirrhose, Krebs und Gerinnungsstörungen.¶Zahlen:: Durch die Pfortader fließen etwa 1,5 Liter Blut pro Minute.¶Merke:: Obere Darmvene plus Milzvene gleich Pfortader, hinter dem Pankreashals.
+s 554589 448078
++ bauchgefaesse | Portale Hypertension: Wo
+t Zahlen:: Bei der Diagnose einer Zirrhose haben etwa 30 % schon Varizen, nach zehn Jahren etwa 90 %. An einer Blutung sterben 10 bis 20 % in sechs Wochen.¶Weitere Folgen:: Bauchwasser, große Milz und Verwirrtheit durch Ammoniak.¶Einteilung:: Der Stau liegt vor, in oder hinter der Leber.
+s 448078 507718
++ bauchgefaesse | Linke Varikozele
+t Beschwerden:: Meist keine, manchmal ein Ziehen. Man tastet einen „Sack voller Würmer“.¶Fruchtbarkeit:: Es ist die häufigste gefundene Ursache für schlechte Spermienwerte.¶Warnzeichen:: Neu und nur rechts: Dann sucht man nach einem Tumor der Niere, der die Vene verschließt.
+s 448113
++ bauchgefaesse | Mehr Sauerstoff als gedacht
+t Beide Wege:: Fällt ein Zufluss aus, kann der andere einen Teil übernehmen.¶In den Sinusoiden:: Dort mischt sich das Blut aus beiden Gefäßen und fließt vom Rand des Läppchens zur Zentralvene in der Mitte.¶Klinik:: Eine Überdosis Paracetamol zerstört vor allem die Zellen rund um die Zentralvene.
+s 500014 554589 441917
++ bauchgefaesse | Welche Vene ist hier markiert
+t Klinik:: Steigt hier der Druck, meist durch Zirrhose, entstehen Bauchwasser und Krampfadern der Speiseröhre.¶Messung:: Ab 10 mmHg Unterschied zur Lebervene wird es klinisch wichtig, ab 12 mmHg drohen Blutungen.¶Nachbarn:: Leberarterie und Gallengang laufen mit ihr zusammen zur Leber.
+s 507718 554589
++ bauchgefaesse | Wohin fließt das Blut aus der markierten
+t Nussknacker:: Die linke Nierenvene liegt zwischen Aorta und oberer Darmarterie. Wird sie dort gedrückt, staut sich das Blut bis zum Hoden.¶Klinik:: Eine Varikozele ist oft harmlos, kann aber die Spermien verschlechtern.¶Achtung rechts:: Neu und nur rechts muss man die Niere ansehen.
+s 448113
