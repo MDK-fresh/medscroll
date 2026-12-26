@@ -18,7 +18,7 @@ t Clavulansäure bindet sich fest an das Enzym β-Laktamase und legt es lahm. So
 d { z: [['Amoxicillin', 'tötet'], ['Clavulansäure', 'schützt', 1]] }
 s 482250 545311
 ! 482250 irreversibly ;; 482250 lack inherent ;; 545311 clavulanic&avibactam
-? 2 | Dicke Mandeln, Fieber, dann Amoxicillin: Jetzt überall Ausschlag. Was steckt oft dahinter? | Pfeiffersches Drüsenfieber | Scharlach | Masern
+? 2 | Dicke Mandeln, Fieber, dann Amoxicillin: Jetzt überall Ausschlag. Was steckt oft dahinter? | Pfeiffersches Drüsenfieber | Schwere Penicillinallergie | Masern trotz Impfung
 w Der Ausschlag ist meist keine echte Penicillinallergie.
 t Beim Pfeifferschen Drüsenfieber, der infektiösen Mononukleose, bekommen fast alle unter Amoxicillin einen fleckigen Ausschlag.¶Das ist eine verzögerte Reaktion über T-Zellen, der Typ IV. Eine gefährliche Sofortallergie vom Typ I ist es nicht. Deshalb lohnt es sich, eine „Penicillinallergie“ aus der Kindheit später zu überprüfen.
 d { s: ['Drüsenfieber', 'Amoxicillin', 'fleckiger Ausschlag'], h: 2 }
@@ -102,7 +102,7 @@ t Bei Myasthenia gravis greifen Antikörper die Verbindung zwischen Nerv und Mus
 d { s: ['Nerv', 'Übertragung blockiert', 'Muskel schwach'], h: 1 }
 s 541105 535454
 ! 541105 myasthenia ;; 535454 myasthenia
-? 3 | Durchfall mit Bauchkrämpfen nach Clindamycin. Woran denkst du? | Clostridioides difficile | Zöliakie | Reizdarm
+? 3 | Durchfall mit Bauchkrämpfen nach Clindamycin. Woran denkst du? | Clostridioides difficile | Neu aufgetretene Zöliakie | Reizdarmsyndrom
 w Das Antibiotikum stört die Darmflora, der Keim breitet sich aus.
 t Clostridioides difficile bildet Giftstoffe, die Toxine A und B. Sie schädigen die Darmschleimhaut. Der Verlauf reicht von leichtem Durchfall bis zur lebensbedrohlichen Kolitis.¶Clindamycin setzt man bei Verdacht möglichst ab. Auch viele andere Antibiotika können das auslösen.
 d { s: ['Darmflora gestört', 'C. difficile wächst', 'Toxine A und B'], h: 1 }
@@ -156,7 +156,7 @@ t Diese Beschwerden kennt man von Disulfiram, einem Mittel gegen Alkoholsucht. B
 d { p: ['kein Alkohol', 'Metallgeschmack', 'Übelkeit'], h: 0 }
 s 539728
 ! 539728 disulfiram ;; 539728 three days ;; 539728 metallic
-? 2 | Metronidazol wirkt vor allem gegen … | Anaerobier und Protozoen | Viren | Pilze
+? 2 | Metronidazol wirkt vor allem gegen … | Anaerobier und Protozoen | Viren und Prionen | Hefen und Schimmelpilze
 w In der Zelle wird es umgebaut und zerstört die DNA.
 t Anaerobier sind Bakterien, die ohne Sauerstoff leben, zum Beispiel im Darm oder in Abszessen. Protozoen sind Einzeller wie Trichomonaden und Giardien.¶In der Zelle entstehen aus Metronidazol freie Radikale. Sie zerbrechen die DNA.
 d { s: ['in die Zelle', 'freie Radikale', 'DNA bricht'], h: 1 }
@@ -323,13 +323,13 @@ t Eine zweite Möglichkeit ist eine Mutation in der DNA-Polymerase, dem eigentli
 d { s: ['Aciclovir', 'Thymidinkinase', 'aktive Form'], h: 1 }
 s 557643 556108
 ! 557643 thymidine ;; 556108 pyrophosphate ;; 556108 resist&acyclovir ;; 556108 nephrotox ;; 556108 polymerase
-? 4 | Efavirenz: Womit musst du rechnen? | Lebhafte Träume und Stimmungstiefs | Taubheit | Haarausfall
+? 4 | Efavirenz: Womit musst du rechnen? | Lebhafte Träume und Stimmungstiefs | Taubheit und Ohrensausen | Haarausfall und brüchige Nägel
 w Es wirkt auf das Gehirn.
 t Möglich sind auch Schlafstörungen und schlechte Konzentration. Selten kommt es zu Gedanken an Suizid. Deshalb fragt man bei jeder Kontrolle nach der Psyche.¶Efavirenz gehört zu den NNRTI. Diese Mittel hemmen die reverse Transkriptase, ohne wie ein DNA-Baustein auszusehen.
 d { p: ['Träume', 'Schlaflosigkeit', 'Stimmung'], h: 0 }
 s 542316
 ! 542316 dreams ;; 542316 monitoring in all ;; 542316 reverse transcriptase
-? 5 | Vor Maraviroc: Was muss man wissen? | Welchen Korezeptor das HIV nutzt | Die Blutgruppe | Den Impfstatus
+? 5 | Vor Maraviroc: Was muss man wissen? | Welchen Korezeptor das HIV nutzt | Welche Blutgruppe vorliegt | Ob gegen Hepatitis B geimpft ist
 w Es wirkt nur bei Viren, die CCR5 nutzen.
 t HIV braucht zum Andocken CD4 und einen zweiten Rezeptor auf der T-Zelle, den Korezeptor. Das ist CCR5 oder CXCR4.¶Maraviroc besetzt CCR5. Der Tropismustest zeigt vorher, ob das Virus diesen Weg überhaupt nimmt.
 d { z: [['CCR5', 'Maraviroc wirkt', 1], ['CXCR4', 'wirkt nicht']] }
@@ -365,7 +365,7 @@ t Amphotericin B bindet an Ergosterol und bohrt Kanäle in die Pilzmembran. Ione
 d { s: ['bindet Ergosterol', 'Kanal in der Membran', 'Pilz stirbt'], h: 1 }
 s 482327
 ! 482327 ion channels ;; 482327 cholesterol in human ;; 482327 less nephrotoxic
-? 3 | Caspofungin: Was greift es an? | Die Zellwand des Pilzes | Den Zellkern | Die Ribosomen
+? 3 | Caspofungin: Was greift es an? | Die Zellwand des Pilzes | Den Zellkern des Pilzes | Die Ribosomen des Pilzes
 w Es hemmt den Aufbau von β-Glucan.
 t Caspofungin gehört zu den Echinocandinen. β-Glucan ist ein Zuckergerüst in der Pilzwand. Menschliche Zellen haben weder Wand noch dieses Enzym.¶Man setzt es zum Beispiel bei schweren Candida-Infektionen ein.
 d { z: [['Azole', 'Membran'], ['Caspofungin', 'Wand', 1]] }

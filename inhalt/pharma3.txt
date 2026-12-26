@@ -1,0 +1,481 @@
+@ pharma
+## antiepileptika | Mittel gegen Epilepsie
+? 1 | Phenytoin bremst Anfälle. Welchen Kanal blockiert es? | Natriumkanal | Chloridkanal | Wasserkanal
+w Nervenzellen können dann nicht mehr so schnell feuern.
+t Ein Nervensignal entsteht, wenn Natrium in die Zelle strömt. Bei einem Anfall feuern viele Zellen gleichzeitig und viel zu oft. Phenytoin dämpft diese Kanäle.¶Weil auch das Herz solche Kanäle hat, kann Phenytoin Rhythmusstörungen machen.
+d { s: ['Na⁺-Kanal blockiert', 'weniger Signale', 'Anfall stoppt'], h: 0 }
+s 551520
+! 551520 sodium channels ;; 551520 dysrhythmias
+? 1 | Welches Mittel gegen Epilepsie ist in der Schwangerschaft besonders gefährlich? | Valproat | Lamotrigin | Levetiracetam
+w Es kann beim Kind einen offenen Rücken verursachen.
+t Das Neuralrohr ist die Anlage von Gehirn und Rückenmark. Schließt es sich nicht, entsteht zum Beispiel eine Spina bifida, ein offener Rücken.¶Unter Valproat ist das Risiko deutlich erhöht. Deshalb bespricht man bei jeder Frau, die schwanger werden kann, die Alternativen.
+d { s: ['Valproat', 'Neuralrohr offen', 'Spina bifida'], h: 1 }
+s 559112
+! 559112 spina bifida ;; 559112 contracept|childbearing|reproductive
+? 2 | Absencen bei einem Schulkind: Welches Mittel wirkt am besten? | Ethosuximid | Phenytoin | Phenobarbital
+w Es hilft fast nur bei dieser Anfallsform.
+t Bei einer Absence ist das Kind für Sekunden „weg“. Es starrt, reagiert nicht und macht danach einfach weiter.¶Ethosuximid ist für die kindliche Absence-Epilepsie das wirksamste Mittel. Für andere Anfälle nimmt man es nicht.
+d { l: [['spielt', ''], ['Absence', 'starrt', 1], ['spielt', 'weiter']] }
+s 544244
+! 544244 most effective ;; 544244 reserved solely ;; 544244 star
+? 2 | Carbamazepin: Welcher Blutwert kann fallen? | Natrium | Glukose | Kalzium
+w Meist bleibt es mild und bildet sich zurück.
+t Zu wenig Natrium heißt Hyponatriämie. Sie macht müde und verwirrt.¶Gefährlicher sind Schäden am Knochenmark: Fehlen bestimmte weiße Blutzellen, nennt man das Agranulozytose. Fehlen alle Blutzellen, ist es eine aplastische Anämie.
+d { p: ['Natrium fällt', 'Blutbild', 'Haut'], h: 0, t: 'im Blick behalten' }
+s 482455
+! 482455 hyponatremia ;; 482455 agranulocytosis&aplastic ;; 482455 sore throat|fever
+? 2 | Einschießender Gesichtsschmerz beim Zähneputzen. Welches Mittel ist hier klassisch? | Carbamazepin | Sumatriptan | Valproat
+w Es ist das Mittel der ersten Wahl bei Trigeminusneuralgie.
+t Bei der Trigeminusneuralgie schießen kurze, heftige Schmerzen in eine Gesichtshälfte. Der fünfte Hirnnerv, der Nervus trigeminus, ist überreizt.¶Carbamazepin hält Natriumkanäle geschlossen. Der Nerv feuert dann seltener, und die Attacken werden weniger.
+d { s: ['Reiz am Nerv', 'Na⁺-Kanal blockiert', 'Schmerz lässt nach'], h: 1 }
+s 482455
+! 482455 trigeminal&first-line ;; 482455 sodium channel
+? 3 | Lamotrigin: Warum erhöht man die Dosis nur sehr langsam? | Gefahr schwerer Hautausschläge | Gefahr von Nierensteinen | Gefahr von Übergewicht
+w Ein Ausschlag kann lebensgefährlich werden.
+t Gefürchtet ist das Stevens-Johnson-Syndrom, bei dem sich Haut und Schleimhaut ablösen. Bei Erwachsenen passiert das bei weniger als 0,3 %, bei Kindern etwas häufiger.¶Valproat bremst den Abbau von Lamotrigin und lässt es mehr als doppelt so lange im Körper. Dann beginnt man noch niedriger. Bei jedem Ausschlag sofort melden.
+d { l: [['Woche 1–2', 'wenig'], ['Woche 3–4', 'doppelt'], ['ab Woche 5', 'weiter hoch', 1]] }
+s 470442
+! 470442 0.08% ;; 470442 valproate&(increas|clearance|inhibit) ;; 470442 week 3 ;; 470442 report rash
+? 3 | Levetiracetam: Wonach fragst du die Angehörigen? | Reizbarkeit und Stimmung | Husten und Atemnot | Haarausfall und Akne
+w Es kann das Verhalten verändern.
+t Beschrieben sind Gereiztheit, Aggression, depressive Stimmung und selten Psychosen. Oft hilft es, die Dosis zu senken.¶Levetiracetam bindet an das Protein SV2A in den Bläschen, aus denen Nervenzellen ihre Botenstoffe ausschütten. Es wird über die Niere ausgeschieden.
+d { s: ['SV2A', 'weniger Botenstoff', 'weniger Anfälle'], h: 0 }
+s 499890
+! 499890 behavioral ;; 499890 depression, suic ;; 499890 vesicle protein ;; 499890 renal impairment
+? 3 | Topiramat: Welche Nebenwirkungen sind typisch? | Kribbeln und Gewichtsverlust | Haarwuchs und Schwitzen | Husten und Heiserkeit
+w Kribbeln ist der häufigste Grund, es abzusetzen.
+t Topiramat hemmt nebenbei die Carboanhydrase. So geht Bikarbonat verloren, das Blut wird etwas sauer, und Nierensteine werden wahrscheinlicher.¶Plötzlich schlechtes Sehen mit Augenschmerz ist ein Notfall: Es kann ein Engwinkelglaukom sein. Topiramat nutzt man auch zur Vorbeugung von Migräne.
+d { p: ['Kribbeln', 'Gewicht sinkt', 'Nierensteine'], h: 0 }
+s 554530
+! 554530 word|language|cognit ;; 554530 paresthes ;; 554530 kidney stone|nephrolith|calcul ;; 554530 glaucoma ;; 554530 carbonic|bicarb
+? 4 | Phenytoin: Die Dosis steigt nur wenig, der Spiegel schießt hoch. Warum? | Das abbauende Enzym ist gesättigt | Die Niere stellt ab | Der Darm nimmt mehr auf
+w Ab dann wird pro Stunde nur noch eine feste Menge abgebaut.
+t Bei den meisten Mitteln wird immer derselbe Anteil abgebaut. Das heißt Kinetik erster Ordnung. Bei Phenytoin sind die Enzyme schon im Behandlungsbereich ausgelastet. Dann gilt nullte Ordnung.¶Zeichen der Überdosis kommen in dieser Reihenfolge: Augenzittern, unsicherer Gang, verwaschene Sprache, Koma.
+d { z: [['1. Ordnung', 'fester Anteil'], ['0. Ordnung', 'feste Menge', 1]] }
+s 551520
+! 551520 zero-order ;; 551520 nystagmus to ataxia
+? 4 | Unter Valproat plötzlich schläfrig und verwirrt, Leberwerte normal. Was misst du? | Ammoniak | Harnsäure | Troponin
+w Valproat kann den Ammoniak steigen lassen.
+t Ammoniak entsteht beim Abbau von Eiweiß. Die Leber macht daraus Harnstoff. Staut er sich, leidet das Gehirn: Die Folgen sind Schläfrigkeit, Erbrechen und Verwirrtheit.¶Bei einer Vergiftung kann man L-Carnitin geben. Weitere gefährliche Folgen von Valproat sind Leberversagen und Pankreatitis.
+d { s: ['Valproat', 'Ammoniak steigt', 'verwirrt'], h: 1 }
+s 559112
+! 559112 hyperammonemia ;; 559112 L-carnitine ;; 559112 pancreatitis ;; 559112 hepatotox
+? 5 | Vor Carbamazepin: Bei welcher Herkunft testet man auf HLA-B*15:02? | Han-chinesisch | Skandinavisch | Griechisch
+w Träger haben ein hohes Risiko für schwere Hautreaktionen.
+t HLA-B*15:02 ist eine Variante eines Erkennungsmoleküls auf Körperzellen. Wer sie trägt, bekommt unter Carbamazepin viel häufiger ein Stevens-Johnson-Syndrom.¶Carbamazepin beschleunigt außerdem seinen eigenen Abbau. Fachleute nennen das Autoinduktion. Nach einigen Wochen braucht man deshalb oft mehr.
+d { z: [['HLA-B*15:02', 'anderes Mittel', 1], ['negativ', 'möglich']] }
+s 482455
+! 482455 Han Chinese ;; 482455 auto-induce ;; 482455 1502&(SJS|Stevens)
+F Name führt irre | Gabapentin und Pregabalin ähneln GABA nur im Namen. Sie wirken an Kalziumkanälen.
+t Beide binden an die α2δ-Untereinheit von Kalziumkanälen in Nervenzellen. Dadurch werden weniger erregende Botenstoffe frei. Man nutzt sie bei Epilepsie und Nervenschmerzen.¶Typische Nebenwirkungen sind Schwindel, Schläfrigkeit, Gewichtszunahme und Wasser in den Beinen. Beide werden über die Niere ausgeschieden, die Dosis richtet sich also nach ihr.
+d { z: [['GABA-Rezeptor', 'nein'], ['α2δ', 'ja', 1]] }
+s 470341 493228
+! 470341 α2|alpha2|alpha-2|delta ;; 493228 α2δ ;; 470341 weight gain ;; 470341 edema ;; 493228 creatinine clearance ;; 470341 dizziness
+## beruhigung | Beruhigungs- und Schlafmittel
+? 1 | Diazepam und Lorazepam: Welche Bremse im Gehirn verstärken sie? | GABA | Glutamat | Dopamin
+w GABA ist der wichtigste hemmende Botenstoff.
+t Benzodiazepine öffnen den Kanal nicht selbst. Sie sorgen dafür, dass GABA ihn häufiger öffnet. Chlorid strömt ein, die Nervenzelle wird ruhiger.¶Das wirkt beruhigend, angstlösend, schlaffördernd und gegen Krämpfe.
+d { s: ['GABA + Benzo', 'Chlorid strömt ein', 'Zelle ruhig'], h: 0 }
+s 470159
+! 470159 frequency ;; 470159 absence of GABA ;; 470159 anxiol|sedat
+? 1 | Welches Gegenmittel gibt es für Benzodiazepine? | Flumazenil | Naloxon | Atropin
+w Es verdrängt sie vom Rezeptor.
+t Flumazenil wirkt nach wenigen Minuten, aber nur kurz: Die Halbwertszeit liegt bei etwa 54 Minuten. Viele Benzodiazepine wirken länger. Dann schläft man wieder ein.¶Bei einer Vergiftung reicht oft die Überwachung, denn mit Benzodiazepinen allein sind Todesfälle selten.
+d { l: [['0', 'Flumazenil'], ['6–10 min', 'stärkste Wirkung', 1], ['~1 h', 'lässt nach']] }
+s 470180 482238
+! 470180 54 minutes ;; 470180 6 to 10 ;; 482238 fatalities are rare
+? 2 | Oma nimmt neu ein Benzodiazepin. Welche Gefahr ist besonders groß? | Sturz mit Knochenbruch | Akutes Leberversagen | Magengeschwür mit Blutung
+w Außerdem wird das Denken schlechter.
+t Ältere bauen viele Benzodiazepine langsamer ab. Sie sind am nächsten Morgen noch benommen, der Gang ist unsicher.¶Deshalb vermeidet man sie im Alter oder gibt eine kleine Dosis für kurze Zeit.
+d { s: ['Benzodiazepin', 'unsicherer Gang', 'Sturz'], h: 2 }
+s 470159
+! 470159 falls ;; 470159 minimal effective
+? 2 | Benzodiazepin plus Opioid: Was ist die größte Gefahr? | Atemstillstand | Hoher Blutdruck | Durchfall
+w Beide dämpfen das Atemzentrum.
+t Jedes Mittel für sich bremst die Atmung meist nur wenig. Zusammen verstärken sie sich. Dasselbe gilt für Alkohol.¶Wird beides gebraucht, wählt man die kleinste Dosis und überwacht die Atmung.
+d { z: [['Benzo', 'dämpft'], ['Opioid', 'dämpft']], t: 'zusammen: Atmung setzt aus' }
+s 470159 482238
+! 470159 opioid&(respir|sedation) ;; 482238 alcohol
+? 2 | Nach drei Monaten Lorazepam plötzlich Schluss. Was droht? | Entzug mit Krampfanfällen | Gelbsucht | Nichts, es wirkt nur kurz
+w Deshalb schleicht man langsam aus.
+t Das Gehirn gewöhnt sich an die ständige Dämpfung. Fällt sie weg, ist es übererregt: Angst, Zittern, Schlaflosigkeit, im schlimmsten Fall Krampfanfälle.¶Ausschleichen heißt: die Dosis über Wochen in kleinen Schritten senken.
+d { l: [['voll', ''], ['kleiner', ''], ['noch kleiner', '', 1], ['Schluss', '']] }
+s 532890 470159
+! 532890 withdrawal ;; 532890 abrupt|taper|gradual ;; 470159 withdrawal seizures
+? 3 | Mann nimmt seit Jahren täglich Benzodiazepine, jetzt Überdosis. Warum ist Flumazenil riskant? | Es kann Krampfanfälle auslösen | Es macht selbst schnell süchtig | Es wirkt viele Tage lang nach
+w Es löst einen schlagartigen Entzug aus.
+t Wer abhängig ist, braucht das Benzodiazepin für das Gleichgewicht im Gehirn. Flumazenil reißt es sofort vom Rezeptor.¶Riskant ist es auch bei Menschen mit Epilepsie, die das Benzodiazepin gegen Anfälle nehmen. Vorrang haben Atmung und Kreislauf.
+d { s: ['abhängig', 'Flumazenil', 'Krampfanfall'], h: 2 }
+s 482238 470180
+! 482238 precipitate acute ;; 470180 caution
+? 3 | Alkoholentzug: Zittern, Schwitzen, Unruhe. Welche Mittel sind Standard? | Benzodiazepine | SSRI | Betablocker allein
+w Sie senken das Risiko für Anfälle und Delir.
+t Alkohol verstärkt GABA. Fällt er weg, fehlt die Bremse. Krampfanfälle treten meist nach 8 bis 48 Stunden auf, das Delir mit Verwirrtheit nach 3 bis 8 Tagen.¶Dazu gibt man Thiamin, das ist Vitamin B1, um das Gehirn zu schützen.
+d { l: [['Stunden', 'Zittern'], ['8–48 h', 'Krampfanfall'], ['Tag 3–8', 'Delir', 1]] }
+s 441882
+! 441882 8 and 48 ;; 441882 3 to 8 days ;; 441882 thiamine ;; 441882 GABA
+? 3 | Zolpidem: Welche nächtliche Überraschung ist beschrieben? | Autofahren im Schlaf | Laute Musik hören | Blindheit
+w Man erinnert sich danach oft an nichts.
+t Schlafwandeln oder Autofahren ohne volles Bewusstsein heißen komplexes Schlafverhalten. Wer das einmal hatte, darf Zolpidem nicht mehr nehmen.¶Frauen bauen Zolpidem langsamer ab und haben etwa 45 % höhere Spitzenspiegel. Für sie reicht eine kleinere Dosis.
+d { b: [['Männer', 69, '100 %'], ['Frauen', 100, '145 %']], t: 'Spitzenspiegel', h: 1 }
+s 442008
+! 442008 complex sleep ;; 442008 45% ;; 442008 driving
+? 4 | Welches Benzodiazepin wirkt durch einen aktiven Abbaustoff tagelang nach? | Diazepam | Lorazepam | Midazolam
+w Der Abbaustoff heißt Nordazepam.
+t Diazepam selbst hat eine Halbwertszeit von rund zwei Tagen, Nordazepam bis zu 100 Stunden. Bei wiederholter Gabe stapeln sich beide.¶Lorazepam wird direkt zu einem unwirksamen Stoff umgebaut. Das ist bei Leberkranken und Älteren berechenbarer.
+d { b: [['Diazepam', 46, '~46 h'], ['Nordazepam', 100, '~100 h']], h: 1, t: 'Halbwertszeit' }
+s 537022 532890
+! 537022 46 and 100 ;; 532890 inactive metabolite
+? 4 | Barbiturat oder Benzodiazepin: Was ist bei Überdosis gefährlicher und warum? | Barbiturat, es öffnet den Kanal länger | Benzodiazepin, es wirkt direkt | Beide gleich, dieselbe Bindestelle
+w Bei Überdosis droht Atemstillstand.
+t Benzodiazepine erhöhen, wie oft der Chloridkanal aufgeht. Barbiturate verlängern, wie lange er offen bleibt. In hoher Dosis drohen Koma, Atemversagen und Kreislaufschwäche.¶Phenobarbital kurbelt außerdem Leberenzyme an und schwächt so zum Beispiel Hormone zur Verhütung.
+d { z: [['Benzo', 'öfter offen'], ['Barbiturat', 'länger offen', 1]] }
+s 532277 539731 470159
+! 532277 opening duration ;; 539731 absence of GABA|without GABA|directly ;; 539731 respiratory ;; 532277 progestins
+? 5 | Dexmedetomidin auf der Intensivstation: Was ist sein großer Vorteil? | Die Atmung bleibt erhalten | Es wirkt gegen Bakterien | Es hebt den Puls
+w Die Patienten sind ruhig und trotzdem weckbar.
+t Dexmedetomidin reizt α2-Rezeptoren im Gehirn. Dort wird weniger Noradrenalin frei, man döst wie im normalen Schlaf.¶Die Kehrseite: Der Puls wird langsam, und der Blutdruck kann fallen. Bei schneller Gabe steigt er manchmal erst einmal.
+d { z: [['Atmung', 'bleibt', 1], ['Puls', 'wird langsam']] }
+s 513303
+! 513303 respiratory ;; 513303 bradycardia ;; 513303 alpha2 ;; 513303 norepinephrine
+F Schlafsignal | Melatonin wird im Dunkeln gebildet. Es sagt dem Körper: Jetzt ist Nacht.
+t Die Zirbeldrüse im Gehirn macht aus Serotonin Melatonin, sobald das Licht fehlt. Es wirkt auf die innere Uhr im Hypothalamus.¶Als Mittel kann es bei Jetlag und Einschlafproblemen helfen.
+d { s: ['dunkel', 'Zirbeldrüse', 'Melatonin'], h: 2 }
+s 534823
+! 534823 pineal ;; 534823 suprachiasmatic ;; 534823 jet lag
+## psyche | Lithium, ADHS und andere
+? 1 | Lithium: Wofür ist es das klassische Mittel? | Bipolare Störung | Schlafstörung | Demenz
+w Es stabilisiert die Stimmung.
+t Bei der bipolaren Störung wechseln sich Hochphasen, die Manien, mit Depressionen ab. Lithium beugt neuen Phasen vor.¶Der Abstand zwischen wirksam und giftig ist klein. Fachleute sagen: Die therapeutische Breite ist eng. Deshalb misst man regelmäßig den Spiegel, 8 bis 12 Stunden nach der letzten Dosis.
+d { l: [['Dosis', 'abends'], ['8–12 h', 'Blut abnehmen', 1]] }
+s 519062
+! 519062 bipolar ;; 519062 8 to 12 hours ;; 519062 narrow
+? 1 | Methylphenidat: Worauf achtet man bei Kindern? | Größe und Gewicht | Zahnfarbe | Augenfarbe
+w Es dämpft den Appetit und kann das Wachstum bremsen.
+t Methylphenidat behandelt ADHS. Es blockiert die Rückaufnahme von Dopamin und Noradrenalin. Beide bleiben länger im Spalt zwischen den Nervenzellen, die Konzentration wird besser.¶Häufig sind Schlafprobleme und Nervosität. Deshalb nimmt man es nicht spät am Tag. Man kontrolliert auch Puls und Blutdruck.
+d { s: ['Transporter blockiert', 'mehr Dopamin', 'mehr Fokus'], h: 1 }
+s 482451
+! 482451 growth ;; 482451 insomnia ;; 482451 dopamine transporter|reuptake ;; 482451 blood pressure
+? 2 | Lithium plus Ibuprofen: Was passiert? | Der Lithiumspiegel steigt | Lithium wirkt nicht mehr | Ibuprofen wird giftig
+w Die Niere scheidet weniger Lithium aus.
+t Gefährlich sind auch Thiazide, ACE-Hemmer und Sartane. Der Körper behandelt Lithium wie Natrium: Hält die Niere Natrium zurück, hält sie auch Lithium zurück.¶Dasselbe passiert bei Durchfall, Erbrechen, Fieber und starkem Schwitzen.
+d { p: ['Ibuprofen', 'Thiazide', 'ACE-Hemmer', 'Durchfall'], t: 'Lithium steigt durch' }
+s 499992
+! 499992 nonsteroidal ;; 499992 dehydration ;; 499992 sodium handling
+? 2 | Lithium: Welche Drüse kontrolliert man regelmäßig? | Schilddrüse | Nebenniere | Zirbeldrüse
+w Es kann eine Unterfunktion und einen Kropf auslösen.
+t Vor dem Start misst man Schilddrüsen- und Nierenwerte, danach regelmäßig. Auch das Kalzium kann steigen, weil die Nebenschilddrüsen überaktiv werden.¶Lithium sammelt sich in der Schilddrüse und bremst dort die Herstellung und Abgabe der Hormone.
+d { p: ['Schilddrüse', 'Niere', 'Kalzium', 'Spiegel'], h: 0, t: 'regelmäßig prüfen' }
+s 519062
+! 519062 hypothyroid ;; 519062 kidney and thyroid ;; 519062 calcium ;; 519062 levothyroxine
+? 2 | Unter Lithium ständig Durst und sehr viel Urin. Was ist das? | Diabetes insipidus der Niere | Diabetes mellitus Typ 2 | Blasenentzündung
+w Die Niere hört nicht mehr auf das Hormon ADH.
+t ADH sagt der Niere, dass sie Wasser zurückholen soll. Lithium stört dieses Signal. Der Urin bleibt dünn und reichlich.¶Trinkt man zu wenig, trocknet man aus, und der Lithiumspiegel steigt. So entsteht ein gefährlicher Kreis.
+d { s: ['ADH-Signal gestört', 'viel Urin', 'Durst'], h: 0 }
+s 519062 499992
+! 519062 insipidus ;; 499992 nephrogenic
+? 3 | Mann mit Lithium: grobes Zittern, verwaschene Sprache, unsicherer Gang. Woran denken? | Lithiumvergiftung | Parkinson | Alkoholentzug
+w Sofort den Spiegel messen und Lithium stoppen.
+t Grobes Zittern, Schläfrigkeit, Augenzittern und ein unsicherer Gang sind Alarmzeichen. Ab etwa 1,5 mmol/l wird es giftig, über 3,5 schwer.¶Aktivkohle bindet Lithium nicht. Man gibt Flüssigkeit, in schweren Fällen braucht es eine Dialyse. Danach kann der Spiegel wieder ansteigen.
+d { b: [['mild', 25, '1,5–2,5'], ['mittel', 35, '2,5–3,5'], ['schwer', 50, '> 3,5']], t: 'mmol/l', h: 2 }
+s 499992
+! 499992 coarse tremor ;; 499992 severe \( ;; 499992 charcoal ;; 499992 rebound ;; 499992 1\.5–2\.5
+? 3 | Bupropion: Wer darf es NICHT nehmen? | Menschen mit Epilepsie oder Bulimie | Menschen mit Übergewicht | Raucher
+w Es senkt die Krampfschwelle.
+t Bupropion hemmt die Rückaufnahme von Dopamin und Noradrenalin. Man nutzt es gegen Depression und zum Rauchstopp.¶Bei Bulimie und Magersucht ist das Risiko für Krampfanfälle erhöht. Ein Vorteil gegenüber SSRI: Es stört die Sexualität kaum und wird sogar gegen solche Störungen eingesetzt.
+d { p: ['Epilepsie', 'Bulimie', 'Magersucht'], t: 'nicht mit Bupropion' }
+s 470212
+! 470212 seizure disorder ;; 470212 bulimia ;; 470212 dopamine and norepinephrine ;; 470212 sexual
+? 3 | Mirtazapin: Welche Nebenwirkung kann bei Schlaflosen ohne Appetit nützen? | Es macht müde und hungrig | Es macht wach | Es senkt das Gewicht
+w Man nimmt es deshalb am Abend.
+t Mirtazapin blockiert Histaminrezeptoren vom Typ H1. Das macht müde und steigert den Appetit. Gleichzeitig löst es an α2-Rezeptoren eine Bremse, und es wird mehr Serotonin und Noradrenalin frei.¶Selten fallen die weißen Blutzellen. Bei Fieber und Halsweh kontrolliert man das Blutbild.
+d { z: [['H1 blockiert', 'müde, hungrig', 1], ['α2 blockiert', 'Stimmung steigt']] }
+s 519059
+! 519059 histamine-1 ;; 519059 evening ;; 519059 appetite ;; 519059 agranulocytosis
+? 4 | MAO-Hemmer und alter Käse: Was droht? | Blutdruckkrise | Unterzuckerung | Leberversagen
+w Tyramin wird nicht mehr abgebaut.
+t Tyramin steckt in gereiftem Käse, Geräuchertem und Gepökeltem. Es setzt Noradrenalin frei. Normalerweise baut die Monoaminooxidase, kurz MAO, es im Darm ab.¶Ist sie gehemmt, schießt der Blutdruck hoch. Zusammen mit SSRI droht außerdem ein Serotoninsyndrom. Zwischen beiden braucht es Wochen Abstand.
+d { s: ['Käse: Tyramin', 'MAO gehemmt', 'Blutdruck schießt hoch'], h: 1 }
+s 557395
+! 557395 aged cheeses ;; 557395 hypertensive crisis ;; 557395 serotonin toxicity ;; 557395 two weeks
+? 4 | Älterer Mensch nimmt neu ein SSRI und wird verwirrt. Welchen Wert prüfst du? | Natrium | Blutzucker allein | Bilirubin
+w SSRI können eine Hyponatriämie auslösen, vor allem bei Älteren.
+t Dahinter steckt zu viel vom Hormon ADH, kurz SIADH. Die Niere hält dann Wasser zurück, und das Natrium wird verdünnt.¶Citalopram und Escitalopram verlängern außerdem die QT-Zeit stärker als andere SSRI. Bis ein SSRI richtig wirkt, vergehen bis zu 6 Wochen.
+d { s: ['SSRI', 'Natrium fällt', 'verwirrt'], h: 1 }
+s 557734 554406
+! 557734 SIADH ;; 554406 6 weeks ;; 554406 escitalopram&QT
+? 5 | Wechsel von Fluoxetin auf einen MAO-Hemmer: Wie lange warten? | 5 Wochen | 2 Tage | 1 Woche
+w Fluoxetin bleibt ungewöhnlich lange im Körper.
+t Bei den meisten anderen Antidepressiva reichen zwei Wochen Abstand. Wartet man nicht, droht das Serotoninsyndrom mit Unruhe, Fieber und Muskelzucken.¶Auch Linezolid, ein Antibiotikum, hemmt die MAO und zählt hier mit.
+d { b: [['andere', 40, '2 Wochen'], ['Fluoxetin', 100, '5 Wochen']], h: 1 }
+s 557395 539793
+! 557395 five-week ;; 557395 two weeks ;; 539793 monoamine
+F Kaffee blockiert Müdigkeit | Koffein besetzt die Rezeptoren für Adenosin. Der Müdemacher findet keinen Platz mehr.
+t Adenosin sammelt sich im Gehirn an, je länger man wach ist, und macht schläfrig. Koffein sperrt seine Rezeptoren, ohne sie zu aktivieren.¶Bei Rauchern ist Koffein bis zu doppelt so schnell wieder weg. Wer täglich Kaffee trinkt und plötzlich aufhört, bekommt oft Kopfschmerzen.
+d { s: ['Koffein', 'Adenosin blockiert', 'wach'], h: 1 }
+s 519490
+! 519490 adenosine receptors ;; 519490 smokers ;; 519490 withdrawal ;; 519490 headache
+## parkinsonmittel | Parkinson, Demenz, Migräne
+? 1 | Warum gibt man Levodopa und nicht Dopamin? | Dopamin kommt nicht ins Gehirn | Dopamin schmeckt bitter | Dopamin ist zu teuer
+w Levodopa überwindet die Blut-Hirn-Schranke.
+t Bei Parkinson fehlt Dopamin im Gehirn. Dopamin selbst kommt nicht durch die Blut-Hirn-Schranke, die dichte Wand der Hirngefäße. Die Vorstufe Levodopa hat dort einen Transporter.¶Im Gehirn wird daraus Dopamin.
+d { s: ['Levodopa', 'Blut-Hirn-Schranke', 'Dopamin'], h: 1 }
+s 482140
+! 482140 blood-brain ;; 482140 converted|decarboxyl
+? 1 | Donepezil: Bei welcher Krankheit setzt man es ein? | Alzheimer-Demenz | Epilepsie | Multiple Sklerose
+w Es bremst den Abbau von Acetylcholin.
+t Acetylcholin ist ein Botenstoff, der für das Gedächtnis wichtig ist. Das Enzym Acetylcholinesterase baut ihn ab. Donepezil hemmt es.¶Häufig sind Übelkeit, Erbrechen und Durchfall. Heilen kann es die Krankheit nicht.
+d { s: ['Enzym gehemmt', 'mehr Acetylcholin', 'Gedächtnis gestützt'], h: 0 }
+s 513257
+! 513257 Alzheimer ;; 513257 nausea, diarrhea ;; 513257 cure|progress|does not
+? 2 | Wozu gibt man Benserazid oder Carbidopa zu Levodopa? | Damit weniger Dopamin außerhalb des Gehirns entsteht | Damit die Tablette den Magen nicht reizt | Damit Dopamin im Gehirn schneller abgebaut wird
+w Es kommt mehr im Gehirn an, und die Übelkeit nimmt ab.
+t Im Körper wandelt ein Enzym Levodopa zu Dopamin um, die Decarboxylase. Dort nützt es nichts, es macht nur Übelkeit und niedrigen Blutdruck.¶Benserazid und Carbidopa hemmen dieses Enzym, gelangen aber selbst nicht ins Gehirn. In Deutschland ist auch die Kombination mit Benserazid üblich.
+d { z: [['Körper', 'Enzym gehemmt', 1], ['Gehirn', 'Dopamin entsteht']] }
+s 482140
+! 482140 peripheral decarboxylase ;; 482140 relieve nausea
+? 2 | Levodopa zum Steak: Warum ist das ungünstig? | Eiweiß bremst die Aufnahme | Fett zerstört es | Salz verstärkt es
+w Beide nutzen denselben Transporter im Darm.
+t Aminosäuren aus dem Eiweiß und Levodopa konkurrieren um den Transport. Deshalb nimmt man Levodopa 1 Stunde vor oder 2 Stunden nach einer eiweißreichen Mahlzeit.
+d { l: [['1 h vorher', 'gut', 1], ['Essen', 'Eiweiß'], ['2 h danach', 'gut', 0]] }
+s 482140
+! 482140 protein
+? 2 | Triptan bei Migräne: Wer darf es NICHT nehmen? | Menschen mit koronarer Herzkrankheit | Menschen mit Brille | Menschen mit Heuschnupfen
+w Triptane verengen Gefäße, auch am Herzen.
+t Triptane reizen die Serotoninrezeptoren 5-HT1B und 5-HT1D. Die erweiterten Gefäße im Kopf ziehen sich zusammen, und Schmerzsignale werden gebremst.¶Herzinfarkt und Schlaganfall sind darunter sehr selten, unter 1 %. Wer schon eine Gefäßkrankheit hat, soll das Risiko trotzdem nicht eingehen.
+d { s: ['5-HT1B/1D', 'Gefäße enger', 'Schmerz lässt nach'], h: 1 }
+s 554507 470206
+! 554507 vasoconstriction ;; 554507 less than 1% ;; 470206 contraindicat ;; 470206 ischemic|coronary artery disease
+? 3 | Parkinson-Patient verspielt plötzlich sein Erspartes. Welches Mittel passt? | Pramipexol | Levodopa allein | Amantadin
+w Dopaminagonisten können Impulse enthemmen.
+t Spielsucht, Kaufrausch, Essanfälle und gesteigerte Sexualität heißen Impulskontrollstörungen. Betroffene erzählen es selten von selbst, also fragt man aktiv.¶Pramipexol und Ropinirol können auch plötzliche Schlafattacken auslösen. Das ist am Steuer gefährlich.
+d { p: ['Spielen', 'Kaufen', 'Essen', 'Schlafattacken'], h: 0 }
+s 551686 557539
+! 551686 sleep attacks ;; 551686 impuls|gambl ;; 557539 gambl|impuls|compuls
+? 3 | Donepezil: Wie kann das Herz reagieren? | Es schlägt langsam | Es rast | Es vergrößert sich
+w Mehr Acetylcholin bremst den Sinusknoten.
+t Es kann zu langsamem Puls und zu Herzblock kommen, auch bei gesundem Herzen. Manche fallen in Ohnmacht.¶Vorsicht gilt deshalb zusammen mit Betablockern. Stören Albträume, nimmt man Donepezil besser morgens.
+d { s: ['mehr Acetylcholin', 'Vagus stark', 'Puls langsam'], h: 2 }
+s 513257
+! 513257 vagotonic ;; 513257 nightmares ;; 513257 syncopal
+? 3 | Memantin: Welchen Rezeptor dämpft es? | NMDA-Rezeptor | Dopamin-D2-Rezeptor | GABA-A-Rezeptor
+w Es bremst ein Zuviel an Glutamat.
+t Glutamat ist der wichtigste erregende Botenstoff. Zu viel davon kann Nervenzellen schaden. Memantin blockiert den NMDA-Rezeptor nur teilweise, normale Signale bleiben erhalten.¶Man kombiniert es oft mit Donepezil, weil beide an verschiedenen Stellen ansetzen.
+d { s: ['zu viel Glutamat', 'NMDA gedämpft', 'Nerv geschützt'], h: 1 }
+s 500025
+! 500025 uncompetitive ;; 500025 combination with ;; 500025 excitotox|excess
+? 4 | Nach Jahren mit Levodopa: unwillkürliche, tänzelnde Bewegungen. Wie heißt das? | Dyskinesien | Rigor | Akinese
+w Sie sind eine Spätfolge der Behandlung.
+t Nach 5 bis 10 Jahren haben etwa 50 % solche Komplikationen. Dazu gehört auch, dass die Wirkung schon vor der nächsten Tablette nachlässt.¶Ältere bekommen unter Levodopa außerdem leichter Halluzinationen und Verwirrtheit.
+d { b: [['nach 5–10 J.', 50, '~50 %']], h: 0 }
+s 482140
+! 482140 50% ;; 482140 dyskinesia ;; 482140 hallucinations
+? 4 | Urin wird unter Parkinsonmitteln rötlich-orange. Welches Mittel? | Entacapon | Levodopa allein | Selegilin
+w Das ist harmlos.
+t Entacapon hemmt das Enzym COMT, das Levodopa im Körper abbaut. So wirkt jede Dosis länger.¶Seine Abbaustoffe färben den Urin. Bis zu 10 % bekommen Durchfall.
+d { s: ['COMT gehemmt', 'Levodopa hält länger'], h: 0 }
+s 599508
+! 599508 urine discoloration ;; 599508 10% ;; 599508 COMT
+? 5 | Warum meidet man Pergolid und Cabergolin bei Parkinson eher? | Sie können Herzklappen vernarben | Sie machen blind | Sie zerstören die Leber
+w Beide stammen vom Mutterkorn ab.
+t Mutterkorn ist ein Pilz auf Getreide. Seine Abkömmlinge, die Ergot-Alkaloide, können Bindegewebe wuchern lassen: an Herzklappen, Lunge und im Bauchraum. Das heißt Fibrose.¶Pramipexol und Ropinirol stammen nicht vom Mutterkorn ab.
+d { z: [['Cabergolin', 'Ergot', 1], ['Pramipexol', 'kein Ergot']] }
+s 551686
+! 551686 fibrotic ;; 551686 ergot derivatives ;; 551686 valv
+F Von der Grippe zu Parkinson | Amantadin war früher ein Grippemittel. Heute nutzt man es bei Parkinson.
+t Es blockiert das M2-Protein von Influenza A. Influenza B hat ein anderes M2-Protein, dort wirkt es nicht.¶Bei Parkinson wirkt es auf Dopamin und den NMDA-Rezeptor.
+d { l: [['früher', 'Influenza A'], ['heute', 'Parkinson', 1]] }
+s 499953
+! 499953 influenza A ;; 499953 M2 ;; 499953 NMDA
+## narkose | Narkose
+? 1 | Welches Narkosemittel sieht aus wie Milch? | Propofol | Ketamin | Etomidat
+w Es ist in Fett gelöst.
+t Propofol ist eine Emulsion aus Sojaöl und Ei-Lecithin. Es verstärkt GABA, den hemmenden Botenstoff, und lässt in Sekunden einschlafen.¶Blutdruck und Atmung sinken. Häufig brennt es beim Einspritzen. Ein Plus: Es dämpft Übelkeit nach der Operation.
+d { s: ['Propofol', 'GABA stärker', 'Schlaf'], h: 0 }
+s 430884
+! 430884 milky ;; 430884 soybean ;; 430884 most common adverse ;; 430884 antiemetic ;; 430884 GABA-med
+? 1 | Ketamin: Wie nennt man die Narkose, die es macht? | Dissoziativ | Hypnotisch | Spinal
+w Man ist wie abgekoppelt von Schmerz und Umgebung.
+t Ketamin blockiert den NMDA-Rezeptor für Glutamat. Es nimmt starke Schmerzen, und meist atmet man selbst weiter.¶Beim Aufwachen haben 6 bis 12 % lebhafte Träume oder Halluzinationen. Ein Benzodiazepin kann das mildern.
+d { p: ['Schmerz weg', 'Atmung bleibt', 'Träume'], h: 0 }
+s 470357
+! 470357 dissociative ;; 470357 6% to 12% ;; 470357 spontaneous respiration ;; 470357 diazepam
+? 2 | Ketamin: Was macht es mit Blutdruck und Puls? | Beide steigen | Beide fallen | Nichts
+w Das hilft bei Kreislaufschwäche im Notfall.
+t Die meisten Narkosemittel senken den Blutdruck, Ketamin hebt ihn. Bei Unfallopfern kann das nützen.¶Bei schwerem Bluthochdruck oder frischem Herzproblem ist es ungünstig. Es erweitert außerdem die Bronchien.
+d { z: [['Propofol', 'RR fällt'], ['Ketamin', 'RR steigt', 1]] }
+s 470357 430884
+! 470357 Increased blood pressure ;; 470357 bronchodil|asthma|bronch ;; 470357 hypertension ;; 430884 hypotension
+? 2 | Etomidat: Welches Organ bremst schon eine einzige Dosis? | Nebenniere | Leber | Schilddrüse
+w Sie bildet für Stunden weniger Cortisol.
+t Etomidat hemmt die 11β-Hydroxylase, ein Enzym für Cortisol, 6 bis 12 Stunden lang. Bei Sepsis ist sein Einsatz deshalb umstritten.¶Sein Vorteil ist der stabile Kreislauf. Kurze Muskelzuckungen beim Einschlafen sind häufig.
+d { s: ['11β-Hydroxylase', 'gehemmt', 'weniger Cortisol'], h: 1 }
+s 535364
+! 535364 11-beta ;; 535364 septic ;; 535364 hemodynamic stab ;; 535364 myoclonus
+? 3 | Narkose: CO₂ steigt, Muskeln steif, Puls rast. Was ist das? | Maligne Hyperthermie | Allergischer Schock | Zu flache Narkose
+w Sofort Auslöser stoppen und Dantrolen geben.
+t Auslöser sind Narkosegase und Succinylcholin. In der Muskelzelle läuft Kalzium aus seinem Speicher, der Muskel zieht sich dauernd zusammen und wird heiß.¶Zuerst steigen meist das ausgeatmete CO₂ und der Puls, das Fieber kommt später. Dantrolen schließt den Kalziumkanal. Rechtzeitig behandelt sterben heute weniger als 5 %.
+d { s: ['Kalzium läuft aus', 'Dauerkrampf', 'Hitze'], h: 0 }
+s 430828 534781
+! 430828 sarcoplasmic ;; 430828 less than 5% ;; 430828 volatile|succinyl ;; 430828 late&(temper|hypertherm)|earliest|first sign
+? 3 | Lachgas: Bei welchem Problem ist es verboten? | Pneumothorax | Kopfschmerz | Beinbruch
+w Es strömt in Lufträume und bläht sie auf.
+t Lachgas wandert schneller in einen geschlossenen Luftraum, als der Stickstoff hinaus kann. Ein kleiner Pneumothorax, also Luft neben der Lunge, wird so schnell groß.¶Dasselbe gilt für einen Darmverschluss oder Luft im Auge nach einer Operation. Allein ist Lachgas zu schwach für eine Vollnarkose.
+d { s: ['Lachgas', 'Luftraum wächst', 'Lunge gedrückt'], h: 1 }
+s 532922
+! 532922 closed gas ;; 532922 pneumothorax ;; 532922 104% ;; 532922 bowel ;; 532922 eye|ocular
+? 4 | MAC beschreibt, wie stark ein Narkosegas ist. Was gilt? | Kleiner MAC heißt starkes Gas | Großer MAC heißt starkes Gas | MAC misst nur den Preis
+w Bei 1 MAC bewegt sich die Hälfte beim Schnitt nicht.
+t MAC heißt minimale alveoläre Konzentration. Gemeint ist die Menge in den Lungenbläschen. Lachgas hat einen MAC von 104 %, es ist also sehr schwach.¶Im Alter und bei Unterkühlung sinkt der MAC, man braucht weniger Gas.
+d { z: [['kleiner MAC', 'starkes Gas', 1], ['großer MAC', 'schwaches Gas']] }
+s 532974 532922 532957
+! 532974 50% ;; 532957 old age, hypothermia ;; 532922 104%
+? 4 | Kind auf Intensivstation, tagelang hoch dosiert Propofol: Azidose, Muskelzerfall, Herzversagen. Was ist das? | Propofol-Infusionssyndrom | Maligne Hyperthermie | Katheter-Sepsis
+w Propofol sofort stoppen.
+t Es ist selten, aber oft tödlich. Gefährdet ist, wer über mehr als 24 Stunden mehr als 4 mg/kg pro Stunde bekommt.¶Die Zeichen sind Übersäuerung, hohes Kalium, hohe Blutfette und Muskelzerfall, die Rhabdomyolyse.
+d { p: ['Azidose', 'Kalium hoch', 'Rhabdomyolyse', 'Herz'], h: 2 }
+s 430884
+! 430884 4 mg/kg/h ;; 430884 hyperkalemia ;; 430884 discontinue the propofol
+? 5 | Welches Narkosegas flutet am schnellsten an und ab? | Desfluran | Isofluran | Halothan
+w Es löst sich kaum im Blut.
+t Je weniger sich ein Gas im Blut löst, desto schneller stellt sich im Gehirn die Wirkung ein und desto schneller wacht man auf.¶Der Nachteil: Desfluran reizt die Atemwege. Zum Einschlafen über die Maske nimmt man deshalb lieber Sevofluran.
+d { s: ['kaum im Blut gelöst', 'schnell im Gehirn', 'schnell wach'], h: 0 }
+s 537106 534781
+! 537106 most rapid ;; 537106 low blood solub ;; 537106 airway ;; 534781 mask|pungen|induction
+F Fett und Schlaf | Wie stark ein Narkosegas ist, hängt davon ab, wie gut es sich in Fett löst.
+t Je besser fettlöslich, desto weniger Gas braucht man. Das heißt Meyer-Overton-Regel.¶Die Fettlöslichkeit erklärt aber nicht alles. Die eigentlichen Ziele sind wahrscheinlich Proteine der Nervenzellen.
+d { s: ['gut fettlöslich', 'kleiner MAC', 'starkes Gas'], h: 1 }
+s 532974
+! 532974 Meyer ;; 532974 lipid ;; 532974 unknown|unclear|not fully
+## muskelrelaxans | Muskeln lähmen, Nerven betäuben
+? 1 | Rocuronium in der Narkose: Was macht es? | Es lähmt die Muskeln | Es nimmt Schmerzen | Es macht schläfrig
+w Schlaf und Schmerzmittel braucht man zusätzlich.
+t Rocuronium besetzt den Rezeptor für Acetylcholin am Muskel, ohne ihn zu aktivieren. Der Nerv ruft, der Muskel hört nichts.¶Auch die Atemmuskeln fallen aus. Deshalb wird beatmet.
+d { s: ['Nerv', 'Rezeptor besetzt', 'Muskel schlaff'], h: 1 }
+s 539888 537168
+! 537168 competing ;; 539888 ventilat|respirat
+? 1 | Wie betäubt Lidocain? | Es blockiert Natriumkanäle im Nerv | Es aktiviert Opioidrezeptoren | Es zerstört die Nervenfaser
+w Das Schmerzsignal wird nicht weitergeleitet.
+t Lidocain wirkt von innen an den Kanälen der Nervenmembran. Mit etwas Adrenalin dabei ziehen sich die Gefäße zusammen. Dann bleibt es länger an Ort und Stelle.¶Lidocain nutzt man auch in die Vene bei gefährlichen Rhythmusstörungen der Herzkammern.
+d { s: ['Reiz', 'Na⁺-Kanal zu', 'kein Schmerz'], h: 1 }
+s 539881
+! 539881 internal surface ;; 539881 epinephrine ;; 539881 ventricular
+? 2 | Womit hebt man Rocuronium am schnellsten auf? | Sugammadex | Flumazenil | Atropin
+w Es schließt Rocuronium wie in einem Käfig ein.
+t Sugammadex ist ein Ring aus Zuckern. Er fängt ein Molekül Rocuronium oder Vecuronium im Blut ein.¶Es fängt auch Progesteron. Wer die Pille nimmt, sollte danach zusätzlich verhüten.
+d { s: ['Rocuronium', 'eingeschlossen', 'Muskel kommt zurück'], h: 1 }
+s 470263
+! 470263 encapsulating ;; 470263 progesterone ;; 470263 vecuronium
+? 2 | Succinylcholin: Wie lange hält die Lähmung meist? | Etwa 6 Minuten | Etwa 2 Stunden | Einen Tag
+w Es wirkt nach rund 60 Sekunden.
+t Succinylcholin aktiviert den Rezeptor am Muskel erst: Kurz zuckt alles. Dann bleibt der Muskel erschlafft.¶Das Enzym Pseudocholinesterase im Blut baut es schnell ab. Weil es so rasch und kurz wirkt, nutzt man es bei Notfallintubationen.
+d { l: [['0', 'Spritze'], ['60 s', 'schlaff', 1], ['~6 min', 'vorbei']] }
+s 499984
+! 499984 60 seconds ;; 499984 pseudocholinesterase ;; 499984 fascicul|rapid sequence|emergency
+? 3 | Schwere Verbrennung vor zwei Tagen: Warum ist Succinylcholin jetzt gefährlich? | Kalium schießt hoch | Blutzucker fällt | Die Lunge verkrampft
+w Es drohen gefährliche Rhythmusstörungen.
+t Nach Verbrennungen und Quetschungen gibt der Muskel unter Succinylcholin besonders viel Kalium ab. Muskelzellen können dabei zerfallen, das heißt Rhabdomyolyse.¶Bei Verbrannten findet man außerdem mehr Rezeptoren für Acetylcholin. Mittel wie Rocuronium wirken bei ihnen deshalb kürzer.
+d { s: ['Muskel verletzt', 'Kalium strömt aus', 'Herz in Gefahr'], h: 1 }
+s 499984
+! 499984 significant burns ;; 499984 hyperkalemic rhabdo ;; 538301 Burn Injuries
+? 3 | Nach örtlicher Betäubung: Metallgeschmack, Ohrensausen, dann Krampfanfall. Was hilft? | Lipidemulsion in die Vene | Mehr Lidocain in die Vene | Insulin mit Glukose
+w Das Betäubungsmittel ist ins Blut geraten.
+t Diese Vergiftung heißt LAST. Danach kann das Herz stehen bleiben, vor allem bei Bupivacain. Den Krampf stoppt man mit einem Benzodiazepin.¶Eine 20-prozentige Fettlösung fängt vermutlich das Mittel ab. Propofol ist dafür kein Ersatz.
+d { l: [['Metall', 'Geschmack'], ['Ohren', 'Sausen'], ['Krampf', 'Lipid!', 1]] }
+s 499964
+! 499964 metallic|tinnitus ;; 499964 20% lipid ;; 499964 first-line|1st-line ;; 499964 bupivacaine&cardio
+? 3 | Neostigmin hebt eine Lähmung auf. Warum gibt man Glycopyrronium oder Atropin dazu? | Gegen langsamen Puls und Speichelfluss | Gegen Schmerzen | Gegen Übelkeit durch Gas
+w Neostigmin erhöht Acetylcholin im ganzen Körper.
+t Neostigmin hemmt den Abbau von Acetylcholin. Am Muskel ist das erwünscht. Am Herzen und an den Drüsen macht es langsamen Puls, Speichel und enge Bronchien.¶Atropin und Glycopyrronium blockieren genau diese Stellen, die Muskarinrezeptoren.
+d { z: [['Neostigmin', 'mehr ACh'], ['Atropin', 'schützt Herz', 1]] }
+s 470596 538301
+! 470596 bradycardia ;; 470596 anticholinergic agents ;; 538301 glycopyrrolate
+? 4 | Nach Succinylcholin atmet jemand stundenlang nicht selbst. Welche Ursache passt? | Mangel an Pseudocholinesterase | Mangel an Vitamin K | Zu wenig Narkosegas
+w Das Enzym, das Succinylcholin abbaut, funktioniert nicht.
+t Meist ist es eine angeborene Variante im Gen BCHE. Man beatmet weiter, bis die Wirkung nachlässt.¶Auch in der Schwangerschaft ist das Enzym etwas niedriger.
+d { s: ['Enzym schwach', 'Abbau stockt', 'lange Lähmung'], h: 0 }
+s 499984
+! 499984 BCHE ;; 499984 pregnancy
+? 4 | Botulinumtoxin: Was verhindert es? | Die Ausschüttung von Acetylcholin | Den Einstrom von Natrium | Den Abbau von Dopamin
+w Der Muskel bekommt kein Signal und erschlafft.
+t Das Gift zerschneidet ein Protein, mit dem Bläschen voller Acetylcholin an der Nervenendigung andocken. Solche Andock-Proteine heißen SNARE.¶Genutzt wird es bei Spastik, Schiefhals, chronischer Migräne und Falten. Die volle Wirkung kommt nach etwa zwei Wochen und hält drei bis fünf Monate.
+d { s: ['SNARE zerschnitten', 'kein Acetylcholin', 'Muskel schlaff'], h: 0 }
+s 557387
+! 557387 SNARE ;; 557387 acetylcholine ;; 557387 three to five ;; 557387 migraine ;; 557387 dystonia
+? 5 | Baclofenpumpe fällt aus: Fieber, Krämpfe, Halluzinationen. Was ist das? | Akuter Baclofen-Entzug | Baclofen-Überdosis | Meningitis
+w Das ist ein Notfall, Baclofen muss schnell zurück.
+t Baclofen reizt GABA-B-Rezeptoren im Rückenmark und löst Spastik, also die Dauerspannung gelähmter Muskeln. Eine Pumpe gibt es direkt in den Nervenwasserraum ab.¶Fehlt es plötzlich, kommen Hitze, steife Muskeln und Verwirrtheit zurück. Meist liegt es an der Technik der Pumpe.
+d { s: ['Pumpe aus', 'GABA-B fehlt', 'Übererregung'], h: 1 }
+s 526037
+! 526037 delivery system ;; 526037 GABA ;; 526037 seizures and hall ;; 526037 hyperpyrexia
+F Betäubung im Eiter | In entzündetem Gewebe wirkt die Spritze beim Zahnarzt oft schlechter.
+t Entzündetes Gewebe ist sauer. Lokalanästhetika sind dann eher geladen und kommen schlechter durch die Nervenmembran.¶Außerdem spült die stärkere Durchblutung das Mittel schneller weg.
+d { s: ['saures Gewebe', 'Mittel geladen', 'kommt kaum in den Nerv'], h: 1 }
+s 539881
+! 539881 acid ;; 539881 infect|inflam
+## sucht | Sucht und Drogen
+? 1 | Fentanyl: Wie stark ist es im Vergleich zu Morphin? | 50- bis 100-mal so stark | Gleich stark | Doppelt so stark
+w Schon winzige Mengen können die Atmung stoppen.
+t Fentanyl ist ein künstliches Opioid. Als Pflaster hilft es bei starken Dauerschmerzen, in der Narkose als Spritze.¶Bei Überdosis gibt man Naloxon. Dessen Halbwertszeit liegt nur bei 30 bis 80 Minuten, deshalb muss man danach weiter überwachen.
+d { b: [['Morphin', 1, '1'], ['Fentanyl', 100, '50–100']], h: 1, t: 'Stärke' }
+s 459275 441910
+! 459275 50 to 100 ;; 459275 transdermal|patch ;; 441910 30 to 80
+? 1 | Vareniclin hilft beim … | Rauchstopp | Alkoholentzug | Einschlafen
+w Es reizt den Nikotinrezeptor nur halb.
+t Vareniclin ist ein Partialagonist. Es dämpft das Verlangen und verhindert zugleich, dass Nikotin voll wirkt. Eine Zigarette bringt dann weniger Belohnung.¶Häufig ist Übelkeit. Sie wird weniger, wenn man mit kleiner Dosis beginnt.
+d { z: [['Nikotin', 'voller Reiz'], ['Vareniclin', 'halber Reiz', 1]] }
+s 534846
+! 534846 partial ;; 534846 nausea
+? 2 | Disulfiram und ein Glas Wein: Was passiert? | Flush, Übelkeit, Herzrasen | Tiefer, langer Schlaf | Der Alkohol wirkt gar nicht
+w Giftiges Acetaldehyd staut sich an.
+t Alkohol wird erst zu Acetaldehyd und dann zu harmloser Essigsäure abgebaut. Disulfiram hemmt den zweiten Schritt, das Enzym Aldehyddehydrogenase.¶Man darf es frühestens 12 Stunden nach dem letzten Alkohol nehmen. Auch Hustensaft und Saucen mit Alkohol können reichen.
+d { s: ['Alkohol', 'Acetaldehyd staut', 'Essigsäure'], h: 1 }
+s 459340
+! 459340 12 hours ;; 459340 acetaldehyde&flushing ;; 459340 cough
+? 2 | Kokain und Brustschmerz: Welches Mittel gibt man früh? | Ein Benzodiazepin | Koffein | Naloxon
+w Es senkt Unruhe, Puls und Blutdruck.
+t Kokain blockiert die Rückaufnahme von Dopamin, Noradrenalin und Serotonin. Die Gefäße verkrampfen, auch am Herzen, und ein Infarkt droht selbst bei Jungen.¶Reine Betablocker sind umstritten, weil dann die Wirkung an α-Rezeptoren übrig bleiben könnte.
+d { s: ['Kokain', 'Noradrenalin bleibt', 'Gefäße verkrampfen'], h: 1 }
+s 430976
+! 430976 reuptake ;; 430976 best treated with benzo ;; 430976 vasospasm|vasoconstr ;; 430976 beta-block
+? 3 | MDMA auf der Party, viel Wasser getrunken, jetzt Krampfanfall. Welcher Wert ist gefährlich? | Natrium zu niedrig | Kalzium zu hoch | Eisen zu niedrig
+w Das Blut wird verdünnt.
+t MDMA lässt den Körper Wasser zurückhalten. Wer dazu sehr viel trinkt, verdünnt sein Natrium. Das Gehirn schwillt an.¶Die zweite große Gefahr ist Überhitzung. Beides sind die häufigsten Todesursachen bei MDMA.
+d { s: ['MDMA', 'viel Wasser', 'Natrium fällt'], h: 2 }
+s 538482
+! 538482 dilutional ;; 538482 most frequently reported ;; 538482 ADH|antidiuretic|vasopressin
+? 3 | Methadon: Welche Untersuchung gehört dazu? | EKG | Knochendichte | Hörtest
+w Es kann die QT-Zeit verlängern.
+t Methadon ist ein Opioid mit langer, sehr unterschiedlicher Halbwertszeit. Es verhindert Entzug und dämpft das Verlangen.¶Weil es sich langsam ansammelt, steigert man vorsichtig, nur alle paar Tage. Eine zu lange QT-Zeit kann Torsade de pointes auslösen.
+d { s: ['Methadon', 'QT länger', 'Torsade'], h: 1 }
+s 562216
+! 562216 QT ;; 562216 every 5 days ;; 562216 half-life
+? 3 | Naltrexon: Was muss vor dem Start sicher sein? | Keine Opioide mehr im Körper | Voller Magen | Blutgruppe bekannt
+w Sonst löst es sofort einen Entzug aus.
+t Naltrexon blockiert Opioidrezeptoren. Bei Alkoholsucht nimmt es dem Trinken einen Teil der Belohnung. Bei Opioidsucht nimmt es dem Rückfall den Rausch.¶Vor dem Start muss man mindestens 7 bis 10 Tage opioidfrei sein, auch ohne Tramadol.
+d { s: ['Rezeptor blockiert', 'kein Rausch'], h: 0 }
+s 534811
+! 534811 mu-opioid receptor ant ;; 534811 opioid-free|7 to 10|withdrawal ;; 534811 alcohol use disorder
+? 4 | Tramadol plus SSRI: Was kann auftreten? | Serotoninsyndrom und Krampfanfälle | Nierensteine | Starke Blutung im Auge
+w Tramadol hemmt auch die Rückaufnahme von Serotonin.
+t Tramadol ist ein schwaches Opioid mit einer zweiten Wirkung auf Serotonin und Noradrenalin. Die Leber macht daraus über CYP2D6 den stärkeren Wirkstoff.¶Wer wenig CYP2D6 hat, spürt kaum Schmerzlinderung. Wer sehr viel hat, kann eine zu starke Wirkung bekommen.
+d { z: [['Opioid', 'schwach'], ['Serotonin', 'steigt', 1]] }
+s 537060
+! 537060 serotonin syndrome ;; 537060 CYP2D6 ;; 537060 reuptake ;; 537060 ultra
+? 4 | Häufiger Ketaminkonsum: Welches Organ leidet typischerweise? | Die Blase | Die Schilddrüse | Das Trommelfell
+w Ketamin kann die Blasenwand zerstören.
+t Die Blase entzündet sich und bekommt Geschwüre, das heißt ulzeröse Zystitis. Sie fasst immer weniger, man muss ständig zur Toilette. Der Urin kann sich bis in die Nieren stauen.¶Übliche Behandlungen helfen oft wenig.
+d { s: ['Ketamin', 'Blase entzündet', 'ständiger Drang'], h: 1 }
+s 541087
+! 541087 ulcerative cystitis ;; 541087 hydronephrosis
+? 5 | Neugeborenes einer opioidabhängigen Mutter: schreit schrill, zittert, trinkt schlecht. Was gibt man, wenn Ruhe und Nähe nicht reichen? | Morphin oder Methadon | Naloxon in die Vene | Koffein als Tropfen
+w Naloxon würde den Entzug schlagartig verschlimmern.
+t Das heißt neonatales Abstinenzsyndrom. Zuerst helfen Stillen, Hautkontakt, wenig Licht und wenig Lärm.¶Reicht das nicht, bekommt das Kind ein Opioid in kleiner Dosis, das man langsam ausschleicht.
+d { s: ['Nähe, Stillen', 'Morphin/Methadon', 'ausschleichen'], h: 0 }
+s 551498
+! 551498 first-line ;; 551498 breastfeeding&encouraged ;; 551498 naloxone ;; 551498 nonpharm|swaddl
+F Nasenspray gegen den Tod | Naloxon als Nasenspray kann auch von Laien gegeben werden, wenn jemand nach Opioiden nicht mehr richtig atmet.
+t Es verdrängt das Opioid vom Rezeptor, oft in wenigen Minuten. Wirkt es nicht, gibt man alle 2 bis 5 Minuten eine weitere Dosis.¶Immer den Rettungsdienst rufen. Naloxon wirkt oft kürzer als das Opioid, die Atmung kann wieder aussetzen.
+d { l: [['0', 'Nasenspray'], ['2–5 min', 'wiederholen', 1], ['danach', 'überwachen']] }
+s 441910
+! 441910 2 to 5 minutes ;; 441910 nasal ;; 441910 lay|bystander|layperson

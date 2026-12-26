@@ -66,7 +66,7 @@ d { s: ['Codein', 'CYP2D6', 'Morphin'], h: 1 }
 s 557698 557744
 ! 557698 codeine&2D6 ;; 557698 ultrarapid ;; 557744 prodrug
 ## sympathikus | Sympathikus
-? 1 | Was macht die Aktivierung von β1-Rezeptoren? | Herz schlägt schneller und stärker | Bronchien werden eng | Pupille wird eng
+? 1 | Was macht die Aktivierung von β1-Rezeptoren? | Herz schlägt schneller und stärker | Bronchien ziehen sich zusammen | Pupille wird eng, Darm arbeitet
 w β1 sitzt vor allem am Herzen.
 t Merkhilfe: Ein Herz, β1. Zwei Lungen, β2.¶Am Herzen steigen Frequenz und Kraft. In der Niere lösen β1-Rezeptoren die Freisetzung von Renin aus, und das hebt den Blutdruck.
 d { p: ['β1: Herz', 'β2: Bronchien', 'α1: Gefäße'], h: 0 }
@@ -266,7 +266,7 @@ t Die Gefäße weiten sich, und es wird weniger Aldosteron ausgeschüttet.¶Der 
 d { s: ['Angiotensin II', 'AT1 blockiert', 'Gefäße weiter'], h: 1 }
 s 537027
 ! 537027 AT1&selectiv|block ;; 537027 AT2&vasodilation ;; 537027 candesartan
-? 2 | Welchen Blutwert musst du unter ACE-Hemmern kontrollieren? | Kalium und Kreatinin | Harnsäure | Bilirubin
+? 2 | Welchen Blutwert musst du unter ACE-Hemmern kontrollieren? | Kalium und Kreatinin | Harnsäure und Kalzium | Bilirubin und Lipase
 w Kalium kann steigen, die Nierenfunktion kann sich ändern.
 t Weniger Aldosteron heißt: Die Niere scheidet weniger Kalium aus.¶Besonders aufpassen muss man bei Nierenschwäche und zusammen mit kaliumsparenden Diuretika wie Spironolacton oder Kaliumtabletten.
 d { s: ['weniger Aldosteron', 'weniger K⁺ im Urin', 'K⁺ im Blut steigt'], h: 2 }
@@ -284,7 +284,7 @@ t Bradykinin macht Gefäße durchlässig, und Flüssigkeit tritt ins Gewebe. And
 d { z: [['Bradykinin', 'ACE-Hemmer', 1], ['Histamin', 'Allergie']] }
 s 538489 430896
 ! 538489 ACE&bradykinin ;; 538489 antihistamine|urticaria|prurit ;; 538489 airway ;; 430896 angioedema&contraindic|history ;; 538489 years|months|any time
-? 3 | Bei welchem Gefäßproblem sind ACE-Hemmer gefährlich? | Beidseitige Nierenarterienstenose | Krampfadern | Karotisstenose links
+? 3 | Bei welchem Gefäßproblem sind ACE-Hemmer gefährlich? | Beidseitige Nierenarterienstenose | Krampfadern an beiden Beinen | Karotisstenose auf einer Seite
 w Die Niere braucht dann Angiotensin II, um den Filterdruck zu halten.
 t Angiotensin II verengt das abführende Gefäß am Nierenkörperchen (Vas efferens). So bleibt der Druck im Filter hoch, auch wenn vorn wenig Blut ankommt.¶Fällt das weg, sinkt die Filtration, und es droht akutes Nierenversagen.
 d { s: ['Stenose', 'Vas efferens weitet sich', 'Filtration fällt'], h: 1 }
@@ -308,7 +308,7 @@ d { z: [['Captopril', 'mehrmals täglich'], ['Ramipril', 'meist einmal', 1]] }
 s 430896
 ! 430896 1981 ;; 430896 once daily|once a day
 ## diuretika | Diuretika
-? 1 | Wo wirkt Furosemid? | Aufsteigender Schenkel der Henle-Schleife | Proximaler Tubulus | Sammelrohr
+? 1 | Wo wirkt Furosemid? | Aufsteigender Schenkel der Henle-Schleife | Proximaler Tubulus nahe am Glomerulus | Sammelrohr kurz vor dem Nierenbecken
 w Es hemmt dort den Transporter NKCC2.
 t NKCC2 holt Natrium, Kalium und zwei Chlorid aus dem Urin zurück. Wird er blockiert, bleibt viel Salz im Urin und zieht Wasser mit.¶Schleifendiuretika sind sehr stark. In hoher Dosis droht ein großer Verlust an Wasser und Salzen. Man nutzt sie bei Ödemen, zum Beispiel durch Herzschwäche.
 d { s: ['NKCC2 gehemmt', 'Salz bleibt im Urin', 'Wasser folgt'], h: 0 }
@@ -386,7 +386,7 @@ t Diese Ödeme kommen von den Gefäßen, nicht von zu viel Wasser im Körper. Je
 d { s: ['Arteriole weit', 'Kapillardruck steigt', 'Wasser im Gewebe'], h: 1 }
 s 482473 519508
 ! 519508 edema ;; 482473 edema ;; 482473 flushing|headache ;; 519508 women|female|dose&edema
-? 2 | Nitroglyzerin bei Angina pectoris: Was entlastet das Herz am meisten? | Venen weiten sich, weniger Blut kommt zurück | Der Puls sinkt | Das Blut wird dünner
+? 2 | Nitroglyzerin bei Angina pectoris: Was entlastet das Herz am meisten? | Venen weiten sich, weniger Blut kommt zurück | Der Sinusknoten feuert langsamer | Das Blut wird dünner und fließt leichter
 w Das nennt man Senkung der Vorlast.
 t Aus Nitroglyzerin entsteht Stickstoffmonoxid (NO). Es erhöht cGMP in der Gefäßmuskelzelle, und sie entspannt sich.¶Kommt weniger Blut zum Herzen, ist die Wand weniger gespannt und braucht weniger Sauerstoff.¶Unter der Zunge wirkt es in wenigen Minuten, weil es die Leber umgeht.
 d { s: ['NO', 'cGMP steigt', 'Venen weit', 'Vorlast sinkt'], h: 3 }
@@ -410,7 +410,7 @@ t Bei Dauergabe reagieren die Gefäße immer weniger. Das gilt besonders für Da
 d { l: [['Nitrat', 'wirkt'], ['Pause', 'Gefäße reagieren wieder', 1], ['Nitrat', 'wirkt erneut']] }
 s 482382
 ! 482382 tolerance ;; 482382 nitrate-free|nitrate free|hour&patch
-? 4 | Verapamil plus Betablocker: Was droht? | AV-Block und sehr langsamer Puls | Herzrasen | Hoher Blutdruck
+? 4 | Verapamil plus Betablocker: Was droht? | AV-Block und sehr langsamer Puls | Vorhofflimmern mit Herzrasen | Plötzlich sehr hoher Blutdruck
 w Beide bremsen dieselbe Stelle, den AV-Knoten.
 t Auch die Herzkraft kann stark sinken, und der Blutdruck fällt. Die Kombination braucht deshalb gute Gründe und genaue Kontrolle.¶Mit Amlodipin ist das anders: Es lässt sich mit einem Betablocker kombinieren, wenn einer allein nicht reicht.
 d { p: ['Verapamil', 'Betablocker'], t: 'Beide bremsen den AV-Knoten', h: [0, 1] }
@@ -533,7 +533,7 @@ t Tranexamsäure besetzt Bindestellen am Plasminogen. Es kann sich nicht mehr an
 d { z: [['Alteplase', 'löst auf'], ['Tranexamsäure', 'hält fest', 1]] }
 s 532909
 ! 532909 lysine|plasminogen ;; 532909 menorrhagia|menstrual ;; 532909 3 hours|three hours
-? 4 | Prasugrel: Bei wem ist es kontraindiziert? | Nach Schlaganfall oder TIA | Bei Diabetes | Bei Asthma
+? 4 | Prasugrel: Bei wem ist es kontraindiziert? | Nach Schlaganfall oder TIA | Bei Diabetes mit Insulin | Bei leichtem Asthma
 w Dort überwiegt das Risiko für Hirnblutungen.
 t Prasugrel wirkt stärker und zuverlässiger als Clopidogrel, macht aber auch mehr Blutungen.¶Vorsicht gilt auch ab 75 Jahren und bei einem Gewicht unter 60 kg.¶Vor einer geplanten Operation setzt man es mindestens 7 Tage vorher ab.
 d { p: ['Schlaganfall/TIA: nein', 'ab 75 J.: Vorsicht', '< 60 kg: Vorsicht'], h: 0 }
@@ -551,7 +551,7 @@ d { l: [['früher', 'Weidenrinde'], ['heute', 'ASS', 1]] }
 s 519032
 ! 519032 willow|plant|bark
 ## lipidsenker | Lipidsenker
-? 1 | Welches Enzym hemmen Statine? | HMG-CoA-Reduktase | COX-1 | Lipase
+? 1 | Welches Enzym hemmen Statine? | HMG-CoA-Reduktase | Lipoproteinlipase | Cyclooxygenase
 w Die Leber bildet dann weniger Cholesterin.
 t Sie holt sich Ersatz aus dem Blut und baut dafür mehr LDL-Rezeptoren ein. So sinkt das LDL.¶Man erkennt Statine an der Endung „-statin“, zum Beispiel Atorvastatin und Simvastatin.
 d { s: ['Statin', 'weniger Cholesterin in der Leber', 'mehr LDL-Rezeptoren'], h: 0 }
@@ -593,7 +593,7 @@ t PCSK9 ist ein Eiweiß, das LDL-Rezeptoren in den Abbau schickt. Antikörper wi
 d { s: ['PCSK9 abgefangen', 'Rezeptor bleibt', 'LDL sinkt'], h: 1 }
 s 448100
 ! 448100 receptor&degrad|recycl ;; 448100 evolocumab&alirocumab ;; 448100 LDL&(50|60)% ;; 448100 weeks|monthly
-? 5 | Statin seit Monaten abgesetzt, trotzdem Muskelschwäche und hohe CK. Woran denken? | Antikörper gegen HMG-CoA-Reduktase | Kaliummangel | Vitamin-B12-Mangel
+? 5 | Statin seit Monaten abgesetzt, trotzdem Muskelschwäche und hohe CK. Woran denken? | Antikörper gegen HMG-CoA-Reduktase | Kaliummangel durch ein Diuretikum | Vitamin-B12-Mangel durch Metformin
 w Sehr selten löst ein Statin eine Autoimmunerkrankung der Muskeln aus.
 t Sie heißt immunvermittelte nekrotisierende Myopathie. Das Besondere: Das Immunsystem greift ein körpereigenes Enzym an. Deshalb reicht es nicht, das Statin wegzulassen.¶Man braucht dann Medikamente, die das Immunsystem dämpfen.
 d { z: [['üblich', 'besser nach Absetzen'], ['autoimmun', 'bleibt trotz Absetzen', 1]] }
