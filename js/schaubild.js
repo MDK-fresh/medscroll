@@ -1,14 +1,16 @@
 // Zeichnet Bilder und Schaubilder. Kurven sind Schemata ohne Messwerte.
-import { BILD, CREDIT, ZU } from './bilder.js';
+import { BILD, CREDIT, ZU, FOTO_ZU } from './bilder.js';
 
 export function el(tag, cls, ...kids) {
   const e = document.createElement(tag); if (cls) e.className = cls;
   e.append(...kids.filter(k => k != null)); return e;
 }
-export const specOf = c => ZU.find(([t, start]) => t === c.topic && (c.text || c.title).startsWith(start));
+const passt = c => ([t, start]) => t === c.topic && (c.text || c.title).startsWith(start);
+export const fotoOf = c => FOTO_ZU.find(passt(c)); // echtes Bild, geht im Feed vor
+export const specOf = c => ZU.find(passt(c));
 
 // Zeichnungen auf weißem Grund, Fotos und Röntgenbilder auf dunklem
-const HELL = new Set(['ap', 'bio', 'celiac', 'sgn', 'trend', 'ocb', 'spiro', 'hit', 'tca', 'eeg']);
+const HELL = new Set(['ap', 'bio', 'mikro', 'eigen', 'celiac', 'sgn', 'trend', 'ocb', 'spiro', 'hit', 'tca', 'eeg']);
 function zoom(src, alt) {
   const d = el('dialog', 'lupe'), img = el('img'); img.src = src; img.alt = alt; d.setAttribute('aria-label', 'Bild vergrößert');
   d.append(img, el('button', 'zu', 'Schließen')); d.onclick = () => d.close(); d.addEventListener('close', () => d.remove());
@@ -17,7 +19,7 @@ function zoom(src, alt) {
 export function picture(name, frage) {
   const [text, key] = BILD[name], [who, url] = CREDIT[key], img = el('img', HELL.has(key) ? 'hell' : ''), b = el('button', 'lupeb', img);
   img.src = `img/${name}.webp`; img.alt = text; b.setAttribute('aria-label', 'Bild vergrößern'); b.onclick = () => zoom(img.src, text);
-  const a = el('a', 'credit', `Bild: ${who}, bearbeitet`); a.href = url; a.target = '_blank'; a.rel = 'noopener';
+  const a = el('a', 'credit', `Bild: ${who}${key === 'eigen' ? '' : ', bearbeitet'}`); a.href = url; a.target = '_blank'; a.rel = 'noopener';
   return el('figure', 'pic', b, el('figcaption', '', frage ? null : el('span', '', text), a));
 }
 
@@ -55,7 +57,8 @@ function schaubild(s) {
   if (s.b) return [title, el('div', 'b', ...s.b.map(([n, v, l, h]) => { const bar = el('i', h || s.b.length > 1 && s.b[0][0] === n ? 'hot' : ''); bar.style.width = v + '%'; return el('div', '', el('span', '', n, el('b', '', l)), el('span', 'spur', bar)); }))];
   if (s.c) return kurve(s.c);
 }
-export function visual(c) {
-  const s = specOf(c)?.[2]; if (!s) return null;
+export function visual(c, nurSchaubild) {
+  const f = fotoOf(c)?.[2], s = specOf(c)?.[2]; if (f && !nurSchaubild) return picture(f);
+  if (!s) return null;
   return typeof s === 'string' ? picture(s) : el('figure', 'pic dia', ...schaubild(s));
 }

@@ -6,9 +6,10 @@
 //   p = Bausteine, b = Balken in Prozent [Name, Wert], c = Kurve
 const AP = ['OpenStax A&P, CC BY-NC-SA 4.0', 'https://openstax.org/details/books/anatomy-and-physiology-2e'];
 const BIO = ['OpenStax Biology, CC BY-NC-SA 4.0', 'https://openstax.org/details/books/biology-2e'];
+const MIKRO = ['OpenStax Microbiology, CC BY-NC-SA 4.0', 'https://openstax.org/details/books/microbiology'];
 const cc = (name, doi) => [name + ', CC BY', 'https://doi.org/' + doi];
 export const CREDIT = {
-  ap: AP, bio: BIO,
+  ap: AP, bio: BIO, eigen: ['medscroll, eigene Zeichnung nach StatPearls', 'https://www.ncbi.nlm.nih.gov/books/NBK545158/'], mikro: MIKRO,
   wrist: cc('Marrero Borrero 2026', '10.7759/cureus.101361'), flair: cc('Jiménez Gatica 2026', '10.7759/cureus.117686'),
   dvt: cc('Albaraq 2026', '10.7759/cureus.114364'), lobar: cc('Peneva 2026', '10.3389/fmed.2026.1864223'),
   echo: cc('Seghrouchni 2026', '10.7759/cureus.116979'), saddle: cc('Ho 2026', '10.7759/cureus.119016'),
@@ -88,6 +89,9 @@ const SAEULEN = ['RAAS-Hemmung', 'Betablocker', 'MRA', 'SGLT2-Inhibitor'];
 const CRB = [['C', 'Bewusstsein getrübt'], ['R', 'Atemfrequenz ≥ 30/min'], ['B', 'Blutdruck niedrig'], ['65', 'Alter ab 65']];
 const kanal = i => ({ z: [['Vorne', 'Externusaponeurose'], ['Hinten', 'Fascia transversalis'], ['Boden', 'Leistenband']].map((x, j) => [...x, i === j]) });
 import { ZU_NEU } from './neu.js';
+import { FOTO_BILD, FOTO_CREDIT, FOTO_ZU } from './fotos.js';
+Object.assign(CREDIT, FOTO_CREDIT); Object.assign(BILD, FOTO_BILD);
+export { FOTO_ZU };
 export const ZU = [
   // Hypertonie
   ['hypertonie', 'Ab welchem Praxisblutdruck', { z: [['< 140/90', 'keine Hypertonie'], ['≥ 140/90', 'Hypertonie', 1]] }],

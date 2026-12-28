@@ -9,6 +9,9 @@ for(const {topics} of E.SUBJECTS) for(const [id,,Q,F] of topics){ if(ids.has(id)
 // Bilder: jeder Eintrag trifft genau eine Karte, jede Datei existiert und hat einen Nachweis
 const P = await import('../js/bilder.js'), cards = [...E.QUESTIONS, ...E.FACTS], seen = new Set, gebraucht = new Set(E.QUESTIONS.map(x => x.pic).filter(Boolean));
 for (const [t, start, spec] of P.ZU) { const m = cards.filter(c => c.topic === t && (c.text || c.title).startsWith(start)); if (m.length !== 1 || seen.has(m[0]?.id)) bad.push(`Bild ${t}: ${start} (${m.length})`); else seen.add(m[0].id); if (typeof spec === 'string') gebraucht.add(spec); }
+const foto = new Set;
+for (const [t, start, n] of P.FOTO_ZU) { const m = cards.filter(c => c.topic === t && (c.text || c.title).startsWith(start)); if (m.length !== 1 || foto.has(m[0]?.id)) bad.push(`Foto ${t}: ${start} (${m.length})`); else foto.add(m[0].id); gebraucht.add(n); }
+const echt = cards.filter(c => c.pic || foto.has(c.id) || P.ZU.some(z => typeof z[2] === 'string' && z[0] === c.topic && (c.text || c.title).startsWith(z[1]))).length;
 for (const n of gebraucht) if (!P.BILD[n] || !P.CREDIT[P.BILD[n][1]] || !existsSync(new URL(`../img/${n}.webp`, import.meta.url))) bad.push('Bild fehlt ' + n);
 for (const n of Object.keys(P.BILD)) if (!gebraucht.has(n)) bad.push('Bild unbenutzt ' + n);
 for (const f of readdirSync(new URL('../img', import.meta.url))) if (!gebraucht.has(f.replace('.webp', ''))) bad.push('Datei unbenutzt ' + f);
@@ -19,5 +22,5 @@ for (const [t, L] of Object.entries(M.MEHR)) for (const [start, text, src = []] 
 for (const [, name, , k] of (await import('../js/neu.js')).BEGRIFFE) { if (!S[k]) bad.push('Begriff ' + name); used.add(k); }
 for (const c of cards) if (M.begriffe(c).length > 5) bad.push('Begriffe ' + c.id);
 console.log({ lang: lang.size, langOhne: cards.length - lang.size, worteMin: Math.min(...worte), worteMax: Math.max(...worte), themenOffen: E.TOPICS.filter(t => cards.some(c => c.topic === t.id && !lang.has(c.id))).map(t => t.id).join(' ') });
-console.log({ mitBild: P.ZU.filter(x => typeof x[2] === 'string').length, schaubild: P.ZU.filter(x => typeof x[2] !== 'string').length, bildfragen: E.QUESTIONS.filter(x => x.pic).length, ohne: cards.filter(c => !seen.has(c.id)).map(c => c.text || c.title) });
+console.log({ echteBilder: echt, mitBild: P.ZU.filter(x => typeof x[2] === 'string').length, schaubild: P.ZU.filter(x => typeof x[2] !== 'string').length, bildfragen: E.QUESTIONS.filter(x => x.pic).length, ohne: cards.filter(c => !seen.has(c.id) && !foto.has(c.id)).map(c => c.text || c.title) });
 console.log({q,f,us,topics:ids.size,bad,unused:Object.keys(S).filter(k=>!used.has(k)),correctMuchLonger:lt});

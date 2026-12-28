@@ -1,6 +1,6 @@
 import { SOURCES } from './sources.js';
 import * as E from './engine.js';
-import { el, picture, visual } from './schaubild.js';
+import { el, fotoOf, picture, visual } from './schaubild.js';
 import { mehr, begriffe } from './mehr.js';
 
 const KEY = 'medscroll', $ = id => document.getElementById(id), feed = $('feed'), sheet = $('sheet'), lib = $('lib');
@@ -193,8 +193,8 @@ function libCard(c, y) {
   back.onclick = () => { libList(); lib.scrollTop = y; };
   box.append(libBar(back, 'Fertig'), meta(c, c.kind === 'q' ? E.LEVELS[c.level] : 'Fakt'), el('h2', '', silben(c.text || c.title)));
   if (c.kind === 'q') box.append(el('p', 'antwort', c.options[0]));
-  const show = visual(c) || (c.pic && picture(c.pic));
-  box.append(el('p', 'kurz', c.kind === 'q' ? c.why : c.body), ...[show].filter(Boolean), ...(m?.text || []).map(absatz), ...glossar(c), ...[usa(c), sources(c)].filter(Boolean));
+  const show = visual(c) || (c.pic && picture(c.pic)), dazu = fotoOf(c) && visual(c, true); // Bibliothek zeigt Bild und Schaubild
+  box.append(el('p', 'kurz', c.kind === 'q' ? c.why : c.body), ...[show, dazu].filter(Boolean), ...(m?.text || []).map(absatz), ...glossar(c), ...[usa(c), sources(c)].filter(Boolean));
   if (m?.src.length) box.querySelector('.src').append(...m.src.map(k => link(k)));
   lib.replaceChildren(box); lib.scrollTop = 0;
 }
