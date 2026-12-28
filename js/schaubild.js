@@ -10,7 +10,7 @@ export const fotoOf = c => FOTO_ZU.find(passt(c)); // echtes Bild, geht im Feed 
 export const specOf = c => ZU.find(passt(c));
 
 // Zeichnungen auf weißem Grund, Fotos und Röntgenbilder auf dunklem
-const HELL = new Set(['ap', 'bio', 'mikro', 'eigen', 'celiac', 'sgn', 'trend', 'ocb', 'spiro', 'hit', 'tca', 'eeg']);
+const HELL = new Set(['ap', 'bio', 'mikro', 'eigen', 'eigenhand', 'leistea', 'leisteb', 'celiac', 'sgn', 'trend', 'ocb', 'spiro', 'hit', 'tca', 'eeg']);
 function zoom(src, alt) {
   const d = el('dialog', 'lupe'), img = el('img'); img.src = src; img.alt = alt; d.setAttribute('aria-label', 'Bild vergrößert');
   d.append(img, el('button', 'zu', 'Schließen')); d.onclick = () => d.close(); d.addEventListener('close', () => d.remove());
@@ -19,7 +19,7 @@ function zoom(src, alt) {
 export function picture(name, frage) {
   const [text, key] = BILD[name], [who, url] = CREDIT[key], img = el('img', HELL.has(key) ? 'hell' : ''), b = el('button', 'lupeb', img);
   img.src = `img/${name}.webp`; img.alt = text; b.setAttribute('aria-label', 'Bild vergrößern'); b.onclick = () => zoom(img.src, text);
-  const a = el('a', 'credit', `Bild: ${who}${key === 'eigen' ? '' : ', bearbeitet'}`); a.href = url; a.target = '_blank'; a.rel = 'noopener';
+  const a = el('a', 'credit', `Bild: ${who}${key.startsWith('eigen') ? '' : ', bearbeitet'}`); a.href = url; a.target = '_blank'; a.rel = 'noopener';
   return el('figure', 'pic', b, el('figcaption', '', frage ? null : el('span', '', text), a));
 }
 
